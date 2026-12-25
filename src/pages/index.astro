@@ -1,0 +1,193 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { items, municipalities, rules } from '../lib/data';
+
+const totalPages = rules.length;
+
+const searchIndex = rules.map((rule) => {
+  const city = municipalities.find((m) => m.slug === rule.municipalitySlug)!;
+  const item = items.find((i) => i.slug === rule.itemSlug)!;
+  return {
+    url: `/${city.slug}/${item.slug}/`,
+    title: `${city.name} × ${item.name}`,
+    status: rule.statusLabel,
+    isCollectible: rule.isCollectible,
+    searchText: [
+      city.name,
+      city.slug,
+      item.name,
+      item.shortName,
+      ...item.keywords,
+    ]
+      .join(' ')
+      .toLowerCase(),
+  };
+});
+---
+
+<BaseLayout
+  title="手放すナビ（引取りガイド）"
+  description="神奈川県（横浜・川崎・相模原・藤沢・横須賀・平塚）の自治体で捨てられない「特殊ゴミ・適正処理困難物」の公式ルールと、ホームセンター等の持ち込み先・処分方法を比較。"
+  canonicalPath="/"
+>
+  <section class="card">
+    <span class="badge badge-neutral">神奈川県 主要6市 × 特殊ゴミ10品目（{totalPages}ガイド）</span>
+    <h1 style="margin-top: 10px;">自治体で捨てられない「特殊ゴミ」の出口がすぐ見つかる</h1>
+    <p style="margin-bottom: 0; color: var(--text-muted);">
+      園芸用の土・ブロック・消火器・タイヤ・耐火金庫など、自治体の公式サイトで「収集できません」とだけ書かれがちな品目について、<strong>①自治体ごとの例外ルール</strong>と<strong>②近隣の持ち込み先（ホームセンター・認定窓口）の条件</strong>を中立に比較しています。
+    </p>
+
+    <div class="search-panel">
+      <div class="search-input-wrap">
+        <input
+          id="guide-search"
+          type="search"
+          class="search-input"
+          placeholder="自治体名や品目で検索（例：横浜 土、川崎 ブロック、消火器、タイヤ）"
+          autocomplete="off"
+        />
+        <div id="search-results" class="search-results" aria-live="polite"></div>
+      </div>
+
+      <form id="quick-jump-form" class="quick-jump">
+        <select id="quick-city" class="quick-select" aria-label="自治体を選択">
+          {municipalities.map((city) => (
+            <option value={city.slug}>{city.name}</option>
+          ))}
+        </select>
+        <select id="quick-item" class="quick-select" aria-label="品目を選択">
+          {items.map((item) => (
+            <option value={item.slug}>{item.name}</option>
+          ))}
+        </select>
+        <button type="submit" class="quick-btn">ルールを見る</button>
+      </form>
+    </div>
+  </section>
+
+  <section id="cities" class="card">
+    <h2>自治体から探す（神奈川県 主要6市）</h2>
+    <div class="grid-3">
+      {municipalities.map((city) => (
+        <a href={`/${city.slug}/`} class="link-tile">
+          <span class="link-tile-title">{city.name}</span>
+          <span class="link-tile-meta">{city.populationNote}</span>
+        </a>
+      ))}
+    </div>
+  </section>
+
+  <section id="items" class="card">
+    <h2>特殊ゴミ10品目から探す</h2>
+    <div class="grid-2">
+      {items.map((item) => (
+        <a href={`/items/${item.slug}/`} class="link-tile">
+          <span class="badge badge-neutral" style="margin-bottom: 6px;">{item.categoryLabel}</span>
+          <span class="link-tile-title">{item.name}</span>
+          <span class="link-tile-meta">{item.description}</span>
+        </a>
+      ))}
+    </div>
+  </section>
+
+  <section class="card">
+    <h2>自治体 × 品目 収集可否マトリクス（早見表）</h2>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>品目</th>
+            {municipalities.map((city) => (
+              <th><a href={`/${city.slug}/`}>{city.name}</a></th>
+            ))}
+          </tr>
+        </thead>
+        <tbody>
+          {items.map((item) => (
+            <tr>
+              <td><strong><a href={`/items/${item.slug}/`}>{item.shortName}</a></strong></td>
+              {municipalities.map((city) => {
+                const rule = rules.find(
+                  (r) => r.municipalitySlug === city.slug && r.itemSlug === item.slug
+                );
+                return (
+                  <td>
+                    <a href={`/${city.slug}/${item.slug}/`}>
+                      {rule?.isCollectible ? (
+                        <span class="badge badge-success">条件付/可</span>
+                      ) : (
+                        <span class="badge badge-danger">収集不可</span>
+                      )}
+                    </a>
+                  </td>
+                );
+              })}
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <script define:vars={{ searchIndex }}>
+    const input = document.getElementById('guide-search');
+    const resultsEl = document.getElementById('search-results');
+    const quickForm = document.getElementById('quick-jump-form');
+    const quickCity = document.getElementById('quick-city');
+    const quickItem = document.getElementById('quick-item');
+
+    function renderResults(query) {
+      const terms = query.trim().toLowerCase().split(/[\s\u3000]+/).filter(Boolean);
+      if (terms.length === 0) {
+        resultsEl.innerHTML = '';
+        resultsEl.classList.remove('is-open');
+        return;
+      }
+
+      const matches = searchIndex
+        .filter((entry) => terms.every((t) => entry.searchText.includes(t)))
+        .slice(0, 8);
+
+      if (matches.length === 0) {
+        resultsEl.innerHTML =
+          '<div class="search-result-item"><span class="meta-note">該当するガイドが見つかりませんでした（例：「横浜 土」「消火器」などで検索）</span></div>';
+        resultsEl.classList.add('is-open');
+        return;
+      }
+
+      resultsEl.innerHTML = matches
+        .map(
+          (m) => `
+          <a href="${m.url}" class="search-result-item">
+            <span><strong>${m.title}</strong></span>
+            <span class="badge ${m.isCollectible ? 'badge-success' : 'badge-danger'}">
+              ${m.isCollectible ? '条件付/可' : '収集不可'}
+            </span>
+          </a>`
+        )
+        .join('');
+      resultsEl.classList.add('is-open');
+    }
+
+    input?.addEventListener('input', (e) => {
+      renderResults(e.target.value);
+    });
+
+    input?.addEventListener('keydown', (e) => {
+      if (e.key === 'Enter') {
+        const firstLink = resultsEl?.querySelector('a.search-result-item');
+        if (firstLink) {
+          e.preventDefault();
+          window.location.href = firstLink.getAttribute('href');
+        }
+      }
+    });
+
+    quickForm?.addEventListener('submit', (e) => {
+      e.preventDefault();
+      if (quickCity?.value && quickItem?.value) {
+        window.location.href = `/${quickCity.value}/${quickItem.value}/`;
+      }
+    });
+  </script>
+</BaseLayout>

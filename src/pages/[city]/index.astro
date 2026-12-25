@@ -1,0 +1,61 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { items, municipalities, getRule } from '../../lib/data';
+
+export function getStaticPaths() {
+  return municipalities.map((city) => ({
+    params: { city: city.slug },
+    props: { city },
+  }));
+}
+
+const { city } = Astro.props;
+---
+
+<BaseLayout
+  title={`${city.name}の特殊ゴミ・処理困難物 処分ガイド一覧`}
+  description={`${city.name}で収集できない特殊ゴミ（土・ブロック・消火器・タイヤ・バッテリー・耐火金庫・ピアノ等）の公式ルールと持ち込み先まとめ。`}
+  canonicalPath={`/${city.slug}/`}
+>
+  <nav class="breadcrumbs" aria-label="パンくずリスト">
+    <a href="/">トップ</a>
+    <span>›</span>
+    <span>{city.name}</span>
+  </nav>
+
+  <section class="card">
+    <span class="badge badge-neutral">{city.prefecture} / {city.populationNote}</span>
+    <h1 style="margin-top: 10px;">{city.name}の特殊ゴミ・適正処理困難物 処分ガイド</h1>
+    <p style="color: var(--text-muted); margin-bottom: 12px;">
+      {city.name}で原則収集できない品目や、条件付きで出せる特殊ゴミの公式ルールと持ち込み先を品目別にまとめています。
+    </p>
+    <p class="meta-note" style="margin: 0;">
+      担当窓口：{city.department}（{city.phone}） /{' '}
+      <a href={city.officialWastePortal} target="_blank" rel="noopener noreferrer">
+        {city.name} 公式ごみ案内ページ ↗
+      </a>
+    </p>
+  </section>
+
+  <section class="card">
+    <h2>品目別の収集可否と詳細ガイド</h2>
+    <div class="grid-2">
+      {items.map((item) => {
+        const rule = getRule(city.slug, item.slug);
+        return (
+          <a href={`/${city.slug}/${item.slug}/`} class="link-tile">
+            <div style="margin-bottom: 6px;">
+              {rule?.isCollectible ? (
+                <span class="badge badge-success">市で収集・受入可（条件あり）</span>
+              ) : (
+                <span class="badge badge-danger">市では収集不可</span>
+              )}
+            </div>
+            <span class="link-tile-title">{city.name} × {item.name}</span>
+            <span class="link-tile-meta">{rule?.statusLabel}</span>
+          </a>
+        );
+      })}
+    </div>
+  </section>
+</BaseLayout>

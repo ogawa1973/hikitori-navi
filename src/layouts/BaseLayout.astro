@@ -1,0 +1,57 @@
+---
+import '../styles/global.css';
+
+interface Props {
+  title: string;
+  description: string;
+  canonicalPath?: string;
+  jsonLd?: Record<string, unknown> | Record<string, unknown>[];
+}
+
+const { title, description, canonicalPath = '/', jsonLd } = Astro.props;
+const siteName = '手放すナビ（引取りガイド）';
+const fullTitle = title === siteName ? title : `${title} | ${siteName}`;
+---
+
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>{fullTitle}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={new URL(canonicalPath, Astro.site)} />
+    {jsonLd && (
+      <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
+    )}
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="/" class="brand">
+          <span>手放すナビ</span>
+          <span class="brand-badge">神奈川版</span>
+        </a>
+        <nav class="header-nav" aria-label="メインナビゲーション">
+          <a href="/#cities">自治体から探す</a>
+          <a href="/#items">品目から探す</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="container">
+      <slot />
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p style="margin: 0 0 8px;">
+          <strong>手放すナビ（引取りガイド）</strong> — 自治体で捨てにくい「適正処理困難物・特殊ゴミ」の公式ルールと具体的な持ち込み先・処分ルートを比較できるガイドサイトです。
+        </p>
+        <p class="meta-note" style="margin: 0;">
+          ※各自治体の収集ルール・手数料、ホームセンター等の引き取り条件は改定される場合があります。排出・持ち込み前に必ず自治体公式サイトおよび店舗サービスカウンターの最新案内をご確認ください。
+        </p>
+      </div>
+    </footer>
+  </body>
+</html>

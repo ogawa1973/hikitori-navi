@@ -1,0 +1,736 @@
+[
+  {
+    "id": "yokohama-gardening-soil",
+    "municipalitySlug": "yokohama",
+    "itemSlug": "gardening-soil",
+    "isCollectible": false,
+    "statusLabel": "市では収集不可（処理困難物）",
+    "officialSummary": "横浜市では「処理困難物」に該当するため、通常ごみ・粗大ごみとしては収集していません。購入店や専門業者への相談が案内されています。",
+    "exceptions": [],
+    "officialNote": "プランターや植木鉢本体（土を除いたもの）は素材やサイズに応じて燃やすごみ・粗大ごみ等として出せます。",
+    "lastCheckedAt": "2026-12-25"
+  },
+  {
+    "id": "yokohama-blocks-bricks",
+    "municipalitySlug": "yokohama",
+    "itemSlug": "blocks-bricks",
+    "isCollectible": false,
+    "statusLabel": "市では収集不可（工事に伴うごみ・処理困難物）",
+    "officialSummary": "コンクリートブロックやレンガ等は請負工事等に伴うごみ・処理困難物に該当し、横浜市では収集していません。販売店や施工業者・専門業者へ依頼してください。",
+    "exceptions": [],
+    "officialNote": "庭の舗装撤去や外構工事で出たものは施工業者への引き取り依頼が基本です。",
+    "lastCheckedAt": "2026-12-25"
+  },
+  {
+    "id": "yokohama-car-battery",
+    "municipalitySlug": "yokohama",
+    "itemSlug": "car-battery",
+    "isCollectible": false,
+    "statusLabel": "市では収集不可",
+    "officialSummary": "自動車用・オートバイ用のバッテリーは横浜市では収集していません。購入した販売店や交換を依頼した業者、メーカー等へご相談ください。",
+    "exceptions": [],
+    "officialNote": "小型充電式電池・モバイルバッテリーとは扱いが異なり、市の拠点回収ボックスへは入れられません。",
+    "lastCheckedAt": "2026-12-25"
+  },
+  {
+    "id": "yokohama-tires",
+    "municipalitySlug": "yokohama",
+    "itemSlug": "tires",
+    "isCollectible": false,
+    "statusLabel": "市では収集不可（処理困難物）",
+    "officialSummary": "自動車・バイク用タイヤは処理困難物に該当するため横浜市では収集していません。購入先・販売店・ガソリンスタンド・タイヤ専門業者へ相談してください。",
+    "exceptions": [],
+    "officialNote": "ホイール付きの場合も同様に市では収集対象外です。",
+    "lastCheckedAt": "2026-12-25"
+  },
+  {
+    "id": "yokohama-fire-extinguisher",
+    "municipalitySlug": "yokohama",
+    "itemSlug": "fire-extinguisher",
+    "isCollectible": false,
+    "statusLabel": "市では収集不可（リサイクル対象）",
+    "officialSummary": "消火器は横浜市では収集していません。購入店・販売店、または「株式会社消火器リサイクル推進センター（03-5829-6773）」の特定窓口等に処分を依頼してください。",
+    "exceptions": [],
+    "officialNote": "中身が残ったまま普通ごみに出すと収集車の火災事故につながるため厳禁です。",
+    "lastCheckedAt": "2026-12-25"
+  },
+  {
+    "id": "yokohama-pc-small-appliances",
+    "municipalitySlug": "yokohama",
+    "itemSlug": "pc-small-appliances",
+    "isCollectible": false,
+    "statusLabel": "パソコンは市収集不可（小型家電ボックス／宅配連携あり）",
+    "officialSummary": "家庭用パソコンは資源有効利用促進法に基づきメーカー回収または認定事業者（リネットジャパン等）による宅配便回収を利用します。小型家電は区役所等の回収ボックスを利用できます。",
+    "exceptions": [
+      "スマホ・デジカメ等の小型家電は、区役所や商業施設等の「小型家電回収ボックス（投入口目安30cm×15cm程度）」で無料回収あり",
+      "集積所では「小さな金属類」として出せる品目もあります（パソコン除く）"
+    ],
+    "officialNote": "パソコン本体を含む場合はリネットジャパンの宅配回収が1箱無料です。",
+    "lastCheckedAt": "2026-12-25"
+  },
+  {
+    "id": "yokohama-motorcycle",
+    "municipalitySlug": "yokohama",
+    "itemSlug": "motorcycle",
+    "isCollectible": false,
+    "statusLabel": "市では収集不可（区役所税務課で廃車手続きが必要）",
+    "officialSummary": "バイク・原付は市では収集していません。二輪車リサイクルシステム（指定引取場所）や販売店・買取業者で処分します。125cc以下のナンバー返納は各区役所の税務課（軽自動車税担当）で行います。",
+    "exceptions": [
+      "125cc以下：交付した区役所税務課（行政サービスコーナーでは手続き不可）で廃車手続き",
+      "126cc以上：神奈川運輸支局（都筑区）で手続き"
+    ],
+    "officialNote": "毎年4月1日時点の所有者に課税されるため、3月末までの廃車手続きが重要です。",
+    "lastCheckedAt": "2026-12-25"
+  },
+  {
+    "id": "yokohama-fireproof-safe",
+    "municipalitySlug": "yokohama",
+    "itemSlug": "fireproof-safe",
+    "isCollectible": false,
+    "statusLabel": "市では収集不可（処理困難物）",
+    "officialSummary": "耐火金庫は重量が大きく処理困難物に該当するため、横浜市では収集していません。購入店・メーカー・金庫専門業者または不用品回収業者へご相談ください。",
+    "exceptions": [
+      "簡易な手提げ金庫（金属製・小型）は粗大ごみ・小さな金属類等で出せる場合があります（サイズ・構造によるため受付センターへ要確認）"
+    ],
+    "officialNote": "鍵や暗証番号が不明な場合でも、専門業者であればそのまま搬出・引き取りが可能です。",
+    "lastCheckedAt": "2026-12-25"
+  },
+  {
+    "id": "yokohama-piano",
+    "municipalitySlug": "yokohama",
+    "itemSlug": "piano",
+    "isCollectible": false,
+    "statusLabel": "原則収集不可（電子ピアノは条件付きで粗大ごみ可）",
+    "officialSummary": "アコースティックピアノ（アップライト・グランド）は処理困難物のため横浜市では収集していません。購入店やピアノ専門の運搬・買取業者へご相談ください。",
+    "exceptions": [
+      "電子ピアノや小型オルガン等は、サイズや重量により横浜市の「粗大ごみ」として申し込める場合があります"
+    ],
+    "officialNote": "古いピアノでも海外需要等で買取価格が付くケースが多いため、処分前の査定が推奨されます。",
+    "lastCheckedAt": "2026-12-25"
+  },
+  {
+    "id": "yokohama-spring-mattress",
+    "municipalitySlug": "yokohama",
+    "itemSlug": "spring-mattress",
+    "isCollectible": true,
+    "statusLabel": "横浜市で「粗大ごみ」として収集可（有料・要予約）",
+    "officialSummary": "横浜市ではスプリング入りマットレスも「粗大ごみ」として収集しています。横浜市粗大ごみ受付センターへ事前申し込みのうえ、手数料分の粗大ごみシールを貼って出します。",
+    "exceptions": [
+      "自己搬入（市内指定のストックヤード等）も事前予約制で利用可能"
+    ],
+    "officialNote": "収集場所（玄関先・集積所等）までの運び出しは自分で行う必要があります。",
+    "lastCheckedAt": "2026-12-25"
+  },
+
+  {
+    "id": "kawasaki-gardening-soil",
+    "municipalitySlug": "kawasaki",
+    "itemSlug": "gardening-soil",
+    "isCollectible": false,
+    "statusLabel": "原則収集不可（園芸用の土）",
+    "officialSummary": "川崎市では園芸用の土・砂は原則として普通ごみ・粗大ごみでの収集対象外です。ホームセンターの引き取りサービスや民間業者への依頼が案内されています。",
+    "exceptions": [
+      "植木鉢やプランター自体は、素材とサイズ（50cm未満か以上か）により「プラスチック資源」「普通ごみ」「粗大ごみ」に分別して出せます"
+    ],
+    "officialNote": "無理に大量の土をごみ袋へ混ぜて出すと収集されない・袋が破れる原因になります。",
+    "lastCheckedAt": "2026-12-25"
+  },
+  {
+    "id": "kawasaki-blocks-bricks",
+    "municipalitySlug": "kawasaki",
+    "itemSlug": "blocks-bricks",
+    "isCollectible": true,
+    "statusLabel": "条件付きで収集可（39cm以下・1回5個まで無料）",
+    "officialSummary": "川崎市ではコンクリートブロックのサイズによって扱いが分かれます。39cm以下のものは「粗大ごみ」として事前申し込みで1回につき5個まで無料で収集してもらえます。",
+    "exceptions": [
+      "厚さ・サイズ10cm未満：普通ごみとして出せる場合あり（事前に所管の生活環境事業所へ要確認）",
+      "39cm以下：粗大ごみで1回5個まで無料（要事前予約）",
+      "40cm以上・事業系：市では収集不可（販売店・施工業者へ相談）"
+    ],
+    "officialNote": "他市では収集不可が多いブロック類でも、川崎市はサイズ上限内で無料収集される点が大きな特徴です。",
+    "lastCheckedAt": "2026-12-25"
+  },
+  {
+    "id": "kawasaki-car-battery",
+    "municipalitySlug": "kawasaki",
+    "itemSlug": "car-battery",
+    "isCollectible": false,
+    "statusLabel": "市では収集不可（処理困難物）",
+    "officialSummary": "自動車用・バイク用バッテリーは処理困難物に該当するため川崎市では収集しません。購入した販売店、カー用品店、専門業者へ引き取りを依頼してください。",
+    "exceptions": [],
+    "officialNote": "小型充電式電池（モバイルバッテリー等）は市の拠点回収対象ですが、自動車用鉛蓄電池は対象外です。",
+    "lastCheckedAt": "2026-12-25"
+  },
+  {
+    "id": "kawasaki-tires",
+    "municipalitySlug": "kawasaki",
+    "itemSlug": "tires",
+    "isCollectible": false,
+    "statusLabel": "市では収集不可",
+    "officialSummary": "自動車やオートバイのタイヤは川崎市では収集していません。購入店、ガソリンスタンド、カー用品店、専門回収業者へご相談ください。",
+    "exceptions": [],
+    "officialNote": "ホイール付きタイヤも同様に収集対象外です。",
+    "lastCheckedAt": "2026-12-25"
+  },
+  {
+    "id": "kawasaki-fire-extinguisher",
+    "municipalitySlug": "kawasaki",
+    "itemSlug": "fire-extinguisher",
+    "isCollectible": false,
+    "statusLabel": "市では収集不可（リサイクル窓口へ）",
+    "officialSummary": "消火器は川崎市では収集しません。購入店または「消火器リサイクル推進センター」の特定窓口・指定引取場所に依頼して処分してください。",
+    "exceptions": [],
+    "officialNote": "エアゾール式（スプレー式）消火具の扱いは中身を使い切ったうえで市のルールに従ってください。",
+    "lastCheckedAt": "2026-12-25"
+  },
+  {
+    "id": "kawasaki-pc-small-appliances",
+    "municipalitySlug": "kawasaki",
+    "itemSlug": "pc-small-appliances",
+    "isCollectible": false,
+    "statusLabel": "パソコンは市収集不可（宅配回収／回収ボックスあり）",
+    "officialSummary": "パソコンは川崎市のごみ収集・回収ボックスでは処分できません。メーカー自主回収または認定事業者（リネットジャパン等）の宅配便回収を利用します。",
+    "exceptions": [
+      "スマホ・小型家電は区役所・市役所等の「小型家電回収ボックス」等で無料回収あり"
+    ],
+    "officialNote": "リネットジャパンならパソコンを含む段ボール1箱分が無料で自宅回収されます。",
+    "lastCheckedAt": "2026-12-25"
+  },
+  {
+    "id": "kawasaki-motorcycle",
+    "municipalitySlug": "kawasaki",
+    "itemSlug": "motorcycle",
+    "isCollectible": false,
+    "statusLabel": "市では収集不可（市税事務所等で廃車手続き）",
+    "officialSummary": "バイク・原付は市では収集しません。二輪車リサイクル指定引取場所やバイク買取・回収業者を利用します。125cc以下のナンバー返納は各区の市税事務所市民税課管理係・市税分室で行います。",
+    "exceptions": [
+      "125cc以下：各区の市税事務所等で手続き（一部オンライン手続かわさき e-KAWASAKI 対応）",
+      "126cc以上：川崎自動車検査登録事務所（川崎区）で手続き"
+    ],
+    "officialNote": "4月1日課税を止めるには3月末までに廃車手続きが必要です。",
+    "lastCheckedAt": "2026-12-25"
+  },
+  {
+    "id": "kawasaki-fireproof-safe",
+    "municipalitySlug": "kawasaki",
+    "itemSlug": "fireproof-safe",
+    "isCollectible": false,
+    "statusLabel": "市では収集不可（処理困難物）",
+    "officialSummary": "耐火金庫や重量のある金庫は小型であっても川崎市の収集対象外（処理困難物）です。購入店や専門の回収業者へご相談ください。",
+    "exceptions": [],
+    "officialNote": "室内からの搬出が難しい場合は、重量物対応の不用品回収業者へ依頼するのが現実的です。",
+    "lastCheckedAt": "2026-12-25"
+  },
+  {
+    "id": "kawasaki-piano",
+    "municipalitySlug": "kawasaki",
+    "itemSlug": "piano",
+    "isCollectible": false,
+    "statusLabel": "市では収集不可（処理困難物）",
+    "officialSummary": "アップライトピアノ・グランドピアノ等は重量が極めて重く処理困難物に該当するため、川崎市では収集しません。専門のピアノ運送業者や買取・処分業者へ依頼してください。",
+    "exceptions": [],
+    "officialNote": "電子ピアノ等の可否はサイズ・重量により粗大ごみ受付センターへ確認してください。",
+    "lastCheckedAt": "2026-12-25"
+  },
+  {
+    "id": "kawasaki-spring-mattress",
+    "municipalitySlug": "kawasaki",
+    "itemSlug": "spring-mattress",
+    "isCollectible": true,
+    "statusLabel": "川崎市で「粗大ごみ」として収集可（600円〜1,200円目安）",
+    "officialSummary": "川崎市ではスプリング入りマットレスも「粗大ごみ」として収集可能です。粗大ごみ受付センターへ事前申し込みのうえ排出します。",
+    "exceptions": [
+      "手数料の目安：最長辺180cm未満は600円、180cm以上は1,200円（申し込み時に確定）"
+    ],
+    "officialNote": "サイズが大きいため玄関先や指定場所までの搬出が難しい場合は民間業者や買替引き取りも選択肢になります。",
+    "lastCheckedAt": "2026-12-25"
+  },
+
+  {
+    "id": "sagamihara-gardening-soil",
+    "municipalitySlug": "sagamihara",
+    "itemSlug": "gardening-soil",
+    "isCollectible": false,
+    "statusLabel": "市では収集・受入不可",
+    "officialSummary": "相模原市では土・砂・石は通常収集および受入施設の対象外です。購入した販売店や専門業者、またはホームセンター等の回収事業をご利用ください。",
+    "exceptions": [],
+    "officialNote": "植木鉢やプランター自体は素材に応じて市の分別ルールに従い処分できます。",
+    "lastCheckedAt": "2026-12-25"
+  },
+  {
+    "id": "sagamihara-blocks-bricks",
+    "municipalitySlug": "sagamihara",
+    "itemSlug": "blocks-bricks",
+    "isCollectible": true,
+    "statusLabel": "直接搬入に限り受入可（1回6個まで）",
+    "officialSummary": "相模原市では通常の戸別収集・集積所では出せませんが、南部・北部粗大ごみ受入施設または津久井クリーンセンターへの「直接搬入」に限り、コンクリートブロックを1回につき6個まで受け入れています。",
+    "exceptions": [
+      "南部・北部粗大ごみ受入施設、津久井クリーンセンターへの直接持ち込みで1回6個まで可（有料・事前確認推奨）"
+    ],
+    "officialNote": "6個を超える場合や運搬手段がない場合は専門業者・不用品回収への依頼が必要です。",
+    "lastCheckedAt": "2026-12-25"
+  },
+  {
+    "id": "sagamihara-car-battery",
+    "municipalitySlug": "sagamihara",
+    "itemSlug": "car-battery",
+    "isCollectible": false,
+    "statusLabel": "市では処理不可",
+    "officialSummary": "自動車用等のバッテリーは相模原市では処理できません。販売店や専門業者、業界団体（神奈川県自動車電装品整備商工組合等）へ引き取りを依頼してください。",
+    "exceptions": [],
+    "officialNote": "カー用品店・ホームセンターでの買い替え時無料引き取りが手軽です。",
+    "lastCheckedAt": "2026-12-25"
+  },
+  {
+    "id": "sagamihara-tires",
+    "municipalitySlug": "sagamihara",
+    "itemSlug": "tires",
+    "isCollectible": false,
+    "statusLabel": "市では処理不可",
+    "officialSummary": "タイヤ（ホイール含む）や自動車・バイク部品は相模原市では処理できません。購入店やタイヤ販売店、専門組合（神奈川県タイヤ商工協同組合第5ブロック等）へ相談してください。",
+    "exceptions": [],
+    "officialNote": "溝があるタイヤやアルミホイール付きは買取対象になる場合があります。",
+    "lastCheckedAt": "2026-12-25"
+  },
+  {
+    "id": "sagamihara-fire-extinguisher",
+    "municipalitySlug": "sagamihara",
+    "itemSlug": "fire-extinguisher",
+    "isCollectible": false,
+    "statusLabel": "市では収集不可（特定窓口等へ）",
+    "officialSummary": "消火器は相模原市では収集しません。消火器リサイクル推進センターや特定窓口（相模原市防災設備協同組合などの消防設備業者等）へ回収を依頼してください。",
+    "exceptions": [
+      "スプレー式消火具（エアゾール式）はリサイクル対象外のため市の分別ルールに従います"
+    ],
+    "officialNote": "リサイクルシールの貼付状況によって費用が変わります。",
+    "lastCheckedAt": "2026-12-25"
+  },
+  {
+    "id": "sagamihara-pc-small-appliances",
+    "municipalitySlug": "sagamihara",
+    "itemSlug": "pc-small-appliances",
+    "isCollectible": false,
+    "statusLabel": "パソコンは市収集不可（宅配回収／回収ボックスあり）",
+    "officialSummary": "パソコンは相模原市では収集していません。メーカー回収または認定事業者（リネットジャパン等）の宅配便回収を利用してください。小型家電は市有施設等の回収ボックスを利用できます。",
+    "exceptions": [
+      "スマホ・小型家電は市有施設の「小型家電回収ボックス」で無料回収あり"
+    ],
+    "officialNote": "自宅から出す場合はパソコンを含む段ボール1箱無料のリネットジャパンが便利です。",
+    "lastCheckedAt": "2026-12-25"
+  },
+  {
+    "id": "sagamihara-motorcycle",
+    "municipalitySlug": "sagamihara",
+    "itemSlug": "motorcycle",
+    "isCollectible": false,
+    "statusLabel": "市では収集不可（市民税課・まちづくりセンター等で廃車）",
+    "officialSummary": "バイク・原付は市では処理できません。二輪車リサイクル指定引取場所や買取業者を利用します。125cc以下の廃車手続きは市民税課（本館2階）、各行政資料室、一部を除く各まちづくりセンターで行います。",
+    "exceptions": [
+      "125cc以下：市民税課・各行政資料室・まちづくりセンター（一部除く）",
+      "126cc以上：相模自動車検査登録事務所（愛川町）で手続き"
+    ],
+    "officialNote": "廃車証明書を取得後に自賠責保険の解約手続きも行えます。",
+    "lastCheckedAt": "2026-12-25"
+  },
+  {
+    "id": "sagamihara-fireproof-safe",
+    "municipalitySlug": "sagamihara",
+    "itemSlug": "fireproof-safe",
+    "isCollectible": true,
+    "statusLabel": "条件付きで直接搬入のみ可（扉が開き空であること）",
+    "officialSummary": "相模原市では、通常の戸別収集は不可ですが、南部・北部粗大ごみ受入施設または津久井クリーンセンターへの直接搬入に限り、「扉を開けて中が空であることを確認できるもの」であれば受け入れています。",
+    "exceptions": [
+      "扉が開かない・鍵がないもの、および持ち運びが困難な重量物は受入不可（専門業者へ依頼）"
+    ],
+    "officialNote": "他市では完全不可が多い耐火金庫について、条件付きながら市の受入制度があるのが特徴です。",
+    "lastCheckedAt": "2026-12-25"
+  },
+  {
+    "id": "sagamihara-piano",
+    "municipalitySlug": "sagamihara",
+    "itemSlug": "piano",
+    "isCollectible": false,
+    "statusLabel": "市では処理不可",
+    "officialSummary": "ピアノは相模原市では処理できません。ピアノメーカーや専門の買取・処分業者へご相談ください。",
+    "exceptions": [],
+    "officialNote": "搬出作業にクレーンや専門スタッフが必要な場合も専門買取業者なら一括対応可能です。",
+    "lastCheckedAt": "2026-12-25"
+  },
+  {
+    "id": "sagamihara-spring-mattress",
+    "municipalitySlug": "sagamihara",
+    "itemSlug": "spring-mattress",
+    "isCollectible": true,
+    "statusLabel": "相模原市で「粗大ごみ」として収集・搬入可",
+    "officialSummary": "相模原市ではマットレスを粗大ごみとして戸別収集の申し込み、または受入施設への直接搬入が可能です（サイズに応じた手数料がかかります）。",
+    "exceptions": [
+      "戸別収集（要事前予約）と受入施設への直接搬入のどちらも選択可能"
+    ],
+    "officialNote": "運搬や屋内搬出が難しい場合は不用品回収や家具買い替え時の引き取りが便利です。",
+    "lastCheckedAt": "2026-12-25"
+  },
+
+  {
+    "id": "fujisawa-gardening-soil",
+    "municipalitySlug": "fujisawa",
+    "itemSlug": "gardening-soil",
+    "isCollectible": true,
+    "statusLabel": "原則不可（集合住宅ベランダ等の少量土は事前相談で持込可）",
+    "officialSummary": "藤沢市では土砂類は原則収集しませんが、集合住宅のベランダ等で使用した園芸用の土・小砂利・砂に限り、事前にリサイクルプラザ藤沢／北部環境事業所へ相談のうえ一定量の持ち込みが可能です。",
+    "exceptions": [
+      "ベランダ等の園芸用土・小砂利・砂：リサイクルプラザ藤沢／北部環境事業所へ事前相談のうえ持ち込み可"
+    ],
+    "officialNote": "大量の庭土や工事に伴う残土は販売店・専門業者への依頼が必要です。",
+    "lastCheckedAt": "2026-12-25"
+  },
+  {
+    "id": "fujisawa-blocks-bricks",
+    "municipalitySlug": "fujisawa",
+    "itemSlug": "blocks-bricks",
+    "isCollectible": false,
+    "statusLabel": "市では収集不可（処理困難物）",
+    "officialSummary": "コンクリートブロックやコンクリートがらは藤沢市では収集しない品目です。販売店や専門業者に処理を依頼してください。",
+    "exceptions": [],
+    "officialNote": "土と異なり、ブロック・コンクリートがらは持ち込み対象外となるため民間ルートをご利用ください。",
+    "lastCheckedAt": "2026-12-25"
+  },
+  {
+    "id": "fujisawa-car-battery",
+    "municipalitySlug": "fujisawa",
+    "itemSlug": "car-battery",
+    "isCollectible": false,
+    "statusLabel": "市では収集不可",
+    "officialSummary": "自動車・バイク・自転車用などのバッテリーは藤沢市では収集しません。購入した販売店やカー用品店、専門業者にお問い合わせください。",
+    "exceptions": [],
+    "officialNote": "カー用品店（オートバックス・イエローハット等）やホームセンターでの回収が便利です。",
+    "lastCheckedAt": "2026-12-25"
+  },
+  {
+    "id": "fujisawa-tires",
+    "municipalitySlug": "fujisawa",
+    "itemSlug": "tires",
+    "isCollectible": true,
+    "statusLabel": "藤沢市では「大型ごみ」として予約収集可（例外的な自治体）",
+    "officialSummary": "他市では収集不可が多い品目ですが、藤沢市では乗用車・バイク用のタイヤ・ホイールを大きさにかかわらず「大型ごみ」として予約収集に出すことができます（50cm未満でも大型ごみ扱い）。",
+    "exceptions": [
+      "乗用車・バイク用タイヤ・ホイール：大きさにかかわらず大型ごみ（事前予約・有料）で収集可",
+      "自転車のタイヤは不燃ごみ等の分別対象になる場合があります"
+    ],
+    "officialNote": "まだ使えるタイヤやアルミホイールは、大型ごみに出す前に買取査定に出すとお得になる場合があります。",
+    "lastCheckedAt": "2026-12-25"
+  },
+  {
+    "id": "fujisawa-fire-extinguisher",
+    "municipalitySlug": "fujisawa",
+    "itemSlug": "fire-extinguisher",
+    "isCollectible": false,
+    "statusLabel": "市では収集不可（リサイクル窓口へ）",
+    "officialSummary": "消火器は藤沢市では収集しません。消火器リサイクル推進センター（特定窓口または指定引取場所）や専門業者に処分を依頼してください。",
+    "exceptions": [
+      "簡易スプレー式の消火具は特定処理品目（危険ごみ等）として出せる場合があります"
+    ],
+    "officialNote": "特定窓口への持ち込みが費用を抑えやすい方法です。",
+    "lastCheckedAt": "2026-12-25"
+  },
+  {
+    "id": "fujisawa-pc-small-appliances",
+    "municipalitySlug": "fujisawa",
+    "itemSlug": "pc-small-appliances",
+    "isCollectible": false,
+    "statusLabel": "パソコンは連携事業者「リネットジャパン」等の宅配回収を推奨",
+    "officialSummary": "藤沢市はリネットジャパンと連携協定を結んでおり、パソコンは宅配便回収またはメーカー回収を案内しています。小型家電は市施設等の回収ボックスも利用可能です。",
+    "exceptions": [
+      "市施設等の「小型家電回収ボックス」でも対象小型家電を無料回収"
+    ],
+    "officialNote": "パソコンを含む段ボール1箱分が無料で自宅集荷されます。",
+    "lastCheckedAt": "2026-12-25"
+  },
+  {
+    "id": "fujisawa-motorcycle",
+    "municipalitySlug": "fujisawa",
+    "itemSlug": "motorcycle",
+    "isCollectible": false,
+    "statusLabel": "市では収集不可（本庁舎納税課・各市民センターで廃車）",
+    "officialSummary": "バイク・原付は市では収集しません。二輪車リサイクル指定引取場所や買取業者を利用します。125cc以下のナンバー返納は藤沢市役所本庁舎4階（納税課）または各市民センターで行います。",
+    "exceptions": [
+      "125cc以下：本庁舎4階納税課または各市民センター（市民センターは昼時間帯の閉庁に注意）",
+      "126cc以上：湘南自動車検査登録事務所（平塚市）で手続き"
+    ],
+    "officialNote": "不動車の場合は出張買取業者の利用が手間なく済みます。",
+    "lastCheckedAt": "2026-12-25"
+  },
+  {
+    "id": "fujisawa-fireproof-safe",
+    "municipalitySlug": "fujisawa",
+    "itemSlug": "fireproof-safe",
+    "isCollectible": false,
+    "statusLabel": "市では収集不可（処理困難物）",
+    "officialSummary": "耐火金庫は藤沢市では収集しない処理困難物です。販売店や専門業者に引き取りを依頼してください。",
+    "exceptions": [],
+    "officialNote": "重量があるため、屋内搬出対応の不用品回収・金庫専門業者への見積もりを推奨します。",
+    "lastCheckedAt": "2026-12-25"
+  },
+  {
+    "id": "fujisawa-piano",
+    "municipalitySlug": "fujisawa",
+    "itemSlug": "piano",
+    "isCollectible": false,
+    "statusLabel": "ピアノは収集不可（電子オルガン等は特別大型ごみ可）",
+    "officialSummary": "ピアノは藤沢市では収集しません。専門業者に依頼してください。",
+    "exceptions": [
+      "ピアノ線などがない通常のオルガン・電子オルガン等の鍵盤楽器類は「特別大型ごみ」として予約収集に出せる場合があります"
+    ],
+    "officialNote": "アコースティックピアノは処分費を払う前に一括買取査定を試すのがおすすめです。",
+    "lastCheckedAt": "2026-12-25"
+  },
+  {
+    "id": "fujisawa-spring-mattress",
+    "municipalitySlug": "fujisawa",
+    "itemSlug": "spring-mattress",
+    "isCollectible": true,
+    "statusLabel": "藤沢市で「特別大型ごみ」として収集可（予約制・有料）",
+    "officialSummary": "藤沢市ではスプリング入りマットレスを「特別大型ごみ」（予約制・有料）として戸別収集しています。ウレタン等のスポンジ製マットレスはサイズにより可燃ごみ／大型ごみとなります。",
+    "exceptions": [
+      "スプリング入り：特別大型ごみ（要予約・有料）",
+      "スポンジ製：50cm未満は可燃ごみ、50cm以上は大型ごみ"
+    ],
+    "officialNote": "室内からの運び出しが難しい場合は民間業者や家具購入時の引取サービスを利用します。",
+    "lastCheckedAt": "2026-12-25"
+  },
+
+  {
+    "id": "yokosuka-gardening-soil",
+    "municipalitySlug": "yokosuka",
+    "itemSlug": "gardening-soil",
+    "isCollectible": false,
+    "statusLabel": "市では収集・処分不可",
+    "officialSummary": "横須賀市では土・砂・石は処理に支障を及ぼすおそれがあるものとして収集・処分できません。販売店（ホームセンター等）や専門業者に相談してください。",
+    "exceptions": [],
+    "officialNote": "庭やプランターの土が大量にある場合は民間回収業者への依頼が確実です。",
+    "lastCheckedAt": "2026-12-25"
+  },
+  {
+    "id": "yokosuka-blocks-bricks",
+    "municipalitySlug": "yokosuka",
+    "itemSlug": "blocks-bricks",
+    "isCollectible": false,
+    "statusLabel": "市では収集・処分不可",
+    "officialSummary": "コンクリートブロック・レンガ・タイル・石などは横須賀市では収集・処分できません。専門の廃棄物処理業者や販売店に相談してください。",
+    "exceptions": [],
+    "officialNote": "工事に伴うものは施工業者への引き取り依頼が原則です。",
+    "lastCheckedAt": "2026-12-25"
+  },
+  {
+    "id": "yokosuka-car-battery",
+    "municipalitySlug": "yokosuka",
+    "itemSlug": "car-battery",
+    "isCollectible": false,
+    "statusLabel": "市では収集・処分不可（有害性物質）",
+    "officialSummary": "自動車用等のバッテリーは有害性物質を含むものとして横須賀市では収集・処分できません。購入店舗、カー用品店、ガソリンスタンド、専門処理業者に依頼してください。",
+    "exceptions": [],
+    "officialNote": "リチウムイオン電池等の小型充電式電池とは扱いが異なります。",
+    "lastCheckedAt": "2026-12-25"
+  },
+  {
+    "id": "yokosuka-tires",
+    "municipalitySlug": "yokosuka",
+    "itemSlug": "tires",
+    "isCollectible": false,
+    "statusLabel": "市では収集・処分不可",
+    "officialSummary": "自動車・オートバイ用タイヤは横須賀市では収集・処分できません。購入店舗、カー用品店、ガソリンスタンド、専門業者に引き取りを依頼してください。",
+    "exceptions": [],
+    "officialNote": "ホイール付きで状態が良いものは買取査定の対象になります。",
+    "lastCheckedAt": "2026-12-25"
+  },
+  {
+    "id": "yokosuka-fire-extinguisher",
+    "municipalitySlug": "yokosuka",
+    "itemSlug": "fire-extinguisher",
+    "isCollectible": false,
+    "statusLabel": "市では収集・処分不可（危険性のあるもの）",
+    "officialSummary": "消火器は危険性のあるものとして横須賀市では収集・処分できません。消火器リサイクル推進センター（特定窓口・指定引取場所）または販売店に相談してください。",
+    "exceptions": [],
+    "officialNote": "特定窓口検索から最寄りの防災設備業者等へ持ち込む方法が一般的です。",
+    "lastCheckedAt": "2026-12-25"
+  },
+  {
+    "id": "yokosuka-pc-small-appliances",
+    "municipalitySlug": "yokosuka",
+    "itemSlug": "pc-small-appliances",
+    "isCollectible": false,
+    "statusLabel": "パソコンは市連携「リネットジャパン」宅配回収を案内",
+    "officialSummary": "横須賀市ではリネットジャパンと連携し、インターネットやFAXから申し込める宅配便回収サービスを案内しています。小型家電は市内の主要公共施設等の回収ボックスも利用可能です。",
+    "exceptions": [
+      "公共施設等に設置の「小型家電回収ボックス」で対象家電を無料回収"
+    ],
+    "officialNote": "パソコンを含む段ボール1箱分が無料で自宅まで集荷されます。",
+    "lastCheckedAt": "2026-12-25"
+  },
+  {
+    "id": "yokosuka-motorcycle",
+    "municipalitySlug": "yokosuka",
+    "itemSlug": "motorcycle",
+    "isCollectible": false,
+    "statusLabel": "市では収集不可（市役所・各行政センターで廃車手続き）",
+    "officialSummary": "バイク・原付は横須賀市では収集できません。二輪車リサイクル指定引取場所や買取業者を利用します。125cc以下のナンバー返納は横須賀市役所（税制課等）または各行政センターで行います。",
+    "exceptions": [
+      "125cc以下：市役所または各行政センター",
+      "126cc以上：神奈川運輸支局（横浜市都筑区）で手続き"
+    ],
+    "officialNote": "不動車でも出張買取業者に依頼すれば引き取りと廃車手続き代行が同時に行えます。",
+    "lastCheckedAt": "2026-12-25"
+  },
+  {
+    "id": "yokosuka-fireproof-safe",
+    "municipalitySlug": "yokosuka",
+    "itemSlug": "fireproof-safe",
+    "isCollectible": false,
+    "statusLabel": "市では収集・処分不可（適正処理困難物）",
+    "officialSummary": "耐火金庫は容積・重量が著しく大きく適正処理困難物にあたるため、横須賀市では収集できません。販売店や専門の引き取り業者へご相談ください。",
+    "exceptions": [],
+    "officialNote": "玄関や階段からの搬出が必要な場合は専門業者へ見積もりを依頼してください。",
+    "lastCheckedAt": "2026-12-25"
+  },
+  {
+    "id": "yokosuka-piano",
+    "municipalitySlug": "yokosuka",
+    "itemSlug": "piano",
+    "isCollectible": false,
+    "statusLabel": "市では収集・処分不可",
+    "officialSummary": "ピアノは容積・重量が著しく大きいため横須賀市では収集・処分できません。専門の買取業者・運送処分業者へご相談ください。",
+    "exceptions": [],
+    "officialNote": "状態次第で買取価格が付くため、まずは一括査定の活用がおすすめです。",
+    "lastCheckedAt": "2026-12-25"
+  },
+  {
+    "id": "yokosuka-spring-mattress",
+    "municipalitySlug": "yokosuka",
+    "itemSlug": "spring-mattress",
+    "isCollectible": true,
+    "statusLabel": "横須賀市で「粗大ごみ」として収集可（有料・要予約）",
+    "officialSummary": "横須賀市では一般的なマットレスやスプリング・コイルマットレスを「粗大ごみ（有料）」として戸別収集しています。電話・インターネット・LINEで事前申し込みが可能です。",
+    "exceptions": [
+      "著しく大型・特殊な構造のものは例外となる場合あり"
+    ],
+    "officialNote": "自宅外への運び出しが困難な場合は不用品回収業者の利用も検討してください。",
+    "lastCheckedAt": "2026-12-25"
+  },
+
+  {
+    "id": "hiratsuka-gardening-soil",
+    "municipalitySlug": "hiratsuka",
+    "itemSlug": "gardening-soil",
+    "isCollectible": false,
+    "statusLabel": "市では収集不可（処理困難物）",
+    "officialSummary": "平塚市では土砂・石などは処理困難物に指定されており、市で収集・処分できません。購入した店舗や専門業者に相談してください。",
+    "exceptions": [],
+    "officialNote": "ホームセンターの買替時引き取りや民間の残土・不用品回収ルートを利用します。",
+    "lastCheckedAt": "2026-12-25"
+  },
+  {
+    "id": "hiratsuka-blocks-bricks",
+    "municipalitySlug": "hiratsuka",
+    "itemSlug": "blocks-bricks",
+    "isCollectible": false,
+    "statusLabel": "市では収集不可（処理困難物）",
+    "officialSummary": "コンクリートブロック塊・レンガ・瓦などは平塚市では処理困難物に指定され、収集・処分できません。購入店や専門業者に依頼してください。",
+    "exceptions": [],
+    "officialNote": "大量にある場合はトラック積み放題等の不用品回収・産廃業者が現実的です。",
+    "lastCheckedAt": "2026-12-25"
+  },
+  {
+    "id": "hiratsuka-car-battery",
+    "municipalitySlug": "hiratsuka",
+    "itemSlug": "car-battery",
+    "isCollectible": false,
+    "statusLabel": "市では収集不可（処理困難物）",
+    "officialSummary": "使用済み自動車用・二輪車用バッテリーは処理困難物に該当し、平塚市では収集できません。販売店やカー用品店・専門業者にご相談ください。",
+    "exceptions": [],
+    "officialNote": "小型充電式電池は市役所等の回収ボックスや協力店へ出せますが、車用バッテリーは対象外です。",
+    "lastCheckedAt": "2026-12-25"
+  },
+  {
+    "id": "hiratsuka-tires",
+    "municipalitySlug": "hiratsuka",
+    "itemSlug": "tires",
+    "isCollectible": false,
+    "statusLabel": "市では収集不可（処理困難物）",
+    "officialSummary": "自動車・二輪車用タイヤは平塚市では処理困難物に指定されており収集できません。購入店、カー用品店、ガソリンスタンド、専門業者に依頼してください。",
+    "exceptions": [],
+    "officialNote": "状態が良ければタイヤ・ホイール買取店での査定も検討できます。",
+    "lastCheckedAt": "2026-12-25"
+  },
+  {
+    "id": "hiratsuka-fire-extinguisher",
+    "municipalitySlug": "hiratsuka",
+    "itemSlug": "fire-extinguisher",
+    "isCollectible": false,
+    "statusLabel": "市では収集不可（処理困難物）",
+    "officialSummary": "消火器は平塚市では処理困難物のため収集できません。消火器リサイクル推進センターの特定窓口や購入店に相談してください。",
+    "exceptions": [],
+    "officialNote": "リサイクルシールの購入と特定窓口への持ち込みが一般的な手順です。",
+    "lastCheckedAt": "2026-12-25"
+  },
+  {
+    "id": "hiratsuka-pc-small-appliances",
+    "municipalitySlug": "hiratsuka",
+    "itemSlug": "pc-small-appliances",
+    "isCollectible": false,
+    "statusLabel": "パソコンは市収集不可（リネットジャパン宅配回収・メーカー回収）",
+    "officialSummary": "平塚市ではパソコンは市で収集せず、リネットジャパンの宅配便回収またはパソコンメーカーへの回収依頼を案内しています。小型家電は市施設等の回収ボックスも利用可能です。",
+    "exceptions": [
+      "市施設設置の「小型家電回収ボックス」で対象小型家電を回収"
+    ],
+    "officialNote": "PCを含む段ボール1箱分はリネットジャパンで無料回収されます。",
+    "lastCheckedAt": "2026-12-25"
+  },
+  {
+    "id": "hiratsuka-motorcycle",
+    "municipalitySlug": "hiratsuka",
+    "itemSlug": "motorcycle",
+    "isCollectible": false,
+    "statusLabel": "市では収集不可（市役所市民税課・各出張所で廃車）",
+    "officialSummary": "バイク・原付は平塚市では収集しません。二輪車リサイクル指定引取場所や買取業者を利用します。125cc以下のナンバー返納は平塚市役所（市民税課）または各出張所で行います。",
+    "exceptions": [
+      "125cc以下：平塚市役所（市民税課）または各出張所",
+      "126cc以上：湘南自動車検査登録事務所（平塚市内）で手続き"
+    ],
+    "officialNote": "平塚市内には湘南自動車検査登録事務所があるため、中型以上の手続きも市内で完結しやすいです。",
+    "lastCheckedAt": "2026-12-25"
+  },
+  {
+    "id": "hiratsuka-fireproof-safe",
+    "municipalitySlug": "hiratsuka",
+    "itemSlug": "fireproof-safe",
+    "isCollectible": false,
+    "statusLabel": "市では収集不可（処理困難物）",
+    "officialSummary": "耐火金庫は平塚市では処理困難物に指定されており収集できません。購入店や専門の回収業者へ依頼してください。",
+    "exceptions": [],
+    "officialNote": "重量物・開かない金庫は専門業者への見積もり依頼が必要です。",
+    "lastCheckedAt": "2026-12-25"
+  },
+  {
+    "id": "hiratsuka-piano",
+    "municipalitySlug": "hiratsuka",
+    "itemSlug": "piano",
+    "isCollectible": false,
+    "statusLabel": "市では収集不可（処理困難物）",
+    "officialSummary": "ピアノは平塚市では処理困難物に指定されており収集できません。購入店やピアノ専門の買取・処分業者へご相談ください。",
+    "exceptions": [],
+    "officialNote": "年式が古くても買取対象になる場合があるため、処分前に無料査定を推奨します。",
+    "lastCheckedAt": "2026-12-25"
+  },
+  {
+    "id": "hiratsuka-spring-mattress",
+    "municipalitySlug": "hiratsuka",
+    "itemSlug": "spring-mattress",
+    "isCollectible": true,
+    "statusLabel": "平塚市で「粗大ごみ」として収集・持込可",
+    "officialSummary": "平塚市ではマットレスを粗大ごみ（事前予約制の戸別収集または施設持ち込み）として処分できます。スプリングの有無などによって持ち込み先が分かれる場合があります。",
+    "exceptions": [
+      "持ち込み時：スプリングの有無等により「粗大ごみ破砕処理場」または「環境事業センター」に分かれるため事前確認推奨"
+    ],
+    "officialNote": "運び出せない場合は不用品回収や買替引き取りサービスを利用します。",
+    "lastCheckedAt": "2026-12-25"
+  }
+]

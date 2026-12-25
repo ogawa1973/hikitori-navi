@@ -1,0 +1,217 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import {
+  items,
+  municipalities,
+  rules,
+  getItemBySlug,
+  getMunicipalityBySlug,
+  getProvidersFor,
+} from '../../lib/data';
+
+export function getStaticPaths() {
+  return rules.map((rule) => ({
+    params: {
+      city: rule.municipalitySlug,
+      item: rule.itemSlug,
+    },
+    props: { rule },
+  }));
+}
+
+const { rule } = Astro.props;
+const city = getMunicipalityBySlug(rule.municipalitySlug)!;
+const item = getItemBySlug(rule.itemSlug)!;
+const localProviders = getProvidersFor(city.slug, item.slug);
+const otherCities = municipalities.filter((m) => m.slug !== city.slug);
+const otherItems = items.filter((i) => i.slug !== item.slug).slice(0, 4);
+
+const siteOrigin = Astro.site?.toString().replace(/\/$/, '') ?? '';
+const jsonLd = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'トップ', item: `${siteOrigin}/` },
+      { '@type': 'ListItem', position: 2, name: city.name, item: `${siteOrigin}/${city.slug}/` },
+      { '@type': 'ListItem', position: 3, name: item.name, item: `${siteOrigin}/${city.slug}/${item.slug}/` },
+    ],
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: [
+      {
+        '@type': 'Question',
+        name: `${city.name}で「${item.name}」は自治体のごみ収集に出せますか？`,
+        acceptedAnswer: {
+          '@type': 'Answer',
+          text: `${rule.statusLabel}。${rule.officialSummary}`,
+        },
+      },
+      {
+        '@type': 'Question',
+        name: `${city.name}で「${item.name}」を持ち込める・依頼できる先はありますか？`,
+        acceptedAnswer: {
+          '@type': 'Answer',
+          text:
+            localProviders.length > 0
+              ? `${localProviders.map((p) => p.name).join('、')}などの窓口・店舗や、専門の回収・買取業者を利用できます。`
+              : `${item.typicalAction}が主な処分ルートとなります。`,
+        },
+      },
+    ],
+  },
+];
+---
+
+<BaseLayout
+  title={`${city.name}で「${item.name}」を処分する方法【公式ルール＋持ち込み先】`}
+  description={`${city.name}の${item.name}のゴミ出し可否、例外条件、近隣のホームセンター・リサイクル窓口の引き取り条件、民間回収ルートをわかりやすく解説。`}
+  canonicalPath={`/${city.slug}/${item.slug}/`}
+  jsonLd={jsonLd}
+>
+  <nav class="breadcrumbs" aria-label="パンくずリスト">
+    <a href="/">トップ</a>
+    <span>›</span>
+    <a href={`/${city.slug}/`}>{city.name}</a>
+    <span>›</span>
+    <span>{item.name}</span>
+  </nav>
+
+  <article>
+    <div class="freshness-bar">
+      <span class="badge badge-neutral">{city.prefecture} {city.name}</span>
+      <span>最終確認日：{rule.lastCheckedAt}（自治体公式情報ベース）</span>
+    </div>
+
+    <h1>{city.name}で「{item.name}」を処分・捨てる方法</h1>
+
+    <div class={`conclusion-box ${rule.isCollectible ? 'is-collectible' : 'is-uncollectible'}`}>
+      <div class="conclusion-title">
+        結論：{rule.statusLabel}
+      </div>
+      <p style="margin: 0;">{rule.officialSummary}</p>
+    </div>
+
+    <section class="card">
+      <h2>{city.name}の公式ルールと特例・注意点</h2>
+      {rule.exceptions.length > 0 ? (
+        <>
+          <p style="margin-top: 0;"><strong>{city.name}固有の条件・例外：</strong></p>
+          <ul class="exception-list">
+            {rule.exceptions.map((ex) => (
+              <li>{ex}</li>
+            ))}
+          </ul>
+        </>
+      ) : (
+        <p style="margin-top: 0;">
+          {city.name}では原則として一般ごみ・粗大ごみでの収集は行われていません。以下の「持ち込み・リサイクル窓口」または「民間サービス」をご利用ください。
+        </p>
+      )}
+
+      {rule.officialNote && (
+        <p class="meta-note" style="margin-top: 12px; margin-bottom: 12px;">
+          補足：{rule.officialNote}
+        </p>
+      )}
+
+      <div style="background: #f8fafc; padding: 12px 14px; border-radius: 8px; font-size: 0.88rem;">
+        <div><strong>{city.name} 担当窓口：</strong>{city.department}（{city.phone}）</div>
+        <div>
+          <strong>公式案内：</strong>
+          <a href={city.officialWastePortal} target="_blank" rel="noopener noreferrer">
+            {city.name} ごみ・リサイクル公式ページを確認する ↗
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>{city.name}から利用できる持ち込み先・公式窓口</h2>
+      {localProviders.length > 0 ? (
+        <>
+          <p style="margin-top: 0; color: var(--text-muted); font-size: 0.92rem;">
+            自力で運べる場合は、購入店やホームセンター・認定窓口の利用が最も低コストです。店舗ごとに実施状況が異なるため、持ち込み前に各店舗のサービスカウンターへご確認ください。
+          </p>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>受け皿・店舗</th>
+                  <th>費用</th>
+                  <th>レシート要否</th>
+                  <th>条件・上限</th>
+                </tr>
+              </thead>
+              <tbody>
+                {localProviders.map((provider) => {
+                  const cond = provider.conditions[item.slug];
+                  return (
+                    <tr>
+                      <td>
+                        <a href={provider.url} target="_blank" rel="noopener noreferrer">
+                          <strong>{provider.name} ↗</strong>
+                        </a>
+                        <div class="meta-note">{provider.category}</div>
+                      </td>
+                      <td>
+                        {cond?.isFree ? (
+                          <span class="badge badge-success">条件付き無料</span>
+                        ) : (
+                          <span class="badge badge-neutral">有料</span>
+                        )}
+                        <div style="margin-top: 4px; font-size: 0.84rem;">{cond?.feeNote}</div>
+                      </td>
+                      <td>{cond?.receiptRequired ? '必要（新規購入時）' : '原則不要'}</td>
+                      <td>{cond?.limitNote}</td>
+                    </tr>
+                  );
+                })}
+              </tbody>
+            </table>
+          </div>
+        </>
+      ) : (
+        <p style="margin: 0; color: var(--text-muted);">
+          {item.name}は一般的なホームセンターでの定常引き取り対象外のため、購入店・専門業者・買取サービスへの相談が基本となります。
+        </p>
+      )}
+    </section>
+
+    <section class="cta-card">
+      <h2 style="border-left-color: var(--accent); margin-bottom: 8px;">{item.ctaTitle}</h2>
+      <p style="margin: 0 0 8px;">{item.ctaDescription}</p>
+      <p class="meta-note" style="margin: 0;">
+        業者を選ぶ際は、自治体の一般廃棄物収集運搬業の許可有無や、事前の無料見積もりで追加料金（階段搬出・出張費など）が発生しないかを確認するのが安心です。
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>他の自治体・関連品目を見る</h2>
+      <div class="grid-2">
+        <div>
+          <h3>近隣自治体の「{item.shortName}」ルール</h3>
+          <ul class="exception-list">
+            {otherCities.map((c) => (
+              <li>
+                <a href={`/${c.slug}/${item.slug}/`}>{c.name}の{item.shortName}処分方法</a>
+              </li>
+            ))}
+          </ul>
+        </div>
+        <div>
+          <h3>{city.name}の他の特殊ゴミ</h3>
+          <ul class="exception-list">
+            {otherItems.map((i) => (
+              <li>
+                <a href={`/${city.slug}/${i.slug}/`}>{city.name}の{i.shortName}処分方法</a>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </div>
+    </section>
+  </article>
+</BaseLayout>

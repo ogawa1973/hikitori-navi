@@ -1,0 +1,194 @@
+[
+  {
+    "providerId": "hc-cainz",
+    "name": "カインズ（CAINZ）",
+    "category": "ホームセンター",
+    "supportedItems": ["gardening-soil", "car-battery", "fire-extinguisher"],
+    "conditions": {
+      "gardening-soil": {
+        "isFree": true,
+        "feeNote": "無料（対象商品の購入条件あり）",
+        "receiptRequired": true,
+        "limitNote": "新規購入した培養土・園芸用土と同量まで引き取り（店舗により対象外あり）"
+      },
+      "car-battery": {
+        "isFree": true,
+        "feeNote": "無料（同種品購入時）",
+        "receiptRequired": true,
+        "limitNote": "新規バッテリー購入時に同数を引き取り"
+      },
+      "fire-extinguisher": {
+        "isFree": false,
+        "feeNote": "リサイクルシール代＋収集費等（店舗または購入時条件）",
+        "receiptRequired": true,
+        "limitNote": "新規購入時のみ引き取り対応の店舗が多いため要事前確認"
+      }
+    },
+    "serviceAreas": ["yokohama", "kawasaki", "sagamihara", "fujisawa", "yokosuka", "hiratsuka"],
+    "url": "https://map.cainz.com/"
+  },
+  {
+    "providerId": "hc-kohnan",
+    "name": "コーナン・コーナンPRO",
+    "category": "ホームセンター",
+    "supportedItems": ["gardening-soil", "car-battery", "fire-extinguisher"],
+    "conditions": {
+      "gardening-soil": {
+        "isFree": true,
+        "feeNote": "無料（新規購入条件）",
+        "receiptRequired": true,
+        "limitNote": "購入した土と同量・同数まで。一部未実施店舗あり"
+      },
+      "car-battery": {
+        "isFree": true,
+        "feeNote": "無料（購入時引き取り）",
+        "receiptRequired": true,
+        "limitNote": "カー用品売場・サービスカウンターで受付"
+      },
+      "fire-extinguisher": {
+        "isFree": false,
+        "feeNote": "有料（新規購入時に同数引き取りのケースあり）",
+        "receiptRequired": true,
+        "limitNote": "店舗ごとの対応差が大きいため事前電話確認を推奨"
+      }
+    },
+    "serviceAreas": ["yokohama", "kawasaki", "sagamihara", "fujisawa", "yokosuka", "hiratsuka"],
+    "url": "https://www.hc-kohnan.com/shop/"
+  },
+  {
+    "providerId": "hc-shimachu-homes",
+    "name": "島忠ホームズ（Shimachu HOME'S）",
+    "category": "ホームセンター",
+    "supportedItems": ["gardening-soil", "car-battery", "spring-mattress"],
+    "conditions": {
+      "gardening-soil": {
+        "isFree": true,
+        "feeNote": "無料（同等の土を購入時）",
+        "receiptRequired": true,
+        "limitNote": "購入した園芸用土と同量まで引き取り（一部店舗除く）"
+      },
+      "car-battery": {
+        "isFree": true,
+        "feeNote": "無料（購入時引き取り）",
+        "receiptRequired": true,
+        "limitNote": "新品バッテリー購入時に同数回収"
+      },
+      "spring-mattress": {
+        "isFree": false,
+        "feeNote": "有料（買替時引き取りサービス）",
+        "receiptRequired": true,
+        "limitNote": "同等品の配送購入時に限り引き取り可（引取料はサイズ・配送条件による）"
+      }
+    },
+    "serviceAreas": ["yokohama", "kawasaki", "sagamihara", "fujisawa", "yokosuka", "hiratsuka"],
+    "url": "https://www.shimachu.co.jp/shop/"
+  },
+  {
+    "providerId": "auto-autobacs",
+    "name": "オートバックス（AUTOBACS）",
+    "category": "カー用品店",
+    "supportedItems": ["car-battery", "tires"],
+    "conditions": {
+      "car-battery": {
+        "isFree": true,
+        "feeNote": "無料（店舗により購入不要で無料回収の場合あり）",
+        "receiptRequired": false,
+        "limitNote": "ピット受付・レジにて対応。持ち込み前に店舗へ要確認"
+      },
+      "tires": {
+        "isFree": false,
+        "feeNote": "有料（1本あたり数百円〜・ホイール脱着は別料金）",
+        "receiptRequired": false,
+        "limitNote": "タイヤ交換時または持ち込み廃棄として受付"
+      }
+    },
+    "serviceAreas": ["yokohama", "kawasaki", "sagamihara", "fujisawa", "yokosuka", "hiratsuka"],
+    "url": "https://www.autobacs.com/store/top"
+  },
+  {
+    "providerId": "auto-yellowhat",
+    "name": "イエローハット（Yellow Hat）",
+    "category": "カー用品店",
+    "supportedItems": ["car-battery", "tires"],
+    "conditions": {
+      "car-battery": {
+        "isFree": true,
+        "feeNote": "無料（購入時または店舗条件による）",
+        "receiptRequired": false,
+        "limitNote": "一部店舗では持ち込みのみの無料回収にも対応"
+      },
+      "tires": {
+        "isFree": false,
+        "feeNote": "有料（廃タイヤ処分料）",
+        "receiptRequired": false,
+        "limitNote": "サイズやホイール有無により料金が異なります"
+      }
+    },
+    "serviceAreas": ["yokohama", "kawasaki", "sagamihara", "fujisawa", "yokosuka", "hiratsuka"],
+    "url": "https://www.yellowhat.jp/yellowhat/store/search"
+  },
+  {
+    "providerId": "rec-fire-extinguisher-center",
+    "name": "消火器リサイクル推進センター（特定窓口）",
+    "category": "法定リサイクル窓口",
+    "supportedItems": ["fire-extinguisher"],
+    "conditions": {
+      "fire-extinguisher": {
+        "isFree": false,
+        "feeNote": "リサイクルシール代＋保管・収集運搬費用（持ち込みが割安）",
+        "receiptRequired": false,
+        "limitNote": "市内の防災設備会社・販売代理店などの特定窓口を検索して持ち込み"
+      }
+    },
+    "serviceAreas": ["yokohama", "kawasaki", "sagamihara", "fujisawa", "yokosuka", "hiratsuka"],
+    "url": "https://www.ferpc.jp/accept/"
+  },
+  {
+    "providerId": "rec-renet",
+    "name": "リネットジャパン（国認定 宅配回収）",
+    "category": "認定宅配回収",
+    "supportedItems": ["pc-small-appliances"],
+    "conditions": {
+      "pc-small-appliances": {
+        "isFree": true,
+        "feeNote": "無料（PC本体を含む段ボール1箱分・3辺合計140cm・20kg以内）",
+        "receiptRequired": false,
+        "limitNote": "佐川急便が自宅まで集荷。データ消去証明書等は有料オプション"
+      }
+    },
+    "serviceAreas": ["yokohama", "kawasaki", "sagamihara", "fujisawa", "yokosuka", "hiratsuka"],
+    "url": "https://www.renet.jp/"
+  },
+  {
+    "providerId": "rec-nmr",
+    "name": "二輪車リサイクルコールセンター（指定引取場所）",
+    "category": "法定リサイクル窓口",
+    "supportedItems": ["motorcycle"],
+    "conditions": {
+      "motorcycle": {
+        "isFree": true,
+        "feeNote": "リサイクル料金不要（持ち込み時）",
+        "receiptRequired": false,
+        "limitNote": "事前に自治体で廃車手続き（ナンバー返納）を済ませ、指定引取場所へ自己搬入"
+      }
+    },
+    "serviceAreas": ["yokohama", "kawasaki", "sagamihara", "fujisawa", "yokosuka", "hiratsuka"],
+    "url": "https://www.jarc.or.jp/motorcycle/"
+  },
+  {
+    "providerId": "retail-nitori",
+    "name": "ニトリ（引取サービス）",
+    "category": "家具量販店",
+    "supportedItems": ["spring-mattress"],
+    "conditions": {
+      "spring-mattress": {
+        "isFree": false,
+        "feeNote": "有料（配送員設置商品購入時に1注文につき4,400円前後〜※要最新確認）",
+        "receiptRequired": true,
+        "limitNote": "新規購入した商品と同数量・同容量のものに限り配送時に引き取り"
+      }
+    },
+    "serviceAreas": ["yokohama", "kawasaki", "sagamihara", "fujisawa", "yokosuka", "hiratsuka"],
+    "url": "https://www.nitori-net.jp/ec/userguide/delivery/#hikitori"
+  }
+]

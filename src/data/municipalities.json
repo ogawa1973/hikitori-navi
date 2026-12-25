@@ -1,0 +1,56 @@
+[
+  {
+    "slug": "yokohama",
+    "name": "横浜市",
+    "prefecture": "神奈川県",
+    "populationNote": "政令指定都市（約377万人・18区）",
+    "officialWastePortal": "https://www.city.yokohama.lg.jp/kurashi/sumai-kurashi/gomi-recycle/gomi/",
+    "department": "横浜市資源循環局",
+    "phone": "0570-045-112（粗大ごみ受付センター）"
+  },
+  {
+    "slug": "kawasaki",
+    "name": "川崎市",
+    "prefecture": "神奈川県",
+    "populationNote": "政令指定都市（約154万人・7区）",
+    "officialWastePortal": "https://www.city.kawasaki.jp/kurashi/category/24-1-0-0-0-0-0-0-0-0.html",
+    "department": "川崎市環境局生活環境部",
+    "phone": "044-200-2580"
+  },
+  {
+    "slug": "sagamihara",
+    "name": "相模原市",
+    "prefecture": "神奈川県",
+    "populationNote": "政令指定都市（約72万人・3区）",
+    "officialWastePortal": "https://www.city.sagamihara.kanagawa.jp/kurashi/1026489/gomi/",
+    "department": "相模原市環境経済局資源循環部",
+    "phone": "042-774-9933（粗大ごみ受付事務所）"
+  },
+  {
+    "slug": "fujisawa",
+    "name": "藤沢市",
+    "prefecture": "神奈川県",
+    "populationNote": "湘南エリア中核都市（約44万人）",
+    "officialWastePortal": "https://www.city.fujisawa.lg.jp/kankyo-j/kurashi/gomi/",
+    "department": "藤沢市環境部環境事業センター",
+    "phone": "0466-23-5301"
+  },
+  {
+    "slug": "yokosuka",
+    "name": "横須賀市",
+    "prefecture": "神奈川県",
+    "populationNote": "中核市（約37万人）",
+    "officialWastePortal": "https://www.city.yokosuka.kanagawa.jp/kurashi/gomi/",
+    "department": "横須賀市環境部資源循環推進課",
+    "phone": "046-822-8230"
+  },
+  {
+    "slug": "hiratsuka",
+    "name": "平塚市",
+    "prefecture": "神奈川県",
+    "populationNote": "施行時特例市（約26万人）",
+    "officialWastePortal": "https://www.city.hiratsuka.kanagawa.jp/kankyo/index.html",
+    "department": "平塚市環境部循環型社会推進課",
+    "phone": "0463-21-8796"
+  }
+]
