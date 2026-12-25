@@ -99,4 +99,35 @@ const { slug } = Astro.props;
       <path d="M24 27 V37" stroke="#0f766e" />
     </g>
   )}
+  {slug === 'isehara' && (
+    <g fill="none" stroke="#0f766e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M8 34 L24 14 L40 34 Z" fill="#ccfbf1" />
+      <path d="M19 27 H29 M21 27 V34 M27 27 V34" stroke="#d97706" />
+    </g>
+  )}
+  {slug === 'ayase' && (
+    <g fill="none" stroke="#0f766e" stroke-width="2" stroke-linecap="round">
+      <circle cx="24" cy="21" r="7" fill="#fde68a" stroke="#d97706" />
+      <path d="M24 28 V36 M17 33 Q24 29 31 33" />
+    </g>
+  )}
+  {slug === 'zushi' && (
+    <g fill="none" stroke="#0f766e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M24 12 L24 29 L35 29 Z" fill="#99f6e4" />
+      <path d="M12 31 H36 L33 36 H15 Z" fill="#fde68a" />
+    </g>
+  )}
+  {slug === 'miura' && (
+    <g fill="none" stroke="#0f766e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="20" y="16" width="8" height="19" fill="#ccfbf1" />
+      <path d="M18 16 H30 L24 10 Z" fill="#f59e0b" stroke="none" />
+      <path d="M10 35 H38" />
+    </g>
+  )}
+  {slug === 'minamiashigara' && (
+    <g fill="none" stroke="#0f766e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M10 34 L22 16 L31 28 L38 22 L40 34 Z" fill="#ccfbf1" />
+      <circle cx="34" cy="14" r="3" fill="#d97706" stroke="none" />
+    </g>
+  )}
 </svg>

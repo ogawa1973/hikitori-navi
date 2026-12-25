@@ -124,5 +124,50 @@
     "officialWastePortal": "https://www.city.zama.kanagawa.jp/kurashi/gomi/",
     "department": "座間市ゼロカーボン推進課 / クリーンセンター",
     "phone": "046-252-7985"
+  },
+  {
+    "slug": "isehara",
+    "name": "伊勢原市",
+    "prefecture": "神奈川県",
+    "populationNote": "県央・大山エリア（約10万人）",
+    "officialWastePortal": "https://www.city.isehara.kanagawa.jp/genre/kurashi/gomi/",
+    "department": "伊勢原市清掃リサイクル課（環境美化センター）",
+    "phone": "0463-94-7502"
+  },
+  {
+    "slug": "ayase",
+    "name": "綾瀬市",
+    "prefecture": "神奈川県",
+    "populationNote": "県央エリア都市（約8.4万人）",
+    "officialWastePortal": "https://www.city.ayase.kanagawa.jp/soshiki/recycledesk/",
+    "department": "綾瀬市リサイクルプラザ（資源循環担当）",
+    "phone": "0467-70-5667"
+  },
+  {
+    "slug": "zushi",
+    "name": "逗子市",
+    "prefecture": "神奈川県",
+    "populationNote": "湘南・三浦半島エリア（約5.6万人）",
+    "officialWastePortal": "https://www.city.zushi.kanagawa.jp/kurashi/gomi/",
+    "department": "逗子市資源循環課 / 環境クリーンセンター",
+    "phone": "046-872-8126"
+  },
+  {
+    "slug": "miura",
+    "name": "三浦市",
+    "prefecture": "神奈川県",
+    "populationNote": "三浦半島最南端（約4万人）",
+    "officialWastePortal": "https://www.city.miura.kanagawa.jp/kurashi/gomi/",
+    "department": "三浦市廃棄物対策課",
+    "phone": "046-882-1111（内線291・299）"
+  },
+  {
+    "slug": "minamiashigara",
+    "name": "南足柄市",
+    "prefecture": "神奈川県",
+    "populationNote": "県西エリア（約4万人）",
+    "officialWastePortal": "https://www.city.minamiashigara.kanagawa.jp/kurashi/gomi/",
+    "department": "南足柄市環境課環境衛生班",
+    "phone": "0465-73-8059"
   }
 ]

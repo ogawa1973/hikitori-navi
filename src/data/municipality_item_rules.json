@@ -1675,5 +1675,588 @@
     ],
     "officialNote": "スプリング入りは市で出せないため民間ルート・買替引き取りを利用します。",
     "lastCheckedAt": "2026-12-25"
+  },
+  {
+    "id": "isehara-gardening-soil",
+    "municipalitySlug": "isehara",
+    "itemSlug": "gardening-soil",
+    "isCollectible": false,
+    "statusLabel": "市では収集不可（排出禁止物・処理困難物）",
+    "officialSummary": "伊勢原市では土砂・石・砂利などは排出禁止物（処理困難物）に指定されており、ごみ収集ステーションには出せません。販売店や専門の処理業者へ相談・依頼してください。",
+    "exceptions": [],
+    "officialNote": "受け入れ可能な専門事業者について不明な場合は清掃リサイクル課（0463-94-7502）へ確認できます。",
+    "lastCheckedAt": "2026-12-25"
+  },
+  {
+    "id": "isehara-blocks-bricks",
+    "municipalitySlug": "isehara",
+    "itemSlug": "blocks-bricks",
+    "isCollectible": false,
+    "statusLabel": "市では収集不可（排出禁止物・処理困難物）",
+    "officialSummary": "コンクリート・ブロック等は伊勢原市の排出禁止物に指定されており収集できません。販売店、施工業者、または市が案内する処理困難物の受入事業者へご相談ください。",
+    "exceptions": [],
+    "officialNote": "重量物・建築廃材類は一般ごみ・粗大ごみでは出せません。",
+    "lastCheckedAt": "2026-12-25"
+  },
+  {
+    "id": "isehara-car-battery",
+    "municipalitySlug": "isehara",
+    "itemSlug": "car-battery",
+    "isCollectible": false,
+    "statusLabel": "市では収集不可（排出禁止物）",
+    "officialSummary": "自動車・バイク用等のバッテリーは伊勢原市では収集できません。購入した販売店やカー用品店・専門業者へ引き取りを依頼してください。",
+    "exceptions": [],
+    "officialNote": "カー用品店やホームセンターでの回収が便利です。",
+    "lastCheckedAt": "2026-12-25"
+  },
+  {
+    "id": "isehara-tires",
+    "municipalitySlug": "isehara",
+    "itemSlug": "tires",
+    "isCollectible": false,
+    "statusLabel": "市では収集不可（排出禁止物）",
+    "officialSummary": "自動車・バイク用タイヤは伊勢原市の排出禁止物に該当するため収集できません。購入店、カー用品店、ガソリンスタンド、タイヤ専門業者へご相談ください。",
+    "exceptions": [],
+    "officialNote": "溝残りやアルミホイール付きは買取査定の対象になります。",
+    "lastCheckedAt": "2026-12-25"
+  },
+  {
+    "id": "isehara-fire-extinguisher",
+    "municipalitySlug": "isehara",
+    "itemSlug": "fire-extinguisher",
+    "isCollectible": false,
+    "statusLabel": "市では収集不可（排出禁止物・リサイクル対象）",
+    "officialSummary": "消火器は伊勢原市では収集できません。消火器リサイクル推進センターの特定窓口や購入店へ処分を依頼してください。",
+    "exceptions": [],
+    "officialNote": "特定窓口への持ち込みが費用を抑えやすい方法です。",
+    "lastCheckedAt": "2026-12-25"
+  },
+  {
+    "id": "isehara-pc-small-appliances",
+    "municipalitySlug": "isehara",
+    "itemSlug": "pc-small-appliances",
+    "isCollectible": false,
+    "statusLabel": "リネットジャパン協定／小型家電回収ボックスでノートPC等も回収可",
+    "officialSummary": "伊勢原市では市役所正面玄関・各市立公民館・ノジマ伊勢原店等に小型家電回収ボックスを設置しており、投入口に入るノートパソコン等も回収対象です。デスクトップPCやボックスに入らないものはリネットジャパンの宅配無料回収やメーカー回収を利用します。",
+    "exceptions": [
+      "市役所・公民館・ノジマ伊勢原店等の回収ボックスでノートPC・スマホ等の回収可（デスクトップPC不可）"
+    ],
+    "officialNote": "パソコン本体を含む段ボール1箱分はリネットジャパンで自宅から無料回収できます。",
+    "lastCheckedAt": "2026-12-25"
+  },
+  {
+    "id": "isehara-motorcycle",
+    "municipalitySlug": "isehara",
+    "itemSlug": "motorcycle",
+    "isCollectible": false,
+    "statusLabel": "市では収集不可（市役所 市民税課軽自動車税担当で廃車）",
+    "officialSummary": "バイク・原付は伊勢原市では収集しません。二輪車リサイクル指定引取場所やバイク買取業者を利用します。125cc以下の廃車手続きは伊勢原市役所（市民税課 軽自動車税担当）で行います。",
+    "exceptions": [
+      "125cc以下：伊勢原市役所 軽自動車税担当",
+      "126cc以上：湘南自動車検査登録事務所（平塚市）で手続き"
+    ],
+    "officialNote": "不動車の場合は廃車代行対応の出張買取業者への依頼が便利です。",
+    "lastCheckedAt": "2026-12-25"
+  },
+  {
+    "id": "isehara-fireproof-safe",
+    "municipalitySlug": "isehara",
+    "itemSlug": "fireproof-safe",
+    "isCollectible": false,
+    "statusLabel": "市では収集不可（排出禁止物・処理困難物）",
+    "officialSummary": "耐火金庫は伊勢原市の排出禁止物に指定されており収集できません。販売店や専門の回収業者へご相談ください。",
+    "exceptions": [],
+    "officialNote": "重量物のため屋内搬出対応の専門業者へ事前見積もりを推奨します。",
+    "lastCheckedAt": "2026-12-25"
+  },
+  {
+    "id": "isehara-piano",
+    "municipalitySlug": "isehara",
+    "itemSlug": "piano",
+    "isCollectible": false,
+    "statusLabel": "ピアノ・オルガンは市収集不可（排出禁止物）",
+    "officialSummary": "ピアノ・オルガンは伊勢原市の排出禁止物に指定されており収集できません。楽器店やピアノ専門の買取・運送業者へご相談ください。",
+    "exceptions": [],
+    "officialNote": "処分費を払う前に専門の無料買取査定を試すのがおすすめです。",
+    "lastCheckedAt": "2026-12-25"
+  },
+  {
+    "id": "isehara-spring-mattress",
+    "municipalitySlug": "isehara",
+    "itemSlug": "spring-mattress",
+    "isCollectible": false,
+    "statusLabel": "通常ステーション不可（粗大ごみ・専門処理の区分は要事前確認）",
+    "officialSummary": "伊勢原市では50cm以上の大型家具やスプリング入りマットレス等は通常の収集ステーションに出せません。粗大ごみ対象か処理困難物（専門業者対応）となるかは構造・サイズによるため、清掃リサイクル課（0463-94-7502）へ事前確認するか買替引取・民間回収をご利用ください。",
+    "exceptions": [],
+    "officialNote": "運び出せない場合は室内搬出対応の回収業者への見積もりが確実です。",
+    "lastCheckedAt": "2026-12-25"
+  },
+  {
+    "id": "ayase-gardening-soil",
+    "municipalitySlug": "ayase",
+    "itemSlug": "gardening-soil",
+    "isCollectible": false,
+    "statusLabel": "市では収集・処分不可（排出禁止のごみ）",
+    "officialSummary": "綾瀬市では土砂・石などは「市では収集及び処分できないもの」に指定されており、市のエコセンターや収集所では回収していません。専門の処理業者等へご相談ください。",
+    "exceptions": [],
+    "officialNote": "ホームセンターの買替時引き取りサービスも選択肢になります。",
+    "lastCheckedAt": "2026-12-25"
+  },
+  {
+    "id": "ayase-blocks-bricks",
+    "municipalitySlug": "ayase",
+    "itemSlug": "blocks-bricks",
+    "isCollectible": false,
+    "statusLabel": "市では収集・処分不可（排出禁止のごみ）",
+    "officialSummary": "コンクリート・ブロック・レンガ・セメント等は綾瀬市では収集・処分できません。施工業者や専門の処理業者へご相談ください。",
+    "exceptions": [],
+    "officialNote": "リサイクルプラザへの自己搬入も対象外です。",
+    "lastCheckedAt": "2026-12-25"
+  },
+  {
+    "id": "ayase-car-battery",
+    "municipalitySlug": "ayase",
+    "itemSlug": "car-battery",
+    "isCollectible": false,
+    "statusLabel": "市では収集・処分不可（排出禁止のごみ）",
+    "officialSummary": "自動車・バイク用等のバッテリーは綾瀬市では収集できません。購入した店舗やカー用品店・専門業者へ引き取りを依頼してください。",
+    "exceptions": [],
+    "officialNote": "カー用品店やホームセンターでの無料回収が便利です。",
+    "lastCheckedAt": "2026-12-25"
+  },
+  {
+    "id": "ayase-tires",
+    "municipalitySlug": "ayase",
+    "itemSlug": "tires",
+    "isCollectible": false,
+    "statusLabel": "市では収集・処分不可（自動車部品）",
+    "officialSummary": "タイヤ等の自動車部品は綾瀬市では収集・処分できません。購入先、販売店、カー用品店、専門の処理業者へ依頼してください。",
+    "exceptions": [],
+    "officialNote": "状態が良ければタイヤ買取店での査定も検討できます。",
+    "lastCheckedAt": "2026-12-25"
+  },
+  {
+    "id": "ayase-fire-extinguisher",
+    "municipalitySlug": "ayase",
+    "itemSlug": "fire-extinguisher",
+    "isCollectible": false,
+    "statusLabel": "市では収集・処分不可（リサイクル対象）",
+    "officialSummary": "消火器は綾瀬市では収集できません。消火器リサイクル推進センターの特定窓口や指定引取場所への持ち込み、または郵送回収等をご利用ください。",
+    "exceptions": [],
+    "officialNote": "特定窓口への持ち込みが費用を抑えやすい方法です。",
+    "lastCheckedAt": "2026-12-25"
+  },
+  {
+    "id": "ayase-pc-small-appliances",
+    "municipalitySlug": "ayase",
+    "itemSlug": "pc-small-appliances",
+    "isCollectible": false,
+    "statusLabel": "パソコンは市連携「リネットジャパン」宅配無料回収を案内",
+    "officialSummary": "綾瀬市ではパソコン・小型家電について、国認定事業者「リネットジャパン」との連携による宅配便無料回収（パソコン含む段ボール1箱）を案内しています。",
+    "exceptions": [
+      "パソコン本体を含む1箱は自宅集荷・送料無料（小型家電の同梱も可）"
+    ],
+    "officialNote": "インターネット・FAXから申し込み可能です。",
+    "lastCheckedAt": "2026-12-25"
+  },
+  {
+    "id": "ayase-motorcycle",
+    "municipalitySlug": "ayase",
+    "itemSlug": "motorcycle",
+    "isCollectible": false,
+    "statusLabel": "市では収集不可（市役所窓口棟2階 課税課で廃車）",
+    "officialSummary": "バイク・原付は綾瀬市では収集しません。二輪車リサイクル指定引取場所やバイク買取業者を利用します。125cc以下の廃車手続きは綾瀬市役所（課税課 市民税担当・窓口棟2階 7番窓口）で行います。",
+    "exceptions": [
+      "125cc以下：市役所窓口棟2階 7番窓口（課税課）",
+      "126cc以上：相模自動車検査登録事務所（愛甲郡愛川町）で手続き"
+    ],
+    "officialNote": "不動車の場合は廃車代行つきの出張買取業者への依頼が便利です。",
+    "lastCheckedAt": "2026-12-25"
+  },
+  {
+    "id": "ayase-fireproof-safe",
+    "municipalitySlug": "ayase",
+    "itemSlug": "fireproof-safe",
+    "isCollectible": false,
+    "statusLabel": "市では収集・処分不可（排出禁止のごみ）",
+    "officialSummary": "耐火金庫は綾瀬市では収集・処分できない品目です。購入先や金庫専門業者・不用品回収業者へご相談ください。",
+    "exceptions": [],
+    "officialNote": "重量物のため屋内搬出対応の専門業者へ事前見積もりを推奨します。",
+    "lastCheckedAt": "2026-12-25"
+  },
+  {
+    "id": "ayase-piano",
+    "municipalitySlug": "ayase",
+    "itemSlug": "piano",
+    "isCollectible": false,
+    "statusLabel": "市では収集・処分不可（処理困難物）",
+    "officialSummary": "ピアノは綾瀬市では収集・処分できません。専門の処理業者や楽器店・ピアノ買取業者へご依頼ください。",
+    "exceptions": [
+      "オルガンや電子ピアノ等は扱いが異なる場合があるためリサイクルプラザ（0467-70-5667）へ要確認"
+    ],
+    "officialNote": "処分費を払う前に無料査定で買取可否を確認するのがおすすめです。",
+    "lastCheckedAt": "2026-12-25"
+  },
+  {
+    "id": "ayase-spring-mattress",
+    "municipalitySlug": "ayase",
+    "itemSlug": "spring-mattress",
+    "isCollectible": false,
+    "statusLabel": "市では収集不可（排出禁止 ※スプリングなしは粗大ごみ可）",
+    "officialSummary": "綾瀬市では「スプリングマットレス」は市では収集・処分できない排出禁止のごみに指定されています。購入先や専門の処理業者へご依頼ください。",
+    "exceptions": [
+      "スプリングの入っていないマットレスは、市の粗大ごみ（戸別収集またはリサイクルプラザへの持ち込み）の対象となります"
+    ],
+    "officialNote": "スプリング入りは粗大ごみにも持ち込みにも出せない点に注意が必要です。",
+    "lastCheckedAt": "2026-12-25"
+  },
+  {
+    "id": "zushi-gardening-soil",
+    "municipalitySlug": "zushi",
+    "itemSlug": "gardening-soil",
+    "isCollectible": false,
+    "statusLabel": "市では収集・処理不可（処理困難物）",
+    "officialSummary": "逗子市では土・砂・石などは処理困難物に指定されており、通常のゴミステーションや市での収集・処理は行っていません。購入店や専門業者へご相談ください。",
+    "exceptions": [],
+    "officialNote": "ホームセンターの買替時引き取りサービスも選択肢になります。",
+    "lastCheckedAt": "2026-12-25"
+  },
+  {
+    "id": "zushi-blocks-bricks",
+    "municipalitySlug": "zushi",
+    "itemSlug": "blocks-bricks",
+    "isCollectible": false,
+    "statusLabel": "市では収集・処理不可（処理困難物）",
+    "officialSummary": "ブロック・レンガ・コンクリート製品・建築廃材は逗子市では収集・処理できません。購入した店舗、施工業者、または専門の民間事業者へ依頼してください。",
+    "exceptions": [],
+    "officialNote": "環境クリーンセンターへの自己搬入も対象外です。",
+    "lastCheckedAt": "2026-12-25"
+  },
+  {
+    "id": "zushi-car-battery",
+    "municipalitySlug": "zushi",
+    "itemSlug": "car-battery",
+    "isCollectible": false,
+    "statusLabel": "市では収集・処理不可",
+    "officialSummary": "自動車・バイク用バッテリーは逗子市では収集・処理できません。購入した店舗やカー用品店・専門業者へ引き取りを依頼してください。",
+    "exceptions": [
+      "電動アシスト自転車用バッテリーはメーカーやJBRC協力店へお問い合わせください"
+    ],
+    "officialNote": "カー用品店やホームセンターでの回収が便利です。",
+    "lastCheckedAt": "2026-12-25"
+  },
+  {
+    "id": "zushi-tires",
+    "municipalitySlug": "zushi",
+    "itemSlug": "tires",
+    "isCollectible": false,
+    "statusLabel": "市では収集・処理不可",
+    "officialSummary": "タイヤや自動車部品は逗子市では収集・処理できません。購入した店舗、カー用品店、ガソリンスタンド、専門の処理業者へご相談ください。",
+    "exceptions": [],
+    "officialNote": "状態が良ければタイヤ買取店での査定も検討できます。",
+    "lastCheckedAt": "2026-12-25"
+  },
+  {
+    "id": "zushi-fire-extinguisher",
+    "municipalitySlug": "zushi",
+    "itemSlug": "fire-extinguisher",
+    "isCollectible": false,
+    "statusLabel": "市では収集・処理不可（危険物・リサイクル対象）",
+    "officialSummary": "消火器・ボンベ類は逗子市では収集できません。消火器リサイクル推進センターの特定窓口や購入店へ処分を依頼してください。",
+    "exceptions": [],
+    "officialNote": "特定窓口への持ち込みが費用を抑えやすい方法です。",
+    "lastCheckedAt": "2026-12-25"
+  },
+  {
+    "id": "zushi-pc-small-appliances",
+    "municipalitySlug": "zushi",
+    "itemSlug": "pc-small-appliances",
+    "isCollectible": false,
+    "statusLabel": "パソコンはリネットジャパン宅配回収／小型家電ボックスあり",
+    "officialSummary": "逗子市ではパソコンをごみや回収ボックスに出すことができないため、リネットジャパンの宅配便回収（PC含む1箱無料）またはメーカー回収を利用します。スマホやデジカメ等の小型家電は市役所・市民交流センター等の回収ボックス（30cm×15cm）を利用できます。",
+    "exceptions": [
+      "市役所・市民交流センターの小型家電回収ボックスでスマホ・カメラ等を無料回収（パソコン不可）"
+    ],
+    "officialNote": "パソコンは自宅から集荷できる宅配回収が便利です。",
+    "lastCheckedAt": "2026-12-25"
+  },
+  {
+    "id": "zushi-motorcycle",
+    "municipalitySlug": "zushi",
+    "itemSlug": "motorcycle",
+    "isCollectible": false,
+    "statusLabel": "市では収集不可（市役所課税課 市民税係で廃車手続き）",
+    "officialSummary": "バイク・スクーターは逗子市では収集しません。二輪車リサイクル指定引取場所やバイク買取業者を利用します。125cc以下の廃車手続きは逗子市役所（総務部課税課 市民税係・郵送可）で行います。",
+    "exceptions": [
+      "125cc以下：逗子市役所 課税課市民税係（郵送手続き対応）",
+      "126cc以上：神奈川運輸支局（横浜市都筑区）で手続き"
+    ],
+    "officialNote": "不動車の場合は廃車代行つきの出張買取業者への依頼がスムーズです。",
+    "lastCheckedAt": "2026-12-25"
+  },
+  {
+    "id": "zushi-fireproof-safe",
+    "municipalitySlug": "zushi",
+    "itemSlug": "fireproof-safe",
+    "isCollectible": false,
+    "statusLabel": "市では収集・処理不可（処理困難物）",
+    "officialSummary": "耐火金庫は逗子市では収集・処理できない品目です。購入店や専門の回収業者へご相談ください。",
+    "exceptions": [],
+    "officialNote": "重量物のため屋内搬出対応の専門業者へ事前見積もりを推奨します。",
+    "lastCheckedAt": "2026-12-25"
+  },
+  {
+    "id": "zushi-piano",
+    "municipalitySlug": "zushi",
+    "itemSlug": "piano",
+    "isCollectible": false,
+    "statusLabel": "市では収集・処理不可（処理困難物）",
+    "officialSummary": "ピアノは逗子市では収集・処理できません。楽器店やピアノ専門の買取・運送業者へご依頼ください。",
+    "exceptions": [],
+    "officialNote": "処分費を払う前に専門の無料査定を試すのがおすすめです。",
+    "lastCheckedAt": "2026-12-25"
+  },
+  {
+    "id": "zushi-spring-mattress",
+    "municipalitySlug": "zushi",
+    "itemSlug": "spring-mattress",
+    "isCollectible": false,
+    "statusLabel": "市では収集・処理不可（処理困難物）",
+    "officialSummary": "逗子市ではマットレス（および電動ベッド等）は市で収集・処理できない品目に含まれるため、購入した店舗や専門の処理業者へ引き取りを依頼してください。",
+    "exceptions": [],
+    "officialNote": "買い替え時の販売店引き取りや民間回収ルートを利用します。",
+    "lastCheckedAt": "2026-12-25"
+  },
+  {
+    "id": "miura-gardening-soil",
+    "municipalitySlug": "miura",
+    "itemSlug": "gardening-soil",
+    "isCollectible": false,
+    "statusLabel": "市では収集・自己搬入不可",
+    "officialSummary": "三浦市では土・石・砂・砂利などは自然物等に該当し、市での収集・環境センターへの自己搬入はできません。購入した販売店や専門の処理業者へご相談ください。",
+    "exceptions": [],
+    "officialNote": "ホームセンターの買替時引き取りサービスも選択肢になります。",
+    "lastCheckedAt": "2026-12-25"
+  },
+  {
+    "id": "miura-blocks-bricks",
+    "municipalitySlug": "miura",
+    "itemSlug": "blocks-bricks",
+    "isCollectible": false,
+    "statusLabel": "市では収集・自己搬入不可",
+    "officialSummary": "ブロック・コンクリート等は建築廃材等に該当し、三浦市では収集・環境センターへの自己搬入はできません。購入した販売店や専門の処理業者へご相談ください。",
+    "exceptions": [],
+    "officialNote": "大量にある場合は産廃・不用品回収業者への見積もりが必要です。",
+    "lastCheckedAt": "2026-12-25"
+  },
+  {
+    "id": "miura-car-battery",
+    "municipalitySlug": "miura",
+    "itemSlug": "car-battery",
+    "isCollectible": false,
+    "statusLabel": "市では収集・自己搬入不可（適正処理困難物）",
+    "officialSummary": "自動車・バイク用等のバッテリーは適正処理困難物に指定されており三浦市では収集・処理できません。購入店、カーショップ、整備工場等へ引き取りを依頼してください。",
+    "exceptions": [],
+    "officialNote": "カー用品店やホームセンターでの回収が便利です。",
+    "lastCheckedAt": "2026-12-25"
+  },
+  {
+    "id": "miura-tires",
+    "municipalitySlug": "miura",
+    "itemSlug": "tires",
+    "isCollectible": false,
+    "statusLabel": "市では収集・自己搬入不可（適正処理困難物）",
+    "officialSummary": "タイヤ等の自動車部品は適正処理困難物に指定されており三浦市では収集できません。購入店、自動車販売店、ガソリンスタンド、タイヤショップへ引き取りを依頼してください。",
+    "exceptions": [],
+    "officialNote": "溝残りやアルミホイール付きは買取査定の対象になります。",
+    "lastCheckedAt": "2026-12-25"
+  },
+  {
+    "id": "miura-fire-extinguisher",
+    "municipalitySlug": "miura",
+    "itemSlug": "fire-extinguisher",
+    "isCollectible": false,
+    "statusLabel": "市では収集・自己搬入不可（リサイクル対象）",
+    "officialSummary": "消火器は三浦市では収集・処理できません。購入先や消火器リサイクル推進センターの特定窓口・指定引取場所へ処分を依頼してください。",
+    "exceptions": [],
+    "officialNote": "特定窓口への持ち込みが費用を抑えやすい方法です。",
+    "lastCheckedAt": "2026-12-25"
+  },
+  {
+    "id": "miura-pc-small-appliances",
+    "municipalitySlug": "miura",
+    "itemSlug": "pc-small-appliances",
+    "isCollectible": false,
+    "statusLabel": "リネットジャパン案内／小型家電ボックスでノートPCも回収可",
+    "officialSummary": "三浦市では市役所本館・分館、南下浦コミュニティセンター等に小型家電回収ボックスを設置しており、投入口に入るノートパソコンも回収対象です。デスクトップPCや複数家電をまとめて出す場合は市連携の「リネットジャパン」宅配無料回収を利用します。",
+    "exceptions": [
+      "市役所・南下浦CC等の回収ボックスでノートPC・スマホ等の回収可（デスクトップ不可）"
+    ],
+    "officialNote": "パソコンを含む段ボール1箱分はリネットジャパンで無料回収されます。",
+    "lastCheckedAt": "2026-12-25"
+  },
+  {
+    "id": "miura-motorcycle",
+    "municipalitySlug": "miura",
+    "itemSlug": "motorcycle",
+    "isCollectible": false,
+    "statusLabel": "市では収集不可（市役所 税務課・各出張所で廃車）",
+    "officialSummary": "バイク・原付は三浦市では収集しません。二輪車リサイクル指定引取場所やバイク買取業者を利用します。125cc以下の廃車手続きは三浦市役所税務課窓口または各出張所（郵送可）で行います。",
+    "exceptions": [
+      "125cc以下：三浦市役所 税務課または各出張所（郵送受付あり）",
+      "126cc以上：神奈川運輸支局（横浜市都筑区）で手続き"
+    ],
+    "officialNote": "不動車の場合は廃車代行つきの出張買取業者への依頼が便利です。",
+    "lastCheckedAt": "2026-12-25"
+  },
+  {
+    "id": "miura-fireproof-safe",
+    "municipalitySlug": "miura",
+    "itemSlug": "fireproof-safe",
+    "isCollectible": false,
+    "statusLabel": "市では収集・自己搬入不可（処理困難物）",
+    "officialSummary": "耐火金庫などの重量物・特殊構造のものは通常の粗大ごみ等としても受付しておらず、三浦市では収集できません。購入店や専門の処理業者へご相談ください。",
+    "exceptions": [],
+    "officialNote": "屋内搬出が必要な場合は重量物対応の専門業者へ事前見積もりを推奨します。",
+    "lastCheckedAt": "2026-12-25"
+  },
+  {
+    "id": "miura-piano",
+    "municipalitySlug": "miura",
+    "itemSlug": "piano",
+    "isCollectible": false,
+    "statusLabel": "市では収集・自己搬入不可（処理困難物）",
+    "officialSummary": "ピアノは三浦市では粗大ごみ等としても受け付けておらず収集できません。購入店やピアノ専門の買取・運送業者へご相談ください。",
+    "exceptions": [],
+    "officialNote": "処分費を払う前に専門の無料査定を試すのがおすすめです。",
+    "lastCheckedAt": "2026-12-25"
+  },
+  {
+    "id": "miura-spring-mattress",
+    "municipalitySlug": "miura",
+    "itemSlug": "spring-mattress",
+    "isCollectible": true,
+    "statusLabel": "「処理が困難な粗大ごみ」区分（専用手数料・要事前確認）",
+    "officialSummary": "三浦市ではスプリング入りマットレス等は「処理が困難な粗大ごみ」に指定されており、通常の粗大ごみとは異なる扱い・専用の手数料区分が適用されます。具体的な出し方や手数料は粗大ごみ受付窓口（委託先：岬興業 046-888-7477）または廃棄物対策課へご確認ください。",
+    "exceptions": [
+      "一般の粗大ごみとは手数料・受付区分が異なるため事前確認が必須"
+    ],
+    "officialNote": "買い替え時の販売店引き取りや民間回収とも費用を比較すると安心です。",
+    "lastCheckedAt": "2026-12-25"
+  },
+  {
+    "id": "minamiashigara-gardening-soil",
+    "municipalitySlug": "minamiashigara",
+    "itemSlug": "gardening-soil",
+    "isCollectible": false,
+    "statusLabel": "市では収集・処理不可（処理困難物）",
+    "officialSummary": "南足柄市では土砂・土は市で収集・処理できないごみ（処理困難物）に指定されており、通常のゴミ捨て場や粗大ごみでは出せません。購入したお店や専門の処理業者へお問い合わせください。",
+    "exceptions": [],
+    "officialNote": "ホームセンターの買替時引き取りサービスも選択肢になります。",
+    "lastCheckedAt": "2026-12-25"
+  },
+  {
+    "id": "minamiashigara-blocks-bricks",
+    "municipalitySlug": "minamiashigara",
+    "itemSlug": "blocks-bricks",
+    "isCollectible": false,
+    "statusLabel": "市では収集・処理不可（処理困難物）",
+    "officialSummary": "ブロック・レンガ・コンクリート・瓦は南足柄市では収集・処理できません。購入したお店や専門の処理業者へお問い合わせください。",
+    "exceptions": [],
+    "officialNote": "粗大ごみとしての排出も不可となっています。",
+    "lastCheckedAt": "2026-12-25"
+  },
+  {
+    "id": "minamiashigara-car-battery",
+    "municipalitySlug": "minamiashigara",
+    "itemSlug": "car-battery",
+    "isCollectible": false,
+    "statusLabel": "市では収集・処理不可（処理困難物）",
+    "officialSummary": "自動車用等のバッテリーは南足柄市では収集・処理できません。購入したお店や市ホームページで案内されている専門事業者・カー用品店等へ有料処分をご相談ください。",
+    "exceptions": [],
+    "officialNote": "市公式ページにて家庭系処理困難物の専門相談先例が案内されています。",
+    "lastCheckedAt": "2026-12-25"
+  },
+  {
+    "id": "minamiashigara-tires",
+    "municipalitySlug": "minamiashigara",
+    "itemSlug": "tires",
+    "isCollectible": false,
+    "statusLabel": "市では収集・処理不可（処理困難物）",
+    "officialSummary": "車・バイク用タイヤは南足柄市では収集・処理できません。購入店、カー用品店、または市公式ページで案内されているタイヤ専門事業者等へご依頼ください。",
+    "exceptions": [],
+    "officialNote": "溝残りやアルミホイール付きは買取査定の対象になります。",
+    "lastCheckedAt": "2026-12-25"
+  },
+  {
+    "id": "minamiashigara-fire-extinguisher",
+    "municipalitySlug": "minamiashigara",
+    "itemSlug": "fire-extinguisher",
+    "isCollectible": false,
+    "statusLabel": "市では収集・処理不可（処理困難物）",
+    "officialSummary": "消火器は南足柄市では収集・処理できません。購入店、消火器リサイクル推進センターの特定窓口、または市公式ページで案内されている防災設備事業者等へ処分を依頼してください。",
+    "exceptions": [],
+    "officialNote": "特定窓口への持ち込みが費用を抑えやすい方法です。",
+    "lastCheckedAt": "2026-12-25"
+  },
+  {
+    "id": "minamiashigara-pc-small-appliances",
+    "municipalitySlug": "minamiashigara",
+    "itemSlug": "pc-small-appliances",
+    "isCollectible": false,
+    "statusLabel": "パソコンは市収集不可（リネットジャパン宅配無料回収を案内）",
+    "officialSummary": "南足柄市ではパソコンの収集を行っておらず、公式に「リネットジャパン」の宅配便無料回収（パソコンを含む段ボール1箱）やメーカー・3R推進協会による回収を案内しています。",
+    "exceptions": [
+      "パソコン本体を含む1箱は自宅集荷・送料無料"
+    ],
+    "officialNote": "小型家電もパソコンと同梱して1箱で無料回収してもらえます。",
+    "lastCheckedAt": "2026-12-25"
+  },
+  {
+    "id": "minamiashigara-motorcycle",
+    "municipalitySlug": "minamiashigara",
+    "itemSlug": "motorcycle",
+    "isCollectible": false,
+    "statusLabel": "市では収集不可（市役所 税務課市民税班で廃車手続き）",
+    "officialSummary": "バイク・原付は南足柄市では収集しません。二輪車リサイクル指定引取場所やバイク買取業者を利用します。125cc以下の廃車手続きは南足柄市役所（税務課 市民税班・軽自動車税担当）で行います。",
+    "exceptions": [
+      "125cc以下：南足柄市役所 税務課市民税班",
+      "126cc以上：湘南自動車検査登録事務所（平塚市）で手続き"
+    ],
+    "officialNote": "不動車の場合は廃車代行つきの出張買取業者への依頼が便利です。",
+    "lastCheckedAt": "2026-12-25"
+  },
+  {
+    "id": "minamiashigara-fireproof-safe",
+    "municipalitySlug": "minamiashigara",
+    "itemSlug": "fireproof-safe",
+    "isCollectible": false,
+    "statusLabel": "市では収集・処理不可（処理困難物）",
+    "officialSummary": "耐火金庫は南足柄市では収集・処理できません。購入店や市公式ページで案内されている専門事業者・重量物対応の不用品回収業者へご相談ください。",
+    "exceptions": [],
+    "officialNote": "重量物のため屋内搬出対応の専門業者へ事前見積もりを推奨します。",
+    "lastCheckedAt": "2026-12-25"
+  },
+  {
+    "id": "minamiashigara-piano",
+    "municipalitySlug": "minamiashigara",
+    "itemSlug": "piano",
+    "isCollectible": false,
+    "statusLabel": "電子ピアノ・エレクトーン・オルガンも含め市収集不可",
+    "officialSummary": "南足柄市ではアコースティックピアノだけでなく、電子ピアノ・エレクトーン・オルガンも含めて収集・処理できないごみ（処理困難物）に指定されています。楽器店や専門の買取・回収業者へご相談ください。",
+    "exceptions": [],
+    "officialNote": "電子ピアノも市で出せないため、専門買取査定の活用が特に有効です。",
+    "lastCheckedAt": "2026-12-25"
+  },
+  {
+    "id": "minamiashigara-spring-mattress",
+    "municipalitySlug": "minamiashigara",
+    "itemSlug": "spring-mattress",
+    "isCollectible": false,
+    "statusLabel": "特殊・大型品は専門業者対応（粗大ごみ可否は要事前確認）",
+    "officialSummary": "南足柄市ではスプリング入りマットレス等の特殊品は処理困難物として専門業者・購入店での処分となる場合があります。一辺50cm超の一般家具の粗大ごみ扱いとの境界については南足柄市環境課（0465-73-8059）へ事前確認するか、買替引取・民間回収をご利用ください。",
+    "exceptions": [],
+    "officialNote": "運び出せない場合は室内搬出対応の民間業者への見積もりが確実です。",
+    "lastCheckedAt": "2026-12-25"
   }
 ]
