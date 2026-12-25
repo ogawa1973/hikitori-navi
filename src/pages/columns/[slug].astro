@@ -94,7 +94,7 @@ const otherColumns = columns.filter((c) => c.slug !== col.slug);
         )}
         {sec.table && (
           <div class="table-wrap" style="margin-top: 12px;">
-            <table>
+            <table class="stack-table">
               <thead>
                 <tr>
                   {sec.table.headers.map((h) => (
@@ -106,7 +106,7 @@ const otherColumns = columns.filter((c) => c.slug !== col.slug);
                 {sec.table.rows.map((row) => (
                   <tr>
                     {row.map((cell, idx) => (
-                      <td>{idx === 0 ? <strong>{cell}</strong> : cell}</td>
+                      <td data-label={sec.table?.headers[idx]}>{idx === 0 ? <strong>{cell}</strong> : cell}</td>
                     ))}
                   </tr>
                 ))}

@@ -149,7 +149,7 @@ const jsonLd = [
             自力で運べる場合は、購入店やホームセンター・認定窓口の利用が最も低コストです。店舗ごとに実施状況が異なるため、持ち込み前に各店舗のサービスカウンターへご確認ください。
           </p>
           <div class="table-wrap">
-            <table>
+            <table class="stack-table">
               <thead>
                 <tr>
                   <th>受け皿・店舗</th>
@@ -163,13 +163,13 @@ const jsonLd = [
                   const cond = provider.conditions[item.slug];
                   return (
                     <tr>
-                      <td>
+                      <td data-label="受け皿・店舗">
                         <a href={provider.url} target="_blank" rel="noopener noreferrer">
                           <strong>{provider.name} ↗</strong>
                         </a>
                         <div class="meta-note">{provider.category}</div>
                       </td>
-                      <td>
+                      <td data-label="費用">
                         {cond?.isFree ? (
                           <span class="badge badge-success">条件付き無料</span>
                         ) : (
@@ -177,8 +177,8 @@ const jsonLd = [
                         )}
                         <div style="margin-top: 4px; font-size: 0.84rem;">{cond?.feeNote}</div>
                       </td>
-                      <td>{cond?.receiptRequired ? '必要（新規購入時）' : '原則不要'}</td>
-                      <td>{cond?.limitNote}</td>
+                      <td data-label="レシート要否">{cond?.receiptRequired ? '必要（新規購入時）' : '原則不要'}</td>
+                      <td data-label="条件・上限">{cond?.limitNote}</td>
                     </tr>
                   );
                 })}
@@ -198,7 +198,7 @@ const jsonLd = [
         <section class="card">
           <h2>{item.shortName}の処分方法別・費用相場の比較</h2>
           <div class="table-wrap">
-            <table>
+            <table class="stack-table">
               <thead>
                 <tr>
                   <th>処分ルート</th>
@@ -210,10 +210,10 @@ const jsonLd = [
               <tbody>
                 {guide.costRows.map((row) => (
                   <tr>
-                    <td><strong>{row.route}</strong></td>
-                    <td>{row.cost}</td>
-                    <td>{row.merit}</td>
-                    <td>{row.note}</td>
+                    <td data-label="処分ルート"><strong>{row.route}</strong></td>
+                    <td data-label="費用目安">{row.cost}</td>
+                    <td data-label="メリット">{row.merit}</td>
+                    <td data-label="注意点">{row.note}</td>
                   </tr>
                 ))}
               </tbody>

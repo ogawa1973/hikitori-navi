@@ -43,7 +43,7 @@ const jsonLd = {
   <section class="card">
     <h2>神奈川県 全19市の公式ルール比較</h2>
     <div class="table-wrap">
-      <table>
+      <table class="stack-table">
         <thead>
           <tr>
             <th>自治体</th>
@@ -57,16 +57,16 @@ const jsonLd = {
             const rule = getRule(city.slug, item.slug);
             return (
               <tr>
-                <td><strong>{city.name}</strong></td>
-                <td>
+                <td data-label="自治体"><strong>{city.name}</strong></td>
+                <td data-label="収集可否">
                   {rule?.isCollectible ? (
                     <span class="badge badge-success">条件付/可</span>
                   ) : (
                     <span class="badge badge-danger">収集不可</span>
                   )}
                 </td>
-                <td>{rule?.statusLabel}</td>
-                <td><a href={`/${city.slug}/${item.slug}/`}>詳細を見る →</a></td>
+                <td data-label="ルールの要点">{rule?.statusLabel}</td>
+                <td data-label="詳細"><a href={`/${city.slug}/${item.slug}/`}>詳細を見る →</a></td>
               </tr>
             );
           })}
@@ -79,7 +79,7 @@ const jsonLd = {
     <section class="card">
       <h2>主な持ち込み先・公式リサイクル窓口</h2>
       <div class="table-wrap">
-        <table>
+        <table class="stack-table">
           <thead>
             <tr>
               <th>サービス・店舗</th>
@@ -93,14 +93,14 @@ const jsonLd = {
               const cond = p.conditions[item.slug];
               return (
                 <tr>
-                  <td>
+                  <td data-label="サービス・店舗">
                     <a href={p.url} target="_blank" rel="noopener noreferrer">
                       <strong>{p.name} ↗</strong>
                     </a>
                   </td>
-                  <td>{p.category}</td>
-                  <td>{cond?.feeNote}</td>
-                  <td>{cond?.limitNote}</td>
+                  <td data-label="種別">{p.category}</td>
+                  <td data-label="費用目安">{cond?.feeNote}</td>
+                  <td data-label="条件・上限">{cond?.limitNote}</td>
                 </tr>
               );
             })}
