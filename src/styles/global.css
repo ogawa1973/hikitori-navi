@@ -155,6 +155,7 @@ h3 {
   font-weight: 700;
   padding: 4px 10px;
   border-radius: 999px;
+  white-space: nowrap;
 }
 
 .badge-danger {
@@ -220,6 +221,7 @@ h3 {
 
 .table-wrap {
   overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
 }
 
 table {
@@ -614,5 +616,8 @@ th {
   }
   .header-nav {
     display: none;
+  }
+  .table-wrap table {
+    min-width: 560px;
   }
 }
