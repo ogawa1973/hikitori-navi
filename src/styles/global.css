@@ -628,8 +628,45 @@ th {
   .header-nav {
     display: none;
   }
-  .table-wrap table {
+  .table-wrap table.matrix-table {
     min-width: 560px;
+  }
+  .stack-table {
+    min-width: 0;
+  }
+  .stack-table thead {
+    display: none;
+  }
+  .stack-table,
+  .stack-table tbody,
+  .stack-table tr,
+  .stack-table td {
+    display: block;
+    width: 100%;
+  }
+  .stack-table tr {
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 10px 12px;
+    margin-bottom: 10px;
+    background: #fff;
+  }
+  .stack-table tr:last-child {
+    margin-bottom: 0;
+  }
+  .stack-table td {
+    border: none;
+    padding: 6px 0;
+    display: grid;
+    grid-template-columns: 92px 1fr;
+    gap: 8px;
+    align-items: start;
+  }
+  .stack-table td::before {
+    content: attr(data-label);
+    font-weight: 700;
+    color: var(--text-muted);
+    font-size: 0.8rem;
   }
   .flow-svg-desktop {
     display: none;
