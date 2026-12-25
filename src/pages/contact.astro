@@ -1,5 +1,7 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
+
+const formspreeEndpoint = 'https://formspree.io/f/moewyjqa';
 ---
 
 <BaseLayout
@@ -19,7 +21,14 @@ import BaseLayout from '../layouts/BaseLayout.astro';
       当サイト（手放すナビ）へのご意見・ご要望、掲載している自治体ルールや店舗情報の修正・更新のご連絡、その他のお問い合わせは以下のフォームよりお送りください。
     </p>
 
-    <form id="contact-form" class="contact-form">
+    <form
+      id="contact-form"
+      class="contact-form"
+      action={formspreeEndpoint}
+      method="POST"
+    >
+      <input type="text" name="_gotcha" style="display: none;" tabindex="-1" autocomplete="off" />
+
       <div class="form-group">
         <label for="contact-name">お名前（ニックネーム可）</label>
         <input id="contact-name" name="name" type="text" required placeholder="例：山田" />
@@ -45,8 +54,10 @@ import BaseLayout from '../layouts/BaseLayout.astro';
         <textarea id="contact-message" name="message" rows="5" required placeholder="該当ページのURLや、具体的な内容をご記入ください。"></textarea>
       </div>
 
-      <button type="submit" class="quick-btn">メールソフトで送信内容を作成する</button>
-      <p id="contact-feedback" class="meta-note" style="margin-top: 10px;"></p>
+      <div>
+        <button id="contact-submit" type="submit" class="quick-btn">送信する</button>
+      </div>
+      <p id="contact-feedback" class="meta-note" style="margin: 0;" aria-live="polite"></p>
     </form>
 
     <div style="background: #f8fafc; padding: 14px; border-radius: 8px; margin-top: 18px; font-size: 0.9rem;">
@@ -54,25 +65,40 @@ import BaseLayout from '../layouts/BaseLayout.astro';
     </div>
   </article>
 
-  <script is:inline>
+  <script define:vars={{ formspreeEndpoint }}>
     const form = document.getElementById('contact-form');
+    const submitBtn = document.getElementById('contact-submit');
     const feedback = document.getElementById('contact-feedback');
 
-    form?.addEventListener('submit', (e) => {
+    form?.addEventListener('submit', async (e) => {
       e.preventDefault();
-      const name = document.getElementById('contact-name')?.value || '';
-      const email = document.getElementById('contact-email')?.value || '';
-      const type = document.getElementById('contact-type')?.value || '';
-      const message = document.getElementById('contact-message')?.value || '';
+      if (!form || !submitBtn || !feedback) return;
 
-      const subject = encodeURIComponent(`【手放すナビ】${type}`);
-      const body = encodeURIComponent(
-        `お名前: ${name}\n返信先メール: ${email}\n種別: ${type}\n\n内容:\n${message}`
-      );
-      window.location.href = `mailto:contact@hikitori-navi.com?subject=${subject}&body=${body}`;
-      if (feedback) {
-        feedback.textContent =
-          'メール作成画面を起動しました。起動しない場合は、contact@hikitori-navi.com 宛にお送りください。';
+      submitBtn.disabled = true;
+      submitBtn.textContent = '送信中...';
+      feedback.textContent = '';
+
+      try {
+        const res = await fetch(formspreeEndpoint, {
+          method: 'POST',
+          headers: { Accept: 'application/json' },
+          body: new FormData(form),
+        });
+
+        if (res.ok) {
+          form.reset();
+          feedback.style.color = '#15803d';
+          feedback.textContent = 'お問い合わせを送信しました。ご連絡ありがとうございます。';
+        } else {
+          feedback.style.color = '#b91c1c';
+          feedback.textContent = '送信に失敗しました。時間をおいて再度お試しください。';
+        }
+      } catch {
+        feedback.style.color = '#b91c1c';
+        feedback.textContent = '通信エラーが発生しました。インターネット接続をご確認のうえ再度お試しください。';
+      } finally {
+        submitBtn.disabled = false;
+        submitBtn.textContent = '送信する';
       }
     });
   </script>
