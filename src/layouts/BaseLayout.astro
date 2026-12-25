@@ -21,6 +21,13 @@ const fullTitle = title === siteName ? title : `${title} | ${siteName}`;
     <title>{fullTitle}</title>
     <meta name="description" content={description} />
     <link rel="canonical" href={new URL(canonicalPath, Astro.site)} />
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-ZJWL75ER3D"></script>
+    <script is:inline>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-ZJWL75ER3D');
+    </script>
     <script
       async
       src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2408759559870561"
