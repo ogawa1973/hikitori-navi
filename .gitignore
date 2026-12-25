@@ -2,3 +2,5 @@ node_modules/
 dist/
 .astro/
 .DS_Store
+site-info.html
+article-stats.html
