@@ -152,7 +152,50 @@ const searchIndex = rules.map((rule) => {
 
   <section class="card">
     <h2>自治体 × 品目 収集可否マトリクス（早見表）</h2>
-    <div class="table-wrap">
+
+    <div class="matrix-mobile">
+      <div class="matrix-mobile-controls">
+        <label for="matrix-mobile-city" style="font-size:0.85rem; font-weight:700; color:var(--text-muted);">
+          自治体を選んで10品目を一覧表示：
+        </label>
+        <select id="matrix-mobile-city" class="quick-select" aria-label="早見表で表示する自治体">
+          {municipalities.map((c) => (
+            <option value={c.slug}>{c.name}</option>
+          ))}
+        </select>
+      </div>
+
+      <div id="matrix-mobile-list" class="matrix-mobile-list">
+        {items.map((item) => {
+          const defaultCity = municipalities[0];
+          const rule = rules.find(
+            (r) => r.municipalitySlug === defaultCity.slug && r.itemSlug === item.slug
+          );
+          return (
+            <a href={`/${defaultCity.slug}/${item.slug}/`} class="matrix-mobile-row">
+              <span class="matrix-mobile-item">
+                <span>{itemIcons[item.slug] ?? ''}</span>
+                <strong>{item.shortName}</strong>
+              </span>
+              <span class="matrix-mobile-status">
+                <span class={`badge ${rule?.isCollectible ? 'badge-success' : 'badge-danger'}`}>
+                  {rule?.isCollectible ? '条件付/可' : '収集不可'}
+                </span>
+                <span class="matrix-mobile-arrow" aria-hidden="true">→</span>
+              </span>
+            </a>
+          );
+        })}
+      </div>
+
+      <div style="margin-top:10px; text-align:right;">
+        <a id="matrix-mobile-city-link" href={`/${municipalities[0].slug}/`} style="font-size:0.86rem; font-weight:700;">
+          {municipalities[0].name}の解説ページへ →
+        </a>
+      </div>
+    </div>
+
+    <div class="table-wrap matrix-desktop">
       <table class="matrix-table">
         <thead>
           <tr>
@@ -211,12 +254,49 @@ const searchIndex = rules.map((rule) => {
     </div>
   </section>
 
-  <script define:vars={{ searchIndex }}>
+  <script define:vars={{ searchIndex, municipalities, items, rules, itemIcons }}>
     const input = document.getElementById('guide-search');
     const resultsEl = document.getElementById('search-results');
     const quickForm = document.getElementById('quick-jump-form');
     const quickCity = document.getElementById('quick-city');
     const quickItem = document.getElementById('quick-item');
+    const matrixMobileCity = document.getElementById('matrix-mobile-city');
+    const matrixMobileList = document.getElementById('matrix-mobile-list');
+    const matrixMobileCityLink = document.getElementById('matrix-mobile-city-link');
+
+    function renderMobileMatrix(citySlug) {
+      if (!matrixMobileList) return;
+      const city = municipalities.find((c) => c.slug === citySlug) || municipalities[0];
+      matrixMobileList.innerHTML = items
+        .map((item) => {
+          const rule = rules.find(
+            (r) => r.municipalitySlug === city.slug && r.itemSlug === item.slug
+          );
+          const ok = Boolean(rule?.isCollectible);
+          return `
+            <a href="/${city.slug}/${item.slug}/" class="matrix-mobile-row">
+              <span class="matrix-mobile-item">
+                <span>${itemIcons[item.slug] ?? ''}</span>
+                <strong>${item.shortName}</strong>
+              </span>
+              <span class="matrix-mobile-status">
+                <span class="badge ${ok ? 'badge-success' : 'badge-danger'}">
+                  ${ok ? '条件付/可' : '収集不可'}
+                </span>
+                <span class="matrix-mobile-arrow" aria-hidden="true">→</span>
+              </span>
+            </a>`;
+        })
+        .join('');
+      if (matrixMobileCityLink) {
+        matrixMobileCityLink.setAttribute('href', `/${city.slug}/`);
+        matrixMobileCityLink.textContent = `${city.name}の解説ページへ →`;
+      }
+    }
+
+    matrixMobileCity?.addEventListener('change', (e) => {
+      renderMobileMatrix(e.target.value);
+    });
 
     function renderResults(query) {
       const terms = query.trim().toLowerCase().split(/[\s\u3000]+/).filter(Boolean);
