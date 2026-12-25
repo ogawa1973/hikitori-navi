@@ -11,12 +11,22 @@ export function getStaticPaths() {
 
 const { item } = Astro.props;
 const itemProviders = providers.filter((p) => p.supportedItems.includes(item.slug));
+const siteOrigin = Astro.site?.toString().replace(/\/$/, '') ?? '';
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'トップ', item: `${siteOrigin}/` },
+    { '@type': 'ListItem', position: 2, name: item.name, item: `${siteOrigin}/items/${item.slug}/` },
+  ],
+};
 ---
 
 <BaseLayout
   title={`${item.name}の処分方法（神奈川県 主要6市比較）`}
   description={`${item.name}を神奈川県（横浜・川崎・相模原・藤沢・横須賀・平塚）で処分する方法。自治体ごとの例外ルールとホームセンター等の引き取り条件を比較。`}
   canonicalPath={`/items/${item.slug}/`}
+  jsonLd={jsonLd}
 >
   <nav class="breadcrumbs" aria-label="パンくずリスト">
     <a href="/">トップ</a>

@@ -2,6 +2,7 @@ import itemsData from '../data/items.json';
 import municipalitiesData from '../data/municipalities.json';
 import providersData from '../data/dropoff_providers.json';
 import rulesData from '../data/municipality_item_rules.json';
+import affiliateLinksData from '../data/affiliate_links.json';
 
 export interface Item {
   slug: string;
@@ -56,10 +57,17 @@ export interface MunicipalityItemRule {
   lastCheckedAt: string;
 }
 
+export interface AffiliateLinkConfig {
+  buttonLabel: string;
+  url: string;
+  note: string;
+}
+
 export const items: Item[] = itemsData;
 export const municipalities: Municipality[] = municipalitiesData;
 export const providers: DropoffProvider[] = providersData as DropoffProvider[];
 export const rules: MunicipalityItemRule[] = rulesData;
+export const affiliateLinks: Record<string, AffiliateLinkConfig> = affiliateLinksData;
 
 export function getItemBySlug(slug: string): Item | undefined {
   return items.find((i) => i.slug === slug);

@@ -4,6 +4,7 @@ import {
   items,
   municipalities,
   rules,
+  affiliateLinks,
   getItemBySlug,
   getMunicipalityBySlug,
   getProvidersFor,
@@ -25,6 +26,7 @@ const item = getItemBySlug(rule.itemSlug)!;
 const localProviders = getProvidersFor(city.slug, item.slug);
 const otherCities = municipalities.filter((m) => m.slug !== city.slug);
 const otherItems = items.filter((i) => i.slug !== item.slug).slice(0, 4);
+const ctaConfig = affiliateLinks[item.monetizationType];
 
 const siteOrigin = Astro.site?.toString().replace(/\/$/, '') ?? '';
 const jsonLd = [
@@ -181,11 +183,38 @@ const jsonLd = [
     </section>
 
     <section class="cta-card">
+      <div class="pr-note">PR・広告枠（外部サービスの案内を含みます）</div>
       <h2 style="border-left-color: var(--accent); margin-bottom: 8px;">{item.ctaTitle}</h2>
       <p style="margin: 0 0 8px;">{item.ctaDescription}</p>
-      <p class="meta-note" style="margin: 0;">
-        業者を選ぶ際は、自治体の一般廃棄物収集運搬業の許可有無や、事前の無料見積もりで追加料金（階段搬出・出張費など）が発生しないかを確認するのが安心です。
+      {ctaConfig?.url && (
+        <a
+          href={ctaConfig.url}
+          class="cta-button"
+          target="_blank"
+          rel="noopener noreferrer sponsored"
+        >
+          {ctaConfig.buttonLabel} ↗
+        </a>
+      )}
+      <p class="meta-note" style="margin-top: 10px; margin-bottom: 0;">
+        {ctaConfig?.note ?? '業者を選ぶ際は、自治体の一般廃棄物収集運搬業の許可有無や、事前の無料見積もりで追加料金が発生しないかを確認するのが安心です。'}
       </p>
+    </section>
+
+    <section class="card">
+      <h2>よくある質問（{city.name} × {item.shortName}）</h2>
+      <div class="faq-item">
+        <div class="faq-q">Q. {city.name}で「{item.name}」は自治体のごみ収集に出せますか？</div>
+        <p class="faq-a">A. {rule.statusLabel}。{rule.officialSummary}</p>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">Q. {city.name}で「{item.name}」を持ち込める・依頼できる先はありますか？</div>
+        <p class="faq-a">
+          A. {localProviders.length > 0
+            ? `${localProviders.map((p) => p.name).join('、')}などの窓口・店舗や、専門の回収・買取業者を利用できます。`
+            : `${item.typicalAction}が主な処分ルートとなります。`}
+        </p>
+      </div>
     </section>
 
     <section class="card">

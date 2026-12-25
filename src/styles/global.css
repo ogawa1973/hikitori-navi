@@ -395,6 +395,71 @@ th {
   background: var(--primary-dark);
 }
 
+/* Footer links & Forms & FAQ */
+.footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin: 10px 0 12px;
+  font-size: 0.85rem;
+}
+
+.contact-form {
+  display: grid;
+  gap: 14px;
+  margin-top: 14px;
+}
+
+.form-group {
+  display: grid;
+  gap: 6px;
+}
+
+.form-group label {
+  font-weight: 700;
+  font-size: 0.9rem;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  width: 100%;
+  padding: 10px 12px;
+  font-size: 0.95rem;
+  font-family: inherit;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--surface);
+  color: var(--text);
+}
+
+.faq-item {
+  border-top: 1px solid var(--border);
+  padding: 12px 0;
+}
+
+.faq-item:first-of-type {
+  border-top: none;
+  padding-top: 0;
+}
+
+.faq-q {
+  font-weight: 700;
+  margin-bottom: 4px;
+}
+
+.faq-a {
+  margin: 0;
+  color: var(--text-muted);
+  font-size: 0.94rem;
+}
+
+.pr-note {
+  font-size: 0.78rem;
+  color: var(--text-muted);
+  margin-bottom: 10px;
+}
+
 /* Footer */
 .site-footer {
   background: var(--surface);

@@ -1,0 +1,79 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+---
+
+<BaseLayout
+  title="お問い合わせ"
+  description="手放すナビ（引取りガイド）へのお問い合わせ、自治体ルールの修正依頼、掲載情報に関するご連絡窓口。"
+  canonicalPath="/contact/"
+>
+  <nav class="breadcrumbs" aria-label="パンくずリスト">
+    <a href="/">トップ</a>
+    <span>›</span>
+    <span>お問い合わせ</span>
+  </nav>
+
+  <article class="card">
+    <h1>お問い合わせ</h1>
+    <p>
+      当サイト（手放すナビ）へのご意見・ご要望、掲載している自治体ルールや店舗情報の修正・更新のご連絡、その他のお問い合わせは以下のフォームよりお送りください。
+    </p>
+
+    <form id="contact-form" class="contact-form">
+      <div class="form-group">
+        <label for="contact-name">お名前（ニックネーム可）</label>
+        <input id="contact-name" name="name" type="text" required placeholder="例：山田" />
+      </div>
+
+      <div class="form-group">
+        <label for="contact-email">メールアドレス</label>
+        <input id="contact-email" name="email" type="email" required placeholder="example@domain.com" />
+      </div>
+
+      <div class="form-group">
+        <label for="contact-type">お問い合わせ種別</label>
+        <select id="contact-type" name="type">
+          <option value="情報修正・更新のご連絡">掲載情報の修正・更新のご連絡</option>
+          <option value="追加してほしい自治体・品目">追加してほしい自治体・品目のリクエスト</option>
+          <option value="広告掲載・提携について">広告掲載・提携について</option>
+          <option value="その他">その他のお問い合わせ</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label for="contact-message">お問い合わせ内容</label>
+        <textarea id="contact-message" name="message" rows="5" required placeholder="該当ページのURLや、具体的な内容をご記入ください。"></textarea>
+      </div>
+
+      <button type="submit" class="quick-btn">メールソフトで送信内容を作成する</button>
+      <p id="contact-feedback" class="meta-note" style="margin-top: 10px;"></p>
+    </form>
+
+    <div style="background: #f8fafc; padding: 14px; border-radius: 8px; margin-top: 18px; font-size: 0.9rem;">
+      <strong>※ご注意：</strong>当サイトは各自治体のゴミ分別情報および民間サービスの比較情報を提供するメディアであり、実際のごみ回収・引き取り作業の受付窓口ではありません。具体的な収集予約や持ち込み可否の最終確認は、各自治体の担当窓口または店舗・回収業者へ直接お問い合わせください。
+    </div>
+  </article>
+
+  <script is:inline>
+    const form = document.getElementById('contact-form');
+    const feedback = document.getElementById('contact-feedback');
+
+    form?.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const name = document.getElementById('contact-name')?.value || '';
+      const email = document.getElementById('contact-email')?.value || '';
+      const type = document.getElementById('contact-type')?.value || '';
+      const message = document.getElementById('contact-message')?.value || '';
+
+      const subject = encodeURIComponent(`【手放すナビ】${type}`);
+      const body = encodeURIComponent(
+        `お名前: ${name}\n返信先メール: ${email}\n種別: ${type}\n\n内容:\n${message}`
+      );
+      window.location.href = `mailto:contact@hikitori-navi.com?subject=${subject}&body=${body}`;
+      if (feedback) {
+        feedback.textContent =
+          'メール作成画面を起動しました。起動しない場合は、contact@hikitori-navi.com 宛にお送りください。';
+      }
+    });
+  </script>
+</BaseLayout>
