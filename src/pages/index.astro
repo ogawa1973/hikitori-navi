@@ -4,6 +4,19 @@ import { items, municipalities, rules } from '../lib/data';
 
 const totalPages = rules.length;
 
+const itemIcons: Record<string, string> = {
+  'gardening-soil': '🌱',
+  'blocks-bricks': '🧱',
+  'car-battery': '🔋',
+  tires: '🛞',
+  'fire-extinguisher': '🧯',
+  'pc-small-appliances': '💻',
+  motorcycle: '🛵',
+  'fireproof-safe': '🔐',
+  piano: '🎹',
+  'spring-mattress': '🛏️',
+};
+
 const searchIndex = rules.map((rule) => {
   const city = municipalities.find((m) => m.slug === rule.municipalitySlug)!;
   const item = items.find((i) => i.slug === rule.itemSlug)!;
@@ -30,12 +43,25 @@ const searchIndex = rules.map((rule) => {
   description="神奈川県（横浜・川崎・相模原・藤沢・横須賀・平塚）の自治体で捨てられない「特殊ゴミ・適正処理困難物」の公式ルールと、ホームセンター等の持ち込み先・処分方法を比較。"
   canonicalPath="/"
 >
-  <section class="card">
-    <span class="badge badge-neutral">神奈川県 主要6市 × 特殊ゴミ10品目（{totalPages}ガイド）</span>
-    <h1 style="margin-top: 10px;">自治体で捨てられない「特殊ゴミ」の出口がすぐ見つかる</h1>
-    <p style="margin-bottom: 0; color: var(--text-muted);">
-      園芸用の土・ブロック・消火器・タイヤ・耐火金庫など、自治体の公式サイトで「収集できません」とだけ書かれがちな品目について、<strong>①自治体ごとの例外ルール</strong>と<strong>②近隣の持ち込み先（ホームセンター・認定窓口）の条件</strong>を中立に比較しています。
-    </p>
+  <section class="card hero-card">
+    <div class="hero-grid">
+      <div>
+        <span class="badge badge-neutral">神奈川県 主要6市 × 特殊ゴミ10品目（{totalPages}ガイド）</span>
+        <h1 style="margin-top: 10px;">自治体で捨てられない「特殊ゴミ」の出口がすぐ見つかる</h1>
+        <p style="margin-bottom: 0; color: var(--text-muted);">
+          園芸用の土・ブロック・消火器・タイヤ・耐火金庫など、自治体サイトで「収集できません」とだけ書かれがちな品目について、<strong>①自治体ごとの例外ルール</strong>と<strong>②近隣の持ち込み先（ホームセンター・認定窓口）の条件</strong>を中立に比較しています。
+        </p>
+      </div>
+      <div class="hero-visual">
+        <img
+          src="/images/hero-illustration.jpg"
+          alt="特殊ゴミの持ち込み先やリサイクルルートを案内するイラスト"
+          width="360"
+          height="270"
+          loading="eager"
+        />
+      </div>
+    </div>
 
     <div class="search-panel">
       <div class="search-input-wrap">
@@ -57,11 +83,35 @@ const searchIndex = rules.map((rule) => {
         </select>
         <select id="quick-item" class="quick-select" aria-label="品目を選択">
           {items.map((item) => (
-            <option value={item.slug}>{item.name}</option>
+            <option value={item.slug}>{itemIcons[item.slug] ?? '📦'} {item.name}</option>
           ))}
         </select>
         <button type="submit" class="quick-btn">ルールを見る</button>
       </form>
+    </div>
+  </section>
+
+  <section class="step-strip" aria-label="手放すナビの使い方">
+    <div class="step-box">
+      <div class="step-icon" aria-hidden="true">🏛️</div>
+      <div>
+        <h3 style="margin-bottom: 2px;">1. 自治体の例外を確認</h3>
+        <p class="meta-note" style="margin: 0;">市ごとの「少量・直接搬入なら可」などの特例を見逃さずにチェック。</p>
+      </div>
+    </div>
+    <div class="step-box">
+      <div class="step-icon" aria-hidden="true">🏪</div>
+      <div>
+        <h3 style="margin-bottom: 2px;">2. 持ち込み先の条件比較</h3>
+        <p class="meta-note" style="margin: 0;">ホームセンターや認定窓口の費用・レシート要否・上限を一覧で比較。</p>
+      </div>
+    </div>
+    <div class="step-box">
+      <div class="step-icon" aria-hidden="true">🚚</div>
+      <div>
+        <h3 style="margin-bottom: 2px;">3. 最適な出口を選択</h3>
+        <p class="meta-note" style="margin: 0;">運べない・大量にある場合の宅配回収・専門買取・回収ルートを案内。</p>
+      </div>
     </div>
   </section>
 
@@ -70,6 +120,7 @@ const searchIndex = rules.map((rule) => {
     <div class="grid-3">
       {municipalities.map((city) => (
         <a href={`/${city.slug}/`} class="link-tile">
+          <span class="badge badge-neutral" style="margin-bottom: 6px;">📍 {city.prefecture}</span>
           <span class="link-tile-title">{city.name}</span>
           <span class="link-tile-meta">{city.populationNote}</span>
         </a>
@@ -82,7 +133,10 @@ const searchIndex = rules.map((rule) => {
     <div class="grid-2">
       {items.map((item) => (
         <a href={`/items/${item.slug}/`} class="link-tile">
-          <span class="badge badge-neutral" style="margin-bottom: 6px;">{item.categoryLabel}</span>
+          <div class="item-tile-head">
+            <span class="item-icon" aria-hidden="true">{itemIcons[item.slug] ?? '📦'}</span>
+            <span class="badge badge-neutral">{item.categoryLabel}</span>
+          </div>
           <span class="link-tile-title">{item.name}</span>
           <span class="link-tile-meta">{item.description}</span>
         </a>
@@ -105,7 +159,13 @@ const searchIndex = rules.map((rule) => {
         <tbody>
           {items.map((item) => (
             <tr>
-              <td><strong><a href={`/items/${item.slug}/`}>{item.shortName}</a></strong></td>
+              <td>
+                <strong>
+                  <a href={`/items/${item.slug}/`}>
+                    {itemIcons[item.slug] ?? ''} {item.shortName}
+                  </a>
+                </strong>
+              </td>
               {municipalities.map((city) => {
                 const rule = rules.find(
                   (r) => r.municipalitySlug === city.slug && r.itemSlug === item.slug
