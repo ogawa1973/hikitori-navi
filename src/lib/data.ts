@@ -60,6 +60,7 @@ export interface MunicipalityItemRule {
 export interface AffiliateLinkConfig {
   buttonLabel: string;
   url: string;
+  trackingPixelUrl?: string;
   note: string;
 }
 

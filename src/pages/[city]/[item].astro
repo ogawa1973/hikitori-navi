@@ -187,14 +187,25 @@ const jsonLd = [
       <h2 style="border-left-color: var(--accent); margin-bottom: 8px;">{item.ctaTitle}</h2>
       <p style="margin: 0 0 8px;">{item.ctaDescription}</p>
       {ctaConfig?.url && (
-        <a
-          href={ctaConfig.url}
-          class="cta-button"
-          target="_blank"
-          rel="noopener noreferrer sponsored"
-        >
-          {ctaConfig.buttonLabel} ↗
-        </a>
+        <>
+          <a
+            href={ctaConfig.url}
+            class="cta-button"
+            target="_blank"
+            rel="nofollow sponsored noopener noreferrer"
+          >
+            {ctaConfig.buttonLabel} ↗
+          </a>
+          {ctaConfig.trackingPixelUrl && (
+            <img
+              width="1"
+              height="1"
+              src={ctaConfig.trackingPixelUrl}
+              alt=""
+              style="border:0;width:1px;height:1px;display:inline-block;"
+            />
+          )}
+        </>
       )}
       <p class="meta-note" style="margin-top: 10px; margin-bottom: 0;">
         {ctaConfig?.note ?? '業者を選ぶ際は、自治体の一般廃棄物収集運搬業の許可有無や、事前の無料見積もりで追加料金が発生しないかを確認するのが安心です。'}
