@@ -496,6 +496,17 @@ th {
   border: 1px solid #e2e8f0;
 }
 
+.flow-figure {
+  margin: 0 0 20px;
+}
+
+.flow-svg {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 12px;
+}
+
 .step-strip {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));

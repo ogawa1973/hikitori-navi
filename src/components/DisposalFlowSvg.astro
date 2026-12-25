@@ -1,0 +1,79 @@
+---
+interface Props {
+  cityName: string;
+  itemName: string;
+  isCollectible: boolean;
+}
+
+const { cityName, itemName, isCollectible } = Astro.props;
+---
+
+<figure class="flow-figure">
+  <svg
+    viewBox="0 0 760 210"
+    role="img"
+    aria-label={`${cityName}で${itemName}を処分する判断フロー図`}
+    class="flow-svg"
+  >
+    <rect x="0" y="0" width="760" height="210" rx="14" fill="#f8fafc" stroke="#e2e8f0" />
+
+    <!-- Step 1 -->
+    <rect x="20" y="34" width="210" height="142" rx="12" fill="#ffffff" stroke={isCollectible ? '#16a34a' : '#dc2626'} stroke-width="2" />
+    <rect x="34" y="46" width="84" height="22" rx="11" fill={isCollectible ? '#f0fdf4' : '#fef2f2'} />
+    <text x="76" y="61" text-anchor="middle" font-size="11" font-weight="700" fill={isCollectible ? '#15803d' : '#b91c1c'}>
+      STEP 1 確認
+    </text>
+    <text x="125" y="92" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a">
+      {cityName}の収集
+    </text>
+    <text x="125" y="116" text-anchor="middle" font-size="13" font-weight="700" fill={isCollectible ? '#15803d' : '#b91c1c'}>
+      {isCollectible ? '条件付きで可' : '原則 収集不可'}
+    </text>
+    <text x="125" y="144" text-anchor="middle" font-size="11" fill="#475569">
+      {isCollectible ? 'サイズ・搬入条件を確認' : '民間・店舗ルートへ'}
+    </text>
+
+    <!-- Arrow 1 -->
+    <path d="M236 105 L268 105" stroke="#0f766e" stroke-width="2.5" stroke-dasharray="4 3" />
+    <polygon points="268,99 280,105 268,111" fill="#0f766e" />
+
+    <!-- Step 2 -->
+    <rect x="284" y="34" width="210" height="142" rx="12" fill="#ffffff" stroke="#0f766e" stroke-width="2" />
+    <rect x="298" y="46" width="96" height="22" rx="11" fill="#f0fdfa" />
+    <text x="346" y="61" text-anchor="middle" font-size="11" font-weight="700" fill="#0f766e">
+      STEP 2 自力持込
+    </text>
+    <text x="389" y="92" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a">
+      店舗・認定窓口
+    </text>
+    <text x="389" y="116" text-anchor="middle" font-size="12.5" font-weight="700" fill="#0f766e">
+      費用を最安に抑える
+    </text>
+    <text x="389" y="144" text-anchor="middle" font-size="11" fill="#475569">
+      車・購入条件・上限を確認
+    </text>
+
+    <!-- Arrow 2 -->
+    <path d="M500 105 L532 105" stroke="#d97706" stroke-width="2.5" stroke-dasharray="4 3" />
+    <polygon points="532,99 544,105 532,111" fill="#d97706" />
+
+    <!-- Step 3 -->
+    <rect x="548" y="34" width="192" height="142" rx="12" fill="#fffbeb" stroke="#d97706" stroke-width="2" />
+    <rect x="562" y="46" width="96" height="22" rx="11" fill="#fef3c7" />
+    <text x="610" y="61" text-anchor="middle" font-size="11" font-weight="700" fill="#b45309">
+      STEP 3 依頼
+    </text>
+    <text x="644" y="92" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a">
+      回収・買取・宅配
+    </text>
+    <text x="644" y="116" text-anchor="middle" font-size="12.5" font-weight="700" fill="#b45309">
+      運べない・大量なら
+    </text>
+    <text x="644" y="144" text-anchor="middle" font-size="11" fill="#475569">
+      事前見積・無料査定を比較
+    </text>
+  </svg>
+  <figcaption class="meta-note" style="text-align: center; margin-top: 6px;">
+    図解：{cityName}で「{itemName}」を手放すときの判断フロー
+  </figcaption>
+</figure>

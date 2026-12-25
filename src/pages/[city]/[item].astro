@@ -1,5 +1,6 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import DisposalFlowSvg from '../../components/DisposalFlowSvg.astro';
 import {
   items,
   municipalities,
@@ -99,6 +100,12 @@ const jsonLd = [
       </div>
       <p style="margin: 0;">{rule.officialSummary}</p>
     </div>
+
+    <DisposalFlowSvg
+      cityName={city.name}
+      itemName={item.shortName}
+      isCollectible={rule.isCollectible}
+    />
 
     <section class="card">
       <h2>{city.name}の公式ルールと特例・注意点</h2>

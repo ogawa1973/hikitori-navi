@@ -60,7 +60,24 @@ const otherColumns = columns.filter((c) => c.slug !== col.slug);
     </div>
 
     <h1>{col.title}</h1>
-    <p style="color: var(--text-muted); margin-bottom: 20px;">{col.description}</p>
+    <p style="color: var(--text-muted); margin-bottom: 18px;">{col.description}</p>
+
+    <figure class="flow-figure">
+      <svg viewBox="0 0 760 120" role="img" aria-label="比較コラムのポイント図解" class="flow-svg">
+        <rect x="0" y="0" width="760" height="120" rx="12" fill="#f0fdfa" stroke="#99f6e4" />
+        <rect x="20" y="18" width="224" height="84" rx="10" fill="#ffffff" stroke="#e2e8f0" />
+        <text x="132" y="48" text-anchor="middle" font-size="13" font-weight="700" fill="#0f766e">1. 費用・条件を比較</text>
+        <text x="132" y="74" text-anchor="middle" font-size="11.5" fill="#475569">無料・格安ルートを優先確認</text>
+
+        <rect x="268" y="18" width="224" height="84" rx="10" fill="#ffffff" stroke="#e2e8f0" />
+        <text x="380" y="48" text-anchor="middle" font-size="13" font-weight="700" fill="#0f766e">2. 自治体の特例を確認</text>
+        <text x="380" y="74" text-anchor="middle" font-size="11.5" fill="#475569">市ごとの持ち込み・収集例外</text>
+
+        <rect x="516" y="18" width="224" height="84" rx="10" fill="#fffbeb" stroke="#fde68a" />
+        <text x="628" y="48" text-anchor="middle" font-size="13" font-weight="700" fill="#b45309">3. 安全性・見積もり確認</text>
+        <text x="628" y="74" text-anchor="middle" font-size="11.5" fill="#475569">無許可業者を避けて事前査定</text>
+      </svg>
+    </figure>
 
     {col.sections.map((sec) => (
       <section style="margin-bottom: 26px;">
