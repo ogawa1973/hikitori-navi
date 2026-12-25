@@ -52,5 +52,23 @@
     "officialWastePortal": "https://www.city.hiratsuka.kanagawa.jp/kankyo/index.html",
     "department": "平塚市環境部循環型社会推進課",
     "phone": "0463-21-8796"
+  },
+  {
+    "slug": "atsugi",
+    "name": "厚木市",
+    "prefecture": "神奈川県",
+    "populationNote": "施行時特例市（約22万人）",
+    "officialWastePortal": "https://www.city.atsugi.kanagawa.jp/soshiki/shigenjunkansuishinka/index.html",
+    "department": "厚木市環境センター・資源循環推進課",
+    "phone": "046-225-2790"
+  },
+  {
+    "slug": "ebina",
+    "name": "海老名市",
+    "prefecture": "神奈川県",
+    "populationNote": "県央エリア中核都市（約14万人）",
+    "officialWastePortal": "https://www.city.ebina.kanagawa.jp/kurashi/gomi/",
+    "department": "海老名市資源対策課（美化センター）",
+    "phone": "046-235-4922"
   }
 ]

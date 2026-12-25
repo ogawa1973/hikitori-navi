@@ -40,13 +40,13 @@ const searchIndex = rules.map((rule) => {
 
 <BaseLayout
   title="手放すナビ（引取りガイド）"
-  description="神奈川県（横浜・川崎・相模原・藤沢・横須賀・平塚）の自治体で捨てられない「特殊ゴミ・適正処理困難物」の公式ルールと、ホームセンター等の持ち込み先・処分方法を比較。"
+  description="神奈川県（横浜・川崎・相模原・藤沢・横須賀・平塚・厚木・海老名）の自治体で捨てられない「特殊ゴミ・適正処理困難物」の公式ルールと、ホームセンター等の持ち込み先・処分方法を比較。"
   canonicalPath="/"
 >
   <section class="card hero-card">
     <div class="hero-grid">
       <div>
-        <span class="badge badge-neutral">神奈川県 主要6市 × 特殊ゴミ10品目（{totalPages}ガイド）</span>
+        <span class="badge badge-neutral">神奈川県 主要8市 × 特殊ゴミ10品目（{totalPages}ガイド）</span>
         <h1 style="margin-top: 10px;">自治体で捨てられない「特殊ゴミ」の出口がすぐ見つかる</h1>
         <p style="margin-bottom: 0; color: var(--text-muted);">
           園芸用の土・ブロック・消火器・タイヤ・耐火金庫など、自治体サイトで「収集できません」とだけ書かれがちな品目について、<strong>①自治体ごとの例外ルール</strong>と<strong>②近隣の持ち込み先（ホームセンター・認定窓口）の条件</strong>を中立に比較しています。
@@ -116,7 +116,7 @@ const searchIndex = rules.map((rule) => {
   </section>
 
   <section id="cities" class="card">
-    <h2>自治体から探す（神奈川県 主要6市）</h2>
+    <h2>自治体から探す（神奈川県 主要8市）</h2>
     <div class="grid-3">
       {municipalities.map((city) => (
         <a href={`/${city.slug}/`} class="link-tile">

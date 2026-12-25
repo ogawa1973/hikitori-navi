@@ -732,5 +732,239 @@
     ],
     "officialNote": "運び出せない場合は不用品回収や買替引き取りサービスを利用します。",
     "lastCheckedAt": "2026-12-25"
+  },
+  {
+    "id": "atsugi-gardening-soil",
+    "municipalitySlug": "atsugi",
+    "itemSlug": "gardening-soil",
+    "isCollectible": false,
+    "statusLabel": "市では収集不可（処理困難物）",
+    "officialSummary": "厚木市では土・砂・石などは市で処理できないごみ（処理困難物）に指定されており、集積所や粗大ごみでは出せません。購入先や専門業者に処理を依頼してください。",
+    "exceptions": [],
+    "officialNote": "プランターや植木鉢自体は土を除いた状態で市の分別ルールに従い処分できます。",
+    "lastCheckedAt": "2026-12-25"
+  },
+  {
+    "id": "atsugi-blocks-bricks",
+    "municipalitySlug": "atsugi",
+    "itemSlug": "blocks-bricks",
+    "isCollectible": false,
+    "statusLabel": "市では収集不可（処理困難物）",
+    "officialSummary": "コンクリートブロック片やレンガ等は厚木市では処理できないごみに指定されており収集できません。販売店や専門業者（一般廃棄物収集運搬業者等）にご相談ください。",
+    "exceptions": [],
+    "officialNote": "少量でも通常の不燃ごみ・粗大ごみには出せないため民間ルートを利用します。",
+    "lastCheckedAt": "2026-12-25"
+  },
+  {
+    "id": "atsugi-car-battery",
+    "municipalitySlug": "atsugi",
+    "itemSlug": "car-battery",
+    "isCollectible": false,
+    "statusLabel": "市では収集不可（処理困難物）",
+    "officialSummary": "自動車・オートバイ用などのバッテリーは有害性・処理困難物に該当するため厚木市では収集していません。購入先やカー用品店・専門業者へ引き取りを依頼してください。",
+    "exceptions": [],
+    "officialNote": "小型充電式電池とは扱いが異なります。",
+    "lastCheckedAt": "2026-12-25"
+  },
+  {
+    "id": "atsugi-tires",
+    "municipalitySlug": "atsugi",
+    "itemSlug": "tires",
+    "isCollectible": false,
+    "statusLabel": "市では収集不可（処理困難物）",
+    "officialSummary": "自動車・バイク用タイヤ（ホイール含む）は厚木市では処理できないごみに指定されており収集できません。購入店やカー用品店・タイヤ販売店・専門業者へご相談ください。",
+    "exceptions": [],
+    "officialNote": "溝残りやアルミホイール付きは買取査定の対象になる場合があります。",
+    "lastCheckedAt": "2026-12-25"
+  },
+  {
+    "id": "atsugi-fire-extinguisher",
+    "municipalitySlug": "atsugi",
+    "itemSlug": "fire-extinguisher",
+    "isCollectible": false,
+    "statusLabel": "市では収集不可（危険物・リサイクル対象）",
+    "officialSummary": "消火器は爆発・火災の危険があるため厚木市では収集していません。消火器リサイクル推進センターの特定窓口や購入店に処分を依頼してください。",
+    "exceptions": [],
+    "officialNote": "特定窓口への持ち込みが費用を抑えやすい方法です。",
+    "lastCheckedAt": "2026-12-25"
+  },
+  {
+    "id": "atsugi-pc-small-appliances",
+    "municipalitySlug": "atsugi",
+    "itemSlug": "pc-small-appliances",
+    "isCollectible": false,
+    "statusLabel": "パソコンは市収集不可（リネットジャパン協定／市回収ボックスあり）",
+    "officialSummary": "厚木市はリネットジャパンと連携協定を結んでおり、パソコンは宅配回収またはメーカー回収を利用します。小型家電は市役所本庁舎・アミューあつぎ6階・全公民館の回収ボックス等で無料回収しています。",
+    "exceptions": [
+      "回収ボックス（投入口約30cm×15cm）に入らない小型家電は「もえないごみ」（50cm超は粗大ごみ）で排出可（パソコン除く）"
+    ],
+    "officialNote": "パソコン本体を含む段ボール1箱分はリネットジャパンで無料回収されます。",
+    "lastCheckedAt": "2026-12-25"
+  },
+  {
+    "id": "atsugi-motorcycle",
+    "municipalitySlug": "atsugi",
+    "itemSlug": "motorcycle",
+    "isCollectible": false,
+    "statusLabel": "市では収集不可（本庁舎 市民税課税制係で廃車手続き）",
+    "officialSummary": "バイク・原付は厚木市では収集しません。二輪車リサイクル指定引取場所やバイク買取業者を利用します。125cc以下の廃車手続きは厚木市役所本庁舎（市民税課 税制係）で行います。",
+    "exceptions": [
+      "125cc以下：厚木市役所本庁舎 市民税課税制係",
+      "126cc以上：相模自動車検査登録事務所（愛甲郡愛川町）で手続き"
+    ],
+    "officialNote": "4月1日課税を止めるには3月末までに廃車手続きが必要です。",
+    "lastCheckedAt": "2026-12-25"
+  },
+  {
+    "id": "atsugi-fireproof-safe",
+    "municipalitySlug": "atsugi",
+    "itemSlug": "fireproof-safe",
+    "isCollectible": false,
+    "statusLabel": "市では収集不可（処理困難物）",
+    "officialSummary": "耐火金庫は厚木市では処理できないごみに指定されており収集できません。購入店や金庫専門業者・不用品回収業者に依頼してください。",
+    "exceptions": [],
+    "officialNote": "重量があるため、屋内搬出対応の専門業者へ事前見積もりを依頼するのが安全です。",
+    "lastCheckedAt": "2026-12-25"
+  },
+  {
+    "id": "atsugi-piano",
+    "municipalitySlug": "atsugi",
+    "itemSlug": "piano",
+    "isCollectible": false,
+    "statusLabel": "市では収集不可（処理困難物）",
+    "officialSummary": "ピアノは厚木市では処理できないごみに指定されており収集できません。購入店やピアノ専門の買取・運送業者へご相談ください。",
+    "exceptions": [],
+    "officialNote": "古いピアノでも買取対象になる場合があるため、処分前に無料査定をおすすめします。",
+    "lastCheckedAt": "2026-12-25"
+  },
+  {
+    "id": "atsugi-spring-mattress",
+    "municipalitySlug": "atsugi",
+    "itemSlug": "spring-mattress",
+    "isCollectible": true,
+    "statusLabel": "厚木市で「粗大ごみ」として収集・搬入可（要予約）",
+    "officialSummary": "厚木市ではベッドマット（スプリング入り含む）を一辺50cm以上の「粗大ごみ」として戸別収集または環境センターへの直接搬入で処分できます（3辺合計300cm以上は特定粗大ごみ）。",
+    "exceptions": [
+      "3辺合計300cm以上の大型サイズは「特定粗大ごみ」扱い（環境センター 046-225-2790 へ予約・相談）"
+    ],
+    "officialNote": "インターネット（24時間）または環境センターへの電話で予約可能です。",
+    "lastCheckedAt": "2026-12-25"
+  },
+  {
+    "id": "ebina-gardening-soil",
+    "municipalitySlug": "ebina",
+    "itemSlug": "gardening-soil",
+    "isCollectible": false,
+    "statusLabel": "市では収集不可（適正処理困難物）",
+    "officialSummary": "海老名市では土・砂は「適正処理困難物」に指定されており、集積所や粗大ごみでは収集できません。購入した販売店や専門の処理業者へご相談ください。",
+    "exceptions": [],
+    "officialNote": "海老名市内のホームセンター等の買替時引き取りサービスも確認してみてください。",
+    "lastCheckedAt": "2026-12-25"
+  },
+  {
+    "id": "ebina-blocks-bricks",
+    "municipalitySlug": "ebina",
+    "itemSlug": "blocks-bricks",
+    "isCollectible": false,
+    "statusLabel": "市では収集不可（適正処理困難物）",
+    "officialSummary": "コンクリートブロック・レンガ・タイル・がれき類・モルタル・石は海老名市の適正処理困難物に指定されており収集できません。販売店や専門業者に処理を依頼してください。",
+    "exceptions": [],
+    "officialNote": "重く量がかさみやすいため、重量物対応の回収業者へ事前見積もりを取るのが確実です。",
+    "lastCheckedAt": "2026-12-25"
+  },
+  {
+    "id": "ebina-car-battery",
+    "municipalitySlug": "ebina",
+    "itemSlug": "car-battery",
+    "isCollectible": false,
+    "statusLabel": "市では収集不可（適正処理困難物）",
+    "officialSummary": "自動車・オートバイ・自転車・車いす用などのバッテリーは海老名市の適正処理困難物に指定されており収集できません。カー用品店・販売店・整備工場等へ引き取りを依頼してください。",
+    "exceptions": [],
+    "officialNote": "小型充電式電池とは扱いが異なります。",
+    "lastCheckedAt": "2026-12-25"
+  },
+  {
+    "id": "ebina-tires",
+    "municipalitySlug": "ebina",
+    "itemSlug": "tires",
+    "isCollectible": false,
+    "statusLabel": "市では収集不可（適正処理困難物）",
+    "officialSummary": "タイヤ・ホイール・その他自動車部品は海老名市の適正処理困難物に指定されており収集できません。カー用品店・ガソリンスタンド・タイヤ販売店等へ引き取りを依頼してください。",
+    "exceptions": [],
+    "officialNote": "アルミホイール付きや溝ありタイヤは買取査定も検討できます。",
+    "lastCheckedAt": "2026-12-25"
+  },
+  {
+    "id": "ebina-fire-extinguisher",
+    "municipalitySlug": "ebina",
+    "itemSlug": "fire-extinguisher",
+    "isCollectible": false,
+    "statusLabel": "市では収集不可（適正処理困難物）",
+    "officialSummary": "消火器は海老名市の適正処理困難物に指定されており収集できません。消火器リサイクル推進センターの特定窓口（消火器販売店・ホームセンター等）またはゆうパック回収を利用してください。",
+    "exceptions": [],
+    "officialNote": "相談先に迷う場合は海老名市美化センター（資源対策課）へ確認できます。",
+    "lastCheckedAt": "2026-12-25"
+  },
+  {
+    "id": "ebina-pc-small-appliances",
+    "municipalitySlug": "ebina",
+    "itemSlug": "pc-small-appliances",
+    "isCollectible": false,
+    "statusLabel": "パソコンは市収集不可（リネットジャパン協定／小型家電は集積所回収あり）",
+    "officialSummary": "海老名市はリネットジャパンと連携協定を結んでおり、パソコンは宅配回収またはメーカー回収を利用します。スマホや小型家電は週1回の「資源物各種」の日に透明・半透明袋で無料排出できます。",
+    "exceptions": [
+      "50cm未満の小型家電（パソコン除く）：週1回「資源物各種」の日に透明・半透明袋で無料回収（50cm以上は粗大ごみ）"
+    ],
+    "officialNote": "パソコンを含む段ボール1箱分はリネットジャパンで無料回収されます。",
+    "lastCheckedAt": "2026-12-25"
+  },
+  {
+    "id": "ebina-motorcycle",
+    "municipalitySlug": "ebina",
+    "itemSlug": "motorcycle",
+    "isCollectible": false,
+    "statusLabel": "市では収集不可（市役所 市民税課諸税係で廃車手続き）",
+    "officialSummary": "バイク・原付は海老名市では収集しません。二輪車リサイクル指定引取場所やバイク買取業者を利用します。125cc以下の廃車手続きは海老名市役所（市民税課 諸税係）で行います。",
+    "exceptions": [
+      "125cc以下：海老名市役所 市民税課諸税係",
+      "126cc以上：相模自動車検査登録事務所（愛甲郡愛川町）で手続き"
+    ],
+    "officialNote": "不動車の場合は廃車手続き代行に対応した出張買取業者への依頼が便利です。",
+    "lastCheckedAt": "2026-12-25"
+  },
+  {
+    "id": "ebina-fireproof-safe",
+    "municipalitySlug": "ebina",
+    "itemSlug": "fireproof-safe",
+    "isCollectible": false,
+    "statusLabel": "市では収集不可（適正処理困難物）",
+    "officialSummary": "耐火金庫は重量物かつ特殊構造のため海老名市の適正処理困難物に指定されており収集できません。購入した販売店や専門業者へご相談ください。",
+    "exceptions": [],
+    "officialNote": "室内からの搬出が必要な場合は重量物対応の専門業者へ事前見積もりを依頼してください。",
+    "lastCheckedAt": "2026-12-25"
+  },
+  {
+    "id": "ebina-piano",
+    "municipalitySlug": "ebina",
+    "itemSlug": "piano",
+    "isCollectible": false,
+    "statusLabel": "市では収集不可（適正処理困難物）",
+    "officialSummary": "ピアノは重量や構造上の理由から海老名市の適正処理困難物に指定されており収集できません。楽器店やピアノ専門の買取・処分業者へ依頼してください。",
+    "exceptions": [],
+    "officialNote": "処分費を払う前に専門の無料買取査定を試すのがおすすめです。",
+    "lastCheckedAt": "2026-12-25"
+  },
+  {
+    "id": "ebina-spring-mattress",
+    "municipalitySlug": "ebina",
+    "itemSlug": "spring-mattress",
+    "isCollectible": false,
+    "statusLabel": "市では収集不可（適正処理困難物 ※他市と異なるため注意）",
+    "officialSummary": "近隣他市と異なり、海老名市では「スプリング入りマットレス」は適正処理困難物に指定されているため、市の粗大ごみでも収集できません。購入した家具店や専門の回収業者へ依頼してください。",
+    "exceptions": [
+      "スプリングが入っていないウレタン等のマットレスは、サイズに応じて市の粗大ごみ等で出せる場合があります"
+    ],
+    "officialNote": "海老名市では粗大ごみ予約に出せない品目となるため、買替時引き取りや民間回収の利用が必須です。",
+    "lastCheckedAt": "2026-12-25"
   }
 ]

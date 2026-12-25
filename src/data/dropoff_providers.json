@@ -24,7 +24,7 @@
         "limitNote": "新規購入時のみ引き取り対応の店舗が多いため要事前確認"
       }
     },
-    "serviceAreas": ["yokohama", "kawasaki", "sagamihara", "fujisawa", "yokosuka", "hiratsuka"],
+    "serviceAreas": ["yokohama", "kawasaki", "sagamihara", "fujisawa", "yokosuka", "hiratsuka", "atsugi", "ebina"],
     "url": "https://map.cainz.com/"
   },
   {
@@ -52,7 +52,7 @@
         "limitNote": "店舗ごとの対応差が大きいため事前電話確認を推奨"
       }
     },
-    "serviceAreas": ["yokohama", "kawasaki", "sagamihara", "fujisawa", "yokosuka", "hiratsuka"],
+    "serviceAreas": ["yokohama", "kawasaki", "sagamihara", "fujisawa", "yokosuka", "hiratsuka", "atsugi", "ebina"],
     "url": "https://www.hc-kohnan.com/shop/"
   },
   {
@@ -80,7 +80,7 @@
         "limitNote": "同等品の配送購入時に限り引き取り可（引取料はサイズ・配送条件による）"
       }
     },
-    "serviceAreas": ["yokohama", "kawasaki", "sagamihara", "fujisawa", "yokosuka", "hiratsuka"],
+    "serviceAreas": ["yokohama", "kawasaki", "sagamihara", "fujisawa", "yokosuka", "hiratsuka", "atsugi", "ebina"],
     "url": "https://www.shimachu.co.jp/shop/"
   },
   {
@@ -102,7 +102,7 @@
         "limitNote": "タイヤ交換時または持ち込み廃棄として受付"
       }
     },
-    "serviceAreas": ["yokohama", "kawasaki", "sagamihara", "fujisawa", "yokosuka", "hiratsuka"],
+    "serviceAreas": ["yokohama", "kawasaki", "sagamihara", "fujisawa", "yokosuka", "hiratsuka", "atsugi", "ebina"],
     "url": "https://www.autobacs.com/store/top"
   },
   {
@@ -124,7 +124,7 @@
         "limitNote": "サイズやホイール有無により料金が異なります"
       }
     },
-    "serviceAreas": ["yokohama", "kawasaki", "sagamihara", "fujisawa", "yokosuka", "hiratsuka"],
+    "serviceAreas": ["yokohama", "kawasaki", "sagamihara", "fujisawa", "yokosuka", "hiratsuka", "atsugi", "ebina"],
     "url": "https://www.yellowhat.jp/yellowhat/store/search"
   },
   {
@@ -140,7 +140,7 @@
         "limitNote": "市内の防災設備会社・販売代理店などの特定窓口を検索して持ち込み"
       }
     },
-    "serviceAreas": ["yokohama", "kawasaki", "sagamihara", "fujisawa", "yokosuka", "hiratsuka"],
+    "serviceAreas": ["yokohama", "kawasaki", "sagamihara", "fujisawa", "yokosuka", "hiratsuka", "atsugi", "ebina"],
     "url": "https://www.ferpc.jp/accept/"
   },
   {
@@ -156,7 +156,7 @@
         "limitNote": "佐川急便が自宅まで集荷。データ消去証明書等は有料オプション"
       }
     },
-    "serviceAreas": ["yokohama", "kawasaki", "sagamihara", "fujisawa", "yokosuka", "hiratsuka"],
+    "serviceAreas": ["yokohama", "kawasaki", "sagamihara", "fujisawa", "yokosuka", "hiratsuka", "atsugi", "ebina"],
     "url": "https://www.renet.jp/"
   },
   {
@@ -172,7 +172,7 @@
         "limitNote": "事前に自治体で廃車手続き（ナンバー返納）を済ませ、指定引取場所へ自己搬入"
       }
     },
-    "serviceAreas": ["yokohama", "kawasaki", "sagamihara", "fujisawa", "yokosuka", "hiratsuka"],
+    "serviceAreas": ["yokohama", "kawasaki", "sagamihara", "fujisawa", "yokosuka", "hiratsuka", "atsugi", "ebina"],
     "url": "https://www.jarc.or.jp/motorcycle/"
   },
   {
@@ -188,7 +188,7 @@
         "limitNote": "新規購入した商品と同数量・同容量のものに限り配送時に引き取り"
       }
     },
-    "serviceAreas": ["yokohama", "kawasaki", "sagamihara", "fujisawa", "yokosuka", "hiratsuka"],
+    "serviceAreas": ["yokohama", "kawasaki", "sagamihara", "fujisawa", "yokosuka", "hiratsuka", "atsugi", "ebina"],
     "url": "https://www.nitori-net.jp/ec/userguide/delivery/#hikitori"
   }
 ]
