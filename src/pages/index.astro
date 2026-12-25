@@ -1,5 +1,6 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
+import CityIconSvg from '../components/CityIconSvg.astro';
 import { items, municipalities, rules, columns } from '../lib/data';
 
 const totalPages = rules.length;
@@ -120,8 +121,13 @@ const searchIndex = rules.map((rule) => {
     <div class="grid-3">
       {municipalities.map((city) => (
         <a href={`/${city.slug}/`} class="link-tile">
-          <span class="badge badge-neutral" style="margin-bottom: 6px;">📍 {city.prefecture}</span>
-          <span class="link-tile-title">{city.name}</span>
+          <div class="city-tile-head">
+            <CityIconSvg slug={city.slug} />
+            <div>
+              <span class="badge badge-neutral" style="margin-bottom: 3px;">{city.prefecture}</span>
+              <span class="link-tile-title" style="margin-bottom: 0;">{city.name}</span>
+            </div>
+          </div>
           <span class="link-tile-meta">{city.populationNote}</span>
         </a>
       ))}
@@ -147,7 +153,7 @@ const searchIndex = rules.map((rule) => {
   <section class="card">
     <h2>自治体 × 品目 収集可否マトリクス（早見表）</h2>
     <div class="table-wrap">
-      <table>
+      <table class="matrix-table">
         <thead>
           <tr>
             <th>品目</th>

@@ -1,5 +1,6 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import CityIconSvg from '../../components/CityIconSvg.astro';
 import { items, municipalities, getRule } from '../../lib/data';
 
 export function getStaticPaths() {
@@ -34,8 +35,13 @@ const jsonLd = {
   </nav>
 
   <section class="card">
-    <span class="badge badge-neutral">{city.prefecture} / {city.populationNote}</span>
-    <h1 style="margin-top: 10px;">{city.name}の特殊ゴミ・適正処理困難物 処分ガイド</h1>
+    <div class="city-tile-head">
+      <CityIconSvg slug={city.slug} />
+      <div>
+        <span class="badge badge-neutral">{city.prefecture} / {city.populationNote}</span>
+        <h1 style="margin-top: 6px; margin-bottom: 0;">{city.name}の特殊ゴミ・適正処理困難物 処分ガイド</h1>
+      </div>
+    </div>
     <p style="color: var(--text-muted); margin-bottom: 12px;">
       {city.name}で原則収集できない品目や、条件付きで出せる特殊ゴミの公式ルールと持ち込み先を品目別にまとめています。
     </p>
