@@ -966,5 +966,714 @@
     ],
     "officialNote": "海老名市では粗大ごみ予約に出せない品目となるため、買替時引き取りや民間回収の利用が必須です。",
     "lastCheckedAt": "2026-12-25"
+  },
+  {
+    "id": "kamakura-gardening-soil",
+    "municipalitySlug": "kamakura",
+    "itemSlug": "gardening-soil",
+    "isCollectible": false,
+    "statusLabel": "市では収集不可（適正処理困難物）",
+    "officialSummary": "鎌倉市では土・砂・石・コンクリート等の土石類は適正処理困難物とされ、通常ごみ・粗大ごみでは収集できません。販売店または専門の処理業者へ依頼してください。",
+    "exceptions": [],
+    "officialNote": "植木鉢やプランター自体は土を取り除いたうえで素材に応じた分別で排出できます。",
+    "lastCheckedAt": "2026-12-25"
+  },
+  {
+    "id": "kamakura-blocks-bricks",
+    "municipalitySlug": "kamakura",
+    "itemSlug": "blocks-bricks",
+    "isCollectible": false,
+    "statusLabel": "市では収集不可（適正処理困難物）",
+    "officialSummary": "コンクリートブロック・レンガ・瓦等は鎌倉市では収集できません。販売店や施工業者、または鎌倉市資源回収協同組合等の許可業者へ処理を依頼してください。",
+    "exceptions": [],
+    "officialNote": "重量があり一般ごみには混ぜられません。",
+    "lastCheckedAt": "2026-12-25"
+  },
+  {
+    "id": "kamakura-car-battery",
+    "municipalitySlug": "kamakura",
+    "itemSlug": "car-battery",
+    "isCollectible": false,
+    "statusLabel": "市では収集不可（有害性・危険性）",
+    "officialSummary": "自動車・バイク用のバッテリーやバッテリー液は有害・危険物として鎌倉市では収集できません。購入した販売店、カー用品店、ガソリンスタンド、専門業者へご相談ください。",
+    "exceptions": [],
+    "officialNote": "小型充電式電池とは回収ルートが異なります。",
+    "lastCheckedAt": "2026-12-25"
+  },
+  {
+    "id": "kamakura-tires",
+    "municipalitySlug": "kamakura",
+    "itemSlug": "tires",
+    "isCollectible": false,
+    "statusLabel": "市では収集不可（適正処理困難物）",
+    "officialSummary": "自動車・オートバイ用タイヤは鎌倉市では収集できません。購入した販売店、カー用品店、ガソリンスタンド、タイヤ専門業者へ引き取りを依頼してください。",
+    "exceptions": [],
+    "officialNote": "ホイール付きタイヤも同様に市の収集対象外です。",
+    "lastCheckedAt": "2026-12-25"
+  },
+  {
+    "id": "kamakura-fire-extinguisher",
+    "municipalitySlug": "kamakura",
+    "itemSlug": "fire-extinguisher",
+    "isCollectible": false,
+    "statusLabel": "市では収集不可（危険物・リサイクル対象）",
+    "officialSummary": "消火器（中身が入ったスプレー式消火具含む）は危険性があるため鎌倉市では収集できません。メーカーや消火器リサイクル推進センターの特定窓口へ引き取りを依頼してください。",
+    "exceptions": [],
+    "officialNote": "特定窓口への持ち込みやゆうパック回収が利用できます。",
+    "lastCheckedAt": "2026-12-25"
+  },
+  {
+    "id": "kamakura-pc-small-appliances",
+    "municipalitySlug": "kamakura",
+    "itemSlug": "pc-small-appliances",
+    "isCollectible": false,
+    "statusLabel": "パソコンは市収集不可（リネットジャパン宅配回収を案内）",
+    "officialSummary": "鎌倉市ではパソコン機器の処分方法として、認定事業者「リネットジャパン」による宅配回収またはメーカー回収を案内しています。小型家電は市施設等の回収ボックスも利用可能です。",
+    "exceptions": [
+      "パソコン本体を含む段ボール1箱分はリネットジャパンで無料回収"
+    ],
+    "officialNote": "自宅から集荷で処分できる宅配回収が便利です。",
+    "lastCheckedAt": "2026-12-25"
+  },
+  {
+    "id": "kamakura-motorcycle",
+    "municipalitySlug": "kamakura",
+    "itemSlug": "motorcycle",
+    "isCollectible": false,
+    "statusLabel": "市では収集不可（本庁舎1階 市民税課・各支所で廃車）",
+    "officialSummary": "バイク・原付は鎌倉市では収集しません。二輪車リサイクル指定引取場所やバイク買取業者を利用します。125cc以下の廃車手続きは本庁舎1階市民税課または各支所（持参のみ）で行います。",
+    "exceptions": [
+      "125cc以下：本庁舎1階市民税課または各支所（大船ルミネウィング市民サービスコーナーは不可、郵送対応あり）",
+      "126cc以上：神奈川運輸支局（横浜市都筑区）で手続き"
+    ],
+    "officialNote": "大船駅直結の市民サービスコーナーでは原付廃車ができない点に注意してください。",
+    "lastCheckedAt": "2026-12-25"
+  },
+  {
+    "id": "kamakura-fireproof-safe",
+    "municipalitySlug": "kamakura",
+    "itemSlug": "fireproof-safe",
+    "isCollectible": false,
+    "statusLabel": "市では収集不可（適正処理困難物）",
+    "officialSummary": "耐火金庫は重量物であり適正処理が困難なため鎌倉市では収集できません。購入店や金庫専門業者・不用品回収業者へご相談ください。",
+    "exceptions": [],
+    "officialNote": "階段搬出や開かない金庫は専門業者への事前見積もりが確実です。",
+    "lastCheckedAt": "2026-12-25"
+  },
+  {
+    "id": "kamakura-piano",
+    "municipalitySlug": "kamakura",
+    "itemSlug": "piano",
+    "isCollectible": false,
+    "statusLabel": "市では収集不可（適正処理困難物）",
+    "officialSummary": "ピアノは重量・構造上の問題から鎌倉市の適正処理困難物とされており収集できません。楽器店やピアノ専門の買取・運搬業者へ依頼してください。",
+    "exceptions": [],
+    "officialNote": "古いピアノでも買取査定で値が付くケースがあります。",
+    "lastCheckedAt": "2026-12-25"
+  },
+  {
+    "id": "kamakura-spring-mattress",
+    "municipalitySlug": "kamakura",
+    "itemSlug": "spring-mattress",
+    "isCollectible": false,
+    "statusLabel": "市では収集不可（適正処理困難物 ※他市と異なるため注意）",
+    "officialSummary": "鎌倉市ではスプリング入りマットレス（ソファーベッド含む）は適正処理困難物に指定されており、市の粗大ごみでも収集できません。購入店または「鎌倉市資源回収協同組合（笛田エコステーション等）」等の許可業者へ依頼してください。",
+    "exceptions": [
+      "スプリングが入っていないウレタン製・スポンジ製マットは素材・サイズにより製品プラスチックや粗大ごみで出せる場合あり"
+    ],
+    "officialNote": "近隣他市と異なりスプリング入りは市収集不可となるため注意が必要です。",
+    "lastCheckedAt": "2026-12-25"
+  },
+  {
+    "id": "chigasaki-gardening-soil",
+    "municipalitySlug": "chigasaki",
+    "itemSlug": "gardening-soil",
+    "isCollectible": false,
+    "statusLabel": "市では収集・搬入不可（処理困難物）",
+    "officialSummary": "茅ヶ崎市では土・砂・石（砂利など）は処理困難物に指定されており、市の収集および環境事業センターへの自己搬入もできません。販売店や専門業者へ依頼してください。",
+    "exceptions": [],
+    "officialNote": "ホームセンターの買替時引き取りサービスの利用が手軽です。",
+    "lastCheckedAt": "2026-12-25"
+  },
+  {
+    "id": "chigasaki-blocks-bricks",
+    "municipalitySlug": "chigasaki",
+    "itemSlug": "blocks-bricks",
+    "isCollectible": false,
+    "statusLabel": "市では収集・搬入不可（処理困難物）",
+    "officialSummary": "コンクリート製ブロック・破片・れんが等は茅ヶ崎市では処理困難物・産業廃棄物にあたり収集できません。販売店や許可業者へ有料処分を依頼してください。",
+    "exceptions": [],
+    "officialNote": "環境事業センターへの自己搬入も対象外です。",
+    "lastCheckedAt": "2026-12-25"
+  },
+  {
+    "id": "chigasaki-car-battery",
+    "municipalitySlug": "chigasaki",
+    "itemSlug": "car-battery",
+    "isCollectible": false,
+    "statusLabel": "市では収集不可（危険物・処理困難物）",
+    "officialSummary": "自動車やバイクなどのバッテリーは茅ヶ崎市では収集・処理できません。購入した販売店やカー用品店・専門業者へ引き取りを依頼してください。",
+    "exceptions": [],
+    "officialNote": "カー用品店やホームセンターでの回収が便利です。",
+    "lastCheckedAt": "2026-12-25"
+  },
+  {
+    "id": "chigasaki-tires",
+    "municipalitySlug": "chigasaki",
+    "itemSlug": "tires",
+    "isCollectible": false,
+    "statusLabel": "原則収集不可（自転車タイヤは例外あり）",
+    "officialSummary": "自動車・バイク用タイヤは茅ヶ崎市では原則収集・処理できません。購入した販売店やカー用品店・ガソリンスタンド・専門業者へ引き取りを依頼してください。",
+    "exceptions": [
+      "自転車のタイヤについては市の分別対象となる例外があります"
+    ],
+    "officialNote": "溝残りやアルミホイール付きは買取査定の対象になります。",
+    "lastCheckedAt": "2026-12-25"
+  },
+  {
+    "id": "chigasaki-fire-extinguisher",
+    "municipalitySlug": "chigasaki",
+    "itemSlug": "fire-extinguisher",
+    "isCollectible": false,
+    "statusLabel": "市では収集不可（危険物・リサイクル対象）",
+    "officialSummary": "消火器は茅ヶ崎市では収集できません。消火器リサイクル推進センターの特定窓口や指定引取場所、または購入店へ処分を依頼してください。",
+    "exceptions": [
+      "スプレー式消火具は通常の消火器とは別の分別扱いとなります"
+    ],
+    "officialNote": "特定窓口への持ち込みが費用を抑えやすい方法です。",
+    "lastCheckedAt": "2026-12-25"
+  },
+  {
+    "id": "chigasaki-pc-small-appliances",
+    "municipalitySlug": "chigasaki",
+    "itemSlug": "pc-small-appliances",
+    "isCollectible": false,
+    "statusLabel": "パソコンはリネットジャパン推奨（一部ノートPCは回収ボックス可）",
+    "officialSummary": "茅ヶ崎市ではリネットジャパンによる宅配便回収を推奨しています。市内公共施設やイオン等に小型家電回収ボックスも設置されており、一部ノートPC等に対応している場合があります。",
+    "exceptions": [
+      "デスクトップPCや大型品はボックスに入らないためリネットジャパンの宅配無料回収（PC含む1箱）が確実です"
+    ],
+    "officialNote": "データ消去を済ませて申し込むと自宅から無料で回収されます。",
+    "lastCheckedAt": "2026-12-25"
+  },
+  {
+    "id": "chigasaki-motorcycle",
+    "municipalitySlug": "chigasaki",
+    "itemSlug": "motorcycle",
+    "isCollectible": false,
+    "statusLabel": "市では収集不可（市役所収納課で廃車手続き）",
+    "officialSummary": "バイク・原付は茅ヶ崎市では収集しません。二輪車リサイクル指定引取場所やバイク買取業者を利用します。125cc以下の廃車手続きは茅ヶ崎市役所収納課（軽自動車税担当・昼休み時間帯も受付可）で行います。",
+    "exceptions": [
+      "125cc以下：市役所収納課（平日8:30〜17:00、郵送手続きも対応）",
+      "126cc以上：湘南自動車検査登録事務所（平塚市）で手続き"
+    ],
+    "officialNote": "不動車は廃車代行対応の出張買取業者への依頼がスムーズです。",
+    "lastCheckedAt": "2026-12-25"
+  },
+  {
+    "id": "chigasaki-fireproof-safe",
+    "municipalitySlug": "chigasaki",
+    "itemSlug": "fireproof-safe",
+    "isCollectible": false,
+    "statusLabel": "市では収集不可（処理困難物）",
+    "officialSummary": "耐火金庫は茅ヶ崎市では収集・搬入できない処理困難物です。購入店や金庫専門業者・重量物対応の不用品回収業者へご相談ください。",
+    "exceptions": [],
+    "officialNote": "環境事業センターへの自己搬入も不可となっています。",
+    "lastCheckedAt": "2026-12-25"
+  },
+  {
+    "id": "chigasaki-piano",
+    "municipalitySlug": "chigasaki",
+    "itemSlug": "piano",
+    "isCollectible": false,
+    "statusLabel": "ピアノは収集不可（電子ピアノは大型ごみ可）",
+    "officialSummary": "アコースティックピアノは茅ヶ崎市では収集できない処理困難物です。専門の買取・運送業者へご相談ください。",
+    "exceptions": [
+      "電子ピアノは茅ヶ崎市の「大型ごみ」（予約制：0467-57-1166）として処分可能です"
+    ],
+    "officialNote": "アコースティックピアノは処分前に無料買取査定を試すのがおすすめです。",
+    "lastCheckedAt": "2026-12-25"
+  },
+  {
+    "id": "chigasaki-spring-mattress",
+    "municipalitySlug": "chigasaki",
+    "itemSlug": "spring-mattress",
+    "isCollectible": true,
+    "statusLabel": "横幅140cm以下は「大型ごみ」可（140cm超は収集不可）",
+    "officialSummary": "茅ヶ崎市ではスプリングマットレスのサイズによって扱いが分かれます。横幅140cm以下（ダブルサイズ相当まで）は市の「大型ごみ」として収集可能ですが、横幅140cmを超えるものは処理困難物となり収集できません。",
+    "exceptions": [
+      "横幅140cm以下：大型ごみ（要予約）",
+      "横幅140cm超：処理困難物のため専門業者・買替引き取りへ依頼"
+    ],
+    "officialNote": "サイズ境界（140cm）が明確に定められているのが茅ヶ崎市の特徴です。",
+    "lastCheckedAt": "2026-12-25"
+  },
+  {
+    "id": "yamato-gardening-soil",
+    "municipalitySlug": "yamato",
+    "itemSlug": "gardening-soil",
+    "isCollectible": false,
+    "statusLabel": "市では収集不可（処理困難物）",
+    "officialSummary": "大和市では土・砂・石などの土石類は処理困難物に指定されており収集できません。購入店・販売店・専門業者、または「大和市環境事業協同組合（046-264-2033）」へ有料処分を相談してください。",
+    "exceptions": [],
+    "officialNote": "ホームセンターの買替時引き取りサービスも併用できます。",
+    "lastCheckedAt": "2026-12-25"
+  },
+  {
+    "id": "yamato-blocks-bricks",
+    "municipalitySlug": "yamato",
+    "itemSlug": "blocks-bricks",
+    "isCollectible": false,
+    "statusLabel": "市では収集不可（処理困難物）",
+    "officialSummary": "コンクリートブロックやレンガ等の土石類は大和市では収集できません。購入店・専門業者または「大和市環境事業協同組合（046-264-2033）」へご相談ください。",
+    "exceptions": [],
+    "officialNote": "市の公式案内として環境事業協同組合が相談先に挙げられています。",
+    "lastCheckedAt": "2026-12-25"
+  },
+  {
+    "id": "yamato-car-battery",
+    "municipalitySlug": "yamato",
+    "itemSlug": "car-battery",
+    "isCollectible": false,
+    "statusLabel": "市では収集不可（処理困難物）",
+    "officialSummary": "自動車・バイク・電動自転車用などのバッテリーは大和市では収集できません。自動車販売店、ガソリンスタンド、カー用品店等の購入先や専門業者へ引き取りを依頼してください。",
+    "exceptions": [],
+    "officialNote": "カー用品店・ホームセンターでの回収が手軽です。",
+    "lastCheckedAt": "2026-12-25"
+  },
+  {
+    "id": "yamato-tires",
+    "municipalitySlug": "yamato",
+    "itemSlug": "tires",
+    "isCollectible": false,
+    "statusLabel": "市では収集不可（処理困難物）",
+    "officialSummary": "タイヤ（ホイール含む）や自動車・バイク部品は大和市では収集できません。購入店、カー用品店、ガソリンスタンド等の専門業者へご相談ください。",
+    "exceptions": [],
+    "officialNote": "状態の良いタイヤ・アルミホイールは買取査定も利用できます。",
+    "lastCheckedAt": "2026-12-25"
+  },
+  {
+    "id": "yamato-fire-extinguisher",
+    "municipalitySlug": "yamato",
+    "itemSlug": "fire-extinguisher",
+    "isCollectible": false,
+    "statusLabel": "市では収集不可（処理困難物・リサイクル対象）",
+    "officialSummary": "消火器は大和市では収集できません。消火器リサイクル推進センターが認定する「特定窓口」や指定引取場所へ持ち込むか、回収を依頼してください。",
+    "exceptions": [],
+    "officialNote": "リサイクルシール購入と特定窓口への持ち込みが一般的です。",
+    "lastCheckedAt": "2026-12-25"
+  },
+  {
+    "id": "yamato-pc-small-appliances",
+    "municipalitySlug": "yamato",
+    "itemSlug": "pc-small-appliances",
+    "isCollectible": false,
+    "statusLabel": "宅配回収（リネットジャパン）／小型家電回収ボックスあり",
+    "officialSummary": "大和市では小型家電回収ボックスでの回収（ノートPC等の指定品目あり）のほか、パソコンを含む段ボール1箱無料の「リネットジャパン」宅配便回収も案内しています。",
+    "exceptions": [
+      "デスクトップPCや複数点まとめて出す場合はリネットジャパンの宅配回収が便利です"
+    ],
+    "officialNote": "データ消去後に申し込むと自宅から回収してもらえます。",
+    "lastCheckedAt": "2026-12-25"
+  },
+  {
+    "id": "yamato-motorcycle",
+    "municipalitySlug": "yamato",
+    "itemSlug": "motorcycle",
+    "isCollectible": false,
+    "statusLabel": "市では収集不可（本庁舎2階 市民税課諸税係で廃車）",
+    "officialSummary": "バイク・原付は大和市では収集しません。二輪車リサイクル指定引取場所やバイク買取業者を利用します。125cc以下の廃車手続きは大和市役所本庁舎2階（市民税課 諸税係）で行います。",
+    "exceptions": [
+      "125cc以下：本庁舎2階市民税課諸税係（郵送手続きも可）",
+      "126cc以上：相模自動車検査登録事務所（愛甲郡愛川町）で手続き"
+    ],
+    "officialNote": "不動車の場合は出張買取業者に廃車代行を任せる方法もあります。",
+    "lastCheckedAt": "2026-12-25"
+  },
+  {
+    "id": "yamato-fireproof-safe",
+    "municipalitySlug": "yamato",
+    "itemSlug": "fireproof-safe",
+    "isCollectible": false,
+    "statusLabel": "市では収集不可（処理困難物）",
+    "officialSummary": "耐火金庫は重量があり通常のゴミとして処理できないため大和市では収集できません。購入店、専門業者、または「大和市環境事業協同組合（046-264-2033）」へご相談ください。",
+    "exceptions": [],
+    "officialNote": "階段搬出が必要な場合は重量物対応の専門業者へ事前見積もりを推奨します。",
+    "lastCheckedAt": "2026-12-25"
+  },
+  {
+    "id": "yamato-piano",
+    "municipalitySlug": "yamato",
+    "itemSlug": "piano",
+    "isCollectible": false,
+    "statusLabel": "ピアノは収集不可（電子ピアノ・オルガンは粗大ごみ可）",
+    "officialSummary": "アップライトピアノやグランドピアノは大和市では収集できません。ピアノ販売店・専門買取業者または「大和市環境事業協同組合」へご相談ください。",
+    "exceptions": [
+      "家庭用の「電子ピアノ」「オルガン」は、大和市の粗大ごみ（大型粗大ごみ）として戸別収集を申し込める場合があります"
+    ],
+    "officialNote": "アコースティックピアノは処分前に無料査定で買取可否を確認するのがおすすめです。",
+    "lastCheckedAt": "2026-12-25"
+  },
+  {
+    "id": "yamato-spring-mattress",
+    "municipalitySlug": "yamato",
+    "itemSlug": "spring-mattress",
+    "isCollectible": true,
+    "statusLabel": "大和市で「粗大ごみ」として戸別収集可（サイズ・構造は事前確認）",
+    "officialSummary": "大和市では通常の範囲内のマットレスを「粗大ごみ」として電話・インターネットから戸別収集で申し込むことができます。ただしスプリング入りの極端に大型・特殊構造のものは事前に環境管理センターへ確認してください。",
+    "exceptions": [
+      "大型・特殊構造で収集不可となる場合は大和市環境事業協同組合や民間業者へ依頼"
+    ],
+    "officialNote": "玄関先までの運び出しが難しい場合は室内搬出対応の民間サービスが便利です。",
+    "lastCheckedAt": "2026-12-25"
+  },
+  {
+    "id": "odawara-gardening-soil",
+    "municipalitySlug": "odawara",
+    "itemSlug": "gardening-soil",
+    "isCollectible": false,
+    "statusLabel": "市では収集・持込不可",
+    "officialSummary": "小田原市では土・じゃり・石・砂は収集および環境事業センターへの持ち込みができません。草を燃せるごみに出す際も土は必ず取り除く必要があります。専門業者や購入先（ホームセンター等）へご相談ください。",
+    "exceptions": [],
+    "officialNote": "少量であればホームセンターの買替時引き取りサービスが利用しやすいです。",
+    "lastCheckedAt": "2026-12-25"
+  },
+  {
+    "id": "odawara-blocks-bricks",
+    "municipalitySlug": "odawara",
+    "itemSlug": "blocks-bricks",
+    "isCollectible": false,
+    "statusLabel": "市では収集・持込不可（がれき類）",
+    "officialSummary": "ブロック・レンガ・コンクリート等のがれき類は小田原市では収集および環境事業センターへの一般持ち込みができません。専門の処理業者や建築・外構工事の依頼先へご相談ください。",
+    "exceptions": [],
+    "officialNote": "重量物のため無理な自己運搬は避け専門業者へ見積もりを依頼してください。",
+    "lastCheckedAt": "2026-12-25"
+  },
+  {
+    "id": "odawara-car-battery",
+    "municipalitySlug": "odawara",
+    "itemSlug": "car-battery",
+    "isCollectible": false,
+    "statusLabel": "市では収集・持込不可",
+    "officialSummary": "自動車・オートバイ用のバッテリーは小田原市では収集できません。購入した店舗、カー用品店、ガソリンスタンド、専門の処理業者へ引き取りを依頼してください。",
+    "exceptions": [],
+    "officialNote": "カー用品店（オートバックス・イエローハット等）での回収が便利です。",
+    "lastCheckedAt": "2026-12-25"
+  },
+  {
+    "id": "odawara-tires",
+    "municipalitySlug": "odawara",
+    "itemSlug": "tires",
+    "isCollectible": false,
+    "statusLabel": "市では収集・持込不可",
+    "officialSummary": "自動車・オートバイ用のタイヤは小田原市では収集・持ち込みできません。購入した店舗、カー用品店、ガソリンスタンド、タイヤ専門業者へ引き取りを依頼してください。",
+    "exceptions": [],
+    "officialNote": "アルミホイール付きや溝残りのあるタイヤは買取査定の対象になります。",
+    "lastCheckedAt": "2026-12-25"
+  },
+  {
+    "id": "odawara-fire-extinguisher",
+    "municipalitySlug": "odawara",
+    "itemSlug": "fire-extinguisher",
+    "isCollectible": false,
+    "statusLabel": "市では収集・持込不可（リサイクル対象）",
+    "officialSummary": "消火器は小田原市では収集・持ち込みできません。購入店舗や、消火器リサイクル推進センター（特定窓口・指定引取場所・ゆうパック送付）を利用して適正に処分してください。",
+    "exceptions": [],
+    "officialNote": "最寄りの特定窓口へ事前に電話確認してから持ち込むとスムーズです。",
+    "lastCheckedAt": "2026-12-25"
+  },
+  {
+    "id": "odawara-pc-small-appliances",
+    "municipalitySlug": "odawara",
+    "itemSlug": "pc-small-appliances",
+    "isCollectible": false,
+    "statusLabel": "パソコンは市収集不可（リネットジャパン宅配無料回収を案内）",
+    "officialSummary": "小田原市ではパソコンは市で収集せず、認定事業者「リネットジャパン」による宅配便無料回収（パソコンを含む段ボール1箱）やメーカー回収を案内しています。",
+    "exceptions": [],
+    "officialNote": "小型家電もパソコンと同梱して1箱で無料回収してもらえます。",
+    "lastCheckedAt": "2026-12-25"
+  },
+  {
+    "id": "odawara-motorcycle",
+    "municipalitySlug": "odawara",
+    "itemSlug": "motorcycle",
+    "isCollectible": false,
+    "statusLabel": "市では収集不可（市役所2階 市税総務課税制係で廃車）",
+    "officialSummary": "バイク・原付は小田原市では収集しません。二輪車リサイクル指定引取場所やバイク買取業者を利用します。125cc以下の廃車手続きは小田原市役所2階（市税総務課 税制係）で行います。",
+    "exceptions": [
+      "125cc以下：市役所2階 市税総務課税制係（廃車のみ郵送受付あり）",
+      "126cc以上：湘南自動車検査登録事務所（平塚市）で手続き"
+    ],
+    "officialNote": "不動車は出張買取業者へ査定・廃車代行を依頼すると手間がかかりません。",
+    "lastCheckedAt": "2026-12-25"
+  },
+  {
+    "id": "odawara-fireproof-safe",
+    "municipalitySlug": "odawara",
+    "itemSlug": "fireproof-safe",
+    "isCollectible": false,
+    "statusLabel": "市では収集・持込不可",
+    "officialSummary": "耐火金庫は小田原市では収集および環境事業センターへの持ち込みができません。購入した販売店や専門の処理業者へご相談ください。",
+    "exceptions": [],
+    "officialNote": "重量物のため屋内搬出対応の専門業者へ事前見積もりを推奨します。",
+    "lastCheckedAt": "2026-12-25"
+  },
+  {
+    "id": "odawara-piano",
+    "municipalitySlug": "odawara",
+    "itemSlug": "piano",
+    "isCollectible": false,
+    "statusLabel": "電子ピアノ・オルガンも含め市では収集不可",
+    "officialSummary": "小田原市ではアコースティックピアノだけでなく、電子ピアノ・オルガンも含めて市では収集・持ち込みできません。購入店、楽器店、専門の買取・引き取り業者へご相談ください。",
+    "exceptions": [],
+    "officialNote": "電子ピアノも市収集不可となるため、楽器専門の買取査定の活用が特に有効です。",
+    "lastCheckedAt": "2026-12-25"
+  },
+  {
+    "id": "odawara-spring-mattress",
+    "municipalitySlug": "odawara",
+    "itemSlug": "spring-mattress",
+    "isCollectible": true,
+    "statusLabel": "小田原市で「大型ごみ」として収集・持込可（1kgあたり25円目安）",
+    "officialSummary": "小田原市ではスプリング入りを含む45リットル袋に入らないマットレスを「大型ごみ」として処分できます。「リサイクルセンター（0465-32-1153）」へ事前予約で戸別収集を依頼するか、環境事業センターへ直接持ち込む（1kgあたり25円目安）ことが可能です。",
+    "exceptions": [
+      "戸別収集（リサイクルセンター予約）と環境事業センター直接搬入の両方に対応"
+    ],
+    "officialNote": "直接持ち込みできる環境なら非常に安価に処分できます。",
+    "lastCheckedAt": "2026-12-25"
+  },
+  {
+    "id": "hadano-gardening-soil",
+    "municipalitySlug": "hadano",
+    "itemSlug": "gardening-soil",
+    "isCollectible": false,
+    "statusLabel": "市では収集不可（適正処理困難物・排出禁止物）",
+    "officialSummary": "秦野市では土・砂・石・砂利などは「適正処理困難物（排出禁止物）」に指定されており、地域の収集場所や粗大ごみには出せません。購入店や専門の処理業者へご相談ください。",
+    "exceptions": [],
+    "officialNote": "不明な点は秦野市環境資源対策課（0463-82-4401）へ問い合わせ可能です。",
+    "lastCheckedAt": "2026-12-25"
+  },
+  {
+    "id": "hadano-blocks-bricks",
+    "municipalitySlug": "hadano",
+    "itemSlug": "blocks-bricks",
+    "isCollectible": false,
+    "statusLabel": "市では収集不可（適正処理困難物）",
+    "officialSummary": "コンクリートブロック・モルタル・レンガ・タイル等のがれき類は秦野市では収集できません。購入した販売店や専門の処理業者へご相談ください。",
+    "exceptions": [],
+    "officialNote": "粗大ごみとしての受付も行っていません。",
+    "lastCheckedAt": "2026-12-25"
+  },
+  {
+    "id": "hadano-car-battery",
+    "municipalitySlug": "hadano",
+    "itemSlug": "car-battery",
+    "isCollectible": false,
+    "statusLabel": "市では収集不可（適正処理困難物）",
+    "officialSummary": "自動車・バイク用等のバッテリーは秦野市では扱えないごみに指定されており収集できません。購入店やカー用品店・専門業者へ引き取りを依頼してください。",
+    "exceptions": [],
+    "officialNote": "ホームセンターやカー用品店の回収サービスが利用しやすいです。",
+    "lastCheckedAt": "2026-12-25"
+  },
+  {
+    "id": "hadano-tires",
+    "municipalitySlug": "hadano",
+    "itemSlug": "tires",
+    "isCollectible": false,
+    "statusLabel": "市では収集不可（適正処理困難物）",
+    "officialSummary": "タイヤ（ホイール含む）は秦野市では収集場所に出せず、粗大ごみ受付も行っていません。購入店、買い替えする販売店、カー用品店・専門業者へご相談ください。",
+    "exceptions": [],
+    "officialNote": "状態が良ければタイヤ買取店での査定も検討できます。",
+    "lastCheckedAt": "2026-12-25"
+  },
+  {
+    "id": "hadano-fire-extinguisher",
+    "municipalitySlug": "hadano",
+    "itemSlug": "fire-extinguisher",
+    "isCollectible": false,
+    "statusLabel": "市では収集不可（エアゾール式のみスプレー缶扱い可）",
+    "officialSummary": "消火器は秦野市では収集できません。消火器リサイクル推進センター（03-5829-6773）の特定窓口や購入店へ処分を依頼してください。",
+    "exceptions": [
+      "エアゾール式消火器（スプレー式）は「蛍光灯など」の日にスプレー缶として排出できます"
+    ],
+    "officialNote": "通常の粉末・強化液消火器は必ず特定窓口等へ依頼してください。",
+    "lastCheckedAt": "2026-12-25"
+  },
+  {
+    "id": "hadano-pc-small-appliances",
+    "municipalitySlug": "hadano",
+    "itemSlug": "pc-small-appliances",
+    "isCollectible": false,
+    "statusLabel": "パソコンはリネットジャパン宅配回収を案内",
+    "officialSummary": "秦野市ではパソコン・小型家電の処分に「リネットジャパン」を活用した宅配便回収や、市内の小型家電回収ルートを案内しています。",
+    "exceptions": [
+      "パソコン本体を含む段ボール1箱分はリネットジャパンで無料回収"
+    ],
+    "officialNote": "重いパソコンを運ぶ必要がなく自宅で完結します。",
+    "lastCheckedAt": "2026-12-25"
+  },
+  {
+    "id": "hadano-motorcycle",
+    "municipalitySlug": "hadano",
+    "itemSlug": "motorcycle",
+    "isCollectible": false,
+    "statusLabel": "市では収集不可（市役所 市民税課で廃車手続き）",
+    "officialSummary": "バイク・原付は秦野市では収集しません。二輪車リサイクル指定引取場所やバイク買取業者を利用します。125cc以下の廃車手続きは秦野市役所市民税課（郵送可）で行います。",
+    "exceptions": [
+      "125cc以下：市役所市民税課（例年2〜3月の一部休日開庁日も受付あり）",
+      "126cc以上：湘南自動車検査登録事務所（平塚市）で手続き"
+    ],
+    "officialNote": "4月1日課税を止めるには3月末までに手続きを済ませましょう。",
+    "lastCheckedAt": "2026-12-25"
+  },
+  {
+    "id": "hadano-fireproof-safe",
+    "municipalitySlug": "hadano",
+    "itemSlug": "fireproof-safe",
+    "isCollectible": false,
+    "statusLabel": "市では収集不可（適正処理困難物）",
+    "officialSummary": "耐火金庫は秦野市では扱えないごみ（適正処理困難物）に指定されており収集できません。購入店や金庫専門業者・不用品回収業者へご相談ください。",
+    "exceptions": [],
+    "officialNote": "重量物のため無理に運ばず専門業者へ見積もりを依頼してください。",
+    "lastCheckedAt": "2026-12-25"
+  },
+  {
+    "id": "hadano-piano",
+    "municipalitySlug": "hadano",
+    "itemSlug": "piano",
+    "isCollectible": false,
+    "statusLabel": "ピアノ・オルガン・エレクトーンとも市では収集不可",
+    "officialSummary": "秦野市ではピアノ（オルガン・エレクトーン含む）は適正処理困難物に指定されており収集できません。購入した販売店や楽器専門の買取・運送業者へご相談ください。",
+    "exceptions": [],
+    "officialNote": "オルガン・エレクトーンも対象外となるため、専門買取や民間回収を利用します。",
+    "lastCheckedAt": "2026-12-25"
+  },
+  {
+    "id": "hadano-spring-mattress",
+    "municipalitySlug": "hadano",
+    "itemSlug": "spring-mattress",
+    "isCollectible": false,
+    "statusLabel": "原則専門業者対応（粗大ごみ対象可否は要事前確認）",
+    "officialSummary": "秦野市ではスプリング入りマットレス等は適正処理困難物として原則収集対象外（販売店・専門業者対応）となる場合があります。一部粗大ごみ受付対象との境界については秦野市環境資源対策課（0463-82-4401）または粗大ごみ受付（0463-82-0053）へ事前確認が必要です。",
+    "exceptions": [],
+    "officialNote": "買い替え時の販売店引き取りや室内搬出対応の民間業者利用が確実です。",
+    "lastCheckedAt": "2026-12-25"
+  },
+  {
+    "id": "zama-gardening-soil",
+    "municipalitySlug": "zama",
+    "itemSlug": "gardening-soil",
+    "isCollectible": false,
+    "statusLabel": "市では収集不可（処理困難物・排出禁止物）",
+    "officialSummary": "座間市では土・砂などは処理困難物・排出禁止物に指定されており、通常ごみ・粗大ごみでは収集できません。購入店や座間市の「排出禁止品収集可能事業者一覧表」掲載業者等へ相談してください。",
+    "exceptions": [],
+    "officialNote": "ホームセンターの買替時引き取りサービスも選択肢になります。",
+    "lastCheckedAt": "2026-12-25"
+  },
+  {
+    "id": "zama-blocks-bricks",
+    "municipalitySlug": "zama",
+    "itemSlug": "blocks-bricks",
+    "isCollectible": false,
+    "statusLabel": "市では収集不可（処理困難物・排出禁止物）",
+    "officialSummary": "コンクリートブロック類・レンガ・タイル等は座間市では収集しません。購入した店舗、施工業者、または座間市「排出禁止品収集可能事業者一覧表」の許可業者へご相談ください。",
+    "exceptions": [],
+    "officialNote": "市ホームページで有料回収可能な許可事業者一覧が公開されています。",
+    "lastCheckedAt": "2026-12-25"
+  },
+  {
+    "id": "zama-car-battery",
+    "municipalitySlug": "zama",
+    "itemSlug": "car-battery",
+    "isCollectible": false,
+    "statusLabel": "市では収集不可（排出禁止物）",
+    "officialSummary": "自動車・バイク用等のバッテリーは座間市では収集できません。カー用品店、ガソリンスタンド、ディーラー等の購入店舗や専門交換業者へ引き取りを依頼してください。",
+    "exceptions": [],
+    "officialNote": "カー用品店やホームセンターでの回収が便利です。",
+    "lastCheckedAt": "2026-12-25"
+  },
+  {
+    "id": "zama-tires",
+    "municipalitySlug": "zama",
+    "itemSlug": "tires",
+    "isCollectible": false,
+    "statusLabel": "市では収集不可（排出禁止物）",
+    "officialSummary": "自動車やバイクのタイヤは座間市では収集できません。カー用品店、ガソリンスタンド、ディーラー等の購入店舗や専門業者へ引き取りを依頼してください。",
+    "exceptions": [],
+    "officialNote": "溝残りやアルミホイール付きは買取査定の対象になります。",
+    "lastCheckedAt": "2026-12-25"
+  },
+  {
+    "id": "zama-fire-extinguisher",
+    "municipalitySlug": "zama",
+    "itemSlug": "fire-extinguisher",
+    "isCollectible": false,
+    "statusLabel": "市では収集不可（リサイクル窓口・指定事業者へ）",
+    "officialSummary": "消火器は座間市では収集できません。株式会社消火器リサイクル推進センター（03-5829-6773）の特定窓口、または座間市の「排出禁止品収集可能事業者」へ処分を依頼してください。",
+    "exceptions": [],
+    "officialNote": "特定窓口への持ち込みが費用を抑えやすい方法です。",
+    "lastCheckedAt": "2026-12-25"
+  },
+  {
+    "id": "zama-pc-small-appliances",
+    "municipalitySlug": "zama",
+    "itemSlug": "pc-small-appliances",
+    "isCollectible": false,
+    "statusLabel": "パソコンは市収集不可（リネットジャパン連携宅配回収）",
+    "officialSummary": "座間市はリネットジャパンと連携しており、パソコンを含む段ボール1箱無料の宅配便回収を案内しています。小型家電もあわせて同梱回収が可能です。",
+    "exceptions": [
+      "パソコン本体を含む1箱は自宅集荷・送料無料"
+    ],
+    "officialNote": "データ消去後に申し込むとスムーズに処分できます。",
+    "lastCheckedAt": "2026-12-25"
+  },
+  {
+    "id": "zama-motorcycle",
+    "municipalitySlug": "zama",
+    "itemSlug": "motorcycle",
+    "isCollectible": false,
+    "statusLabel": "市では収集不可（本庁舎2階 市民税課諸税係で廃車）",
+    "officialSummary": "バイク・原付は座間市では収集しません。二輪車リサイクル指定引取場所やバイク買取業者を利用します。125cc以下の廃車手続きは座間市役所本庁舎2階（市民税課 諸税係・平日8:30〜17:15、郵送可）で行います。",
+    "exceptions": [
+      "125cc以下：本庁舎2階市民税課諸税係",
+      "126cc以上：相模自動車検査登録事務所（愛甲郡愛川町）で手続き"
+    ],
+    "officialNote": "不動車の場合は廃車代行対応の出張買取業者への依頼が便利です。",
+    "lastCheckedAt": "2026-12-25"
+  },
+  {
+    "id": "zama-fireproof-safe",
+    "municipalitySlug": "zama",
+    "itemSlug": "fireproof-safe",
+    "isCollectible": false,
+    "statusLabel": "市では収集不可（処理困難物・排出禁止物）",
+    "officialSummary": "耐火金庫などの重量物・特殊構造の金庫は座間市では収集できません。購入店、金庫販売店、または処分に対応している不用品回収業者・専門業者へご相談ください。",
+    "exceptions": [],
+    "officialNote": "屋内搬出が必要な場合は事前見積もりで追加料金の有無を確認しましょう。",
+    "lastCheckedAt": "2026-12-25"
+  },
+  {
+    "id": "zama-piano",
+    "municipalitySlug": "zama",
+    "itemSlug": "piano",
+    "isCollectible": false,
+    "statusLabel": "市では収集不可（排出禁止物）",
+    "officialSummary": "ピアノは適正処理が困難な「排出禁止物」のため座間市では収集できません。ピアノ買取業者や専門の運搬・処分業者へ引き取りを依頼してください。",
+    "exceptions": [],
+    "officialNote": "古いピアノでも買取対象になる場合があるため、処分前の無料査定がおすすめです。",
+    "lastCheckedAt": "2026-12-25"
+  },
+  {
+    "id": "zama-spring-mattress",
+    "municipalitySlug": "zama",
+    "itemSlug": "spring-mattress",
+    "isCollectible": false,
+    "statusLabel": "市では収集不可（排出禁止物 ※ウレタンのみ可の場合あり）",
+    "officialSummary": "座間市ではスプリング（コイル）入りのマットレスは市の収集・粗大ごみに出せません。購入店、専門業者、または市の「排出禁止品収集可能事業者一覧表」に掲載されている業者へ有料回収を依頼してください。",
+    "exceptions": [
+      "ウレタンやスポンジ素材のみのマットレスで一定サイズ以下の場合は、粗大ごみや燃やすごみとして出せる場合があります"
+    ],
+    "officialNote": "スプリング入りは市で出せないため民間ルート・買替引き取りを利用します。",
+    "lastCheckedAt": "2026-12-25"
   }
 ]

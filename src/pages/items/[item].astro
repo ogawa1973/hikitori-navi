@@ -23,8 +23,8 @@ const jsonLd = {
 ---
 
 <BaseLayout
-  title={`${item.name}の処分方法（神奈川県 主要8市比較）`}
-  description={`${item.name}を神奈川県（横浜・川崎・相模原・藤沢・横須賀・平塚・厚木・海老名）で処分する方法。自治体ごとの例外ルールとホームセンター等の引き取り条件を比較。`}
+  title={`${item.name}の処分方法（神奈川県 主要14市比較）`}
+  description={`${item.name}を神奈川県主要14市（横浜・川崎・相模原・藤沢・横須賀・平塚・厚木・海老名・鎌倉・茅ヶ崎・大和・小田原・秦野・座間）で処分する方法と持ち込み条件を比較。`}
   canonicalPath={`/items/${item.slug}/`}
   jsonLd={jsonLd}
 >
@@ -36,12 +36,12 @@ const jsonLd = {
 
   <section class="card">
     <span class="badge badge-neutral">{item.categoryLabel}</span>
-    <h1 style="margin-top: 10px;">{item.name}の処分方法（神奈川8市比較）</h1>
+    <h1 style="margin-top: 10px;">{item.name}の処分方法（神奈川14市比較）</h1>
     <p style="color: var(--text-muted); margin-bottom: 0;">{item.description}</p>
   </section>
 
   <section class="card">
-    <h2>神奈川県 主要8市の公式ルール比較</h2>
+    <h2>神奈川県 主要14市の公式ルール比較</h2>
     <div class="table-wrap">
       <table>
         <thead>

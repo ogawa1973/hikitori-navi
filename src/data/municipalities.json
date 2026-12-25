@@ -70,5 +70,59 @@
     "officialWastePortal": "https://www.city.ebina.kanagawa.jp/kurashi/gomi/",
     "department": "海老名市資源対策課（美化センター）",
     "phone": "046-235-4922"
+  },
+  {
+    "slug": "kamakura",
+    "name": "鎌倉市",
+    "prefecture": "神奈川県",
+    "populationNote": "湘南エリア中核都市（約17万人）",
+    "officialWastePortal": "https://www.city.kamakura.kanagawa.jp/gomi/",
+    "department": "鎌倉市環境部ごみ対策課",
+    "phone": "0467-61-3396"
+  },
+  {
+    "slug": "chigasaki",
+    "name": "茅ヶ崎市",
+    "prefecture": "神奈川県",
+    "populationNote": "施行時特例市（約24万人）",
+    "officialWastePortal": "https://www.city.chigasaki.kanagawa.jp/kankyo/gomi/",
+    "department": "茅ヶ崎市環境部資源循環課",
+    "phone": "0467-81-7178"
+  },
+  {
+    "slug": "yamato",
+    "name": "大和市",
+    "prefecture": "神奈川県",
+    "populationNote": "施行時特例市（約24万人）",
+    "officialWastePortal": "https://www.city.yamato.lg.jp/gyosei/soshikikarasagasu/shigenjunkansuishinka/gomi/",
+    "department": "大和市環境管理センター（資源循環推進課）",
+    "phone": "046-269-1511"
+  },
+  {
+    "slug": "odawara",
+    "name": "小田原市",
+    "prefecture": "神奈川県",
+    "populationNote": "施行時特例市・県西中核（約18万人）",
+    "officialWastePortal": "https://www.city.odawara.kanagawa.jp/field/env/waste/",
+    "department": "小田原市環境政策課 / 環境事業センター",
+    "phone": "0465-33-1471"
+  },
+  {
+    "slug": "hadano",
+    "name": "秦野市",
+    "prefecture": "神奈川県",
+    "populationNote": "丹沢エリア中核都市（約16万人）",
+    "officialWastePortal": "https://www.city.hadano.kanagawa.jp/www/genre/1000100000120/index.html",
+    "department": "秦野市環境資源対策課",
+    "phone": "0463-82-4401"
+  },
+  {
+    "slug": "zama",
+    "name": "座間市",
+    "prefecture": "神奈川県",
+    "populationNote": "県央エリア都市（約13万人）",
+    "officialWastePortal": "https://www.city.zama.kanagawa.jp/kurashi/gomi/",
+    "department": "座間市ゼロカーボン推進課 / クリーンセンター",
+    "phone": "046-252-7985"
   }
 ]
