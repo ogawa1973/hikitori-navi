@@ -3,6 +3,8 @@ import municipalitiesData from '../data/municipalities.json';
 import providersData from '../data/dropoff_providers.json';
 import rulesData from '../data/municipality_item_rules.json';
 import affiliateLinksData from '../data/affiliate_links.json';
+import itemGuidesData from '../data/item_guides.json';
+import columnsData from '../data/columns.json';
 
 export interface Item {
   slug: string;
@@ -64,11 +66,46 @@ export interface AffiliateLinkConfig {
   note: string;
 }
 
+export interface ItemGuide {
+  costRows: { route: string; cost: string; merit: string; note: string }[];
+  steps: string[];
+  checklist: string[];
+}
+
+export interface ColumnSection {
+  heading: string;
+  paragraphs?: string[];
+  list?: string[];
+  table?: { headers: string[]; rows: string[][] };
+}
+
+export interface ColumnArticle {
+  slug: string;
+  title: string;
+  description: string;
+  publishedAt: string;
+  category: string;
+  readMinutes: number;
+  relatedItems: string[];
+  relatedCities: string[];
+  sections: ColumnSection[];
+}
+
 export const items: Item[] = itemsData;
 export const municipalities: Municipality[] = municipalitiesData;
 export const providers: DropoffProvider[] = providersData as DropoffProvider[];
 export const rules: MunicipalityItemRule[] = rulesData;
 export const affiliateLinks: Record<string, AffiliateLinkConfig> = affiliateLinksData;
+export const itemGuides: Record<string, ItemGuide> = itemGuidesData;
+export const columns: ColumnArticle[] = columnsData;
+
+export function getItemGuide(slug: string): ItemGuide | undefined {
+  return itemGuides[slug];
+}
+
+export function getColumnsForItem(slug: string): ColumnArticle[] {
+  return columns.filter((c) => c.relatedItems.includes(slug));
+}
 
 export function getItemBySlug(slug: string): Item | undefined {
   return items.find((i) => i.slug === slug);

@@ -1,0 +1,139 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { columns, getItemBySlug, getMunicipalityBySlug } from '../../lib/data';
+
+export function getStaticPaths() {
+  return columns.map((col) => ({
+    params: { slug: col.slug },
+    props: { col },
+  }));
+}
+
+const { col } = Astro.props;
+const siteOrigin = Astro.site?.toString().replace(/\/$/, '') ?? '';
+
+const jsonLd = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'トップ', item: `${siteOrigin}/` },
+      { '@type': 'ListItem', position: 2, name: 'お役立ちコラム', item: `${siteOrigin}/columns/` },
+      { '@type': 'ListItem', position: 3, name: col.title, item: `${siteOrigin}/columns/${col.slug}/` },
+    ],
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'Article',
+    headline: col.title,
+    description: col.description,
+    datePublished: col.publishedAt,
+    dateModified: col.publishedAt,
+    author: { '@type': 'Organization', name: '手放すナビ編集部' },
+  },
+];
+
+const relatedItemObjs = col.relatedItems.map(getItemBySlug).filter(Boolean);
+const relatedCityObjs = col.relatedCities.map(getMunicipalityBySlug).filter(Boolean);
+const otherColumns = columns.filter((c) => c.slug !== col.slug);
+---
+
+<BaseLayout
+  title={col.title}
+  description={col.description}
+  canonicalPath={`/columns/${col.slug}/`}
+  jsonLd={jsonLd}
+>
+  <nav class="breadcrumbs" aria-label="パンくずリスト">
+    <a href="/">トップ</a>
+    <span>›</span>
+    <a href="/columns/">お役立ちコラム</a>
+    <span>›</span>
+    <span>{col.category}</span>
+  </nav>
+
+  <article class="card">
+    <div class="freshness-bar">
+      <span class="badge badge-neutral">{col.category}</span>
+      <span>公開・確認日：{col.publishedAt}</span>
+      <span>読了目安：約{col.readMinutes}分</span>
+    </div>
+
+    <h1>{col.title}</h1>
+    <p style="color: var(--text-muted); margin-bottom: 20px;">{col.description}</p>
+
+    {col.sections.map((sec) => (
+      <section style="margin-bottom: 26px;">
+        <h2>{sec.heading}</h2>
+        {sec.paragraphs?.map((p) => (
+          <p>{p}</p>
+        ))}
+        {sec.list && (
+          <ul class="exception-list">
+            {sec.list.map((li) => (
+              <li>{li}</li>
+            ))}
+          </ul>
+        )}
+        {sec.table && (
+          <div class="table-wrap" style="margin-top: 12px;">
+            <table>
+              <thead>
+                <tr>
+                  {sec.table.headers.map((h) => (
+                    <th>{h}</th>
+                  ))}
+                </tr>
+              </thead>
+              <tbody>
+                {sec.table.rows.map((row) => (
+                  <tr>
+                    {row.map((cell, idx) => (
+                      <td>{idx === 0 ? <strong>{cell}</strong> : cell}</td>
+                    ))}
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        )}
+      </section>
+    ))}
+  </article>
+
+  <section class="card">
+    <h2>関連する品目・自治体ルールを確認する</h2>
+    <div class="grid-2">
+      <div>
+        <h3>関連品目（神奈川県6市比較）</h3>
+        <ul class="exception-list">
+          {relatedItemObjs.map((it) => it && (
+            <li><a href={`/items/${it.slug}/`}>{it.name}の処分方法</a></li>
+          ))}
+        </ul>
+      </div>
+      <div>
+        <h3>関連自治体の特殊ゴミ一覧</h3>
+        <ul class="exception-list">
+          {relatedCityObjs.map((ct) => ct && (
+            <li><a href={`/${ct.slug}/`}>{ct.name}の特殊ゴミガイド</a></li>
+          ))}
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  {otherColumns.length > 0 && (
+    <section class="card">
+      <h2>あわせて読みたい比較コラム</h2>
+      <div class="grid-2">
+        {otherColumns.map((oc) => (
+          <a href={`/columns/${oc.slug}/`} class="link-tile">
+            <span class="badge badge-neutral" style="margin-bottom: 6px;">{oc.category}</span>
+            <span class="link-tile-title">{oc.title}</span>
+          </a>
+        ))}
+      </div>
+    </section>
+  )}
+</BaseLayout>

@@ -1,6 +1,6 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
-import { items, municipalities, rules } from '../lib/data';
+import { items, municipalities, rules, columns } from '../lib/data';
 
 const totalPages = rules.length;
 
@@ -186,6 +186,22 @@ const searchIndex = rules.map((rule) => {
           ))}
         </tbody>
       </table>
+    </div>
+  </section>
+
+  <section class="card">
+    <div style="display:flex; justify-content:space-between; align-items:center; gap:10px; margin-bottom:14px;">
+      <h2 style="margin:0;">お役立ち比較コラム（費用・持ち込み・査定）</h2>
+      <a href="/columns/" style="font-size:0.88rem; font-weight:700;">すべて見る →</a>
+    </div>
+    <div class="grid-3">
+      {columns.map((col) => (
+        <a href={`/columns/${col.slug}/`} class="link-tile">
+          <span class="badge badge-neutral" style="margin-bottom: 6px;">{col.category}</span>
+          <span class="link-tile-title">{col.title}</span>
+          <span class="link-tile-meta">約{col.readMinutes}分で読めます</span>
+        </a>
+      ))}
     </div>
   </section>
 

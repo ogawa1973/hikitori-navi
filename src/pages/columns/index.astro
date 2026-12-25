@@ -1,0 +1,51 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { columns } from '../../lib/data';
+
+const siteOrigin = Astro.site?.toString().replace(/\/$/, '') ?? '';
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'トップ', item: `${siteOrigin}/` },
+    { '@type': 'ListItem', position: 2, name: 'お役立ちコラム', item: `${siteOrigin}/columns/` },
+  ],
+};
+---
+
+<BaseLayout
+  title="特殊ゴミ処分・比較コラム一覧"
+  description="神奈川県で特殊ゴミや大型不用品を安く・安全に手放すための比較コラム（ホームセンター引き取り条件、不用品回収の費用相場、ピアノ・バイクの事前査定など）。"
+  canonicalPath="/columns/"
+  jsonLd={jsonLd}
+>
+  <nav class="breadcrumbs" aria-label="パンくずリスト">
+    <a href="/">トップ</a>
+    <span>›</span>
+    <span>お役立ちコラム</span>
+  </nav>
+
+  <section class="card">
+    <span class="badge badge-neutral">比較ガイド・節約術</span>
+    <h1 style="margin-top: 10px;">特殊ゴミ・不用品処分の比較コラム</h1>
+    <p style="margin-bottom: 0; color: var(--text-muted);">
+      自治体ごとのルールに加えて、「ホームセンターの条件比較」「民間業者と自力処分の損益分岐点」「捨てる前の無料査定」など、失敗せずお得に手放すための実践ガイドをまとめています。
+    </p>
+  </section>
+
+  <section class="card">
+    <h2>公開中のコラム（{columns.length}本）</h2>
+    <div class="grid-2">
+      {columns.map((col) => (
+        <a href={`/columns/${col.slug}/`} class="link-tile">
+          <div style="display:flex; justify-content:space-between; gap:8px; margin-bottom:6px;">
+            <span class="badge badge-neutral">{col.category}</span>
+            <span class="meta-note">約{col.readMinutes}分</span>
+          </div>
+          <span class="link-tile-title">{col.title}</span>
+          <span class="link-tile-meta">{col.description}</span>
+        </a>
+      ))}
+    </div>
+  </section>
+</BaseLayout>
