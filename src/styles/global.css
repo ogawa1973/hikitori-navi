@@ -509,6 +509,10 @@ th {
   border-radius: 12px;
 }
 
+.flow-svg-mobile {
+  display: none;
+}
+
 .city-tile-head {
   display: flex;
   align-items: center;
@@ -619,5 +623,11 @@ th {
   }
   .table-wrap table {
     min-width: 560px;
+  }
+  .flow-svg-desktop {
+    display: none;
+  }
+  .flow-svg-mobile {
+    display: block;
   }
 }
