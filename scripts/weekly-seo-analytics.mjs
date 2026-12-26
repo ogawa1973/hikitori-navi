@@ -9,7 +9,7 @@ const GSC_SITE_URL = process.env.GSC_SITE_URL || 'sc-domain:hikitori-navi.com';
 const GEMINI_API_KEY = process.env.GEMINI_API_KEY;
 const GITHUB_TOKEN = process.env.GITHUB_TOKEN;
 const GITHUB_REPOSITORY = process.env.GITHUB_REPOSITORY;
-const GEMINI_MODEL = process.env.GEMINI_MODEL || 'gemini-2.5-flash';
+const GEMINI_MODEL = process.env.GEMINI_MODEL || 'gemini-3.5-flash-lite';
 
 function base64Url(input) {
   return Buffer.from(input)
