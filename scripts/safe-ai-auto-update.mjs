@@ -1,12 +1,12 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import crypto from 'node:crypto';
+import { callGemini as callGeminiWithFallback } from './gemini-client.mjs';
 
 const ROOT = process.cwd();
 const GEMINI_API_KEY = process.env.GEMINI_API_KEY;
 const GITHUB_TOKEN = process.env.GITHUB_TOKEN;
 const GITHUB_REPOSITORY = process.env.GITHUB_REPOSITORY;
-const GEMINI_MODEL = process.env.GEMINI_MODEL || 'gemini-3.5-flash-lite';
 
 if (!GEMINI_API_KEY) {
   console.error('GEMINI_API_KEY is not set. Exiting.');
@@ -46,26 +46,7 @@ async function fetchTextSafe(url) {
 }
 
 async function callGemini(prompt, { temperature = 0.2, jsonMode = true } = {}) {
-  const endpoint = `https://generativelanguage.googleapis.com/v1beta/models/${GEMINI_MODEL}:generateContent?key=${GEMINI_API_KEY}`;
-  const body = {
-    contents: [{ role: 'user', parts: [{ text: prompt }] }],
-    generationConfig: {
-      temperature,
-      ...(jsonMode ? { responseMimeType: 'application/json' } : {}),
-    },
-  };
-  const res = await fetch(endpoint, {
-    method: 'POST',
-    headers: { 'Content-Type': 'application/json' },
-    body: JSON.stringify(body),
-  });
-  if (!res.ok) {
-    const errText = await res.text();
-    throw new Error(`Gemini API error ${res.status}: ${errText}`);
-  }
-  const data = await res.json();
-  const raw = data.candidates?.[0]?.content?.parts?.[0]?.text ?? '';
-  return jsonMode ? JSON.parse(raw) : raw;
+  return callGeminiWithFallback(GEMINI_API_KEY, prompt, { temperature, jsonMode });
 }
 
 async function createGitHubIssue(title, body) {

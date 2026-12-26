@@ -1,6 +1,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import crypto from 'node:crypto';
+import { callGemini } from './gemini-client.mjs';
 
 const ROOT = process.cwd();
 const GCP_SA_RAW = process.env.GCP_SERVICE_ACCOUNT_JSON;
@@ -9,7 +10,6 @@ const GSC_SITE_URL = process.env.GSC_SITE_URL || 'sc-domain:hikitori-navi.com';
 const GEMINI_API_KEY = process.env.GEMINI_API_KEY;
 const GITHUB_TOKEN = process.env.GITHUB_TOKEN;
 const GITHUB_REPOSITORY = process.env.GITHUB_REPOSITORY;
-const GEMINI_MODEL = process.env.GEMINI_MODEL || 'gemini-3.5-flash-lite';
 
 function base64Url(input) {
   return Buffer.from(input)
@@ -150,22 +150,15 @@ ${JSON.stringify(ga4).slice(0, 4000)}
 2. 優先改善ページ TOP3〜5（理由＋具体的なタイトル・FAQ・CTA改善案）
 3. 次に狙うべきキーワード／追加コラム・自治体拡大の提案`;
 
-  const res = await fetch(
-    `https://generativelanguage.googleapis.com/v1beta/models/${GEMINI_MODEL}:generateContent?key=${GEMINI_API_KEY}`,
-    {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({
-        contents: [{ role: 'user', parts: [{ text: prompt }] }],
-        generationConfig: { temperature: 0.2 },
-      }),
-    }
-  );
-  if (!res.ok) {
-    return `Gemini API エラー (${res.status}): ${await res.text()}`;
+  try {
+    const text = await callGemini(GEMINI_API_KEY, prompt, {
+      temperature: 0.2,
+      jsonMode: false,
+    });
+    return text || 'レポート生成結果が空でした。';
+  } catch (err) {
+    return `Gemini API エラー: ${err instanceof Error ? err.message : String(err)}`;
   }
-  const data = await res.json();
-  return data.candidates?.[0]?.content?.parts?.[0]?.text ?? 'レポート生成結果が空でした。';
 }
 
 async function createGitHubIssue(title, body) {
