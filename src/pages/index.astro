@@ -264,61 +264,69 @@ const searchIndex = rules.map((rule) => {
   </section>
 
   <section id="categories" class="card">
-    <h2>横浜市のごみ分別カテゴリ基準（捨てられる・捨てられないの目安）</h2>
-    <p class="meta-note" style="margin-top:0; margin-bottom:14px;">
-      ※下記は横浜市公式の分別区分を基準にした目安です。自治体によってサイズ基準や「燃えないごみ／有害ごみ／粗大ごみ」の区分・特例が異なるため、上の検索や各市ページで必ずご確認ください。
+    <h2 id="categories-heading">♻️ {(tokyoList[0] ?? municipalities[0]).name}のごみ分別カテゴリ基準（捨てられる・捨てられないの目安）</h2>
+    <p id="categories-note" class="meta-note" style="margin-top:0; margin-bottom:14px;">
+      ※{(tokyoList[0] ?? municipalities[0]).name}の公式ルール（{(tokyoList[0] ?? municipalities[0]).populationNote}）および一般的な自治体分別区分を基準にした目安です。上の検索や<a href={`/${(tokyoList[0] ?? municipalities[0]).slug}/`}>{(tokyoList[0] ?? municipalities[0]).name}ページ</a>で詳細を確認できます。
     </p>
     <div class="grid-3">
       <div class="link-tile" style="cursor:default;">
         <span class="badge badge-success" style="margin-bottom:6px;">自治体で捨てられる</span>
-        <span class="link-tile-title">🔥 燃やすごみ</span>
-        <span class="link-tile-meta">生ごみ・50cm未満の木製品・50cm未満の小型家電・汚れた紙や布など</span>
+        <span class="link-tile-title">🔥 燃やすごみ（可燃ごみ）</span>
+        <span id="cat-burnable" class="link-tile-meta">生ごみ・汚れた紙や布・木くずなど（布団等の可燃出し特例は自治体により異なります）</span>
       </div>
       <div class="link-tile" style="cursor:default;">
         <span class="badge badge-success" style="margin-bottom:6px;">自治体で捨てられる</span>
-        <span class="link-tile-title">🥛 燃えないごみ</span>
-        <span class="link-tile-meta">ガラス・陶器・電球・蛍光灯・少量の土や砂利（一部自治体）</span>
+        <span class="link-tile-title">🥛 燃えないごみ・小型家電</span>
+        <span id="cat-incombustible" class="link-tile-meta">
+          {rules.find((r) => r.municipalitySlug === (tokyoList[0] ?? municipalities[0]).slug && r.itemSlug === 'small-appliances')?.officialSummary ?? 'ガラス・陶器・電球・サイズ内の小型家電など'}
+        </span>
       </div>
       <div class="link-tile" style="cursor:default;">
         <span class="badge badge-success" style="margin-bottom:6px;">自治体で捨てられる</span>
         <span class="link-tile-title">♻️ プラスチック資源</span>
-        <span class="link-tile-meta">容器包装プラ・製品プラ（金属を含まない50cm未満のもの）</span>
+        <span class="link-tile-meta">容器包装プラ・製品プラ（金属やリチウム電池を含まないもの）</span>
       </div>
       <div class="link-tile" style="cursor:default;">
         <span class="badge badge-success" style="margin-bottom:6px;">自治体で捨てられる</span>
         <span class="link-tile-title">🥫 缶・びん・ペットボトル</span>
-        <span class="link-tile-meta">飲料・食品の空き缶・空きびん・ペットボトル</span>
+        <span class="link-tile-meta">飲料・食品の空き缶・空きびん・ペットボトル（中を軽くすすぐ）</span>
       </div>
       <div class="link-tile" style="cursor:default;">
         <span class="badge badge-success" style="margin-bottom:6px;">自治体で捨てられる</span>
         <span class="link-tile-title">🔧 小さな金属類</span>
-        <span class="link-tile-meta">一番長い辺が30cm未満の金属製品（なべ・フライパン・傘の骨など）</span>
+        <span class="link-tile-meta">なべ・フライパン・傘の骨など（粗大ごみサイズ基準未満のもの）</span>
       </div>
       <div class="link-tile" style="cursor:default;">
         <span class="badge badge-success" style="margin-bottom:6px;">自治体で捨てられる</span>
         <span class="link-tile-title">📰 古紙・古布</span>
-        <span class="link-tile-meta">新聞・段ボール・雑誌・雑がみ・きれいな衣類や布類</span>
+        <span id="cat-cloth" class="link-tile-meta">新聞・段ボール・雑誌・雑がみ・きれいな衣類や布類</span>
       </div>
       <div class="link-tile" style="cursor:default;">
         <span class="badge badge-success" style="margin-bottom:6px;">自治体で捨てられる（別出し）</span>
-        <span class="link-tile-title">🔋 乾電池・スプレー缶</span>
-        <span class="link-tile-meta">乾電池は透明袋で別出し、スプレー缶は穴あけ不要で中身を使い切る</span>
+        <span class="link-tile-title">🔋 乾電池・スプレー缶・蛍光灯</span>
+        <span id="cat-battery" class="link-tile-meta">
+          {rules.find((r) => r.municipalitySlug === (tokyoList[0] ?? municipalities[0]).slug && r.itemSlug === 'batteries-spray-fluorescent')?.officialSummary ?? '乾電池は絶縁して別出し、スプレー缶は穴あけ不要で使い切る'}
+        </span>
       </div>
       <div class="link-tile" style="cursor:default;">
-        <span class="badge badge-success" style="margin-bottom:6px;">自治体で捨てられる（有料）</span>
+        <span class="badge badge-success" style="margin-bottom:6px;">自治体で捨てられる（有料・要予約）</span>
         <span class="link-tile-title">🛋️ 粗大ごみ</span>
-        <span class="link-tile-meta">木・プラ50cm以上／金属30cm以上の家具・寝具・自転車など（要事前申込）</span>
+        <span id="cat-oversize" class="link-tile-meta">
+          {rules.find((r) => r.municipalitySlug === (tokyoList[0] ?? municipalities[0]).slug && r.itemSlug === 'futon-carpet')?.officialSummary ?? '家具・寝具・自転車など（要事前申込）'}
+        </span>
       </div>
       <div class="link-tile" style="cursor:default;">
         <span class="badge badge-danger" style="margin-bottom:6px;">原則・自治体で収集不可</span>
         <span class="link-tile-title">🚫 自治体で収集しないもの</span>
-        <span class="link-tile-meta">家電4品目・パソコン・バイク・消火器・耐火金庫・タイヤ・ブロック等</span>
+        <span id="cat-uncollectible" class="link-tile-meta">
+          家電4品目・パソコン・バイク・消火器・耐火金庫・タイヤ・土・ブロック等（一部自治体に特例あり）
+        </span>
       </div>
     </div>
   </section>
 
   <section id="items" class="card">
-    <h2>品目別ガイドから探す</h2>
+    <h2>📦 品目別ガイドから探す</h2>
     <div class="grid-2">
       {items.map((item) => (
         <a href={`/items/${item.slug}/`} class="link-tile">
@@ -754,5 +762,66 @@ const searchIndex = rules.map((rule) => {
 
     omikujiBtn?.addEventListener('click', () => updateOmikuji(true));
     quickCity?.addEventListener('change', () => updateOmikuji(false));
+
+    const catHeading = document.getElementById('categories-heading');
+    const catNote = document.getElementById('categories-note');
+    const catIncombustible = document.getElementById('cat-incombustible');
+    const catCloth = document.getElementById('cat-cloth');
+    const catBattery = document.getElementById('cat-battery');
+    const catOversize = document.getElementById('cat-oversize');
+    const catUncollectible = document.getElementById('cat-uncollectible');
+
+    function updateCategoriesForCity(citySlug) {
+      const city = municipalities.find((m) => m.slug === citySlug);
+      if (!city) return;
+      const getSummary = (itemSlug) =>
+        rules.find((r) => r.municipalitySlug === city.slug && r.itemSlug === itemSlug);
+
+      if (catHeading) {
+        catHeading.textContent = `♻️ ${city.name}のごみ分別カテゴリ基準（捨てられる・捨てられないの目安）`;
+      }
+      if (catNote) {
+        catNote.innerHTML = `※${city.name}の公式ルール（${city.populationNote}）および一般的な自治体分別区分を基準にした目安です。上の検索や<a href="/${city.slug}/">${city.name}ページ</a>で詳細を確認できます。`;
+      }
+      const smallApp = getSummary('small-appliances');
+      if (catIncombustible && smallApp) {
+        catIncombustible.textContent = smallApp.officialSummary;
+      }
+      if (catCloth) {
+        catCloth.textContent =
+          city.slug === 'kodaira'
+            ? '新聞・段ボール・雑誌・きれいな衣類に加え、小平市は「布団」も古布類（資源）で無料回収可！'
+            : '新聞・段ボール・雑誌・雑がみ・きれいな衣類や布類';
+      }
+      const batt = getSummary('batteries-spray-fluorescent');
+      if (catBattery && batt) {
+        catBattery.textContent = batt.officialSummary;
+      }
+      const futon = getSummary('futon-carpet');
+      if (catOversize && futon) {
+        catOversize.textContent = futon.officialSummary;
+      }
+      if (catUncollectible) {
+        const soil = getSummary('gardening-soil');
+        const block = getSummary('blocks-bricks');
+        const specials = [];
+        if (soil?.isCollectible) specials.push(`土・砂（${soil.statusLabel}）`);
+        if (block?.isCollectible) specials.push(`ブロック・レンガ（${block.statusLabel}）`);
+        catUncollectible.textContent =
+          specials.length > 0
+            ? `家電4品目・パソコン・バイク・消火器・耐火金庫・タイヤ等（※${city.name}では ${specials.join('、')} の特例あり）`
+            : `家電4品目・パソコン・バイク・消火器・耐火金庫・タイヤ・土・ブロック等は原則${city.name}で収集不可`;
+      }
+    }
+
+    quickCity?.addEventListener('change', (e) => updateCategoriesForCity(e.target.value));
+    const origSwitchPrefecture = switchPrefecture;
+    switchPrefecture = function (pref) {
+      origSwitchPrefecture(pref);
+      if (quickCity?.value) {
+        updateCategoriesForCity(quickCity.value);
+        updateOmikuji(false);
+      }
+    };
   </script>
 </BaseLayout>
