@@ -47,10 +47,10 @@ const searchIndex = rules.map((rule) => {
   <section class="card hero-card">
     <div class="hero-grid">
       <div>
-        <span class="badge badge-neutral">神奈川県 全19市 × 特殊ゴミ10品目（{totalPages}ガイド）</span>
-        <h1 style="margin-top: 10px;">自治体で捨てられない「特殊ゴミ」の出口がすぐ見つかる</h1>
+        <span class="badge badge-neutral">神奈川県 全19市対応（{totalPages}ガイド）</span>
+        <h1 style="margin-top: 10px;">「これ、市で捨てられる？」がすぐわかる処分ナビ</h1>
         <p style="margin-bottom: 0; color: var(--text-muted);">
-          園芸用の土・ブロック・消火器・タイヤ・耐火金庫など、自治体サイトで「収集できません」とだけ書かれがちな品目について、<strong>①自治体ごとの例外ルール</strong>と<strong>②近隣の持ち込み先（ホームセンター・認定窓口）の条件</strong>を中立に比較しています。
+          自治体で捨てられるゴミ（燃やす・燃えない・粗大ごみ等）か、市で収集できない特殊ゴミ（持ち込み・回収が必要）かを19市の公式ルールで一発判定。近隣の持ち込み先や処分ルートも中立に比較しています。
         </p>
       </div>
       <div class="hero-visual">
@@ -134,14 +134,68 @@ const searchIndex = rules.map((rule) => {
     </div>
   </section>
 
+  <section id="categories" class="card">
+    <h2>横浜市のごみ分別カテゴリ基準（捨てられる・捨てられないの目安）</h2>
+    <p class="meta-note" style="margin-top:0; margin-bottom:14px;">
+      ※下記は横浜市公式の分別区分を基準にした目安です。自治体によってサイズ基準や「燃えないごみ／有害ごみ／粗大ごみ」の区分・特例が異なるため、上の検索や各市ページで必ずご確認ください。
+    </p>
+    <div class="grid-3">
+      <div class="link-tile" style="cursor:default;">
+        <span class="badge badge-success" style="margin-bottom:6px;">市で捨てられる</span>
+        <span class="link-tile-title">🔥 燃やすごみ</span>
+        <span class="link-tile-meta">生ごみ・50cm未満の木製品・50cm未満の小型家電・汚れた紙や布など</span>
+      </div>
+      <div class="link-tile" style="cursor:default;">
+        <span class="badge badge-success" style="margin-bottom:6px;">市で捨てられる</span>
+        <span class="link-tile-title">🥛 燃えないごみ</span>
+        <span class="link-tile-meta">ガラス・陶器・電球・蛍光灯・少量の土や砂利（横浜など一部市）</span>
+      </div>
+      <div class="link-tile" style="cursor:default;">
+        <span class="badge badge-success" style="margin-bottom:6px;">市で捨てられる</span>
+        <span class="link-tile-title">♻️ プラスチック資源</span>
+        <span class="link-tile-meta">容器包装プラ・製品プラ（金属を含まない50cm未満のもの）</span>
+      </div>
+      <div class="link-tile" style="cursor:default;">
+        <span class="badge badge-success" style="margin-bottom:6px;">市で捨てられる</span>
+        <span class="link-tile-title">🥫 缶・びん・ペットボトル</span>
+        <span class="link-tile-meta">飲料・食品の空き缶・空きびん・ペットボトル</span>
+      </div>
+      <div class="link-tile" style="cursor:default;">
+        <span class="badge badge-success" style="margin-bottom:6px;">市で捨てられる</span>
+        <span class="link-tile-title">🔧 小さな金属類</span>
+        <span class="link-tile-meta">一番長い辺が30cm未満の金属製品（なべ・フライパン・傘の骨など）</span>
+      </div>
+      <div class="link-tile" style="cursor:default;">
+        <span class="badge badge-success" style="margin-bottom:6px;">市で捨てられる</span>
+        <span class="link-tile-title">📰 古紙・古布</span>
+        <span class="link-tile-meta">新聞・段ボール・雑誌・雑がみ・きれいな衣類や布類</span>
+      </div>
+      <div class="link-tile" style="cursor:default;">
+        <span class="badge badge-success" style="margin-bottom:6px;">市で捨てられる（別出し）</span>
+        <span class="link-tile-title">🔋 乾電池・スプレー缶</span>
+        <span class="link-tile-meta">乾電池は透明袋で別出し、スプレー缶は穴あけ不要で中身を使い切る</span>
+      </div>
+      <div class="link-tile" style="cursor:default;">
+        <span class="badge badge-success" style="margin-bottom:6px;">市で捨てられる（有料）</span>
+        <span class="link-tile-title">🛋️ 粗大ごみ</span>
+        <span class="link-tile-meta">木・プラ50cm以上／金属30cm以上の家具・寝具・自転車など（要事前申込）</span>
+      </div>
+      <div class="link-tile" style="cursor:default;">
+        <span class="badge badge-danger" style="margin-bottom:6px;">原則・市で収集不可</span>
+        <span class="link-tile-title">🚫 市で収集しないもの</span>
+        <span class="link-tile-meta">家電4品目・パソコン・バイク・消火器・耐火金庫・タイヤ・ブロック等</span>
+      </div>
+    </div>
+  </section>
+
   <section id="items" class="card">
-    <h2>特殊ゴミ10品目から探す</h2>
+    <h2>品目別ガイドから探す</h2>
     <div class="grid-2">
       {items.map((item) => (
         <a href={`/items/${item.slug}/`} class="link-tile">
           <div class="item-tile-head">
             <span class="item-icon" aria-hidden="true">{itemIcons[item.slug] ?? '📦'}</span>
-            <span class="badge badge-neutral">{item.categoryLabel}</span>
+            <span class="badge badge-neutral">{item.yokohamaCategory ?? item.categoryLabel}</span>
           </div>
           <span class="link-tile-title">{item.name}</span>
           <span class="link-tile-meta">{item.description}</span>
