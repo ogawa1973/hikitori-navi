@@ -167,48 +167,6 @@ const searchIndex = rules.map((rule) => {
     </div>
   </section>
 
-  <section class="fun-grid" aria-label="お片付けおみくじと豆知識">
-    <div class="fun-card is-mint">
-      <div class="fun-head">
-        <span class="fun-pill">🎲 今日のお片付け1品目</span>
-        <button type="button" id="omikuji-btn" class="fun-action-btn">別の品目をひく 🎲</button>
-      </div>
-      <div>
-        <div id="omikuji-title" style="font-size: 1.05rem; font-weight: 800; margin-bottom: 4px;">
-          🔋 モバイルバッテリー・充電式電池
-        </div>
-        <p id="omikuji-desc" class="meta-note" style="margin: 0;">
-          引き出しに眠っている膨張・古いバッテリーを1つ手放すだけで安心感がアップ！
-        </p>
-      </div>
-      <div>
-        <a id="omikuji-link" href="/setagaya/mobile-battery/" class="quick-btn" style="display:inline-block; font-size:0.84rem; padding:7px 14px;">
-          世田谷区の出し方を見る →
-        </a>
-      </div>
-    </div>
-
-    <div class="fun-card">
-      <div class="fun-head">
-        <span class="fun-pill">💡 ごみの意外な豆知識</span>
-        <button type="button" id="trivia-btn" class="fun-action-btn">次の豆知識 →</button>
-      </div>
-      <div>
-        <div id="trivia-title" style="font-size: 1.02rem; font-weight: 800; margin-bottom: 4px;">
-          小平市は「布団」を古布類（資源）で無料回収！
-        </div>
-        <p id="trivia-desc" class="meta-note" style="margin: 0;">
-          多くの自治体では有料の粗大ごみになる布団も、小平市では透明袋に入れて資源の日に無料で出せます。
-        </p>
-      </div>
-      <div>
-        <a id="trivia-link" href="/kodaira/futon-carpet/" style="font-size:0.84rem; font-weight:700;">
-          詳しい公式ルールを見る →
-        </a>
-      </div>
-    </div>
-  </section>
-
   <section id="cities" class="card">
     <h2>🏙️ 自治体から探す</h2>
     <div class="pref-tabs" role="tablist" aria-label="表示する都県を切り替え">
@@ -260,6 +218,48 @@ const searchIndex = rules.map((rule) => {
           <span class="link-tile-meta">{city.populationNote}</span>
         </a>
       ))}
+    </div>
+  </section>
+
+  <section class="fun-grid" aria-label="お片付けおみくじと豆知識">
+    <div class="fun-card is-mint">
+      <div class="fun-head">
+        <span class="fun-pill">🎲 今日のお片付け1品目</span>
+        <button type="button" id="omikuji-btn" class="fun-action-btn">別の品目をひく 🎲</button>
+      </div>
+      <div>
+        <div id="omikuji-title" style="font-size: 1.05rem; font-weight: 800; margin-bottom: 4px;">
+          🔋 モバイルバッテリー・充電式電池
+        </div>
+        <p id="omikuji-desc" class="meta-note" style="margin: 0;">
+          引き出しに眠っている膨張・古いバッテリーを1つ手放すだけで安心感がアップ！
+        </p>
+      </div>
+      <div>
+        <a id="omikuji-link" href="/setagaya/mobile-battery/" class="quick-btn" style="display:inline-block; font-size:0.84rem; padding:7px 14px;">
+          世田谷区の出し方を見る →
+        </a>
+      </div>
+    </div>
+
+    <div class="fun-card">
+      <div class="fun-head">
+        <span class="fun-pill">💡 ごみの意外な豆知識</span>
+        <button type="button" id="trivia-btn" class="fun-action-btn">次の豆知識 →</button>
+      </div>
+      <div>
+        <div id="trivia-title" style="font-size: 1.02rem; font-weight: 800; margin-bottom: 4px;">
+          小平市は「布団」を古布類（資源）で無料回収！
+        </div>
+        <p id="trivia-desc" class="meta-note" style="margin: 0;">
+          多くの自治体では有料の粗大ごみになる布団も、小平市では透明袋に入れて資源の日に無料で出せます。
+        </p>
+      </div>
+      <div>
+        <a id="trivia-link" href="/kodaira/futon-carpet/" style="font-size:0.84rem; font-weight:700;">
+          詳しい公式ルールを見る →
+        </a>
+      </div>
     </div>
   </section>
 
