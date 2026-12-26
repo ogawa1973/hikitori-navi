@@ -78,24 +78,24 @@ const searchIndex = rules.map((rule) => {
           id="guide-search"
           type="search"
           class="search-input"
-          placeholder="検索（例：横浜 土、消火器、タイヤ）"
+          placeholder="検索（例：世田谷 土、横浜 消火器、タイヤ）"
           autocomplete="off"
         />
         <div id="search-results" class="search-results" aria-live="polite"></div>
       </div>
 
       <div class="pref-tabs" style="margin-top: 12px; margin-bottom: 0;" role="tablist" aria-label="対象都県を選択">
-        <button type="button" class="pref-tab is-active" data-pref-switch="神奈川県" aria-selected="true">
-          神奈川県（{kanagawaList.length}市町村）
+        <button type="button" class="pref-tab is-active" data-pref-switch="東京都" aria-selected="true">
+          東京都（{tokyoList.length}区市町村）
         </button>
-        <button type="button" class="pref-tab" data-pref-switch="東京都" aria-selected="false">
-          東京都（{tokyoList.length}区）
+        <button type="button" class="pref-tab" data-pref-switch="神奈川県" aria-selected="false">
+          神奈川県（{kanagawaList.length}市町村）
         </button>
       </div>
 
       <form id="quick-jump-form" class="quick-jump">
         <select id="quick-city" class="quick-select" aria-label="自治体を選択">
-          {kanagawaList.map((city) => (
+          {tokyoList.map((city) => (
             <option value={city.slug}>{city.name}</option>
           ))}
         </select>
@@ -136,15 +136,15 @@ const searchIndex = rules.map((rule) => {
   <section id="cities" class="card">
     <h2>自治体から探す</h2>
     <div class="pref-tabs" role="tablist" aria-label="表示する都県を切り替え">
-      <button type="button" class="pref-tab is-active" data-pref-switch="神奈川県" aria-selected="true">
-        神奈川県（全{kanagawaList.length}市町村）
-      </button>
-      <button type="button" class="pref-tab" data-pref-switch="東京都" aria-selected="false">
+      <button type="button" class="pref-tab is-active" data-pref-switch="東京都" aria-selected="true">
         東京都（全{tokyoList.length}区市町村）
+      </button>
+      <button type="button" class="pref-tab" data-pref-switch="神奈川県" aria-selected="false">
+        神奈川県（全{kanagawaList.length}市町村）
       </button>
     </div>
 
-    <div id="cities-panel-kanagawa" class="grid-3" data-pref-panel="神奈川県">
+    <div id="cities-panel-kanagawa" class="grid-3 is-hidden" data-pref-panel="神奈川県">
       {kanagawaList.map((city) => (
         <a href={`/${city.slug}/`} class="link-tile">
           <div class="city-tile-head">
@@ -159,7 +159,7 @@ const searchIndex = rules.map((rule) => {
       ))}
     </div>
 
-    <div id="cities-panel-tokyo" class="grid-3 is-hidden" data-pref-panel="東京都">
+    <div id="cities-panel-tokyo" class="grid-3" data-pref-panel="東京都">
       {tokyoList.map((city) => (
         <a href={`/${city.slug}/`} class="link-tile">
           <div class="city-tile-head">
@@ -248,11 +248,11 @@ const searchIndex = rules.map((rule) => {
   <section class="card">
     <h2>自治体 × 品目 収集可否マトリクス（早見表）</h2>
     <div class="pref-tabs" role="tablist" aria-label="早見表の都県を切り替え">
-      <button type="button" class="pref-tab is-active" data-pref-switch="神奈川県" aria-selected="true">
-        神奈川県（{kanagawaList.length}市町村）
-      </button>
-      <button type="button" class="pref-tab" data-pref-switch="東京都" aria-selected="false">
+      <button type="button" class="pref-tab is-active" data-pref-switch="東京都" aria-selected="true">
         東京都（{tokyoList.length}区市町村）
+      </button>
+      <button type="button" class="pref-tab" data-pref-switch="神奈川県" aria-selected="false">
+        神奈川県（{kanagawaList.length}市町村）
       </button>
     </div>
 
@@ -262,7 +262,7 @@ const searchIndex = rules.map((rule) => {
           自治体を選んで品目を一覧表示：
         </label>
         <select id="matrix-mobile-city" class="quick-select" aria-label="早見表で表示する自治体">
-          {kanagawaList.map((c) => (
+          {tokyoList.map((c) => (
             <option value={c.slug}>{c.name}</option>
           ))}
         </select>
@@ -270,7 +270,7 @@ const searchIndex = rules.map((rule) => {
 
       <div id="matrix-mobile-list" class="matrix-mobile-list">
         {items.map((item) => {
-          const defaultCity = municipalities[0];
+          const defaultCity = tokyoList[0] ?? municipalities[0];
           const rule = rules.find(
             (r) => r.municipalitySlug === defaultCity.slug && r.itemSlug === item.slug
           );
@@ -292,8 +292,8 @@ const searchIndex = rules.map((rule) => {
       </div>
 
       <div style="margin-top:10px; text-align:right;">
-        <a id="matrix-mobile-city-link" href={`/${municipalities[0].slug}/`} style="font-size:0.86rem; font-weight:700;">
-          {municipalities[0].name}の解説ページへ →
+        <a id="matrix-mobile-city-link" href={`/${(tokyoList[0] ?? municipalities[0]).slug}/`} style="font-size:0.86rem; font-weight:700;">
+          {(tokyoList[0] ?? municipalities[0]).name}の解説ページへ →
         </a>
       </div>
     </div>
@@ -304,7 +304,7 @@ const searchIndex = rules.map((rule) => {
           <tr>
             <th>品目</th>
             {municipalities.map((city) => (
-              <th data-pref-col={city.prefecture} class={city.prefecture === '東京都' ? 'is-hidden' : ''}>
+              <th data-pref-col={city.prefecture} class={city.prefecture === '神奈川県' ? 'is-hidden' : ''}>
                 <a href={`/${city.slug}/`}>{city.name}</a>
               </th>
             ))}
@@ -325,7 +325,7 @@ const searchIndex = rules.map((rule) => {
                   (r) => r.municipalitySlug === city.slug && r.itemSlug === item.slug
                 );
                 return (
-                  <td data-pref-col={city.prefecture} class={city.prefecture === '東京都' ? 'is-hidden' : ''}>
+                  <td data-pref-col={city.prefecture} class={city.prefecture === '神奈川県' ? 'is-hidden' : ''}>
                     <a href={`/${city.slug}/${item.slug}/`}>
                       {rule?.isCollectible ? (
                         <span class="badge badge-success">条件付/可</span>
