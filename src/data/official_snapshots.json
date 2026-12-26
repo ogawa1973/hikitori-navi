@@ -1,0 +1,30 @@
+{
+  "yokohama": {
+    "hash": "351666d127c15367f893d5496ac367dccf641bf81a5b79e203b86ef2e9d06c08",
+    "checkedAt": "2026-12-26"
+  },
+  "kawasaki": {
+    "hash": "703eee5cb9b2abad6674426b1275062ddf995f9870b91fc9a6160e2df5f8e469",
+    "checkedAt": "2026-12-26"
+  },
+  "yokosuka": {
+    "hash": "cfb7f5df12dbb70ccc9edbf09855568bb7e732e79059863b163e3ee3bb1c5bb5",
+    "checkedAt": "2026-12-26"
+  },
+  "hiratsuka": {
+    "hash": "aeed4b06fb29ad7f83fdb6225bafec706a0c1fac65f61768c3230bea96316749",
+    "checkedAt": "2026-12-26"
+  },
+  "chigasaki": {
+    "hash": "e56aff35e636eff759d1d74cbe0ed2f3be7b926ed9646f1aae4fd912c1cd72b5",
+    "checkedAt": "2026-12-26"
+  },
+  "zama": {
+    "hash": "6e994c27bfa09520df7b1a206d12eb55f53867bc4eb2eb6c7896d44ff57aee3d",
+    "checkedAt": "2026-12-26"
+  },
+  "minamiashigara": {
+    "hash": "49d98cb589d2438969b60bdb38a05620056f5d2320290def34c6dd5d9f43d6ca",
+    "checkedAt": "2026-12-26"
+  }
+}
