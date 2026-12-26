@@ -49,13 +49,13 @@ const searchIndex = rules.map((rule) => {
 
 <BaseLayout
   title="手放すナビ（引取りガイド）"
-  description="神奈川県 全33市町村＋東京都12区（世田谷・大田・品川・目黒・渋谷・新宿・杉並・中野・港・中央・千代田・文京）の自治体公式ごみルールと持ち込み先を比較。"
+  description="神奈川県 全33市町村＋東京都23区の自治体公式ごみルールと特殊ゴミ持ち込み先を比較。"
   canonicalPath="/"
 >
   <section class="card hero-card">
     <div class="hero-grid">
       <div>
-        <span class="badge badge-neutral">神奈川県 全33市町村 ＋ 東京都{tokyoList.length}区（{totalPages}ガイド）</span>
+        <span class="badge badge-neutral">神奈川県 全33市町村 ＋ 東京都 全23区（{totalPages}ガイド）</span>
         <h1 style="margin-top: 10px;">「これ、自治体で捨てられる？」がすぐわかる処分ナビ</h1>
         <p style="margin-bottom: 0; color: var(--text-muted);">
           自治体で捨てられるゴミ（燃やす・燃えない・粗大ごみ等）か、自治体で収集できない特殊ゴミ（持ち込み・回収が必要）かを神奈川・東京の公式ルールで一発判定。近隣の持ち込み先や処分ルートも中立に比較しています。
@@ -140,7 +140,7 @@ const searchIndex = rules.map((rule) => {
         神奈川県（全{kanagawaList.length}市町村）
       </button>
       <button type="button" class="pref-tab" data-pref-switch="東京都" aria-selected="false">
-        東京都（{tokyoList.length}区・順次拡大中）
+        東京都（全{tokyoList.length}区）
       </button>
     </div>
 

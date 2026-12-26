@@ -403,5 +403,104 @@
     "officialWastePortal": "https://www.city.bunkyo.lg.jp/kurashi/gomi/",
     "department": "文京清掃事務所（粗大ごみ受付センター）",
     "phone": "03-5296-7000"
+  },
+  {
+    "slug": "nerima",
+    "name": "練馬区",
+    "prefecture": "東京都",
+    "populationNote": "特別区・人口約75万人（30cm角超が粗大ごみ）",
+    "officialWastePortal": "https://www.city.nerima.tokyo.jp/kurashi/gomi/",
+    "department": "清掃リサイクル課（練馬清掃事務所）",
+    "phone": "03-3992-7141"
+  },
+  {
+    "slug": "toshima",
+    "name": "豊島区",
+    "prefecture": "東京都",
+    "populationNote": "特別区・人口約30万人（30cm超が粗大ごみ）",
+    "officialWastePortal": "https://www.city.toshima.lg.jp/kurashi/gomi/",
+    "department": "豊島清掃事務所（粗大ごみ受付センター）",
+    "phone": "03-6633-2211"
+  },
+  {
+    "slug": "itabashi",
+    "name": "板橋区",
+    "prefecture": "東京都",
+    "populationNote": "特別区・人口約58万人（指定袋に入る布団は可燃ごみ可）",
+    "officialWastePortal": "https://www.city.itabashi.tokyo.jp/kurashi/gomi/",
+    "department": "板橋東・西清掃事務所（粗大ごみ受付センター）",
+    "phone": "03-6747-9353"
+  },
+  {
+    "slug": "kita",
+    "name": "北区",
+    "prefecture": "東京都",
+    "populationNote": "特別区・人口約35万人（小型家電は他の不燃と別袋）",
+    "officialWastePortal": "https://www.city.kita.tokyo.jp/kurashi/gomi/",
+    "department": "北区清掃事務所（粗大ごみ受付センター）",
+    "phone": "03-6746-5533"
+  },
+  {
+    "slug": "arakawa",
+    "name": "荒川区",
+    "prefecture": "東京都",
+    "populationNote": "特別区・人口約22万人（蛍光灯は施設拠点回収等）",
+    "officialWastePortal": "https://www.city.arakawa.tokyo.jp/kurashi/gomi/",
+    "department": "清掃リサイクル推進課（粗大ごみ受付センター）",
+    "phone": "03-6420-3353"
+  },
+  {
+    "slug": "taito",
+    "name": "台東区",
+    "prefecture": "東京都",
+    "populationNote": "特別区・人口約21万人（少量の園芸用土を区で定期回収）",
+    "officialWastePortal": "https://www.city.taito.lg.jp/kurashi/gomi/",
+    "department": "台東清掃事務所（粗大ごみ受付センター）",
+    "phone": "03-6747-5111"
+  },
+  {
+    "slug": "sumida",
+    "name": "墨田区",
+    "prefecture": "東京都",
+    "populationNote": "特別区・人口約28万人（蛍光灯ピックアップ／膨張電池は事務所手渡し）",
+    "officialWastePortal": "https://www.city.sumida.lg.jp/kurashi/gomi/",
+    "department": "すみだ清掃事務所（粗大ごみ受付センター）",
+    "phone": "03-6417-0074"
+  },
+  {
+    "slug": "koto",
+    "name": "江東区",
+    "prefecture": "東京都",
+    "populationNote": "特別区・人口約53万人（新木場に家電指定引取場所あり）",
+    "officialWastePortal": "https://www.city.koto.lg.jp/kurashi/gomi/",
+    "department": "江東区清掃事務所（清掃リサイクル課）",
+    "phone": "03-3644-6216"
+  },
+  {
+    "slug": "adachi",
+    "name": "足立区",
+    "prefecture": "東京都",
+    "populationNote": "特別区・人口約69万人（足立清掃事務所で園芸土の無料持込可）",
+    "officialWastePortal": "https://www.city.adachi.tokyo.jp/kurashi/gomi/",
+    "department": "足立清掃事務所（清掃リサイクル課）",
+    "phone": "03-3853-2141"
+  },
+  {
+    "slug": "katsushika",
+    "name": "葛飾区",
+    "prefecture": "東京都",
+    "populationNote": "特別区・人口約45万人（30cm超が粗大ごみ）",
+    "officialWastePortal": "https://www.city.katsushika.lg.jp/kurashi/1000046/",
+    "department": "葛飾区清掃事務所（粗大ごみ受付センター）",
+    "phone": "0570-099-799"
+  },
+  {
+    "slug": "edogawa",
+    "name": "江戸川区",
+    "prefecture": "東京都",
+    "populationNote": "特別区・人口約69万人（2026年4月より充電池も「燃やさないごみ」可）",
+    "officialWastePortal": "https://www.city.edogawa.tokyo.jp/kurashi/gomi/",
+    "department": "環境部清掃課（粗大ごみ受付センター）",
+    "phone": "03-6744-5700"
   }
 ]
