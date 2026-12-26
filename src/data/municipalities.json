@@ -169,5 +169,131 @@
     "officialWastePortal": "https://www.city.minamiashigara.kanagawa.jp/kurashi/gomi/",
     "department": "南足柄市環境課環境衛生班",
     "phone": "0465-73-8059"
+  },
+  {
+    "slug": "oiso",
+    "name": "大磯町",
+    "prefecture": "神奈川県",
+    "populationNote": "中郡・湘南エリア（美化センター直接搬入可）",
+    "officialWastePortal": "https://www.town.oiso.kanagawa.jp/kurashi/kankyo/gomi/",
+    "department": "環境課 廃棄物係（大磯町美化センター）",
+    "phone": "0463-72-4438"
+  },
+  {
+    "slug": "ninomiya",
+    "name": "二宮町",
+    "prefecture": "神奈川県",
+    "populationNote": "中郡・湘南西部エリア（寝具類・金属の別収集あり）",
+    "officialWastePortal": "https://www.town.ninomiya.kanagawa.jp/kurashi/gomi/",
+    "department": "生活環境課 生活環境班",
+    "phone": "0463-71-5879"
+  },
+  {
+    "slug": "samukawa",
+    "name": "寒川町",
+    "prefecture": "神奈川県",
+    "populationNote": "高座郡・湘南中央エリア（可燃粗大ごみ区分あり）",
+    "officialWastePortal": "https://www.town.samukawa.kanagawa.jp/kurashi/gomi/",
+    "department": "環境課 資源廃棄物担当",
+    "phone": "0467-74-1111"
+  },
+  {
+    "slug": "hayama",
+    "name": "葉山町",
+    "prefecture": "神奈川県",
+    "populationNote": "三浦郡・湘南三浦エリア（クリーンセンター）",
+    "officialWastePortal": "https://www.town.hayama.lg.jp/soshiki/clean/",
+    "department": "葉山町クリーンセンター",
+    "phone": "046-876-1153"
+  },
+  {
+    "slug": "aikawa",
+    "name": "愛川町",
+    "prefecture": "神奈川県",
+    "populationNote": "愛甲郡・県央エリア（美化プラントでタイヤ・バッテリー有料受入）",
+    "officialWastePortal": "https://www.town.aikawa.kanagawa.jp/kurashi/gomi_kankyo/",
+    "department": "環境課 廃棄物対策班（愛川町美化プラント）",
+    "phone": "046-281-2258"
+  },
+  {
+    "slug": "hakone",
+    "name": "箱根町",
+    "prefecture": "神奈川県",
+    "populationNote": "足柄下郡・県西観光エリア（箱根町環境センター）",
+    "officialWastePortal": "https://www.town.hakone.kanagawa.jp/www/genre/1000100000060/index.html",
+    "department": "箱根町環境センター",
+    "phone": "0460-83-6596"
+  },
+  {
+    "slug": "manazuru",
+    "name": "真鶴町",
+    "prefecture": "神奈川県",
+    "populationNote": "足柄下郡・県西沿岸エリア（湯河原美化センター共同処理）",
+    "officialWastePortal": "https://www.manazuru.kanagawa.jp/kurashi/gomi/",
+    "department": "税務町民課 町民生活係",
+    "phone": "0465-68-1131"
+  },
+  {
+    "slug": "yugawara",
+    "name": "湯河原町",
+    "prefecture": "神奈川県",
+    "populationNote": "足柄下郡・県西温泉エリア（第4木曜に充電池拠点回収）",
+    "officialWastePortal": "https://www.town.yugawara.kanagawa.jp/soshiki/14/",
+    "department": "環境課（湯河原美化センター）",
+    "phone": "0465-63-2111"
+  },
+  {
+    "slug": "kaisei",
+    "name": "開成町",
+    "prefecture": "神奈川県",
+    "populationNote": "足柄上郡・県西エリア（30cm以上が粗大ごみ基準）",
+    "officialWastePortal": "https://www.town.kaisei.kanagawa.jp/kurashi/gomi/",
+    "department": "開成町役場 環境課",
+    "phone": "0465-84-0314"
+  },
+  {
+    "slug": "oi",
+    "name": "大井町",
+    "prefecture": "神奈川県",
+    "populationNote": "足柄上郡・県西エリア（足柄東部清掃組合・有害ごみ特定場所）",
+    "officialWastePortal": "https://www.town.oi.kanagawa.jp/site/gomi/",
+    "department": "生活環境課 環境担当",
+    "phone": "0465-85-5010"
+  },
+  {
+    "slug": "nakai",
+    "name": "中井町",
+    "prefecture": "神奈川県",
+    "populationNote": "足柄上郡・県西エリア（足柄東部清掃組合エリア）",
+    "officialWastePortal": "https://www.town.nakai.kanagawa.jp/kurashi/gomi_kankyo/",
+    "department": "産業環境課 環境班",
+    "phone": "0465-81-1115"
+  },
+  {
+    "slug": "matsuda",
+    "name": "松田町",
+    "prefecture": "神奈川県",
+    "populationNote": "足柄上郡・県西エリア（タイヤ・バッテリー粗大ごみ特例あり）",
+    "officialWastePortal": "https://www.town.matsuda.kanagawa.jp/site/gomi/",
+    "department": "環境上下水道課 環境公園係",
+    "phone": "0465-83-1221"
+  },
+  {
+    "slug": "yamakita",
+    "name": "山北町",
+    "prefecture": "神奈川県",
+    "populationNote": "足柄上郡・県西山間エリア（足柄西部環境センター）",
+    "officialWastePortal": "https://www.town.yamakita.kanagawa.jp/category/2-1-0-0-0.html",
+    "department": "環境課 生活環境班",
+    "phone": "0465-75-3656"
+  },
+  {
+    "slug": "kiyokawa",
+    "name": "清川村",
+    "prefecture": "神奈川県",
+    "populationNote": "愛甲郡・県央山間エリア（神奈川県唯一の村）",
+    "officialWastePortal": "https://www.town.kiyokawa.kanagawa.jp/soshiki/kankyo/",
+    "department": "環境上下水道課 環境係",
+    "phone": "046-288-3862"
   }
 ]

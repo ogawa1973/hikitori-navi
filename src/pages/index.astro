@@ -47,16 +47,16 @@ const searchIndex = rules.map((rule) => {
 
 <BaseLayout
   title="手放すナビ（引取りガイド）"
-  description="神奈川県 全19市（横浜・川崎・相模原・藤沢・横須賀・平塚・厚木・海老名・鎌倉・茅ヶ崎・大和・小田原・秦野・座間・伊勢原・綾瀬・逗子・三浦・南足柄）の特殊ゴミ公式ルールと持ち込み先を比較。"
+  description="神奈川県 全33市町村（19市・13町・1村）の自治体公式ごみルールと特殊ゴミ持ち込み先を比較。"
   canonicalPath="/"
 >
   <section class="card hero-card">
     <div class="hero-grid">
       <div>
-        <span class="badge badge-neutral">神奈川県 全19市対応（{totalPages}ガイド）</span>
+        <span class="badge badge-neutral">神奈川県 全33市町村対応（{totalPages}ガイド）</span>
         <h1 style="margin-top: 10px;">「これ、自治体で捨てられる？」がすぐわかる処分ナビ</h1>
         <p style="margin-bottom: 0; color: var(--text-muted);">
-          自治体で捨てられるゴミ（燃やす・燃えない・粗大ごみ等）か、自治体で収集できない特殊ゴミ（持ち込み・回収が必要）かを公式ルールで一発判定。近隣の持ち込み先や処分ルートも中立に比較しています。
+          自治体で捨てられるゴミ（燃やす・燃えない・粗大ごみ等）か、自治体で収集できない特殊ゴミ（持ち込み・回収が必要）かを全33市町村の公式ルールで一発判定。近隣の持ち込み先や処分ルートも中立に比較しています。
         </p>
       </div>
       <div class="hero-visual">
@@ -123,7 +123,7 @@ const searchIndex = rules.map((rule) => {
   </section>
 
   <section id="cities" class="card">
-    <h2>自治体から探す（神奈川県 全19市）</h2>
+    <h2>自治体から探す（神奈川県 全33市町村）</h2>
     <div class="grid-3">
       {municipalities.map((city) => (
         <a href={`/${city.slug}/`} class="link-tile">
