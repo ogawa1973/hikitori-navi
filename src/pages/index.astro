@@ -342,7 +342,7 @@ const searchIndex = rules.map((rule) => {
   </section>
 
   <section class="card">
-    <h2>自治体 × 品目 収集可否マトリクス（早見表）</h2>
+    <h2>📊 自治体ごとの16品目 早見チェック＆注目特例</h2>
     <div class="pref-tabs" role="tablist" aria-label="早見表の都県を切り替え">
       <button type="button" class="pref-tab is-active" data-pref-switch="東京都" aria-selected="true">
         東京都（{tokyoList.length}区市町村）
@@ -394,48 +394,37 @@ const searchIndex = rules.map((rule) => {
       </div>
     </div>
 
-    <div class="table-wrap matrix-desktop">
-      <table class="matrix-table">
-        <thead>
-          <tr>
-            <th>品目</th>
-            {municipalities.map((city) => (
-              <th data-pref-col={city.prefecture} class={city.prefecture === '神奈川県' ? 'is-hidden' : ''}>
-                <a href={`/${city.slug}/`}>{city.name}</a>
-              </th>
-            ))}
-          </tr>
-        </thead>
-        <tbody>
-          {items.map((item) => (
-            <tr>
-              <td>
-                <strong>
-                  <a href={`/items/${item.slug}/`}>
-                    {itemIcons[item.slug] ?? ''} {item.shortName}
-                  </a>
-                </strong>
-              </td>
-              {municipalities.map((city) => {
-                const rule = rules.find(
-                  (r) => r.municipalitySlug === city.slug && r.itemSlug === item.slug
-                );
-                return (
-                  <td data-pref-col={city.prefecture} class={city.prefecture === '神奈川県' ? 'is-hidden' : ''}>
-                    <a href={`/${city.slug}/${item.slug}/`}>
-                      {rule?.isCollectible ? (
-                        <span class="badge badge-success">条件付/可</span>
-                      ) : (
-                        <span class="badge badge-danger">収集不可</span>
-                      )}
-                    </a>
-                  </td>
-                );
-              })}
-            </tr>
-          ))}
-        </tbody>
-      </table>
+    <div class="special-highlights">
+      <h3>🔍 自治体によって差が出る「注目特例」まとめ</h3>
+      <div class="special-highlights-grid">
+        <div class="special-box">
+          <strong>🧱 ブロック・レンガが自治体出し可</strong>
+          <p class="meta-note" style="margin:0;">
+            <a href="/mitaka/blocks-bricks/">三鷹市</a>（40cm未満不燃可）、
+            <a href="/hamura/blocks-bricks/">羽村市</a>（粗大ごみ可）、
+            <a href="/kawasaki/blocks-bricks/">川崎市</a>（30cm未満可）
+          </p>
+        </div>
+        <div class="special-box">
+          <strong>🛋️ 布団が無料資源・可燃ごみ出し可</strong>
+          <p class="meta-note" style="margin:0;">
+            <a href="/kodaira/futon-carpet/">小平市</a>（古布類で無料資源）、
+            <a href="/hachioji/futon-carpet/">八王子市</a>・<a href="/machida/futon-carpet/">町田市</a>・<a href="/higashiyamato/futon-carpet/">東大和市</a>・<a href="/fussa/futon-carpet/">福生市</a>（袋入可燃可）
+          </p>
+        </div>
+        <div class="special-box">
+          <strong>🧯 スプレー缶の「穴あけ」ルール</strong>
+          <p class="meta-note" style="margin:0;">
+            東京・神奈川のほぼ全域は<strong>穴あけ不要</strong>（※<a href="/kozushima/batteries-spray-fluorescent/">神津島村</a>・<a href="/ogasawara/batteries-spray-fluorescent/">小笠原村</a>等は穴あけ要）
+          </p>
+        </div>
+        <div class="special-box">
+          <strong>🔋 モバイルバッテリーの回収窓口</strong>
+          <p class="meta-note" style="margin:0;">
+            <a href="/fuchu/mobile-battery/">府中市</a>・<a href="/hachioji/mobile-battery/">八王子市</a>等は有害ごみ収集可。<a href="/machida/mobile-battery/">町田市</a>・<a href="/yokohama/mobile-battery/">横浜市</a>等は回収BOX・協力店へ
+          </p>
+        </div>
+      </div>
     </div>
   </section>
 
