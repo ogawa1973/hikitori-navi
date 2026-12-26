@@ -49,13 +49,13 @@ const searchIndex = rules.map((rule) => {
 
 <BaseLayout
   title="手放すナビ（引取りガイド）"
-  description="神奈川県 全33市町村＋東京都6区（世田谷・大田・品川・目黒・渋谷・新宿）の自治体公式ごみルールと特殊ゴミ持ち込み先を比較。"
+  description="神奈川県 全33市町村＋東京都12区（世田谷・大田・品川・目黒・渋谷・新宿・杉並・中野・港・中央・千代田・文京）の自治体公式ごみルールと持ち込み先を比較。"
   canonicalPath="/"
 >
   <section class="card hero-card">
     <div class="hero-grid">
       <div>
-        <span class="badge badge-neutral">神奈川県 全33市町村 ＋ 東京都6区（{totalPages}ガイド）</span>
+        <span class="badge badge-neutral">神奈川県 全33市町村 ＋ 東京都{tokyoList.length}区（{totalPages}ガイド）</span>
         <h1 style="margin-top: 10px;">「これ、自治体で捨てられる？」がすぐわかる処分ナビ</h1>
         <p style="margin-bottom: 0; color: var(--text-muted);">
           自治体で捨てられるゴミ（燃やす・燃えない・粗大ごみ等）か、自治体で収集できない特殊ゴミ（持ち込み・回収が必要）かを神奈川・東京の公式ルールで一発判定。近隣の持ち込み先や処分ルートも中立に比較しています。
@@ -84,18 +84,20 @@ const searchIndex = rules.map((rule) => {
         <div id="search-results" class="search-results" aria-live="polite"></div>
       </div>
 
+      <div class="pref-tabs" style="margin-top: 12px; margin-bottom: 0;" role="tablist" aria-label="対象都県を選択">
+        <button type="button" class="pref-tab is-active" data-pref-switch="神奈川県" aria-selected="true">
+          神奈川県（{kanagawaList.length}市町村）
+        </button>
+        <button type="button" class="pref-tab" data-pref-switch="東京都" aria-selected="false">
+          東京都（{tokyoList.length}区）
+        </button>
+      </div>
+
       <form id="quick-jump-form" class="quick-jump">
         <select id="quick-city" class="quick-select" aria-label="自治体を選択">
-          <optgroup label="神奈川県（33市町村）">
-            {kanagawaList.map((city) => (
-              <option value={city.slug}>{city.name}</option>
-            ))}
-          </optgroup>
-          <optgroup label="東京都（23区・順次拡大）">
-            {tokyoList.map((city) => (
-              <option value={city.slug}>{city.name}</option>
-            ))}
-          </optgroup>
+          {kanagawaList.map((city) => (
+            <option value={city.slug}>{city.name}</option>
+          ))}
         </select>
         <select id="quick-item" class="quick-select" aria-label="品目を選択">
           {items.map((item) => (
@@ -132,29 +134,33 @@ const searchIndex = rules.map((rule) => {
   </section>
 
   <section id="cities" class="card">
-    <h2>自治体から探す（神奈川県・東京都）</h2>
-    {tokyoList.length > 0 && (
-      <>
-        <h3 style="margin-top: 6px; margin-bottom: 10px; color: var(--primary-dark);">東京都（{tokyoList.length}区・順次拡大中）</h3>
-        <div class="grid-3" style="margin-bottom: 20px;">
-          {tokyoList.map((city) => (
-            <a href={`/${city.slug}/`} class="link-tile">
-              <div class="city-tile-head">
-                <CityIconSvg slug={city.slug} />
-                <div>
-                  <span class="badge badge-neutral" style="margin-bottom: 3px;">{city.prefecture}</span>
-                  <span class="link-tile-title" style="margin-bottom: 0;">{city.name}</span>
-                </div>
-              </div>
-              <span class="link-tile-meta">{city.populationNote}</span>
-            </a>
-          ))}
-        </div>
-      </>
-    )}
-    <h3 style="margin-top: 6px; margin-bottom: 10px; color: var(--primary-dark);">神奈川県（全{kanagawaList.length}市町村）</h3>
-    <div class="grid-3">
+    <h2>自治体から探す</h2>
+    <div class="pref-tabs" role="tablist" aria-label="表示する都県を切り替え">
+      <button type="button" class="pref-tab is-active" data-pref-switch="神奈川県" aria-selected="true">
+        神奈川県（全{kanagawaList.length}市町村）
+      </button>
+      <button type="button" class="pref-tab" data-pref-switch="東京都" aria-selected="false">
+        東京都（{tokyoList.length}区・順次拡大中）
+      </button>
+    </div>
+
+    <div id="cities-panel-kanagawa" class="grid-3" data-pref-panel="神奈川県">
       {kanagawaList.map((city) => (
+        <a href={`/${city.slug}/`} class="link-tile">
+          <div class="city-tile-head">
+            <CityIconSvg slug={city.slug} />
+            <div>
+              <span class="badge badge-neutral" style="margin-bottom: 3px;">{city.prefecture}</span>
+              <span class="link-tile-title" style="margin-bottom: 0;">{city.name}</span>
+            </div>
+          </div>
+          <span class="link-tile-meta">{city.populationNote}</span>
+        </a>
+      ))}
+    </div>
+
+    <div id="cities-panel-tokyo" class="grid-3 is-hidden" data-pref-panel="東京都">
+      {tokyoList.map((city) => (
         <a href={`/${city.slug}/`} class="link-tile">
           <div class="city-tile-head">
             <CityIconSvg slug={city.slug} />
@@ -241,23 +247,24 @@ const searchIndex = rules.map((rule) => {
 
   <section class="card">
     <h2>自治体 × 品目 収集可否マトリクス（早見表）</h2>
+    <div class="pref-tabs" role="tablist" aria-label="早見表の都県を切り替え">
+      <button type="button" class="pref-tab is-active" data-pref-switch="神奈川県" aria-selected="true">
+        神奈川県（{kanagawaList.length}市町村）
+      </button>
+      <button type="button" class="pref-tab" data-pref-switch="東京都" aria-selected="false">
+        東京都（{tokyoList.length}区）
+      </button>
+    </div>
 
     <div class="matrix-mobile">
       <div class="matrix-mobile-controls">
         <label for="matrix-mobile-city" style="font-size:0.85rem; font-weight:700; color:var(--text-muted);">
-          自治体を選んで10品目を一覧表示：
+          自治体を選んで品目を一覧表示：
         </label>
         <select id="matrix-mobile-city" class="quick-select" aria-label="早見表で表示する自治体">
-          <optgroup label="神奈川県（33市町村）">
-            {kanagawaList.map((c) => (
-              <option value={c.slug}>{c.name}</option>
-            ))}
-          </optgroup>
-          <optgroup label="東京都（23区・順次拡大）">
-            {tokyoList.map((c) => (
-              <option value={c.slug}>{c.name}</option>
-            ))}
-          </optgroup>
+          {kanagawaList.map((c) => (
+            <option value={c.slug}>{c.name}</option>
+          ))}
         </select>
       </div>
 
@@ -297,7 +304,9 @@ const searchIndex = rules.map((rule) => {
           <tr>
             <th>品目</th>
             {municipalities.map((city) => (
-              <th><a href={`/${city.slug}/`}>{city.name}</a></th>
+              <th data-pref-col={city.prefecture} class={city.prefecture === '東京都' ? 'is-hidden' : ''}>
+                <a href={`/${city.slug}/`}>{city.name}</a>
+              </th>
             ))}
           </tr>
         </thead>
@@ -316,7 +325,7 @@ const searchIndex = rules.map((rule) => {
                   (r) => r.municipalitySlug === city.slug && r.itemSlug === item.slug
                 );
                 return (
-                  <td>
+                  <td data-pref-col={city.prefecture} class={city.prefecture === '東京都' ? 'is-hidden' : ''}>
                     <a href={`/${city.slug}/${item.slug}/`}>
                       {rule?.isCollectible ? (
                         <span class="badge badge-success">条件付/可</span>
@@ -392,6 +401,44 @@ const searchIndex = rules.map((rule) => {
 
     matrixMobileCity?.addEventListener('change', (e) => {
       renderMobileMatrix(e.target.value);
+    });
+
+    function switchPrefecture(pref) {
+      document.querySelectorAll('[data-pref-switch]').forEach((btn) => {
+        const active = btn.getAttribute('data-pref-switch') === pref;
+        btn.classList.toggle('is-active', active);
+        btn.setAttribute('aria-selected', active ? 'true' : 'false');
+      });
+
+      document.querySelectorAll('[data-pref-panel]').forEach((panel) => {
+        const show = panel.getAttribute('data-pref-panel') === pref;
+        panel.classList.toggle('is-hidden', !show);
+      });
+
+      document.querySelectorAll('[data-pref-col]').forEach((cell) => {
+        const show = cell.getAttribute('data-pref-col') === pref;
+        cell.classList.toggle('is-hidden', !show);
+      });
+
+      const filtered = municipalities.filter((m) => m.prefecture === pref);
+      const optionsHtml = filtered
+        .map((c) => `<option value="${c.slug}">${c.name}</option>`)
+        .join('');
+
+      if (quickCity) {
+        quickCity.innerHTML = optionsHtml;
+      }
+      if (matrixMobileCity && filtered.length > 0) {
+        matrixMobileCity.innerHTML = optionsHtml;
+        renderMobileMatrix(filtered[0].slug);
+      }
+    }
+
+    document.querySelectorAll('[data-pref-switch]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const pref = btn.getAttribute('data-pref-switch');
+        if (pref) switchPrefecture(pref);
+      });
     });
 
     function renderResults(query) {

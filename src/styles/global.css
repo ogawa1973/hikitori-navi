@@ -682,6 +682,42 @@ th {
   display: none;
 }
 
+.pref-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 14px;
+}
+
+.pref-tab {
+  appearance: none;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--text-muted);
+  font-family: inherit;
+  font-size: 0.9rem;
+  font-weight: 700;
+  padding: 8px 16px;
+  border-radius: 999px;
+  cursor: pointer;
+  transition: all 0.15s;
+}
+
+.pref-tab:hover {
+  border-color: var(--primary);
+  color: var(--primary);
+}
+
+.pref-tab.is-active {
+  background: var(--primary);
+  border-color: var(--primary);
+  color: #fff;
+}
+
+.is-hidden {
+  display: none !important;
+}
+
 .matrix-mobile-controls {
   display: flex;
   flex-direction: column;

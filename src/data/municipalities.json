@@ -349,5 +349,59 @@
     "officialWastePortal": "https://www.city.shinjuku.lg.jp/seikatsu/index02_01.html",
     "department": "新宿清掃事務所（粗大ごみ受付センター）",
     "phone": "03-5304-8080"
+  },
+  {
+    "slug": "suginami",
+    "name": "杉並区",
+    "prefecture": "東京都",
+    "populationNote": "特別区・人口約59万人（乾電池要絶縁／30cm超が粗大ごみ）",
+    "officialWastePortal": "https://www.city.suginami.tokyo.jp/kurashi/gomi/",
+    "department": "杉並清掃事務所（杉並区粗大ごみ受付センター）",
+    "phone": "03-5296-5300"
+  },
+  {
+    "slug": "nakano",
+    "name": "中野区",
+    "prefecture": "東京都",
+    "populationNote": "特別区・人口約34万人（乾電池・蛍光灯は拠点回収）",
+    "officialWastePortal": "https://www.city.tokyo-nakano.lg.jp/kurashi/gomi/",
+    "department": "中野区清掃事務所（粗大ごみ受付センター）",
+    "phone": "03-5715-2255"
+  },
+  {
+    "slug": "minato",
+    "name": "港区",
+    "prefecture": "東京都",
+    "populationNote": "特別区・人口約26万人（指定袋に入る布団は可燃ごみ可）",
+    "officialWastePortal": "https://www.city.minato.tokyo.jp/kankyou/gomi/",
+    "department": "みなとリサイクル清掃事務所（粗大ごみ受付センター）",
+    "phone": "03-6747-9253"
+  },
+  {
+    "slug": "chuo",
+    "name": "中央区",
+    "prefecture": "東京都",
+    "populationNote": "特別区・人口約18万人（土曜に園芸用土リサイクル拠点回収）",
+    "officialWastePortal": "https://www.city.chuo.lg.jp/a0038/kurashi/gomi/",
+    "department": "中央清掃事務所（中央区粗大ごみ受付センター）",
+    "phone": "03-6833-2525"
+  },
+  {
+    "slug": "chiyoda",
+    "name": "千代田区",
+    "prefecture": "東京都",
+    "populationNote": "特別区・人口約6.8万人（乾電池・スプレー缶は月2回「蛍光管等」）",
+    "officialWastePortal": "https://www.city.chiyoda.lg.jp/koho/kurashi/gomi/",
+    "department": "千代田清掃事務所（粗大ごみ受付）",
+    "phone": "03-3251-0566"
+  },
+  {
+    "slug": "bunkyo",
+    "name": "文京区",
+    "prefecture": "東京都",
+    "populationNote": "特別区・人口約24万人（蛍光灯は拠点回収／布団45L袋でも粗大）",
+    "officialWastePortal": "https://www.city.bunkyo.lg.jp/kurashi/gomi/",
+    "department": "文京清掃事務所（粗大ごみ受付センター）",
+    "phone": "03-5296-7000"
   }
 ]
