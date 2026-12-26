@@ -7,6 +7,38 @@ const totalPages = rules.length;
 const kanagawaList = municipalities.filter((m) => m.prefecture === '神奈川県');
 const tokyoList = municipalities.filter((m) => m.prefecture === '東京都');
 
+const kanaRows = ['すべて', 'あ', 'か', 'さ', 'た', 'な', 'は', 'ま', 'や', 'ら', 'わ'];
+const kanaGroupMap: Record<string, string> = {
+  // あ行
+  aikawa: 'あ', akiruno: 'あ', akishima: 'あ', adachi: 'あ', arakawa: 'あ',
+  atsugi: 'あ', ayase: 'あ', aogashima: 'あ', inagi: 'あ', itabashi: 'あ',
+  isehara: 'あ', ebina: 'あ', edogawa: 'あ', ome: 'あ', oiso: 'あ',
+  oshima: 'あ', ota: 'あ', oi: 'あ', ogasawara: 'あ', okutama: 'あ', odawara: 'あ',
+  // か行
+  kaisei: 'か', katsushika: 'か', kamakura: 'か', kawasaki: 'か', kita: 'か',
+  kiyokawa: 'か', kiyose: 'か', kunitachi: 'か', koto: 'か', kozushima: 'か',
+  koganei: 'か', kokubunji: 'か', kodaira: 'か', komae: 'か',
+  // さ行
+  sagamihara: 'さ', zama: 'さ', samukawa: 'さ', shinagawa: 'さ', shibuya: 'さ',
+  shinjuku: 'さ', suginami: 'さ', zushi: 'さ', sumida: 'さ', setagaya: 'さ',
+  // た行
+  taito: 'た', tachikawa: 'た', tama: 'た', chuo: 'た', chigasaki: 'た',
+  chiyoda: 'た', chofu: 'た', toshima: 'た', 'toshima-mura': 'た',
+  // な行
+  nakai: 'な', nakano: 'な', niijima: 'な', nishitokyo: 'な', ninomiya: 'な', nerima: 'な',
+  // は行
+  hachioji: 'は', hachijo: 'は', hadano: 'は', hamura: 'は', hayama: 'は',
+  hakone: 'は', higashikurume: 'は', higashimurayama: 'は', higashiyamato: 'は',
+  hino: 'は', hinode: 'は', hinohara: 'は', hiratsuka: 'は', fujisawa: 'は',
+  fuchu: 'は', fussa: 'は', bunkyo: 'は',
+  // ま行
+  machida: 'ま', matsuda: 'ま', manazuru: 'ま', miura: 'ま', mizuho: 'ま',
+  mitaka: 'ま', minato: 'ま', miyake: 'ま', mikurajima: 'ま', musashino: 'ま',
+  musashimurayama: 'ま', meguro: 'ま',
+  // や行
+  yamakita: 'や', yamato: 'や', yugawara: 'や', yokosuka: 'や', yokohama: 'や',
+};
+
 const itemIcons: Record<string, string> = {
   'gardening-soil': '🌱',
   'blocks-bricks': '🧱',
@@ -144,9 +176,21 @@ const searchIndex = rules.map((rule) => {
       </button>
     </div>
 
+    <div class="kana-bar" role="group" aria-label="50音で自治体を絞り込み">
+      {kanaRows.map((row) => (
+        <button
+          type="button"
+          class={`kana-btn ${row === 'すべて' ? 'is-active' : ''}`}
+          data-kana-btn={row}
+        >
+          {row}
+        </button>
+      ))}
+    </div>
+
     <div id="cities-panel-kanagawa" class="grid-3 is-hidden" data-pref-panel="神奈川県">
       {kanagawaList.map((city) => (
-        <a href={`/${city.slug}/`} class="link-tile">
+        <a href={`/${city.slug}/`} class="link-tile" data-kana={kanaGroupMap[city.slug] ?? ''}>
           <div class="city-tile-head">
             <CityIconSvg slug={city.slug} />
             <div>
@@ -161,7 +205,7 @@ const searchIndex = rules.map((rule) => {
 
     <div id="cities-panel-tokyo" class="grid-3" data-pref-panel="東京都">
       {tokyoList.map((city) => (
-        <a href={`/${city.slug}/`} class="link-tile">
+        <a href={`/${city.slug}/`} class="link-tile" data-kana={kanaGroupMap[city.slug] ?? ''}>
           <div class="city-tile-head">
             <CityIconSvg slug={city.slug} />
             <div>
@@ -403,7 +447,43 @@ const searchIndex = rules.map((rule) => {
       renderMobileMatrix(e.target.value);
     });
 
+    let activePref = '東京都';
+
+    function updateKanaAvailability(pref) {
+      const panel = document.querySelector(`[data-pref-panel="${pref}"]`);
+      if (!panel) return;
+      const counts = {};
+      panel.querySelectorAll('[data-kana]').forEach((card) => {
+        const k = card.getAttribute('data-kana') || '';
+        counts[k] = (counts[k] || 0) + 1;
+      });
+      document.querySelectorAll('[data-kana-btn]').forEach((btn) => {
+        const row = btn.getAttribute('data-kana-btn');
+        btn.disabled = row !== 'すべて' && !counts[row];
+      });
+    }
+
+    function filterByKana(row) {
+      document.querySelectorAll('[data-kana-btn]').forEach((btn) => {
+        btn.classList.toggle('is-active', btn.getAttribute('data-kana-btn') === row);
+      });
+      document.querySelectorAll('[data-pref-panel] [data-kana]').forEach((card) => {
+        const match = row === 'すべて' || card.getAttribute('data-kana') === row;
+        card.classList.toggle('is-hidden', !match);
+      });
+    }
+
+    document.querySelectorAll('[data-kana-btn]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const row = btn.getAttribute('data-kana-btn');
+        if (row) filterByKana(row);
+      });
+    });
+
+    updateKanaAvailability(activePref);
+
     function switchPrefecture(pref) {
+      activePref = pref;
       document.querySelectorAll('[data-pref-switch]').forEach((btn) => {
         const active = btn.getAttribute('data-pref-switch') === pref;
         btn.classList.toggle('is-active', active);
@@ -414,6 +494,9 @@ const searchIndex = rules.map((rule) => {
         const show = panel.getAttribute('data-pref-panel') === pref;
         panel.classList.toggle('is-hidden', !show);
       });
+
+      updateKanaAvailability(pref);
+      filterByKana('すべて');
 
       document.querySelectorAll('[data-pref-col]').forEach((cell) => {
         const show = cell.getAttribute('data-pref-col') === pref;

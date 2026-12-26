@@ -268,12 +268,19 @@ th {
 
 .link-tile {
   display: block;
+  min-width: 0;
   background: var(--surface);
   border: 1px solid var(--border);
   border-radius: var(--radius);
   padding: 14px 16px;
   color: var(--text);
   transition: border-color 0.15s, transform 0.15s;
+}
+
+.link-tile .badge {
+  white-space: normal;
+  line-height: 1.35;
+  border-radius: 12px;
 }
 
 .link-tile:hover {
@@ -598,14 +605,16 @@ th {
 
 .item-tile-head {
   display: flex;
-  align-items: center;
+  align-items: flex-start;
   gap: 8px;
   margin-bottom: 6px;
+  min-width: 0;
 }
 
 .item-icon {
   font-size: 1.25rem;
-  line-height: 1;
+  line-height: 1.2;
+  flex-shrink: 0;
 }
 
 @media (max-width: 780px) {
@@ -772,6 +781,43 @@ th {
 .matrix-mobile-arrow {
   color: var(--text-muted);
   font-size: 0.85rem;
+}
+
+.kana-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 14px;
+}
+
+.kana-btn {
+  appearance: none;
+  border: 1px solid var(--border);
+  background: #f8fafc;
+  color: var(--text);
+  font-size: 0.84rem;
+  font-weight: 700;
+  padding: 6px 11px;
+  min-height: 36px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.15s, border-color 0.15s, color 0.15s;
+}
+
+.kana-btn:hover:not(:disabled) {
+  border-color: var(--primary);
+  color: var(--primary);
+}
+
+.kana-btn.is-active {
+  background: var(--primary);
+  border-color: var(--primary);
+  color: #fff;
+}
+
+.kana-btn:disabled {
+  opacity: 0.35;
+  cursor: not-allowed;
 }
 
 @media (max-width: 640px) {
