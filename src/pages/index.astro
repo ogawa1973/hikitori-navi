@@ -62,6 +62,7 @@ const searchIndex = rules.map((rule) => {
   const city = municipalities.find((m) => m.slug === rule.municipalitySlug)!;
   const item = items.find((i) => i.slug === rule.itemSlug)!;
   return {
+    municipalitySlug: city.slug,
     url: `/${city.slug}/${item.slug}/`,
     title: `${city.name} × ${item.name}`,
     status: rule.statusLabel,
@@ -129,18 +130,7 @@ const searchIndex = rules.map((rule) => {
     </div>
 
     <div class="search-panel">
-      <div class="search-input-wrap">
-        <input
-          id="guide-search"
-          type="search"
-          class="search-input"
-          placeholder="検索（例：世田谷 土、横浜 消火器、タイヤ）"
-          autocomplete="off"
-        />
-        <div id="search-results" class="search-results" aria-live="polite"></div>
-      </div>
-
-      <div class="pref-tabs" style="margin-top: 12px; margin-bottom: 0;" role="tablist" aria-label="対象都県を選択">
+      <div class="pref-tabs" style="margin-top: 0; margin-bottom: 10px;" role="tablist" aria-label="対象都県を選択">
         <button type="button" class="pref-tab is-active" data-pref-switch="東京都" aria-selected="true">
           東京都（{tokyoList.length}区市町村）
         </button>
@@ -149,7 +139,7 @@ const searchIndex = rules.map((rule) => {
         </button>
       </div>
 
-      <form id="quick-jump-form" class="quick-jump">
+      <form id="quick-jump-form" class="quick-jump" style="margin-top: 0;">
         <select id="quick-city" class="quick-select" aria-label="自治体を選択">
           {tokyoList.map((city) => (
             <option value={city.slug}>{city.name}</option>
@@ -162,6 +152,17 @@ const searchIndex = rules.map((rule) => {
         </select>
         <button type="submit" class="quick-btn">ルールを見る</button>
       </form>
+
+      <div class="search-input-wrap" style="margin-top: 12px;">
+        <input
+          id="guide-search"
+          type="search"
+          class="search-input"
+          placeholder="世田谷区で捨てたい品目を検索（例：土、消火器、モバイルバッテリー）"
+          autocomplete="off"
+        />
+        <div id="search-results" class="search-results" aria-live="polite"></div>
+      </div>
     </div>
   </section>
 
@@ -515,7 +516,20 @@ const searchIndex = rules.map((rule) => {
         matrixMobileCity.innerHTML = optionsHtml;
         renderMobileMatrix(filtered[0].slug);
       }
+      updateSearchContext();
     }
+
+    function updateSearchContext() {
+      if (!input || !quickCity) return;
+      const selectedOption = quickCity.options[quickCity.selectedIndex];
+      const cityName = selectedOption ? selectedOption.textContent : '選択中の自治体';
+      input.placeholder = `${cityName}で捨てたい品目を検索（例：土、消火器、モバイルバッテリー）`;
+      if (input.value.trim()) {
+        renderResults(input.value);
+      }
+    }
+
+    quickCity?.addEventListener('change', updateSearchContext);
 
     document.querySelectorAll('[data-pref-switch]').forEach((btn) => {
       btn.addEventListener('click', () => {
@@ -532,13 +546,19 @@ const searchIndex = rules.map((rule) => {
         return;
       }
 
+      const selectedCitySlug = quickCity?.value || '';
       const matches = searchIndex
-        .filter((entry) => terms.every((t) => entry.searchText.includes(t)))
+        .filter(
+          (entry) =>
+            (!selectedCitySlug || entry.municipalitySlug === selectedCitySlug) &&
+            terms.every((t) => entry.searchText.includes(t))
+        )
         .slice(0, 8);
 
       if (matches.length === 0) {
+        const cityName = quickCity?.options[quickCity.selectedIndex]?.textContent || '選択中の自治体';
         resultsEl.innerHTML =
-          '<div class="search-result-item"><span class="meta-note">該当するガイドが見つかりませんでした（例：「横浜 土」「消火器」などで検索）</span></div>';
+          `<div class="search-result-item"><span class="meta-note">${cityName}で該当する品目が見つかりませんでした（例：「土」「消火器」「自転車」などで検索）</span></div>`;
         resultsEl.classList.add('is-open');
         return;
       }
