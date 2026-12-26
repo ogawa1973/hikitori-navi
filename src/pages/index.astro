@@ -4,6 +4,8 @@ import CityIconSvg from '../components/CityIconSvg.astro';
 import { items, municipalities, rules, columns } from '../lib/data';
 
 const totalPages = rules.length;
+const kanagawaList = municipalities.filter((m) => m.prefecture === '神奈川県');
+const tokyoList = municipalities.filter((m) => m.prefecture === '東京都');
 
 const itemIcons: Record<string, string> = {
   'gardening-soil': '🌱',
@@ -47,16 +49,16 @@ const searchIndex = rules.map((rule) => {
 
 <BaseLayout
   title="手放すナビ（引取りガイド）"
-  description="神奈川県 全33市町村（19市・13町・1村）の自治体公式ごみルールと特殊ゴミ持ち込み先を比較。"
+  description="神奈川県 全33市町村＋東京都6区（世田谷・大田・品川・目黒・渋谷・新宿）の自治体公式ごみルールと特殊ゴミ持ち込み先を比較。"
   canonicalPath="/"
 >
   <section class="card hero-card">
     <div class="hero-grid">
       <div>
-        <span class="badge badge-neutral">神奈川県 全33市町村対応（{totalPages}ガイド）</span>
+        <span class="badge badge-neutral">神奈川県 全33市町村 ＋ 東京都6区（{totalPages}ガイド）</span>
         <h1 style="margin-top: 10px;">「これ、自治体で捨てられる？」がすぐわかる処分ナビ</h1>
         <p style="margin-bottom: 0; color: var(--text-muted);">
-          自治体で捨てられるゴミ（燃やす・燃えない・粗大ごみ等）か、自治体で収集できない特殊ゴミ（持ち込み・回収が必要）かを全33市町村の公式ルールで一発判定。近隣の持ち込み先や処分ルートも中立に比較しています。
+          自治体で捨てられるゴミ（燃やす・燃えない・粗大ごみ等）か、自治体で収集できない特殊ゴミ（持ち込み・回収が必要）かを神奈川・東京の公式ルールで一発判定。近隣の持ち込み先や処分ルートも中立に比較しています。
         </p>
       </div>
       <div class="hero-visual">
@@ -84,9 +86,16 @@ const searchIndex = rules.map((rule) => {
 
       <form id="quick-jump-form" class="quick-jump">
         <select id="quick-city" class="quick-select" aria-label="自治体を選択">
-          {municipalities.map((city) => (
-            <option value={city.slug}>{city.name}</option>
-          ))}
+          <optgroup label="神奈川県（33市町村）">
+            {kanagawaList.map((city) => (
+              <option value={city.slug}>{city.name}</option>
+            ))}
+          </optgroup>
+          <optgroup label="東京都（23区・順次拡大）">
+            {tokyoList.map((city) => (
+              <option value={city.slug}>{city.name}</option>
+            ))}
+          </optgroup>
         </select>
         <select id="quick-item" class="quick-select" aria-label="品目を選択">
           {items.map((item) => (
@@ -123,9 +132,29 @@ const searchIndex = rules.map((rule) => {
   </section>
 
   <section id="cities" class="card">
-    <h2>自治体から探す（神奈川県 全33市町村）</h2>
+    <h2>自治体から探す（神奈川県・東京都）</h2>
+    {tokyoList.length > 0 && (
+      <>
+        <h3 style="margin-top: 6px; margin-bottom: 10px; color: var(--primary-dark);">東京都（{tokyoList.length}区・順次拡大中）</h3>
+        <div class="grid-3" style="margin-bottom: 20px;">
+          {tokyoList.map((city) => (
+            <a href={`/${city.slug}/`} class="link-tile">
+              <div class="city-tile-head">
+                <CityIconSvg slug={city.slug} />
+                <div>
+                  <span class="badge badge-neutral" style="margin-bottom: 3px;">{city.prefecture}</span>
+                  <span class="link-tile-title" style="margin-bottom: 0;">{city.name}</span>
+                </div>
+              </div>
+              <span class="link-tile-meta">{city.populationNote}</span>
+            </a>
+          ))}
+        </div>
+      </>
+    )}
+    <h3 style="margin-top: 6px; margin-bottom: 10px; color: var(--primary-dark);">神奈川県（全{kanagawaList.length}市町村）</h3>
     <div class="grid-3">
-      {municipalities.map((city) => (
+      {kanagawaList.map((city) => (
         <a href={`/${city.slug}/`} class="link-tile">
           <div class="city-tile-head">
             <CityIconSvg slug={city.slug} />
@@ -219,9 +248,16 @@ const searchIndex = rules.map((rule) => {
           自治体を選んで10品目を一覧表示：
         </label>
         <select id="matrix-mobile-city" class="quick-select" aria-label="早見表で表示する自治体">
-          {municipalities.map((c) => (
-            <option value={c.slug}>{c.name}</option>
-          ))}
+          <optgroup label="神奈川県（33市町村）">
+            {kanagawaList.map((c) => (
+              <option value={c.slug}>{c.name}</option>
+            ))}
+          </optgroup>
+          <optgroup label="東京都（23区・順次拡大）">
+            {tokyoList.map((c) => (
+              <option value={c.slug}>{c.name}</option>
+            ))}
+          </optgroup>
         </select>
       </div>
 

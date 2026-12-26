@@ -6070,5 +6070,1065 @@
       "リサイクル料金＋収集運搬料が必要"
     ],
     "lastChecked": "2026-12-27"
+  },
+  {
+    "municipalitySlug": "setagaya",
+    "itemSlug": "gardening-soil",
+    "isCollectible": false,
+    "statusLabel": "区収集不可（販売店・園芸店・専門業者へ）",
+    "officialSummary": "土は区で収集・処理できません。購入した販売店・園芸店または専門の処理業者へご相談ください。",
+    "exceptions": [
+      "少量のプランター土も区収集不可",
+      "ホームセンターの購入時引き取り等を活用"
+    ],
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "municipalitySlug": "setagaya",
+    "itemSlug": "blocks-bricks",
+    "isCollectible": false,
+    "statusLabel": "区収集不可（建築廃材・処理困難物）",
+    "officialSummary": "コンクリートブロック・レンガ等の建築廃材は区で収集できません。販売店や専門の処理業者へ。",
+    "exceptions": [
+      "破片も区収集不可"
+    ],
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "municipalitySlug": "setagaya",
+    "itemSlug": "car-battery",
+    "isCollectible": false,
+    "statusLabel": "区収集不可（販売店・専門業者へ）",
+    "officialSummary": "自動車・バイク用のバッテリーは区で収集できません。購入店やカー用品店・専門交換業者へ。",
+    "exceptions": [
+      "モバイルバッテリー等も区収集不可"
+    ],
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "municipalitySlug": "setagaya",
+    "itemSlug": "tires",
+    "isCollectible": false,
+    "statusLabel": "区収集不可（販売店・清掃事務所へ相談）",
+    "officialSummary": "タイヤ（ホイール含む）は販売店へ引き取りを依頼してください。引取店がない場合は清掃事務所へ相談。",
+    "exceptions": [
+      "世田谷清掃事務所：03-3425-3111"
+    ],
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "municipalitySlug": "setagaya",
+    "itemSlug": "fire-extinguisher",
+    "isCollectible": false,
+    "statusLabel": "区収集不可（販売店・推進センターへ）",
+    "officialSummary": "消火器は不燃・粗大ごみに出せません。販売店へ引き取り依頼または消火器リサイクル推進センターへ。",
+    "exceptions": [
+      "特定窓口やゆうパック回収を利用"
+    ],
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "municipalitySlug": "setagaya",
+    "itemSlug": "pc-small-appliances",
+    "isCollectible": true,
+    "statusLabel": "30cm未満不燃／施設BOX・リネット連携あり",
+    "officialSummary": "30cm未満の小型家電（対象12品目）は不燃ごみや区内施設の回収BOXへ。PCは連携の宅配回収（リネットジャパン）利用可。",
+    "exceptions": [
+      "30cm超は粗大ごみ（03-5715-1133）"
+    ],
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "municipalitySlug": "setagaya",
+    "itemSlug": "motorcycle",
+    "isCollectible": false,
+    "statusLabel": "区収集不可（二輪車リサイクル・買取）",
+    "officialSummary": "バイク・原付は区で収集できません。二輪車リサイクル窓口または出張買取・廃車代行をご利用ください。",
+    "exceptions": [
+      "原付ナンバー返納は区役所窓口へ"
+    ],
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "municipalitySlug": "setagaya",
+    "itemSlug": "fireproof-safe",
+    "isCollectible": false,
+    "statusLabel": "耐火金庫等は区収集不可（販売店・清掃事務所相談）",
+    "officialSummary": "耐火金庫などは販売店へ引き取りを依頼してください。引取店が見つからない場合は清掃事務所へ相談。",
+    "exceptions": [
+      "玉川清掃事務所：03-3703-2638 / 砧：03-3290-2151"
+    ],
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "municipalitySlug": "setagaya",
+    "itemSlug": "piano",
+    "isCollectible": false,
+    "statusLabel": "区収集不可（専門買取・搬出業者へ）",
+    "officialSummary": "ピアノは区で収集できません。ピアノ専門買取業者等へ査定をご依頼ください。",
+    "exceptions": [
+      "大型電子ピアノ等の扱いは粗大ごみ受付へ確認"
+    ],
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "municipalitySlug": "setagaya",
+    "itemSlug": "spring-mattress",
+    "isCollectible": true,
+    "statusLabel": "粗大ごみ（30cm超・事前申込制）",
+    "officialSummary": "粗大ごみ受付センター（03-5715-1133／ネット）へ事前申込のうえ有料収集または持ち込み。",
+    "exceptions": [
+      "月〜土 8:00〜19:00受付"
+    ],
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "municipalitySlug": "setagaya",
+    "itemSlug": "small-appliances",
+    "isCollectible": true,
+    "statusLabel": "30cm未満は不燃／施設BOX可／30cm超は粗大",
+    "officialSummary": "一辺30cm未満は「不燃ごみ」または区内施設の「使用済小型電子機器回収ボックス」へ。30cm超は粗大ごみ。",
+    "exceptions": [
+      "世田谷区は30cm基準なので注意"
+    ],
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "municipalitySlug": "setagaya",
+    "itemSlug": "batteries-spray-fluorescent",
+    "isCollectible": true,
+    "statusLabel": "3品とも「不燃ごみ」（スプレー缶穴あけ不要・別袋表示）",
+    "officialSummary": "乾電池・蛍光灯（包む）は「不燃ごみ」別袋。スプレー缶は穴あけ不要で使い切り「スプレー缶」と表示し別袋で不燃ごみへ。",
+    "exceptions": [
+      "他の不燃ごみと袋を分けて排出"
+    ],
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "municipalitySlug": "setagaya",
+    "itemSlug": "mobile-battery",
+    "isCollectible": false,
+    "statusLabel": "区収集不可（絶縁して家電量販店JBRC BOXへ）",
+    "officialSummary": "モバイルバッテリー・充電式電池は火災原因となるため区のごみ出し不可。端子を絶縁し家電量販店等の回収BOXへ。",
+    "exceptions": [
+      "ごみ集積所への混入厳禁"
+    ],
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "municipalitySlug": "setagaya",
+    "itemSlug": "bicycle",
+    "isCollectible": true,
+    "statusLabel": "粗大ごみ（事前申込制・有料）",
+    "officialSummary": "一辺30cmを超えるため「粗大ごみ」となります。世田谷区粗大ごみ受付センター（03-5715-1133）へ事前予約。",
+    "exceptions": [
+      "防犯登録抹消と電動バッテリー取り外しを推奨"
+    ],
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "municipalitySlug": "setagaya",
+    "itemSlug": "futon-carpet",
+    "isCollectible": true,
+    "statusLabel": "粗大ごみ（事前申込制・有料）",
+    "officialSummary": "布団や毛布などの寝具類は「粗大ごみ」となります。粗大ごみ受付センターへ事前に申し込んで処分します。",
+    "exceptions": [
+      "インターネット申込も24時間対応"
+    ],
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "municipalitySlug": "setagaya",
+    "itemSlug": "home-appliances-4",
+    "isCollectible": false,
+    "statusLabel": "区収集不可（家電リサイクル受付センター：0570-087-200）",
+    "officialSummary": "テレビ・冷蔵庫・洗濯機・エアコンは区で収集不可。購入・買替店舗または家電リサイクル受付センター（0570-087-200）へ依頼。",
+    "exceptions": [
+      "指定引取場所への自己搬入も可"
+    ],
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "municipalitySlug": "ota",
+    "itemSlug": "gardening-soil",
+    "isCollectible": false,
+    "statusLabel": "区収集不可（専門業者・販売店へ）",
+    "officialSummary": "土（園芸用含む）・砂・石・灰は区で収集しません。専門の処理業者や購入店へご相談ください。",
+    "exceptions": [
+      "園芸用土も収集対象外"
+    ],
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "municipalitySlug": "ota",
+    "itemSlug": "blocks-bricks",
+    "isCollectible": false,
+    "statusLabel": "区収集不可（専門業者・販売店へ）",
+    "officialSummary": "コンクリートブロック・レンガ等は区で収集できません。専門の処理業者や販売店へ。",
+    "exceptions": [
+      "破片も不可"
+    ],
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "municipalitySlug": "ota",
+    "itemSlug": "car-battery",
+    "isCollectible": false,
+    "statusLabel": "区収集不可（販売店・専門業者へ）",
+    "officialSummary": "自動車・バイク・電動自転車用バッテリーは「区では収集できないもの」です。購入店や専門業者へ。",
+    "exceptions": [
+      "電動自転車のバッテリーも外して販売店等へ"
+    ],
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "municipalitySlug": "ota",
+    "itemSlug": "tires",
+    "isCollectible": false,
+    "statusLabel": "区収集不可（販売店・専門業者へ）",
+    "officialSummary": "自動車・オートバイ用タイヤは区で収集できません。販売店や専門業者へご相談ください。",
+    "exceptions": [
+      "アルミホイール付き等は買取も選択肢"
+    ],
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "municipalitySlug": "ota",
+    "itemSlug": "fire-extinguisher",
+    "isCollectible": false,
+    "statusLabel": "区収集不可（推進センター：03-5829-6773）",
+    "officialSummary": "消火器は区で回収できません。消火器リサイクル推進センター（03-5829-6773）や特定窓口へ。",
+    "exceptions": [
+      "ゆうパック回収も利用可能"
+    ],
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "municipalitySlug": "ota",
+    "itemSlug": "pc-small-appliances",
+    "isCollectible": true,
+    "statusLabel": "30cm未満不燃／小型家電10品目BOX可",
+    "officialSummary": "30cm未満の小型家電は「不燃ごみ」、対象10品目は区施設の小型家電回収ボックスへ。PCはメーカー・宅配回収へ。",
+    "exceptions": [
+      "大田区粗大ごみ受付センター：0570-037-530"
+    ],
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "municipalitySlug": "ota",
+    "itemSlug": "motorcycle",
+    "isCollectible": false,
+    "statusLabel": "区収集不可（二輪車リサイクル・買取）",
+    "officialSummary": "バイク・原付は区で収集できません。二輪車リサイクル窓口または出張買取・廃車代行をご利用ください。",
+    "exceptions": [
+      "原付ナンバー返納は区窓口へ"
+    ],
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "municipalitySlug": "ota",
+    "itemSlug": "fireproof-safe",
+    "isCollectible": false,
+    "statusLabel": "耐火金庫等は区収集不可（販売店・専門業者へ）",
+    "officialSummary": "耐火金庫などの重量物・特殊金庫は区で収集できません。販売店や専門業者へご相談ください。",
+    "exceptions": [
+      "30cm未満の手提げ等は清掃事務所へ確認"
+    ],
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "municipalitySlug": "ota",
+    "itemSlug": "piano",
+    "isCollectible": false,
+    "statusLabel": "区収集不可（専門買取・搬出業者へ）",
+    "officialSummary": "ピアノは区で収集できません。ピアノ専門買取業者等へ査定をご依頼ください。",
+    "exceptions": [
+      "電子ピアノ等の扱いは粗大ごみ受付へ確認"
+    ],
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "municipalitySlug": "ota",
+    "itemSlug": "spring-mattress",
+    "isCollectible": true,
+    "statusLabel": "粗大ごみ（30cm以上・0570-037-530予約）",
+    "officialSummary": "おおむね30cm以上は「粗大ごみ」。大田区粗大ごみ受付センター（0570-037-530／ネット）へ事前申込（有料）。",
+    "exceptions": [
+      "日曜・年末年始除く8:00〜19:00"
+    ],
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "municipalitySlug": "ota",
+    "itemSlug": "small-appliances",
+    "isCollectible": true,
+    "statusLabel": "30cm未満は不燃／対象10品目は回収BOX／以上は粗大",
+    "officialSummary": "30cm未満の小型金属・家電は「不燃ごみ」、携帯・デジカメ等10品目は区施設回収BOXへ。30cm以上は粗大ごみ。",
+    "exceptions": [
+      "大田区も30cm基準"
+    ],
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "municipalitySlug": "ota",
+    "itemSlug": "batteries-spray-fluorescent",
+    "isCollectible": true,
+    "statusLabel": "電池・蛍光灯(120cm以下)は不燃／スプレー(穴不要)は資源",
+    "officialSummary": "乾電池と蛍光灯（ケース・厚紙保護、120cm以下）は「不燃ごみ」、スプレー缶は穴あけ不要・使い切って「資源」の中身の見える別袋へ。",
+    "exceptions": [
+      "120cm超の蛍光灯は区収集不可の場合あり",
+      "ボタン電池・充電池は不燃ごみ不可"
+    ],
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "municipalitySlug": "ota",
+    "itemSlug": "mobile-battery",
+    "isCollectible": false,
+    "statusLabel": "通常集積所不可（協力店BOX・区回収窓口へ）",
+    "officialSummary": "リチウムイオン電池・モバイルバッテリーは火災事故防止のため集積所不可。家電量販店等の協力店BOXや区の回収窓口へ。",
+    "exceptions": [
+      "端子を絶縁して持ち込む"
+    ],
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "municipalitySlug": "ota",
+    "itemSlug": "bicycle",
+    "isCollectible": true,
+    "statusLabel": "粗大ごみ（0570-037-530・バッテリー外す）",
+    "officialSummary": "「粗大ごみ」（事前申込制・有料）。電動自転車のバッテリーは必ず外して自転車販売店等へ。チャイルドシート付きのまま排出可。",
+    "exceptions": [
+      "防犯登録抹消手続きを推奨"
+    ],
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "municipalitySlug": "ota",
+    "itemSlug": "futon-carpet",
+    "isCollectible": true,
+    "statusLabel": "粗大ごみ（30cm以上・事前申込制）",
+    "officialSummary": "寝具類は「粗大ごみ」扱い。大田区粗大ごみ受付センター（0570-037-530／ネット）へ事前に申し込みます。",
+    "exceptions": [
+      "24時間ネット受付あり"
+    ],
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "municipalitySlug": "ota",
+    "itemSlug": "home-appliances-4",
+    "isCollectible": false,
+    "statusLabel": "区収集不可（家電リサイクル法）",
+    "officialSummary": "エアコン・テレビ（有機EL含む）・冷蔵庫・洗濯機は区で回収不可。販売店引取またはリサイクル券購入し指定引取所へ。",
+    "exceptions": [
+      "リサイクル料金＋収集運搬料が必要"
+    ],
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "municipalitySlug": "shinagawa",
+    "itemSlug": "gardening-soil",
+    "isCollectible": true,
+    "statusLabel": "通常収集不可（※園芸用土は月2回区施設拠点回収あり）",
+    "officialSummary": "通常収集（適正処理困難物）では出せませんが、品川区では家庭の不要園芸土を一部の区施設等で月2回拠点回収する特例があります。",
+    "exceptions": [
+      "砂・石・コンクリート等は回収不可（専門業者へ）",
+      "最新の回収施設・日程は品川区公式案内を確認"
+    ],
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "municipalitySlug": "shinagawa",
+    "itemSlug": "blocks-bricks",
+    "isCollectible": false,
+    "statusLabel": "区収集不可（適正処理困難物）",
+    "officialSummary": "セメント・コンクリートブロック・タイル等は区で収集できません。専門の処理業者へご依頼ください。",
+    "exceptions": [
+      "園芸土以外の石・砂も不可"
+    ],
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "municipalitySlug": "shinagawa",
+    "itemSlug": "car-battery",
+    "isCollectible": false,
+    "statusLabel": "区収集不可（購入店・専門業者へ）",
+    "officialSummary": "自動車・バイク用等のバッテリーは区で収集できません。専門処理業者や購入店舗へご依頼ください。",
+    "exceptions": [
+      "モバイルバッテリーは別袋「充電池」表記で排出可"
+    ],
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "municipalitySlug": "shinagawa",
+    "itemSlug": "tires",
+    "isCollectible": false,
+    "statusLabel": "区収集不可（販売店・専門業者へ）",
+    "officialSummary": "タイヤは区で収集できません。専門処理業者や購入店舗等へご依頼ください。",
+    "exceptions": [
+      "アルミホイール付き等は買取も選択肢"
+    ],
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "municipalitySlug": "shinagawa",
+    "itemSlug": "fire-extinguisher",
+    "isCollectible": false,
+    "statusLabel": "区収集不可（特定窓口・指定引取場所へ）",
+    "officialSummary": "消火器は区で収集できません。引き取りを行う消火器販売店（特定窓口）や消火器リサイクル推進センターへ。",
+    "exceptions": [
+      "ゆうパック回収も利用可能"
+    ],
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "municipalitySlug": "shinagawa",
+    "itemSlug": "pc-small-appliances",
+    "isCollectible": true,
+    "statusLabel": "30cm未満は陶器・ガラス・金属ごみ／拠点回収あり",
+    "officialSummary": "小型家電は「陶器・ガラス・金属ごみ」または区施設の拠点回収へ。PCはメーカー・宅配回収等をご利用ください。",
+    "exceptions": [
+      "品川区粗大ごみ受付センター：03-6733-5374"
+    ],
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "municipalitySlug": "shinagawa",
+    "itemSlug": "motorcycle",
+    "isCollectible": false,
+    "statusLabel": "区収集不可（二輪車リサイクル・買取）",
+    "officialSummary": "バイク・原付は区で収集できません。二輪車リサイクル窓口または出張買取・廃車代行をご利用ください。",
+    "exceptions": [
+      "原付廃車申告は区窓口へ"
+    ],
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "municipalitySlug": "shinagawa",
+    "itemSlug": "fireproof-safe",
+    "isCollectible": false,
+    "statusLabel": "耐火金庫不可（※30cm未満金属手提げ除く）",
+    "officialSummary": "耐火金庫等の重量物は区で収集不可（専門業者へ）。30cm未満の小さな金属製手提げ金庫は陶器・ガラス・金属ごみ等。",
+    "exceptions": [
+      "構造・重量により異なるため清掃事務所へ確認"
+    ],
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "municipalitySlug": "shinagawa",
+    "itemSlug": "piano",
+    "isCollectible": false,
+    "statusLabel": "区収集不可（専門買取・搬出業者へ）",
+    "officialSummary": "ピアノは区で収集できません。ピアノ専門買取業者等へ査定をご依頼ください。",
+    "exceptions": [
+      "電子ピアノ等の扱いは粗大ごみ受付へ確認"
+    ],
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "municipalitySlug": "shinagawa",
+    "itemSlug": "spring-mattress",
+    "isCollectible": true,
+    "statusLabel": "粗大ごみ（30cm以上・03-6733-5374予約）",
+    "officialSummary": "おおむね30cm以上は「粗大ごみ」。品川区粗大ごみ受付センター（03-6733-5374／ネット）へ事前申込。",
+    "exceptions": [
+      "月〜土 8:00〜19:00受付"
+    ],
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "municipalitySlug": "shinagawa",
+    "itemSlug": "small-appliances",
+    "isCollectible": true,
+    "statusLabel": "陶器・ガラス・金属ごみ／拠点回収／30cm以上粗大",
+    "officialSummary": "30cm未満の小型家電は「陶器・ガラス・金属ごみ」または区施設の拠点回収へ。30cm以上は粗大ごみ。",
+    "exceptions": [
+      "電池内蔵品は「充電池」分別ルールに注意"
+    ],
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "municipalitySlug": "shinagawa",
+    "itemSlug": "batteries-spray-fluorescent",
+    "isCollectible": true,
+    "statusLabel": "電池・蛍光灯は資源／スプレー(穴不要)は金属ごみ別袋",
+    "officialSummary": "乾電池・未破損の蛍光灯は「資源（ステーション回収）」。スプレー缶は中身を使い切り別袋で「陶器・ガラス・金属ごみ」へ。",
+    "exceptions": [
+      "割れた蛍光灯は紙等に包んで陶器・ガラス・金属ごみへ"
+    ],
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "municipalitySlug": "shinagawa",
+    "itemSlug": "mobile-battery",
+    "isCollectible": true,
+    "statusLabel": "他のごみと別袋で「充電池」表記し排出可",
+    "officialSummary": "品川区ではモバイルバッテリー・充電池類は他の燃やすごみ等と別の袋に入れ、「充電池」と表記して出すことができます。",
+    "exceptions": [
+      "端子絶縁のうえ専用分別で排出"
+    ],
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "municipalitySlug": "shinagawa",
+    "itemSlug": "bicycle",
+    "isCollectible": true,
+    "statusLabel": "粗大ごみ（03-6733-5374・事前申込制）",
+    "officialSummary": "おおむね30cmを超えるため「粗大ごみ」となります。品川区粗大ごみ受付センター（03-6733-5374）へ事前予約。",
+    "exceptions": [
+      "防犯登録抹消と電動バッテリー取り外しを推奨"
+    ],
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "municipalitySlug": "shinagawa",
+    "itemSlug": "futon-carpet",
+    "isCollectible": true,
+    "statusLabel": "粗大ごみ（30cm以上・事前申込制）",
+    "officialSummary": "布団・マットレス等の寝具類は「粗大ごみ」として品川区粗大ごみ受付センター（03-6733-5374）へ申し込みます。",
+    "exceptions": [
+      "24時間ネット受付あり"
+    ],
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "municipalitySlug": "shinagawa",
+    "itemSlug": "home-appliances-4",
+    "isCollectible": false,
+    "statusLabel": "区収集不可（家電リサイクル受付センター等へ）",
+    "officialSummary": "エアコン・テレビ・冷蔵庫・洗濯機は区で収集不可。購入・買替店舗または家電リサイクル受付センターへ依頼。",
+    "exceptions": [
+      "指定引取場所への自己搬入も可"
+    ],
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "municipalitySlug": "meguro",
+    "itemSlug": "gardening-soil",
+    "isCollectible": false,
+    "statusLabel": "区収集不可（販売店・専門業者へ）",
+    "officialSummary": "土・砂・石・灰は目黒区で収集できません。購入した販売店や専門業者へ引き取りを依頼してください。",
+    "exceptions": [
+      "園芸用土も収集対象外"
+    ],
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "municipalitySlug": "meguro",
+    "itemSlug": "blocks-bricks",
+    "isCollectible": false,
+    "statusLabel": "区収集不可（販売店・専門業者へ）",
+    "officialSummary": "ブロック・コンクリート等は区で収集できません。販売店や専門業者へご相談ください。",
+    "exceptions": [
+      "破片も不可"
+    ],
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "municipalitySlug": "meguro",
+    "itemSlug": "car-battery",
+    "isCollectible": false,
+    "statusLabel": "区収集不可（販売店・専門業者へ）",
+    "officialSummary": "自動車・バイク用のバッテリーは区で収集できません。販売店や専門業者へ引き取りを依頼してください。",
+    "exceptions": [
+      "小型充電式電池は区内10施設の回収BOXへ"
+    ],
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "municipalitySlug": "meguro",
+    "itemSlug": "tires",
+    "isCollectible": false,
+    "statusLabel": "区収集不可（販売店・専門業者へ）",
+    "officialSummary": "自動車・バイク用タイヤは区で収集できません。購入店や専門業者へ引き取りを依頼してください。",
+    "exceptions": [
+      "溝残りなら買取査定も選択肢"
+    ],
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "municipalitySlug": "meguro",
+    "itemSlug": "fire-extinguisher",
+    "isCollectible": false,
+    "statusLabel": "区収集不可（販売店・推進センターへ）",
+    "officialSummary": "消火器は区で収集できません。購入した販売店や消火器リサイクル推進センターへご依頼ください。",
+    "exceptions": [
+      "ゆうパック回収も利用可能"
+    ],
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "municipalitySlug": "meguro",
+    "itemSlug": "pc-small-appliances",
+    "isCollectible": true,
+    "statusLabel": "30cm未満不燃／施設BOX・リネット連携あり",
+    "officialSummary": "30cm未満の小型家電は「燃やさないごみ」、特定品目は区施設の回収BOXへ。PCはリネットジャパンによる宅配回収も利用可。",
+    "exceptions": [
+      "清掃リサイクル課：03-5722-9572"
+    ],
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "municipalitySlug": "meguro",
+    "itemSlug": "motorcycle",
+    "isCollectible": false,
+    "statusLabel": "区収集不可（二輪車リサイクル・買取）",
+    "officialSummary": "バイク・原付は区で収集できません。二輪車リサイクル窓口または出張買取・廃車代行をご利用ください。",
+    "exceptions": [
+      "原付ナンバー返納は区役所窓口へ"
+    ],
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "municipalitySlug": "meguro",
+    "itemSlug": "fireproof-safe",
+    "isCollectible": false,
+    "statusLabel": "耐火金庫等は区収集不可（販売店・専門業者へ）",
+    "officialSummary": "耐火金庫などは区で収集できません。購入した販売店や専門業者へ引き取りを依頼してください。",
+    "exceptions": [
+      "目黒区清掃事務所：03-3719-5345"
+    ],
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "municipalitySlug": "meguro",
+    "itemSlug": "piano",
+    "isCollectible": false,
+    "statusLabel": "区収集不可（専門買取・搬出業者へ）",
+    "officialSummary": "ピアノは区で収集できません。ピアノ専門買取業者等へ査定をご依頼ください。",
+    "exceptions": [
+      "電子ピアノ等の扱いは粗大ごみ受付へ確認"
+    ],
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "municipalitySlug": "meguro",
+    "itemSlug": "spring-mattress",
+    "isCollectible": true,
+    "statusLabel": "粗大ごみ（30cm以上・03-5715-0053予約）",
+    "officialSummary": "おおむね一辺30cm以上は「粗大ごみ」。目黒区粗大ごみ受付センター（03-5715-0053／ネット）へ事前申込（有料）。",
+    "exceptions": [
+      "月〜土 8:00〜19:00受付"
+    ],
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "municipalitySlug": "meguro",
+    "itemSlug": "small-appliances",
+    "isCollectible": true,
+    "statusLabel": "30cm未満は燃やさないごみ／特定品目は回収BOX",
+    "officialSummary": "最大辺30cm未満は「燃やさないごみ」、携帯や小型電子機器は区施設回収BOXへ。30cm以上は粗大ごみ。",
+    "exceptions": [
+      "リネットジャパン宅配回収も利用可"
+    ],
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "municipalitySlug": "meguro",
+    "itemSlug": "batteries-spray-fluorescent",
+    "isCollectible": true,
+    "statusLabel": "乾電池は施設BOX／スプレー(穴不要)は不燃／蛍光管は月1回",
+    "officialSummary": "乾電池（要絶縁）は区施設回収BOX、スプレー缶は穴あけ不要・使い切り「危険」表示で燃やさないごみ別袋、蛍光管は月1回「水銀を含む製品」へ。",
+    "exceptions": [
+      "中身を使い切れないスプレー缶は目黒区清掃事務所（03-3719-5345）へ相談"
+    ],
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "municipalitySlug": "meguro",
+    "itemSlug": "mobile-battery",
+    "isCollectible": false,
+    "statusLabel": "集積所不可・区内10施設の回収BOXへ（絶縁必須）",
+    "officialSummary": "集積所不可。端子をセロハンテープ等で絶縁し、区内10か所（総合庁舎・地区サービス事務所・住区センター等）の回収BOXへ。",
+    "exceptions": [
+      "破損・膨張品は回収BOXに入れず清掃リサイクル課または清掃事務所へ直接持込"
+    ],
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "municipalitySlug": "meguro",
+    "itemSlug": "bicycle",
+    "isCollectible": true,
+    "statusLabel": "粗大ごみ（03-5715-0053・事前申込制）",
+    "officialSummary": "おおむね一辺30cm以上のため「粗大ごみ」となります。目黒区粗大ごみ受付センター（03-5715-0053）へ事前申込。",
+    "exceptions": [
+      "防犯登録抹消と電動バッテリー取り外しを推奨"
+    ],
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "municipalitySlug": "meguro",
+    "itemSlug": "futon-carpet",
+    "isCollectible": true,
+    "statusLabel": "粗大ごみ（30cm以上・03-5715-0053予約）",
+    "officialSummary": "布団・毛布等は「粗大ごみ」となります。目黒区粗大ごみ受付センターへインターネットまたは電話で申し込みます。",
+    "exceptions": [
+      "月〜土 8:00〜19:00受付"
+    ],
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "municipalitySlug": "meguro",
+    "itemSlug": "home-appliances-4",
+    "isCollectible": false,
+    "statusLabel": "区収集不可（家電リサイクル法）",
+    "officialSummary": "エアコン・テレビ・冷蔵庫・洗濯機は区で収集しません。販売店引取またはリサイクル料金＋収集運搬料で適正処分。",
+    "exceptions": [
+      "目黒区清掃事務所：03-3719-5345"
+    ],
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "municipalitySlug": "shibuya",
+    "itemSlug": "gardening-soil",
+    "isCollectible": false,
+    "statusLabel": "区収集不可（適正処理困難物）",
+    "officialSummary": "土・砂・石・ブロックは渋谷区の収集・粗大ごみで一切回収できません。販売店や許可業者へご依頼ください。",
+    "exceptions": [
+      "園芸用土も収集対象外"
+    ],
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "municipalitySlug": "shibuya",
+    "itemSlug": "blocks-bricks",
+    "isCollectible": false,
+    "statusLabel": "区収集不可（適正処理困難物）",
+    "officialSummary": "コンクリートブロック・レンガ等は区で収集できません。販売店や許可業者へご相談ください。",
+    "exceptions": [
+      "破片も不可"
+    ],
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "municipalitySlug": "shibuya",
+    "itemSlug": "car-battery",
+    "isCollectible": false,
+    "statusLabel": "区収集不可（適正処理困難物）",
+    "officialSummary": "自動車・オートバイ用のバッテリーは区で収集できません。販売店や専門業者へご依頼ください。",
+    "exceptions": [
+      "充電式小型電池はJBRC協力店等へ"
+    ],
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "municipalitySlug": "shibuya",
+    "itemSlug": "tires",
+    "isCollectible": false,
+    "statusLabel": "区収集不可（適正処理困難物）",
+    "officialSummary": "自動車・オートバイ用タイヤは区で収集できません。販売店や専門業者へご相談ください。",
+    "exceptions": [
+      "溝残りなら買取査定も選択肢"
+    ],
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "municipalitySlug": "shibuya",
+    "itemSlug": "fire-extinguisher",
+    "isCollectible": false,
+    "statusLabel": "区収集不可（適正処理困難物）",
+    "officialSummary": "消火器は区の収集に出せません。販売店や消火器リサイクル推進センターの特定窓口へご依頼ください。",
+    "exceptions": [
+      "ゆうパック回収も利用可能"
+    ],
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "municipalitySlug": "shibuya",
+    "itemSlug": "pc-small-appliances",
+    "isCollectible": true,
+    "statusLabel": "30cm角未満不燃／黄色い回収BOX（13×28cm）可",
+    "officialSummary": "概ね30cm角未満は「不燃ごみ」、対象小型家電は区役所・区民施設の黄色い回収BOX（13×28cm）へ。PCはメーカー・宅配回収へ。",
+    "exceptions": [
+      "渋谷区清掃事務所：03-5467-4300"
+    ],
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "municipalitySlug": "shibuya",
+    "itemSlug": "motorcycle",
+    "isCollectible": false,
+    "statusLabel": "区収集不可（二輪車リサイクル・買取）",
+    "officialSummary": "オートバイ・原付は区で収集できません。二輪車リサイクル窓口または出張買取・廃車代行をご利用ください。",
+    "exceptions": [
+      "原付廃車申告は区窓口へ"
+    ],
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "municipalitySlug": "shibuya",
+    "itemSlug": "fireproof-safe",
+    "isCollectible": false,
+    "statusLabel": "耐火金庫等は区収集不可（適正処理困難物）",
+    "officialSummary": "耐火金庫などは区で収集できません。専門の販売店やメーカー、許可業者へご相談ください。",
+    "exceptions": [
+      "渋谷区清掃事務所：03-5467-4300"
+    ],
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "municipalitySlug": "shibuya",
+    "itemSlug": "piano",
+    "isCollectible": false,
+    "statusLabel": "区収集不可（専門買取・搬出業者へ）",
+    "officialSummary": "ピアノは区で収集できません。ピアノ専門買取業者等へ査定をご依頼ください。",
+    "exceptions": [
+      "電子ピアノ等の扱いは粗大ごみ受付へ確認"
+    ],
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "municipalitySlug": "shibuya",
+    "itemSlug": "spring-mattress",
+    "isCollectible": true,
+    "statusLabel": "粗大ごみ（30cm超・03-6834-4777予約）",
+    "officialSummary": "一辺30cmを超える寝具・家具は「粗大ごみ」（有料・事前申込制）。粗大ごみ受付センター（03-6834-4777）へ予約。",
+    "exceptions": [
+      "月〜土（祝日含む）9:00〜17:00受付"
+    ],
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "municipalitySlug": "shibuya",
+    "itemSlug": "small-appliances",
+    "isCollectible": true,
+    "statusLabel": "30cm角未満は不燃／黄色いBOX／以上は粗大",
+    "officialSummary": "概ね30cm角未満は「不燃ごみ」、携帯・デジカメ等は区施設等の黄色い回収BOX（13×28cm）へ。30cm角以上は粗大ごみ。",
+    "exceptions": [
+      "電池・充電池は外す"
+    ],
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "municipalitySlug": "shibuya",
+    "itemSlug": "batteries-spray-fluorescent",
+    "isCollectible": true,
+    "statusLabel": "電池は不燃／スプレー(塗料除く)・蛍光管は資源",
+    "officialSummary": "使い切り乾電池は「不燃ごみ」、使い切ったスプレー缶（塗料除く）と水銀蛍光管は「資源」へ。LED・白熱電球・塗料スプレーは「不燃ごみ」。",
+    "exceptions": [
+      "スプレー缶は中身を完全に使い切る（穴あけ不要）",
+      "ボタン電池は集積所不可"
+    ],
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "municipalitySlug": "shibuya",
+    "itemSlug": "mobile-battery",
+    "isCollectible": false,
+    "statusLabel": "集積所不可（絶縁してJBRC協力店・区回収へ）",
+    "officialSummary": "モバイルバッテリー・小型充電式電池は集積所に出せません。電極にテープを貼って絶縁し、家電量販店等のJBRC協力店BOXまたは区回収へ。",
+    "exceptions": [
+      "燃やす・不燃ごみへの混入厳禁"
+    ],
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "municipalitySlug": "shibuya",
+    "itemSlug": "bicycle",
+    "isCollectible": true,
+    "statusLabel": "粗大ごみ（有料）／乗れる自転車は指定場所で無料引取あり",
+    "officialSummary": "「粗大ごみ」（03-6834-4777）で有料処分可能。さらに渋谷区では、まだ乗ることができる自転車に限り区内指定場所での無料引き取りも実施しています。",
+    "exceptions": [
+      "防犯登録抹消手続きを推奨"
+    ],
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "municipalitySlug": "shibuya",
+    "itemSlug": "futon-carpet",
+    "isCollectible": true,
+    "statusLabel": "粗大ごみ（30cm超・03-6834-4777予約）",
+    "officialSummary": "一辺30cmを超える布団は「粗大ごみ」（有料）。渋谷区粗大ごみ受付センター（03-6834-4777）へ申し込んで処分します。",
+    "exceptions": [
+      "月〜土（祝日含む）9:00〜17:00"
+    ],
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "municipalitySlug": "shibuya",
+    "itemSlug": "home-appliances-4",
+    "isCollectible": false,
+    "statusLabel": "区収集不可（家電リサイクル法）",
+    "officialSummary": "エアコン・テレビ・冷蔵庫・洗濯機は粗大ごみ不可。購入・買替店舗への依頼、または家電リサイクル受付センター・指定引取場所へ。",
+    "exceptions": [
+      "リサイクル料金＋収集運搬料が必要"
+    ],
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "municipalitySlug": "shinjuku",
+    "itemSlug": "gardening-soil",
+    "isCollectible": false,
+    "statusLabel": "区収集不可（処理困難物）",
+    "officialSummary": "土・砂・石・汚泥は区で収集できません。専門業者や購入店へご相談ください。",
+    "exceptions": [
+      "新宿清掃事務所：03-3950-2923"
+    ],
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "municipalitySlug": "shinjuku",
+    "itemSlug": "blocks-bricks",
+    "isCollectible": false,
+    "statusLabel": "区収集不可（処理困難物）",
+    "officialSummary": "ブロック・石等は区で収集できません。専門業者や購入店へご依頼ください。",
+    "exceptions": [
+      "破片も不可"
+    ],
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "municipalitySlug": "shinjuku",
+    "itemSlug": "car-battery",
+    "isCollectible": false,
+    "statusLabel": "区収集不可（販売店・専門業者へ）",
+    "officialSummary": "自動車・オートバイ用バッテリーは区で収集できません。販売店や専門業者へご相談ください。",
+    "exceptions": [
+      "小型充電式電池は専用袋で資源の日へ"
+    ],
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "municipalitySlug": "shinjuku",
+    "itemSlug": "tires",
+    "isCollectible": false,
+    "statusLabel": "区収集不可（販売店・専門業者へ）",
+    "officialSummary": "タイヤは区で収集できません。販売店や専門業者へご相談ください。",
+    "exceptions": [
+      "溝残りなら買取査定も選択肢"
+    ],
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "municipalitySlug": "shinjuku",
+    "itemSlug": "fire-extinguisher",
+    "isCollectible": false,
+    "statusLabel": "区収集不可（特定窓口・推進センターへ）",
+    "officialSummary": "消火器は区で収集できません。消火器リサイクル推進センターや専門業者へご依頼ください。",
+    "exceptions": [
+      "ゆうパック回収も利用可能"
+    ],
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "municipalitySlug": "shinjuku",
+    "itemSlug": "pc-small-appliances",
+    "isCollectible": true,
+    "statusLabel": "30cm未満は金属・陶器・ガラスごみ／BOXあり",
+    "officialSummary": "30cm未満の小型家電は「金属・陶器・ガラスごみ」、携帯やポータブル音楽機等は区施設・特別出張所の回収BOXへ。PCはメーカー・宅配回収へ。",
+    "exceptions": [
+      "新宿区コールセンター：03-3209-9999"
+    ],
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "municipalitySlug": "shinjuku",
+    "itemSlug": "motorcycle",
+    "isCollectible": false,
+    "statusLabel": "区収集不可（二輪車リサイクル・買取）",
+    "officialSummary": "バイク・原付は区で収集できません。二輪車リサイクル窓口または出張買取・廃車代行をご利用ください。",
+    "exceptions": [
+      "原付ナンバー返納は区窓口へ"
+    ],
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "municipalitySlug": "shinjuku",
+    "itemSlug": "fireproof-safe",
+    "isCollectible": false,
+    "statusLabel": "耐火金庫は収集不可（※非耐火30cm超は粗大）",
+    "officialSummary": "耐火金庫は材質・大きさに関わらず区で収集不可（購入店・専門業者へ）。耐火性でない金庫で30cm超は粗大ごみ。",
+    "exceptions": [
+      "新宿清掃事務所：03-3950-2923"
+    ],
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "municipalitySlug": "shinjuku",
+    "itemSlug": "piano",
+    "isCollectible": false,
+    "statusLabel": "区収集不可（専門買取・搬出業者へ）",
+    "officialSummary": "ピアノは区で収集できません。ピアノ専門買取業者等へ査定をご依頼ください。",
+    "exceptions": [
+      "電子ピアノ等の扱いは粗大ごみ受付へ確認"
+    ],
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "municipalitySlug": "shinjuku",
+    "itemSlug": "spring-mattress",
+    "isCollectible": true,
+    "statusLabel": "粗大ごみ（30cm超・03-5304-8080予約）",
+    "officialSummary": "おおむね一辺30cmを超える家具・寝具・家電は「粗大ごみ」。粗大ごみ受付センター（03-5304-8080／ネット）へ事前申込。",
+    "exceptions": [
+      "月〜土 8:00〜19:00受付"
+    ],
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "municipalitySlug": "shinjuku",
+    "itemSlug": "small-appliances",
+    "isCollectible": true,
+    "statusLabel": "30cm未満は金属・陶器・ガラスごみ／BOX可／超は粗大",
+    "officialSummary": "30cm未満の小型家電は「金属・陶器・ガラスごみ」または区施設・出張所の回収BOXへ。30cm超は粗大ごみ。",
+    "exceptions": [
+      "新宿区も30cm基準"
+    ],
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "municipalitySlug": "shinjuku",
+    "itemSlug": "batteries-spray-fluorescent",
+    "isCollectible": true,
+    "statusLabel": "乾電池(絶縁)・スプレー(穴不要)は資源／蛍光灯は金属ごみ",
+    "officialSummary": "乾電池（要絶縁・種類別透明袋）とスプレー缶（穴あけ不要・使い切り）は資源の日。蛍光管はケースや紙に包んで「金属・陶器・ガラスごみ」へ。",
+    "exceptions": [
+      "スプレー缶は穴あけ不要"
+    ],
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "municipalitySlug": "shinjuku",
+    "itemSlug": "mobile-battery",
+    "isCollectible": true,
+    "statusLabel": "絶縁し「小型充電式電池」専用袋で資源の日・施設BOXへ",
+    "officialSummary": "端子をテープで絶縁し、他の金属・陶器・ガラスごみと混ぜず「小型充電式電池」の専用袋で資源の日に出すか、区施設・特別出張所の回収BOXへ。",
+    "exceptions": [
+      "資源の日に集積所から出せる"
+    ],
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "municipalitySlug": "shinjuku",
+    "itemSlug": "bicycle",
+    "isCollectible": true,
+    "statusLabel": "粗大ごみ（03-5304-8080・事前申込制）",
+    "officialSummary": "おおむね30cmを超えるため「粗大ごみ」となります。新宿区粗大ごみ受付センター（03-5304-8080／ネット）へ事前予約。",
+    "exceptions": [
+      "防犯登録抹消と電動バッテリー取り外しを推奨"
+    ],
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "municipalitySlug": "shinjuku",
+    "itemSlug": "futon-carpet",
+    "isCollectible": true,
+    "statusLabel": "粗大ごみ（30cm超・03-5304-8080予約）",
+    "officialSummary": "羽毛ふとん等、一辺30cmを超える寝具は「粗大ごみ」となります。粗大ごみ受付センター（03-5304-8080）へ申し込みます。",
+    "exceptions": [
+      "24時間ネット受付あり"
+    ],
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "municipalitySlug": "shinjuku",
+    "itemSlug": "home-appliances-4",
+    "isCollectible": false,
+    "statusLabel": "区収集不可（家電リサイクル法）",
+    "officialSummary": "エアコン・テレビ・冷蔵庫・洗濯機は区で収集不可。購入・買替店舗への引き取り依頼、または指定引取場所へ持ち込みます。",
+    "exceptions": [
+      "リサイクル料金＋収集運搬料が必要"
+    ],
+    "lastChecked": "2026-12-27"
   }
 ]

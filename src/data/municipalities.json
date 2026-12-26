@@ -295,5 +295,59 @@
     "officialWastePortal": "https://www.town.kiyokawa.kanagawa.jp/soshiki/kankyo/",
     "department": "環境上下水道課 環境係",
     "phone": "046-288-3862"
+  },
+  {
+    "slug": "setagaya",
+    "name": "世田谷区",
+    "prefecture": "東京都",
+    "populationNote": "特別区・人口約92万人（30cm超が粗大ごみ／リネット連携）",
+    "officialWastePortal": "https://www.city.setagaya.lg.jp/02210/11515.html",
+    "department": "清掃・リサイクル部（世田谷区粗大ごみ受付センター）",
+    "phone": "03-5715-1133"
+  },
+  {
+    "slug": "ota",
+    "name": "大田区",
+    "prefecture": "東京都",
+    "populationNote": "特別区・人口約74万人（30cm以上が粗大ごみ）",
+    "officialWastePortal": "https://www.city.ota.tokyo.jp/seikatsu/gomi/",
+    "department": "清掃事業課（大田区粗大ごみ受付センター）",
+    "phone": "0570-037-530"
+  },
+  {
+    "slug": "shinagawa",
+    "name": "品川区",
+    "prefecture": "東京都",
+    "populationNote": "特別区・人口約42万人（園芸用土の月2回拠点回収あり）",
+    "officialWastePortal": "https://www.city.shinagawa.tokyo.jp/PC/kankyo/kankyo-gomi/",
+    "department": "品川区清掃事務所（品川区粗大ごみ受付センター）",
+    "phone": "03-6733-5374"
+  },
+  {
+    "slug": "meguro",
+    "name": "目黒区",
+    "prefecture": "東京都",
+    "populationNote": "特別区・人口約28万人（区内10施設に充電池回収BOX）",
+    "officialWastePortal": "https://www.city.meguro.tokyo.jp/kurashi/gomi/",
+    "department": "清掃リサイクル課（目黒区粗大ごみ受付センター）",
+    "phone": "03-5715-0053"
+  },
+  {
+    "slug": "shibuya",
+    "name": "渋谷区",
+    "prefecture": "東京都",
+    "populationNote": "特別区・人口約24万人（乗れる自転車の無料引き取りあり）",
+    "officialWastePortal": "https://www.city.shibuya.tokyo.jp/kurashi/gomi/",
+    "department": "渋谷区清掃事務所（粗大ごみ受付センター）",
+    "phone": "03-6834-4777"
+  },
+  {
+    "slug": "shinjuku",
+    "name": "新宿区",
+    "prefecture": "東京都",
+    "populationNote": "特別区・人口約35万人（充電式電池専用袋で資源の日回収）",
+    "officialWastePortal": "https://www.city.shinjuku.lg.jp/seikatsu/index02_01.html",
+    "department": "新宿清掃事務所（粗大ごみ受付センター）",
+    "phone": "03-5304-8080"
   }
 ]

@@ -6,6 +6,7 @@ interface Props {
 const { slug } = Astro.props;
 const coastalTowns = ['oiso', 'ninomiya', 'hayama', 'manazuru', 'yugawara'];
 const inlandTowns = ['samukawa', 'aikawa', 'hakone', 'kaisei', 'oi', 'nakai', 'matsuda', 'yamakita', 'kiyokawa'];
+const tokyoWards = ['setagaya', 'ota', 'shinagawa', 'meguro', 'shibuya', 'shinjuku'];
 ---
 
 <svg viewBox="0 0 48 48" class="city-icon" aria-hidden="true">
@@ -143,6 +144,13 @@ const inlandTowns = ['samukawa', 'aikawa', 'hakone', 'kaisei', 'oi', 'nakai', 'm
     <g fill="none" stroke="#0f766e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
       <path d="M10 34 L20 17 L29 29 L35 22 L40 34 Z" fill="#ccfbf1" />
       <circle cx="15" cy="14" r="3" fill="#f59e0b" stroke="none" />
+    </g>
+  )}
+  {tokyoWards.includes(slug) && (
+    <g fill="none" stroke="#0f766e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="11" y="21" width="7" height="15" fill="#ccfbf1" />
+      <rect x="20" y="13" width="8" height="23" fill="#99f6e4" />
+      <rect x="30" y="18" width="7" height="18" fill="#fde68a" />
     </g>
   )}
 </svg>
