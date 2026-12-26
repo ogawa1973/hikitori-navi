@@ -6,24 +6,6 @@ interface Props {
 const { slug } = Astro.props;
 const coastalTowns = ['oiso', 'ninomiya', 'hayama', 'manazuru', 'yugawara'];
 const inlandTowns = ['samukawa', 'aikawa', 'hakone', 'kaisei', 'oi', 'nakai', 'matsuda', 'yamakita', 'kiyokawa'];
-const tokyoWards = [
-  'setagaya', 'ota', 'shinagawa', 'meguro', 'shibuya', 'shinjuku',
-  'suginami', 'nakano', 'minato', 'chuo', 'chiyoda', 'bunkyo',
-  'nerima', 'toshima', 'itabashi', 'kita', 'arakawa', 'taito',
-  'sumida', 'koto', 'adachi', 'katsushika', 'edogawa',
-];
-const tokyoTama = [
-  'hachioji', 'tachikawa', 'musashino', 'mitaka', 'ome', 'fuchu',
-  'akishima', 'chofu', 'machida', 'koganei', 'kodaira', 'hino',
-  'higashimurayama', 'kokubunji', 'kunitachi', 'fussa', 'komae', 'higashiyamato',
-  'kiyose', 'higashikurume', 'musashimurayama', 'tama', 'inagi', 'hamura',
-  'akiruno', 'nishitokyo',
-];
-const tokyoTownsIslands = [
-  'mizuho', 'hinode', 'hinohara', 'okutama',
-  'oshima', 'toshima-mura', 'niijima', 'kozushima', 'miyake',
-  'mikurajima', 'hachijo', 'aogashima', 'ogasawara',
-];
 ---
 
 <svg viewBox="0 0 48 48" class="city-icon" aria-hidden="true">
@@ -163,26 +145,408 @@ const tokyoTownsIslands = [
       <circle cx="15" cy="14" r="3" fill="#f59e0b" stroke="none" />
     </g>
   )}
-  {tokyoWards.includes(slug) && (
+  {/* 東京都 23区 */}
+  {slug === 'setagaya' && (
     <g fill="none" stroke="#0f766e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-      <rect x="11" y="21" width="7" height="15" fill="#ccfbf1" />
-      <rect x="20" y="13" width="8" height="23" fill="#99f6e4" />
-      <rect x="30" y="18" width="7" height="18" fill="#fde68a" />
+      <path d="M10 29 Q24 20 38 29" />
+      <path d="M14 29 V24 M24 24 V29 M34 29 V24" />
+      <path d="M9 35 Q16 32 24 35 Q32 38 39 35" stroke="#14b8a6" />
+      <circle cx="34" cy="14" r="3" fill="#f59e0b" stroke="none" />
     </g>
   )}
-  {tokyoTama.includes(slug) && (
+  {slug === 'ota' && (
     <g fill="none" stroke="#0f766e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-      <rect x="12" y="22" width="12" height="14" rx="1" fill="#ccfbf1" />
-      <path d="M10 22 L18 15 L26 22" fill="#99f6e4" />
-      <circle cx="33" cy="22" r="5" fill="#a7f3d0" />
-      <line x1="33" y1="27" x2="33" y2="36" />
+      <path d="M24 11 L27 21 L38 25 L27 27 L26 35 L29 37 H19 L22 35 L21 27 L10 25 L21 21 Z" fill="#ccfbf1" />
     </g>
   )}
-  {tokyoTownsIslands.includes(slug) && (
+  {slug === 'shinagawa' && (
     <g fill="none" stroke="#0f766e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-      <path d="M11 31 L20 17 L29 27 L34 21 L38 31 Z" fill="#ccfbf1" />
-      <circle cx="33" cy="14" r="3" fill="#f59e0b" stroke="none" />
+      <path d="M12 31 H36 L38 25 Q37 18 28 18 H14 V31 Z" fill="#ccfbf1" />
+      <path d="M17 22 H29 M10 35 H38" />
+      <circle cx="33" cy="25" r="1.5" fill="#f59e0b" stroke="none" />
+    </g>
+  )}
+  {slug === 'meguro' && (
+    <g fill="none" stroke="#0f766e" stroke-width="2" stroke-linecap="round">
+      <circle cx="24" cy="18" r="3.5" fill="#fde68a" stroke="#d97706" />
+      <circle cx="19" cy="22" r="3" fill="#ccfbf1" />
+      <circle cx="29" cy="22" r="3" fill="#ccfbf1" />
+      <path d="M10 34 Q17 31 24 34 Q31 37 38 34" stroke="#14b8a6" />
+    </g>
+  )}
+  {slug === 'shibuya' && (
+    <g fill="none" stroke="#0f766e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="13" y="13" width="8" height="16" fill="#ccfbf1" />
+      <rect x="27" y="15" width="8" height="14" fill="#fde68a" />
+      <path d="M11 32 L37 37 M37 32 L11 37" stroke="#d97706" />
+    </g>
+  )}
+  {slug === 'shinjuku' && (
+    <g fill="none" stroke="#0f766e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M14 36 V16 L20 12 V36 Z" fill="#ccfbf1" />
+      <path d="M28 36 V12 L34 16 V36 Z" fill="#99f6e4" />
+      <rect x="20" y="22" width="8" height="14" fill="#fde68a" />
+    </g>
+  )}
+  {slug === 'suginami' && (
+    <g fill="none" stroke="#0f766e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="19" cy="21" r="7" fill="#a7f3d0" />
+      <circle cx="29" cy="23" r="6" fill="#ccfbf1" />
+      <path d="M19 28 V36 M29 29 V36 M12 36 H36" />
+    </g>
+  )}
+  {slug === 'nakano' && (
+    <g fill="none" stroke="#0f766e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M12 36 L19 13 H29 L36 36 Z" fill="#ccfbf1" />
+      <path d="M18 23 H30 M16 29 H32" />
+    </g>
+  )}
+  {slug === 'minato' && (
+    <g fill="none" stroke="#d97706" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M24 10 L21 24 L15 36 H33 L27 24 Z" fill="#fde68a" />
+      <path d="M24 10 V14 M19 24 H29 M17 30 H31" />
+    </g>
+  )}
+  {slug === 'chuo' && (
+    <g fill="none" stroke="#0f766e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="16" y="16" width="16" height="18" fill="#ccfbf1" />
+      <circle cx="24" cy="23" r="4" fill="#fde68a" />
+      <path d="M24 21 V23 H26 M12 35 H36" />
+    </g>
+  )}
+  {slug === 'chiyoda' && (
+    <g fill="none" stroke="#0f766e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M11 25 L24 15 L37 25 Z" fill="#fde68a" />
+      <rect x="14" y="25" width="20" height="10" fill="#ccfbf1" />
+      <path d="M21 35 V29 H27 V35" />
+    </g>
+  )}
+  {slug === 'bunkyo' && (
+    <g fill="none" stroke="#0f766e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M10 30 Q24 14 38 30 Z" fill="#ccfbf1" />
+      <path d="M10 30 H38 M14 35 H34" />
+    </g>
+  )}
+  {slug === 'nerima' && (
+    <g fill="none" stroke="#0f766e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M24 14 Q29 20 27 33 Q24 37 21 33 Q19 20 24 14 Z" fill="#ccfbf1" />
+      <path d="M24 14 Q19 10 17 13 M24 14 Q29 10 31 13" stroke="#16a34a" />
+    </g>
+  )}
+  {slug === 'toshima' && (
+    <g fill="none" stroke="#0f766e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="19" y="13" width="10" height="23" fill="#99f6e4" />
+      <circle cx="34" cy="14" r="3.5" fill="#f59e0b" stroke="none" />
+      <path d="M12 36 H36" />
+    </g>
+  )}
+  {slug === 'itabashi' && (
+    <g fill="none" stroke="#0f766e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M10 27 H38 M14 27 V33 M24 27 V33 M34 27 V33" />
+      <path d="M10 34 Q17 31 24 34 Q31 37 38 34" stroke="#14b8a6" />
+    </g>
+  )}
+  {slug === 'kita' && (
+    <g fill="none" stroke="#0f766e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="13" y="18" width="22" height="12" rx="3" fill="#ccfbf1" />
+      <path d="M17 22 H31 M16 34 H32" />
+      <circle cx="18" cy="27" r="1.5" fill="#f59e0b" stroke="none" />
+      <circle cx="30" cy="27" r="1.5" fill="#f59e0b" stroke="none" />
+    </g>
+  )}
+  {slug === 'arakawa' && (
+    <g fill="none" stroke="#0f766e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="14" y="17" width="20" height="15" rx="3" fill="#fde68a" />
+      <path d="M21 12 L24 17 L27 12 M18 22 H30 M16 35 H32" />
+    </g>
+  )}
+  {slug === 'taito' && (
+    <g fill="none" stroke="#d97706" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M11 16 H37 M15 16 V35 M33 16 V35" />
+      <ellipse cx="24" cy="25" rx="5" ry="6" fill="#fef3c7" />
+    </g>
+  )}
+  {slug === 'sumida' && (
+    <g fill="none" stroke="#0f766e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M24 9 L20 35 M24 9 L28 35 M18 35 H30" />
+      <path d="M21 22 H27 M11 36 Q24 33 37 36" stroke="#14b8a6" />
+    </g>
+  )}
+  {slug === 'koto' && (
+    <g fill="none" stroke="#0f766e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M10 29 L18 19 L24 25 L30 19 L38 29" />
+      <path d="M10 34 Q17 31 24 34 Q31 37 38 34" stroke="#14b8a6" />
+    </g>
+  )}
+  {slug === 'adachi' && (
+    <g fill="none" stroke="#d97706" stroke-width="2" stroke-linecap="round">
+      <circle cx="24" cy="20" r="2.5" fill="#f59e0b" stroke="none" />
+      <path d="M24 12 V15 M24 25 V28 M16 20 H19 M29 20 H32 M18 14 L20 16 M28 24 L30 26 M30 14 L28 16 M20 24 L18 26" />
+      <path d="M10 35 Q24 32 38 35" stroke="#0f766e" />
+    </g>
+  )}
+  {slug === 'katsushika' && (
+    <g fill="none" stroke="#0f766e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M13 24 L24 14 L35 24 Z" fill="#ccfbf1" />
+      <rect x="17" y="24" width="14" height="8" fill="#fde68a" />
+      <path d="M10 36 Q24 33 38 36" stroke="#14b8a6" />
+    </g>
+  )}
+  {slug === 'edogawa' && (
+    <g fill="none" stroke="#0f766e" stroke-width="2" stroke-linecap="round">
+      <circle cx="24" cy="21" r="9" fill="#ccfbf1" />
+      <path d="M19 32 L24 21 L29 32 M10 36 Q24 33 38 36" />
+    </g>
+  )}
+
+  {/* 東京都 多摩26市 */}
+  {slug === 'hachioji' && (
+    <g fill="none" stroke="#0f766e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M10 34 L24 14 L38 34 Z" fill="#ccfbf1" />
+      <circle cx="24" cy="25" r="3" fill="#f59e0b" stroke="none" />
+    </g>
+  )}
+  {slug === 'tachikawa' && (
+    <g fill="none" stroke="#0f766e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="13" y="16" width="22" height="9" rx="3" fill="#99f6e4" />
+      <path d="M10 29 H38 M20 29 V36 M28 29 V36" />
+    </g>
+  )}
+  {slug === 'musashino' && (
+    <g fill="none" stroke="#0f766e" stroke-width="2" stroke-linecap="round">
+      <circle cx="20" cy="20" r="6" fill="#a7f3d0" />
+      <circle cx="29" cy="22" r="5" fill="#ccfbf1" />
+      <path d="M20 26 V32 M29 27 V32 M11 35 Q24 32 37 35" />
+    </g>
+  )}
+  {slug === 'mitaka' && (
+    <g fill="none" stroke="#0f766e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M14 34 V24 Q24 14 34 24 V34 Z" fill="#ccfbf1" />
+      <path d="M26 17 L34 11" stroke="#d97706" />
+    </g>
+  )}
+  {slug === 'ome' && (
+    <g fill="none" stroke="#0f766e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M10 34 L21 17 L32 34 Z" fill="#ccfbf1" />
+      <circle cx="33" cy="18" r="4" fill="#fde68a" stroke="#d97706" />
+    </g>
+  )}
+  {slug === 'fuchu' && (
+    <g fill="none" stroke="#d97706" stroke-width="2" stroke-linecap="round">
+      <path d="M14 17 H34 M16 22 H32 M18 17 V35 M30 17 V35" />
+      <circle cx="24" cy="28" r="2.5" fill="#0f766e" stroke="none" />
+    </g>
+  )}
+  {slug === 'akishima' && (
+    <g fill="none" stroke="#0f766e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M13 28 Q24 17 35 28 Q24 33 13 28 Z" fill="#99f6e4" />
+      <path d="M35 28 L39 23 M35 28 L39 32 M10 35 Q24 32 38 35" />
+    </g>
+  )}
+  {slug === 'chofu' && (
+    <g fill="none" stroke="#0f766e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M12 24 L24 14 L36 24 Z" fill="#ccfbf1" />
+      <path d="M16 24 V34 H32 V24" />
+      <circle cx="35" cy="14" r="2.5" fill="#f59e0b" stroke="none" />
+    </g>
+  )}
+  {slug === 'machida' && (
+    <g fill="none" stroke="#0f766e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="13" y="20" width="10" height="15" fill="#ccfbf1" />
+      <rect x="25" y="15" width="10" height="20" fill="#fde68a" />
+      <path d="M10 35 H38" />
+    </g>
+  )}
+  {slug === 'koganei' && (
+    <g fill="none" stroke="#0f766e" stroke-width="2" stroke-linecap="round">
+      <circle cx="24" cy="18" r="5" fill="#fde68a" stroke="#d97706" />
+      <circle cx="17" cy="24" r="4" fill="#ccfbf1" />
+      <circle cx="31" cy="24" r="4" fill="#ccfbf1" />
+      <path d="M24 23 V36" />
+    </g>
+  )}
+  {slug === 'kodaira' && (
+    <g fill="none" stroke="#d97706" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="18" y="16" width="12" height="19" rx="5" fill="#fef3c7" />
+      <path d="M21 21 H27 M13 35 H35" stroke="#0f766e" />
+    </g>
+  )}
+  {slug === 'hino' && (
+    <g fill="none" stroke="#0f766e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M11 32 L20 19 L28 28 L37 21 L39 32 Z" fill="#ccfbf1" />
+      <circle cx="16" cy="14" r="3" fill="#f59e0b" stroke="none" />
+    </g>
+  )}
+  {slug === 'higashimurayama' && (
+    <g fill="none" stroke="#0f766e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M24 13 Q30 19 24 27 Q18 19 24 13 Z" fill="#99f6e4" />
+      <path d="M17 20 Q21 23 24 27 M31 20 Q27 23 24 27 M24 27 V35" />
+    </g>
+  )}
+  {slug === 'kokubunji' && (
+    <g fill="none" stroke="#0f766e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M16 20 H32 L24 12 Z" fill="#fde68a" />
+      <path d="M14 27 H34 M19 20 V34 M29 20 V34 M12 34 H36" />
+    </g>
+  )}
+  {slug === 'kunitachi' && (
+    <g fill="none" stroke="#0f766e" stroke-width="2" stroke-linecap="round">
+      <circle cx="17" cy="19" r="5" fill="#ccfbf1" />
+      <circle cx="31" cy="19" r="5" fill="#fde68a" />
+      <path d="M17 24 V35 M31 24 V35 M12 35 H36" />
+    </g>
+  )}
+  {slug === 'fussa' && (
+    <g fill="none" stroke="#d97706" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M24 12 L27 20 H35 L29 25 L31 33 L24 28 L17 33 L19 25 L13 20 H21 Z" fill="#fef3c7" />
+    </g>
+  )}
+  {slug === 'komae' && (
+    <g fill="none" stroke="#0f766e" stroke-width="2" stroke-linecap="round">
+      <path d="M10 24 Q17 20 24 24 Q31 28 38 24" />
+      <path d="M10 30 Q17 26 24 30 Q31 34 38 30" stroke="#14b8a6" />
+      <path d="M16 14 V22 M20 16 V22" />
+    </g>
+  )}
+  {slug === 'higashiyamato' && (
+    <g fill="none" stroke="#0f766e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="20" y="14" width="8" height="17" fill="#ccfbf1" />
+      <path d="M18 14 H30 L24 10 Z" fill="#fde68a" />
+      <path d="M10 34 Q24 31 38 34" stroke="#14b8a6" />
+    </g>
+  )}
+  {slug === 'kiyose' && (
+    <g fill="none" stroke="#d97706" stroke-width="2" stroke-linecap="round">
+      <circle cx="24" cy="20" r="6" fill="#fef3c7" />
+      <path d="M24 11 V13 M24 27 V29 M15 20 H17 M31 20 H33 M18 14 L19.5 15.5 M28.5 24.5 L30 26 M30 14 L28.5 15.5 M19.5 24.5 L18 26" />
+      <path d="M24 26 V36" stroke="#0f766e" />
+    </g>
+  )}
+  {slug === 'higashikurume' && (
+    <g fill="none" stroke="#0f766e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M24 13 Q29 20 24 26 Q19 20 24 13 Z" fill="#99f6e4" />
+      <path d="M10 33 Q17 30 24 33 Q31 36 38 33" stroke="#14b8a6" />
+    </g>
+  )}
+  {slug === 'musashimurayama' && (
+    <g fill="none" stroke="#0f766e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M10 32 Q24 18 38 32 Z" fill="#ccfbf1" />
+      <circle cx="29" cy="17" r="4" fill="#f59e0b" stroke="none" />
+    </g>
+  )}
+  {slug === 'tama' && (
+    <g fill="none" stroke="#0f766e" stroke-width="2" stroke-linecap="round">
+      <path d="M11 29 A13 13 0 0 1 37 29" stroke="#d97706" />
+      <path d="M15 29 A9 9 0 0 1 33 29" stroke="#14b8a6" />
+      <path d="M10 34 H38" />
+    </g>
+  )}
+  {slug === 'inagi' && (
+    <g fill="none" stroke="#0f766e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M24 16 Q31 19 30 28 Q24 34 18 28 Q17 19 24 16 Z" fill="#fde68a" />
+      <path d="M24 12 V16 M24 14 L28 12" />
+    </g>
+  )}
+  {slug === 'hamura' && (
+    <g fill="none" stroke="#0f766e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M18 16 Q24 21 30 16 V25 Q24 30 18 25 Z" fill="#fde68a" stroke="#d97706" />
+      <path d="M24 27 V34 M10 36 Q24 33 38 36" />
+    </g>
+  )}
+  {slug === 'akiruno' && (
+    <g fill="none" stroke="#0f766e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M10 33 L19 16 L27 28 L34 19 L39 33 Z" fill="#ccfbf1" />
+      <path d="M12 36 Q24 33 36 36" stroke="#14b8a6" />
+    </g>
+  )}
+  {slug === 'nishitokyo' && (
+    <g fill="none" stroke="#0f766e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M24 10 V36 M18 36 L24 18 L30 36 M19 28 H29" />
+      <circle cx="24" cy="12" r="2" fill="#f59e0b" stroke="none" />
+    </g>
+  )}
+
+  {/* 東京都 西多摩4町村 */}
+  {slug === 'mizuho' && (
+    <g fill="none" stroke="#0f766e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M11 33 L20 17 L28 17 L37 33 Z" fill="#ccfbf1" />
+      <path d="M18 22 H30" />
+    </g>
+  )}
+  {slug === 'hinode' && (
+    <g fill="none" stroke="#0f766e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="24" cy="21" r="6" fill="#f59e0b" stroke="none" />
+      <path d="M9 34 L20 22 L28 29 L39 21 L39 34 Z" fill="#ccfbf1" />
+    </g>
+  )}
+  {slug === 'hinohara' && (
+    <g fill="none" stroke="#0f766e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M19 13 V33 M24 13 V33 M29 13 V33" stroke="#14b8a6" />
+      <path d="M12 35 Q24 32 36 35" />
+    </g>
+  )}
+  {slug === 'okutama' && (
+    <g fill="none" stroke="#0f766e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M11 22 H37 L34 34 H14 Z" fill="#ccfbf1" />
+      <path d="M18 22 V34 M24 22 V34 M30 22 V34" />
+    </g>
+  )}
+
+  {/* 東京都 島しょ部9町村 */}
+  {slug === 'oshima' && (
+    <g fill="none" stroke="#0f766e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M10 34 L19 18 H29 L38 34 Z" fill="#ccfbf1" />
+      <circle cx="24" cy="13" r="2.5" fill="#f59e0b" stroke="none" />
+    </g>
+  )}
+  {slug === 'toshima-mura' && (
+    <g fill="none" stroke="#0f766e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M11 32 L24 13 L37 32 Z" fill="#99f6e4" />
+      <path d="M10 36 Q24 33 38 36" stroke="#14b8a6" />
+    </g>
+  )}
+  {slug === 'niijima' && (
+    <g fill="none" stroke="#0f766e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M11 32 Q18 20 27 25 Q22 28 28 32 Z" fill="#99f6e4" />
+      <path d="M10 36 Q24 33 38 36" />
+    </g>
+  )}
+  {slug === 'kozushima' && (
+    <g fill="none" stroke="#0f766e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M11 33 L21 19 L30 25 L37 33 Z" fill="#ccfbf1" />
+      <circle cx="16" cy="14" r="2" fill="#f59e0b" stroke="none" />
+      <circle cx="32" cy="13" r="2" fill="#f59e0b" stroke="none" />
+    </g>
+  )}
+  {slug === 'miyake' && (
+    <g fill="none" stroke="#0f766e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M10 32 L20 17 L28 17 L38 32 Z" fill="#fde68a" />
+      <path d="M10 36 Q24 33 38 36" stroke="#14b8a6" />
+    </g>
+  )}
+  {slug === 'mikurajima' && (
+    <g fill="none" stroke="#0f766e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M13 31 Q24 12 35 31 Z" fill="#a7f3d0" />
       <path d="M10 36 Q17 33 24 36 Q31 39 38 36" stroke="#14b8a6" />
+    </g>
+  )}
+  {slug === 'hachijo' && (
+    <g fill="none" stroke="#0f766e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M9 33 L19 16 L27 28 L33 20 L39 33 Z" fill="#ccfbf1" />
+      <circle cx="33" cy="13" r="3" fill="#f59e0b" stroke="none" />
+    </g>
+  )}
+  {slug === 'aogashima' && (
+    <g fill="none" stroke="#0f766e" stroke-width="2" stroke-linecap="round">
+      <ellipse cx="24" cy="24" rx="13" ry="9" fill="#ccfbf1" />
+      <ellipse cx="24" cy="24" rx="6" ry="4" fill="#99f6e4" />
+    </g>
+  )}
+  {slug === 'ogasawara' && (
+    <g fill="none" stroke="#0f766e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M24 31 V20 Q18 14 14 18 Q20 20 24 20 Q28 20 34 18 Q30 14 24 20" fill="#99f6e4" />
+      <path d="M10 35 Q17 32 24 35 Q31 38 38 35" stroke="#14b8a6" />
+      <circle cx="35" cy="13" r="2.5" fill="#f59e0b" stroke="none" />
     </g>
   )}
 </svg>
