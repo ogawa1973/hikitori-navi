@@ -121,7 +121,6 @@
     "officialNote": "収集場所（玄関先・集積所等）までの運び出しは自分で行う必要があります。",
     "lastCheckedAt": "2026-12-25"
   },
-
   {
     "id": "kawasaki-gardening-soil",
     "municipalitySlug": "kawasaki",
@@ -245,7 +244,6 @@
     "officialNote": "サイズが大きいため玄関先や指定場所までの搬出が難しい場合は民間業者や買替引き取りも選択肢になります。",
     "lastCheckedAt": "2026-12-25"
   },
-
   {
     "id": "sagamihara-gardening-soil",
     "municipalitySlug": "sagamihara",
@@ -369,7 +367,6 @@
     "officialNote": "運搬や屋内搬出が難しい場合は不用品回収や家具買い替え時の引き取りが便利です。",
     "lastCheckedAt": "2026-12-25"
   },
-
   {
     "id": "fujisawa-gardening-soil",
     "municipalitySlug": "fujisawa",
@@ -497,7 +494,6 @@
     "officialNote": "室内からの運び出しが難しい場合は民間業者や家具購入時の引取サービスを利用します。",
     "lastCheckedAt": "2026-12-25"
   },
-
   {
     "id": "yokosuka-gardening-soil",
     "municipalitySlug": "yokosuka",
@@ -615,7 +611,6 @@
     "officialNote": "自宅外への運び出しが困難な場合は不用品回収業者の利用も検討してください。",
     "lastCheckedAt": "2026-12-25"
   },
-
   {
     "id": "hiratsuka-gardening-soil",
     "municipalitySlug": "hiratsuka",
@@ -2258,5 +2253,1353 @@
     "exceptions": [],
     "officialNote": "運び出せない場合は室内搬出対応の民間業者への見積もりが確実です。",
     "lastCheckedAt": "2026-12-25"
+  },
+  {
+    "municipalitySlug": "yokohama",
+    "itemSlug": "small-appliances",
+    "isCollectible": true,
+    "statusLabel": "50cm未満は燃やす等／回収BOX可",
+    "officialSummary": "金属30cm未満は「小さな金属類」、木・プラ50cm未満は「燃やすごみ」等。回収BOX（30×15cm）も利用可。50cm以上は粗大ごみ。",
+    "exceptions": [
+      "30cm×15cm以内の小型家電は区役所等の回収ボックスが無料",
+      "電子レンジなど大型（金属30cm以上等）は粗大ごみ（事前申込制）",
+      "内蔵電池が外せないものは他の燃やすごみと別袋で排出"
+    ],
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "municipalitySlug": "kawasaki",
+    "itemSlug": "small-appliances",
+    "isCollectible": true,
+    "statusLabel": "金属30cm未満は小物金属／以上は粗大",
+    "officialSummary": "最長辺30cm未満の金属を含む家電は「小物金属」、30cm以上（木・プラは50cm以上）は粗大ごみとなります。",
+    "exceptions": [
+      "30cm未満の小型家電は月2回の「小物金属」の日に排出",
+      "充電式電池内蔵の小型家電は「充電池」等の貼り紙をして小物金属へ",
+      "電子レンジ等の大型家電は粗大ごみ受付センターへ予約"
+    ],
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "municipalitySlug": "sagamihara",
+    "itemSlug": "small-appliances",
+    "isCollectible": true,
+    "statusLabel": "30cm未満は回収BOX等／以上は粗大",
+    "officialSummary": "電気製品は一番長い辺が30cm以上は「粗大ごみ」。30cm未満の小型家電は回収ボックスや金物類等で出せます。",
+    "exceptions": [
+      "電気製品は30cm以上が粗大ごみ（一般製品は50cm以上）",
+      "使用済小型家電回収ボックスを公共施設等に設置",
+      "直接持ち込み（北部・南部粗大ごみ受入施設等）も可能"
+    ],
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "municipalitySlug": "fujisawa",
+    "itemSlug": "small-appliances",
+    "isCollectible": true,
+    "statusLabel": "50cm未満は不燃／回収BOX可",
+    "officialSummary": "一辺50cm未満の家電は電池を外して「不燃ごみ」または回収ボックス（30×15cm）へ。50cm以上は大型ごみ。",
+    "exceptions": [
+      "電池が外せない充電式小型家電（50cm未満）は「危険ごみ・テープ類」へ",
+      "小型家電回収ボックスを公共施設等に設置",
+      "50cm以上の大型家電は予約制の大型ごみ"
+    ],
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "municipalitySlug": "yokosuka",
+    "itemSlug": "small-appliances",
+    "isCollectible": true,
+    "statusLabel": "回収BOX可／入らないものは有料・粗大",
+    "officialSummary": "投入口（15×30cm）に入る小型家電は回収ボックスで無料回収。入らないもの・50cm以上は破砕できないごみや粗大ごみ。",
+    "exceptions": [
+      "内蔵電池が外せない製品でBOXに入らないものは「破砕できないごみ」",
+      "50cm以上は有料の粗大ごみ（事前予約制）",
+      "リチウムイオン電池内蔵品は不燃ごみに出さない"
+    ],
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "municipalitySlug": "hiratsuka",
+    "itemSlug": "small-appliances",
+    "isCollectible": true,
+    "statusLabel": "回収BOX・不燃ごみ／50cm超は粗大",
+    "officialSummary": "回収ボックス（30×15×20cm）に入るものは無料回収。入らないものは電池を外して「不燃ごみ」または「粗大ごみ」。",
+    "exceptions": [
+      "地区公民館や市役所等に小型家電回収ボックスを設置",
+      "出す際は必ず電池・バッテリーを取り外す",
+      "大型のものは電話予約による粗大ごみまたは環境事業センター持込"
+    ],
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "municipalitySlug": "atsugi",
+    "itemSlug": "small-appliances",
+    "isCollectible": true,
+    "statusLabel": "回収BOX・もえないごみ／50cm以上粗大",
+    "officialSummary": "投入口（約30×15cm）に入るものは小型家電回収ボックスへ。それ以外は「もえないごみ」、50cm以上は粗大ごみ。",
+    "exceptions": [
+      "市役所本庁舎・アミューあつぎ6F・各公民館に回収ボックス設置",
+      "電子レンジなど50cm以上のものは粗大ごみ（予約制・環境センター持込可）",
+      "リチウムイオン電池内蔵製品は「有害ごみ」として分別"
+    ],
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "municipalitySlug": "ebina",
+    "itemSlug": "small-appliances",
+    "isCollectible": true,
+    "statusLabel": "燃やせないごみ・資源／50cm以上粗大",
+    "officialSummary": "50cm未満の小型電気製品は「燃やせないごみ・資源物各種」の日へ。50cm以上は粗大ごみ（美化センター持込可）。",
+    "exceptions": [
+      "電池や充電池は取り外して透明袋で別出し",
+      "50cm以上の家電は粗大ごみ（予約制戸別収集または美化センター直接持込）",
+      "小型家電の拠点回収も活用可能"
+    ],
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "municipalitySlug": "kamakura",
+    "itemSlug": "small-appliances",
+    "isCollectible": true,
+    "statusLabel": "50cm未満は燃えないごみ／以上は粗大",
+    "officialSummary": "50cm未満は電池を外して「燃えないごみ」（月1回・指定袋）または「製品プラスチック」。50cm以上は粗大ごみ（600円〜）。",
+    "exceptions": [
+      "プラスチック主体の小型家電は「製品プラスチック」になる場合あり",
+      "電池・バッテリーは必ず外して「危険・有害ごみ」へ",
+      "50cm以上は事前予約制の粗大ごみ"
+    ],
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "municipalitySlug": "chigasaki",
+    "itemSlug": "small-appliances",
+    "isCollectible": true,
+    "statusLabel": "回収BOX・市収集／大型は大型ごみ",
+    "officialSummary": "公共施設等の「使用済小型家電回収ボックス」を利用可能。電池が外せない小型家電も回収ボックスに投入できます。",
+    "exceptions": [
+      "電池内蔵で取り外せないものも小型家電回収ボックスにそのまま投入可",
+      "大型の家電製品は「大型ごみ」（1点700円・予約制）",
+      "環境事業センターへの自己搬入も可能"
+    ],
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "municipalitySlug": "yamato",
+    "itemSlug": "small-appliances",
+    "isCollectible": true,
+    "statusLabel": "回収BOX（14品目）・燃やせないごみ",
+    "officialSummary": "14品目（15×30cm以内）は小型家電回収ボックスで無料回収。40cm以下の電池外せない品等は「燃やせないごみ」、大型は粗大ごみ。",
+    "exceptions": [
+      "電池・個人情報を外して回収ボックスへ",
+      "50cm以上の家電は粗大ごみ（500円〜・電子申請可）",
+      "環境管理センターへの直接持ち込みも可能"
+    ],
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "municipalitySlug": "odawara",
+    "itemSlug": "small-appliances",
+    "isCollectible": true,
+    "statusLabel": "回収BOX可／45L袋外は大型ごみ",
+    "officialSummary": "対象品目は公共施設の小型家電回収ボックスで無料回収。45Lごみ袋に入らない大きさは大型ごみ（証紙1,000円／持込25円/kg）。",
+    "exceptions": [
+      "電池が外せない充電式小型家電は月1回「スプレー缶など」の日へ",
+      "大型ごみはリサイクルセンター予約または環境事業センター直接持込",
+      "環境事業センターへの直接持込は予約不要で25円/kg"
+    ],
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "municipalitySlug": "hadano",
+    "itemSlug": "small-appliances",
+    "isCollectible": true,
+    "statusLabel": "回収BOX（15×30cm）／大型は粗大",
+    "officialSummary": "間口15×30cmに入る小型家電は市役所・公民館等の回収ボックスへ。入らない大型家電は粗大ごみ。",
+    "exceptions": [
+      "電池は必ず取り外してから回収ボックスに投入",
+      "粗大ごみは環境資源センターへの自己搬入または電話予約収集",
+      "宅配便回収（リネットジャパン等）も利用可能"
+    ],
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "municipalitySlug": "zama",
+    "itemSlug": "small-appliances",
+    "isCollectible": true,
+    "statusLabel": "50cm以内は燃えないごみ・BOX／超は粗大",
+    "officialSummary": "一辺50cm以内は「燃えないごみ」または小型家電回収ボックス（ノジマ座間店・市役所等）へ。50cm超は粗大ごみ。",
+    "exceptions": [
+      "市役所・クリーンセンター・ノジマ座間店等に回収ボックス設置",
+      "50cm超はLINE/電話予約の粗大ごみ（500円〜）",
+      "座間市には粗大ごみの直接持ち込み施設がないため戸別収集のみ"
+    ],
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "municipalitySlug": "isehara",
+    "itemSlug": "small-appliances",
+    "isCollectible": true,
+    "statusLabel": "不燃物・拠点回収／50cm以上粗大",
+    "officialSummary": "50cm未満の小型家電は不燃物または市役所等の拠点回収ボックスへ。50cm以上は粗大ごみ（500円〜）。",
+    "exceptions": [
+      "市役所等で小型家電の拠点回収を実施",
+      "50cm以上は粗大ごみ戸別回収または環境美化センター持込",
+      "電池内蔵型は通常の不燃ごみに混ぜないよう注意"
+    ],
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "municipalitySlug": "ayase",
+    "itemSlug": "small-appliances",
+    "isCollectible": true,
+    "statusLabel": "50cm未満は資源物／以上は粗大ごみ",
+    "officialSummary": "50cm未満の小型家電は「資源物（小型家電・金属類）」の日に排出。50cm以上は粗大ごみ（戸別収集またはリサイクルプラザ持込）。",
+    "exceptions": [
+      "電池式・充電式家電は必ず電池を取り外してから本体を資源物へ",
+      "50cm以上は粗大ごみ（事前予約またはリサイクルプラザ自己搬入）"
+    ],
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "municipalitySlug": "zushi",
+    "itemSlug": "small-appliances",
+    "isCollectible": true,
+    "statusLabel": "50cm未満は小型家電／以上は粗大ごみ",
+    "officialSummary": "50cm未満の電気・電池製品は「危険有害ごみ・小型家電」の日または専用回収ボックスへ。50cm以上は粗大ごみ。",
+    "exceptions": [
+      "充電式電池が外せない製品も「小型家電」として回収ボックスまたは指定日へ",
+      "50cm〜1m未満は粗大ごみ、1m以上は大型粗大ごみ（要予約）",
+      "環境クリーンセンターへの直接持ち込みも可能"
+    ],
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "municipalitySlug": "miura",
+    "itemSlug": "small-appliances",
+    "isCollectible": true,
+    "statusLabel": "50cm未満は不燃・BOX／以上は粗大",
+    "officialSummary": "50cm未満のコード付き家電は「不燃ごみ」または公共施設の回収ボックスへ。電池が外せない充電式は「破砕できないごみ」。",
+    "exceptions": [
+      "公共施設等に設置の小型家電回収ボックスの利用を推奨",
+      "電池が取り外せない小型家電は「破砕できないごみ」へ分別",
+      "50cm以上は事前予約制の粗大ごみ"
+    ],
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "municipalitySlug": "minamiashigara",
+    "itemSlug": "small-appliances",
+    "isCollectible": true,
+    "statusLabel": "50cm未満はもえないごみ／以上は粗大",
+    "officialSummary": "50cm未満の電気ポット・炊飯器・トースター等は月1回「もえないごみの日」の専用コンテナへ。50cm以上は粗大ごみ。",
+    "exceptions": [
+      "50cm未満は不燃ごみステーションの専用コンテナに出す",
+      "50cm以上は粗大ごみ（1点1,200円・水曜収集、または直接搬入）"
+    ],
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "municipalitySlug": "yokohama",
+    "itemSlug": "batteries-spray-fluorescent",
+    "isCollectible": true,
+    "statusLabel": "乾電池・スプレー(穴不要)／蛍光灯は不燃",
+    "officialSummary": "乾電池は「電池類」、スプレー缶は穴あけ不要で「スプレー缶」の透明袋、蛍光灯は包んで「燃えないごみ」へ。",
+    "exceptions": [
+      "スプレー缶は穴をあけずに使い切って透明袋で別出し",
+      "乾電池は端子を絶縁して透明袋へ",
+      "蛍光灯は50cm以上でも包んで品名表示すれば「燃えないごみ」で収集可"
+    ],
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "municipalitySlug": "kawasaki",
+    "itemSlug": "batteries-spray-fluorescent",
+    "isCollectible": true,
+    "statusLabel": "乾電池・スプレー(穴不要)は資源／蛍光灯は普通",
+    "officialSummary": "乾電池は透明袋で資源物、スプレー缶は穴あけ不要で「空き缶・ペットボトル」、蛍光灯は包んで「普通ごみ」へ。",
+    "exceptions": [
+      "スプレー缶は穴あけ禁止。中身入りは「中身入り」と貼り紙して小物金属の日へ",
+      "蛍光管は生ごみ等と別の袋に「蛍光管」と表示して普通ごみの日へ",
+      "ボタン電池・充電池は乾電池の袋に混ぜない"
+    ],
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "municipalitySlug": "sagamihara",
+    "itemSlug": "batteries-spray-fluorescent",
+    "isCollectible": true,
+    "statusLabel": "乾電池は有害ごみ／スプレー(穴不要)は缶類",
+    "officialSummary": "乾電池は透明袋で「有害ごみ」、スプレー缶は穴あけ不要で「資源（かん類）」と別袋・貼り紙で出せます。",
+    "exceptions": [
+      "スプレー缶は穴あけ不要・使い切って「スプレー缶」と貼り紙してかん類の日へ",
+      "ボタン電池等は端子を絶縁して有害ごみへ",
+      "蛍光灯の扱いは市「シゲンジャーSearch」で最新区分を確認"
+    ],
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "municipalitySlug": "fujisawa",
+    "itemSlug": "batteries-spray-fluorescent",
+    "isCollectible": true,
+    "statusLabel": "3品とも「危険ごみ・テープ類」（穴不要）",
+    "officialSummary": "乾電池・スプレー缶・蛍光灯のいずれも無料回収の「危険ごみ・テープ類」へ品目別の透明袋で出せます。",
+    "exceptions": [
+      "スプレー缶は穴あけ禁止。使い切れない場合もそのまま危険ごみへ",
+      "ボタン・コイン電池は＋極と－極をテープで絶縁",
+      "蛍光灯は購入時のケース等に入れて割れないように出す"
+    ],
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "municipalitySlug": "yokosuka",
+    "itemSlug": "batteries-spray-fluorescent",
+    "isCollectible": true,
+    "statusLabel": "乾電池は電器店BOX／蛍光灯は資源回収／缶は透明袋",
+    "officialSummary": "乾電池は電器店等の「乾電池回収箱」、蛍光灯は集団資源回収、スプレー缶は穴あけ不要で透明袋へ。",
+    "exceptions": [
+      "乾電池は電器店・スーパーの回収箱へ（ボタン電池は回収缶へ絶縁して投入）",
+      "スプレー缶は穴あけ不要・使い切って不燃ごみと別袋で排出",
+      "蛍光管・LEDは紙箱等に包んで「蛍光管」と書き集団資源回収へ"
+    ],
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "municipalitySlug": "hiratsuka",
+    "itemSlug": "batteries-spray-fluorescent",
+    "isCollectible": true,
+    "statusLabel": "電池は有害／スプレー(穴不要)は缶／蛍光灯は不燃",
+    "officialSummary": "乾電池は「乾電池ボックス」、スプレー缶は穴あけ禁止で黄色コンテナ（空き缶類）、蛍光灯は「不燃ごみ」へ。",
+    "exceptions": [
+      "スプレー缶は穴あけ厳禁。使い切れない場合は市役所別館2階・収集業務課へ持込",
+      "乾電池・コイン電池（CR/BR）は不燃ごみ同日の乾電池ボックスへ",
+      "蛍光灯は割らないよう静かに不燃ごみの日へ"
+    ],
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "municipalitySlug": "atsugi",
+    "itemSlug": "batteries-spray-fluorescent",
+    "isCollectible": true,
+    "statusLabel": "乾電池・蛍光灯は有害ごみ／スプレー(穴不要)は缶類",
+    "officialSummary": "乾電池・蛍光灯は「有害ごみ」、スプレー缶は穴あけせず水洗いして「缶類」の透明袋へ出せます。",
+    "exceptions": [
+      "スプレー缶は穴をあけずに使い切って水洗いし缶類へ",
+      "蛍光灯・電球・ボタン電池も透明袋で「有害ごみ」へ"
+    ],
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "municipalitySlug": "ebina",
+    "itemSlug": "batteries-spray-fluorescent",
+    "isCollectible": true,
+    "statusLabel": "乾電池・蛍光灯は資源／スプレー(穴不要)は缶の日",
+    "officialSummary": "乾電池は「燃やせないごみ・資源物各種」、蛍光灯は「蛍光管・電球」の日、スプレー缶は穴あけ絶対禁止で「缶の日」へ。",
+    "exceptions": [
+      "スプレー缶の穴あけは爆発事故防止のため絶対禁止",
+      "乾電池・蛍光灯は種類ごとに透明・半透明の袋へ"
+    ],
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "municipalitySlug": "kamakura",
+    "itemSlug": "batteries-spray-fluorescent",
+    "isCollectible": true,
+    "statusLabel": "3品とも「危険・有害ごみ」（月1回・穴不要）",
+    "officialSummary": "乾電池・使い切ったスプレー缶・蛍光灯すべて月1回の「危険・有害ごみ」へ。指定袋不要・透明袋で出せます。",
+    "exceptions": [
+      "乾電池は端子にテープを貼って絶縁し透明袋へ",
+      "スプレー缶は穴あけ不要。中身入りは「棒状・板状等粗大ごみ」へ予約",
+      "蛍光管は紙に包み「蛍光管」と書いてそのまま排出"
+    ],
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "municipalitySlug": "chigasaki",
+    "itemSlug": "batteries-spray-fluorescent",
+    "isCollectible": true,
+    "statusLabel": "電池・蛍光灯は不燃／スプレー(穴不要)は緑ネット",
+    "officialSummary": "乾電池・蛍光灯は「燃やせないごみ」の日（別袋）、スプレー缶は穴あけ不要で月1回水曜「スプレーかん」緑ネットへ。",
+    "exceptions": [
+      "スプレー缶は穴あけ不要・袋に入れず直接緑ネットへ（キャップは付ける）",
+      "ボタン電池は市収集不可（電器店回収缶へ）",
+      "乾電池は他の不燃ごみと分け透明袋へ"
+    ],
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "municipalitySlug": "yamato",
+    "itemSlug": "batteries-spray-fluorescent",
+    "isCollectible": true,
+    "statusLabel": "電池・蛍光灯は不燃／スプレー(穴不要)はB資源",
+    "officialSummary": "乾電池・蛍光灯は指定袋なしの透明袋で「燃やせないごみ」、スプレー缶は穴あけせず「B資源（空き缶・金物類）」へ。",
+    "exceptions": [
+      "スプレー缶は穴を開けずに使い切ってB資源へ",
+      "乾電池・ボタン電池は絶縁して透明袋へ",
+      "蛍光灯は箱や新聞紙に包んで割れないよう排出"
+    ],
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "municipalitySlug": "odawara",
+    "itemSlug": "batteries-spray-fluorescent",
+    "isCollectible": true,
+    "statusLabel": "3品とも月1回「スプレー缶など」の日（穴不要）",
+    "officialSummary": "乾電池・スプレー缶・蛍光灯（未破損）は月1回「スプレー缶など」の日に品目別の透明袋（45L以内）で出せます。",
+    "exceptions": [
+      "スプレー缶は穴あけ不要。中身入りは袋に「中身入り」と大書する",
+      "乾電池（CR/BR含む）は電極にテープを貼って絶縁",
+      "割れた蛍光灯は「燃せないごみ」へ"
+    ],
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "municipalitySlug": "hadano",
+    "itemSlug": "batteries-spray-fluorescent",
+    "isCollectible": true,
+    "statusLabel": "3品とも月1回「蛍光灯など」（穴不要）",
+    "officialSummary": "乾電池・スプレー缶・蛍光灯は月1回「蛍光灯など」の日に透明・半透明の袋に入れて収集場所へ出せます。",
+    "exceptions": [
+      "スプレー缶は穴あけ不要・使い切って透明袋へ",
+      "蛍光灯は購入時の箱に入れず、袋か直管はヒモで縛って出す",
+      "ボタン電池は協力店へ"
+    ],
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "municipalitySlug": "zama",
+    "itemSlug": "batteries-spray-fluorescent",
+    "isCollectible": true,
+    "statusLabel": "3品とも「燃えないごみ」（穴不要・別袋）",
+    "officialSummary": "乾電池・金属スプレー缶・蛍光灯は「燃えないごみ」（月2回）へ。プラ製スプレー容器は燃やすごみ。穴あけ不要。",
+    "exceptions": [
+      "スプレー缶は穴あけ不要・使い切って別袋へ",
+      "乾電池は端子をテープで絶縁し「乾電池」と書いて出す",
+      "割れた蛍光灯は新聞紙で包み「危険物」と表示"
+    ],
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "municipalitySlug": "isehara",
+    "itemSlug": "batteries-spray-fluorescent",
+    "isCollectible": true,
+    "statusLabel": "3品とも月2回「有害物」（穴不要）",
+    "officialSummary": "乾電池・スプレー缶・蛍光灯は「有害物」（不燃物と同日）へ。他のごみと混ぜずに出せます。",
+    "exceptions": [
+      "スプレー缶に穴を開けないでください（穴あけ不要）",
+      "乾電池は絶縁処理をして指定コンテナ等へ",
+      "蛍光灯は割れないよう保護・元の箱に入れて出す"
+    ],
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "municipalitySlug": "ayase",
+    "itemSlug": "batteries-spray-fluorescent",
+    "isCollectible": true,
+    "statusLabel": "3品とも「資源物」（水色カゴ・穴不要）",
+    "officialSummary": "乾電池・使い切ったスプレー缶・蛍光灯は資源物の日に水色（小）カゴ等へ。スプレー缶の穴あけは不要です。",
+    "exceptions": [
+      "スプレー缶は使い切って穴を開けずに出す（使い切れない場合はリサイクルプラザへ）",
+      "ボタン電池は通常収集所に出せないため協力店へ"
+    ],
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "municipalitySlug": "zushi",
+    "itemSlug": "batteries-spray-fluorescent",
+    "isCollectible": true,
+    "statusLabel": "3品とも「危険有害ごみ」（※スプレー缶は穴あけ必要）",
+    "officialSummary": "乾電池・スプレー缶・蛍光管は「危険有害ごみ」へ。逗子市は県内でも珍しくスプレー缶への「穴あけ」が必要です。",
+    "exceptions": [
+      "スプレー缶は屋外の風通しの良い場所で使い切り、安全な道具で穴を開けて排出",
+      "蛍光管は袋分け（袋に入らない管は紙を巻いて「キケン」表示）、LED/白熱電球は不燃ごみ",
+      "ボタン電池は店頭回収協力店へ"
+    ],
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "municipalitySlug": "miura",
+    "itemSlug": "batteries-spray-fluorescent",
+    "isCollectible": true,
+    "statusLabel": "缶は破砕不可(穴不要)／蛍光管は月2回／電池はBOX推奨",
+    "officialSummary": "スプレー缶は穴あけ不要で「破砕できないごみ」、蛍光灯は月2回「蛍光管類」、乾電池は回収BOXまたは不燃ごみへ。",
+    "exceptions": [
+      "スプレー缶は穴あけ不要・使い切って無色透明の袋へ",
+      "蛍光管は紙箱・紙筒に包んで「蛍光管類」の日へ",
+      "乾電池は電器店や公共施設の回収BOX利用を推奨"
+    ],
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "municipalitySlug": "minamiashigara",
+    "itemSlug": "batteries-spray-fluorescent",
+    "isCollectible": true,
+    "statusLabel": "3品とも月1回「もえないごみ」コンテナ（穴不要）",
+    "officialSummary": "乾電池・スプレー缶・蛍光灯（50cm以上含む）は月1回「もえないごみ」の専用コンテナ等へ出せます。",
+    "exceptions": [
+      "スプレー缶は穴を開けずに使い切って専用コンテナへ",
+      "乾電池はビニール袋から取り出して専用コンテナへ投入",
+      "割れた蛍光灯は紙等で包んで出す"
+    ],
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "municipalitySlug": "yokohama",
+    "itemSlug": "mobile-battery",
+    "isCollectible": true,
+    "statusLabel": "「電池類」として集積所で回収可（絶縁必須）",
+    "officialSummary": "モバイルバッテリー等の小型充電式電池は端子を絶縁し「電池類」の透明袋で出せます。膨張品は資源循環局事務所へ。",
+    "exceptions": [
+      "端子部をテープで絶縁し「電池類」の透明袋で出す",
+      "膨張・破損しているものは各区の資源循環局事務所へ持ち込み",
+      "バッテリーが外せない小型家電は燃やすごみの日に別袋で排出"
+    ],
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "municipalitySlug": "kawasaki",
+    "itemSlug": "mobile-battery",
+    "isCollectible": true,
+    "statusLabel": "「小物金属」の日（絶縁＋「充電池」貼り紙）",
+    "officialSummary": "端子を透明テープで絶縁し、透明袋に「充電池」等と貼り紙をして月2回の「小物金属」の日へ出せます。",
+    "exceptions": [
+      "膨張・変形しているものは別袋に入れ「リチウム変形」と貼り紙する",
+      "JBRC回収協力店や生活環境事業所への持ち込みも可能"
+    ],
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "municipalitySlug": "sagamihara",
+    "itemSlug": "mobile-battery",
+    "isCollectible": true,
+    "statusLabel": "「有害ごみ」で収集可／膨張品は施設3拠点",
+    "officialSummary": "正常なものは端子を絶縁して週1回「ペットボトル・有害ごみ」の日へ。破損・膨張品はリサイクルスクエア等3施設へ持込。",
+    "exceptions": [
+      "破損・膨張バッテリーは橋本台・麻溝台リサイクルスクエア、津久井クリーンセンターへ直接持込",
+      "端子部分は必ず透明テープで絶縁する"
+    ],
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "municipalitySlug": "fujisawa",
+    "itemSlug": "mobile-battery",
+    "isCollectible": true,
+    "statusLabel": "「危険ごみ・テープ類」で収集可／膨張は持込",
+    "officialSummary": "端子を絶縁して「危険ごみ・テープ類」の透明袋へ出せます。膨張・変形品は市役所やリサイクルプラザ藤沢へ直接持込。",
+    "exceptions": [
+      "＋極と－極をテープで絶縁して透明袋へ",
+      "膨張・変形品は火災の危険があるため環境総務課またはリサイクルプラザ藤沢へ持込",
+      "電動自転車バッテリーは販売店・協力店へ"
+    ],
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "municipalitySlug": "yokosuka",
+    "itemSlug": "mobile-battery",
+    "isCollectible": false,
+    "statusLabel": "通常収集不可・市役所等の専用BOXへ",
+    "officialSummary": "不燃ごみには出せません。市役所本庁舎・行政センター・エコミル・アイクル等の「小型充電式電池リサイクルBOX」または協力店へ。",
+    "exceptions": [
+      "必ず電極にテープを貼って絶縁してからBOXへ投入",
+      "家電量販店などのJBRCリサイクル協力店も利用可"
+    ],
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "municipalitySlug": "hiratsuka",
+    "itemSlug": "mobile-battery",
+    "isCollectible": false,
+    "statusLabel": "通常収集不可・市役所/量販店BOXへ持込",
+    "officialSummary": "ごみ収集車での火災防止のため集積所不可。リサイクルマーク有は市役所・家電量販店BOXへ、無や膨張品は収集業務課へ。",
+    "exceptions": [
+      "市役所（本館1F・5F、別館2F）や家電量販店の回収BOXへ絶縁して投入",
+      "リサイクルマークがないもの・膨張しているものは市役所別館2階「収集業務課」へ持込"
+    ],
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "municipalitySlug": "atsugi",
+    "itemSlug": "mobile-battery",
+    "isCollectible": true,
+    "statusLabel": "「有害ごみ」で収集可／回収BOXも利用可",
+    "officialSummary": "モバイルバッテリーやリチウムイオン電池内蔵製品は、火災防止のため必ず「有害ごみ」として分別して出せます。",
+    "exceptions": [
+      "市役所本庁舎・公民館の回収ボックス対象になる場合もあり",
+      "燃える・もえないごみには絶対に入れない"
+    ],
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "municipalitySlug": "ebina",
+    "itemSlug": "mobile-battery",
+    "isCollectible": true,
+    "statusLabel": "膨張品も含め「燃やせない・資源」袋で収集可",
+    "officialSummary": "端子をテープで絶縁して透明・半透明袋に入れ「燃やせないごみ・資源物各種」の日に出せます（膨張品も回収可）。",
+    "exceptions": [
+      "本体から外せる電池は必ず取り外し、端子を絶縁する",
+      "膨張したモバイルバッテリーも集積所で回収可能"
+    ],
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "municipalitySlug": "kamakura",
+    "itemSlug": "mobile-battery",
+    "isCollectible": true,
+    "statusLabel": "「危険・有害ごみ」（月1回）で収集可",
+    "officialSummary": "端子をテープで絶縁して45L相当までの透明袋に入れ、月1回の「危険・有害ごみ」へ。膨張品は市役所・笛田へ持込。",
+    "exceptions": [
+      "膨張している電池は市役所本庁舎1階27番窓口か笛田リサイクルセンターへ直接手渡し",
+      "50cm未満が対象"
+    ],
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "municipalitySlug": "chigasaki",
+    "itemSlug": "mobile-battery",
+    "isCollectible": false,
+    "statusLabel": "市収集不可・小型家電BOXまたは協力店へ",
+    "officialSummary": "市の収集（集積所）では出せません。絶縁して市内の「使用済小型家電回収ボックス」または家電量販店等の協力店へ。",
+    "exceptions": [
+      "燃やせないごみに混ぜると車両火災の原因になるため厳禁",
+      "電極部分をビニールテープ等で絶縁してからBOXへ"
+    ],
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "municipalitySlug": "yamato",
+    "itemSlug": "mobile-battery",
+    "isCollectible": true,
+    "statusLabel": "絶縁して「燃やせないごみ」透明袋へ",
+    "officialSummary": "できるだけ放電し電極に色付きテープを貼って絶縁した上で、透明・半透明の袋に入れて「燃やせないごみ」として出せます。",
+    "exceptions": [
+      "発火防止のため放電＋色付きテープでの絶縁処理を徹底",
+      "家電量販店のJBRC協力店BOXも利用可能"
+    ],
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "municipalitySlug": "odawara",
+    "itemSlug": "mobile-battery",
+    "isCollectible": true,
+    "statusLabel": "月1回「スプレー缶など」の日・小型家電BOX可",
+    "officialSummary": "端子を絶縁して月1回「スプレー缶など」の日に出せます。市役所等の小型家電回収ボックスも利用可。膨張品は窓口持込。",
+    "exceptions": [
+      "膨張・変形している充電式電池は集積所に出さず窓口へ持ち込み",
+      "充電式家電（ハンディファン等）も「スプレー缶など」の日に排出可"
+    ],
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "municipalitySlug": "hadano",
+    "itemSlug": "mobile-battery",
+    "isCollectible": false,
+    "statusLabel": "通常収集不可・市施設窓口または協力店へ",
+    "officialSummary": "通常の収集場所には出せません。環境資源センター・環境共生課（西庁舎1F）・市内各公民館またはJBRC協力店へ持ち込みます。",
+    "exceptions": [
+      "露出した端子は必ずテープを貼って絶縁処理をする",
+      "可燃・不燃ごみへの混入は厳禁"
+    ],
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "municipalitySlug": "zama",
+    "itemSlug": "mobile-battery",
+    "isCollectible": true,
+    "statusLabel": "絶縁＋「充電池」表示で燃えないごみ／膨張品は窓口",
+    "officialSummary": "電池切れにして電極を絶縁し、透明袋に「充電池」等と書いて「燃えないごみ」の日へ。膨張品は市役所・クリーンセンター窓口へ。",
+    "exceptions": [
+      "バッテリーが膨らんだものは市役所4階リユース推進課またはクリーンセンター職員へ直接手渡し"
+    ],
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "municipalitySlug": "isehara",
+    "itemSlug": "mobile-battery",
+    "isCollectible": false,
+    "statusLabel": "通常収集不可・市役所等の拠点回収へ",
+    "officialSummary": "燃やすごみや不燃物には出せません。市役所等の拠点回収ボックスまたは家電量販店等のJBRC協力店へ持ち込みます。",
+    "exceptions": [
+      "端子をテープで絶縁してから回収ボックスへ投入"
+    ],
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "municipalitySlug": "ayase",
+    "itemSlug": "mobile-battery",
+    "isCollectible": false,
+    "statusLabel": "収集所排出禁止・市役所BOXや協力店へ",
+    "officialSummary": "通常の収集所には出せません。市役所正面出入口の回収ボックスやリサイクルプラザ、または家電量販店等の協力店へ持ち込みます。",
+    "exceptions": [
+      "端子部は必ず絶縁テープ等でショート対策を行ってから持参"
+    ],
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "municipalitySlug": "zushi",
+    "itemSlug": "mobile-battery",
+    "isCollectible": true,
+    "statusLabel": "「小型家電」として回収BOX・指定日へ",
+    "officialSummary": "電池を取り外せない充電式製品やモバイルバッテリーは「小型家電」扱い。専用回収ボックスまたは危険有害ごみ・小型家電の日へ。",
+    "exceptions": [
+      "不燃ごみやプラには絶対に混ぜない",
+      "できる限り小型家電専用回収ボックスの利用を推奨"
+    ],
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "municipalitySlug": "miura",
+    "itemSlug": "mobile-battery",
+    "isCollectible": false,
+    "statusLabel": "市収集不可・家電量販店等の回収BOXへ",
+    "officialSummary": "市の通常収集では出せません。家電量販店やホームセンター等に設置されているJBRC回収協力店の回収ボックスを利用してください。",
+    "exceptions": [
+      "端子をテープで絶縁し、破損・膨張がないことを確認して投入"
+    ],
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "municipalitySlug": "minamiashigara",
+    "itemSlug": "mobile-battery",
+    "isCollectible": false,
+    "statusLabel": "通常ごみ不可・不燃ステーション/協力店確認",
+    "officialSummary": "通常の燃えるごみ・プラ等には出せません。小型充電式電池はもえないごみ（乾電池枠）またはJBRC協力店へ（膨張品は集積所不可）。",
+    "exceptions": [
+      "膨張している小型充電式電池はステーションに出せないため市または販売店へ確認"
+    ],
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "municipalitySlug": "yokohama",
+    "itemSlug": "bicycle",
+    "isCollectible": true,
+    "statusLabel": "粗大ごみ（事前申込・有料）",
+    "officialSummary": "金属30cm以上の基準を超えるため「粗大ごみ」（有料・事前申込制）として収集または自己搬入で処分します。",
+    "exceptions": [
+      "粗大ごみ受付センター（ネット・電話）へ事前予約",
+      "電動アシスト自転車のバッテリーは取り外して電池類等へ",
+      "処分前に防犯登録の抹消手続きを推奨"
+    ],
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "municipalitySlug": "kawasaki",
+    "itemSlug": "bicycle",
+    "isCollectible": true,
+    "statusLabel": "粗大ごみ（事前申込・有料）",
+    "officialSummary": "粗大ごみ受付センターへ事前申込（ネット・電話）のうえ、処理券を貼って戸別収集で出します。",
+    "exceptions": [
+      "電動アシスト自転車のバッテリーは外して別ルート（小物金属「充電池」等）へ"
+    ],
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "municipalitySlug": "sagamihara",
+    "itemSlug": "bicycle",
+    "isCollectible": true,
+    "statusLabel": "粗大ごみ（戸別収集・直接持込可）",
+    "officialSummary": "50cm以上のため「粗大ごみ」扱い。事前申込の戸別収集（シール貼付）または市内3か所の受入施設へ直接持ち込めます。",
+    "exceptions": [
+      "直接持ち込み（北部・南部粗大ごみ受入施設、津久井クリーンセンター）は予約不要",
+      "リユース拠点「ジモティースポット相模原」の活用も可"
+    ],
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "municipalitySlug": "fujisawa",
+    "itemSlug": "bicycle",
+    "isCollectible": true,
+    "statusLabel": "大型ごみ（予約制・有料）",
+    "officialSummary": "一辺50cm以上のため「大型ごみ（粗大ごみ）」となります。事前予約のうえ戸別収集または処理施設へ持ち込みます。",
+    "exceptions": [
+      "電動アシスト自転車のバッテリーは販売店・JBRC協力店へ（市の危険ごみ対象外）"
+    ],
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "municipalitySlug": "yokosuka",
+    "itemSlug": "bicycle",
+    "isCollectible": true,
+    "statusLabel": "集団資源回収（無料）または粗大ごみ",
+    "officialSummary": "集団資源回収の「缶以外の金属」として出せる特例があります（タイヤ・チューブを外す）。外さない場合は粗大ごみ（有料）。",
+    "exceptions": [
+      "集団資源回収に出す場合はタイヤ・チューブを外して燃せるごみへ",
+      "粗大ごみとしてそのまま申し込むことも可能"
+    ],
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "municipalitySlug": "hiratsuka",
+    "itemSlug": "bicycle",
+    "isCollectible": true,
+    "statusLabel": "「金属（資源再生物）」に貼り紙で無料回収",
+    "officialSummary": "平塚市では自転車（電動自転車含む）は粗大ごみではなく「金属（資源再生物）」です。「資源」と書いた紙を貼って無料で出せます。",
+    "exceptions": [
+      "車体に「資源」と書いた紙を貼って集積所・指定方法へ",
+      "電動アシスト自転車のバッテリーは取り外して回収協力店等へ"
+    ],
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "municipalitySlug": "atsugi",
+    "itemSlug": "bicycle",
+    "isCollectible": true,
+    "statusLabel": "粗大ごみ（予約収集・環境センター持込可）",
+    "officialSummary": "50cm以上のため「粗大ごみ」となります。有料の戸別収集（電話予約）または環境センターへの持ち込みで処分します。",
+    "exceptions": [
+      "自転車用の空気入れは「もえないごみ（金物類）」"
+    ],
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "municipalitySlug": "ebina",
+    "itemSlug": "bicycle",
+    "isCollectible": true,
+    "statusLabel": "粗大ごみ（戸別収集・美化センター持込可）",
+    "officialSummary": "指定品目のため「粗大ごみ」となります。電話予約による戸別収集または予約不要の海老名市美化センターへの直接持ち込みが可能。",
+    "exceptions": [
+      "電話（046-237-3196）予約で立ち会い不要収集",
+      "美化センターへ直接持ち込みも可能"
+    ],
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "municipalitySlug": "kamakura",
+    "itemSlug": "bicycle",
+    "isCollectible": true,
+    "statusLabel": "粗大ごみ（事前予約・シール600円）",
+    "officialSummary": "市の粗大ごみ収集（1品につき粗大ごみシール600円分）に事前予約して出します。電動自転車のバッテリーは別出し。",
+    "exceptions": [
+      "電動アシスト自転車のバッテリーは取り外して「危険・有害ごみ」へ"
+    ],
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "municipalitySlug": "chigasaki",
+    "itemSlug": "bicycle",
+    "isCollectible": true,
+    "statusLabel": "大型ごみ（1台700円・LINE/電話予約）",
+    "officialSummary": "「大型ごみ（粗大ごみ）」扱いで手数料700円（証紙またはオンライン決済）。環境事業センターへの自己搬入も可能です。",
+    "exceptions": [
+      "処分前に必ず防犯登録の抹消手続きを行う",
+      "電動自転車のバッテリーは取り外して別経路で処分"
+    ],
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "municipalitySlug": "yamato",
+    "itemSlug": "bicycle",
+    "isCollectible": true,
+    "statusLabel": "粗大ごみ（1台500円・電子申請可）",
+    "officialSummary": "「粗大ごみ」に該当（目安：証紙1枚500円）。電話・電子申請による戸別収集または環境管理センターへの持ち込みで処分します。",
+    "exceptions": [
+      "粗大ごみ証紙500円分を貼付して排出"
+    ],
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "municipalitySlug": "odawara",
+    "itemSlug": "bicycle",
+    "isCollectible": true,
+    "statusLabel": "大型ごみ（証紙1,000円／持込25円/kg）",
+    "officialSummary": "45L袋に入らないため「大型ごみ」。戸別収集は大型ごみ証紙1,000円、環境事業センター直接持込は予約不要で25円/kgです。",
+    "exceptions": [
+      "直接持ち込み時は住所確認できる身分証明書を持参"
+    ],
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "municipalitySlug": "hadano",
+    "itemSlug": "bicycle",
+    "isCollectible": true,
+    "statusLabel": "粗大ごみ（電話予約・自己搬入可）",
+    "officialSummary": "「粗大ごみ」に該当します。環境資源センター（名古木409）への自己搬入または電話予約による戸別収集（有料）を利用します。",
+    "exceptions": [
+      "電動自転車のバッテリーは販売店・リサイクル協力店等へ"
+    ],
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "municipalitySlug": "zama",
+    "itemSlug": "bicycle",
+    "isCollectible": true,
+    "statusLabel": "粗大ごみ（500円・戸別収集のみ）",
+    "officialSummary": "50cm超のため「粗大ごみ」（手数料500円・LINE/電話予約）。座間市には持ち込み施設がないため戸別収集のみとなります。",
+    "exceptions": [
+      "LINE予約ならキャッシュレス決済対応で受付番号メモ貼付でOK"
+    ],
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "municipalitySlug": "isehara",
+    "itemSlug": "bicycle",
+    "isCollectible": true,
+    "statusLabel": "粗大ごみ（500円・美化センター持込可）",
+    "officialSummary": "指定品目のため「粗大ごみ」（戸別回収500円または環境美化センター持込）。電動アシストはバッテリーを外してカゴ等へ。",
+    "exceptions": [
+      "電動アシスト自転車のバッテリーは販売店等で別途処分"
+    ],
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "municipalitySlug": "ayase",
+    "itemSlug": "bicycle",
+    "isCollectible": true,
+    "statusLabel": "粗大ごみ（戸別収集・プラザ持込可）",
+    "officialSummary": "50cm以上のため「粗大ごみ」扱い。戸別収集またはリサイクルプラザへの自己搬入で処分します。電動のバッテリーは必ず外す。",
+    "exceptions": [
+      "電動自転車は必ずバッテリーを取り外し別ルートで処分"
+    ],
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "municipalitySlug": "zushi",
+    "itemSlug": "bicycle",
+    "isCollectible": true,
+    "statusLabel": "粗大ごみ／大型粗大ごみ（長さによる）",
+    "officialSummary": "1m未満は「粗大ごみ」、1m以上は「大型粗大ごみ」となり、事前電話予約と処理券購入が必要です。クリーンセンター持込可。",
+    "exceptions": [
+      "電動アシスト自転車本体・バッテリーの処分は事前にクリーンセンターへ確認"
+    ],
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "municipalitySlug": "miura",
+    "itemSlug": "bicycle",
+    "isCollectible": true,
+    "statusLabel": "粗大ごみ（有料・事前申込制）",
+    "officialSummary": "「粗大ごみ」として電話または電子申請で予約し、納付券を貼って出します。分解して燃せるごみや金物類に出すことはできません。",
+    "exceptions": [
+      "分解しても粗大ごみ扱いになるため注意"
+    ],
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "municipalitySlug": "minamiashigara",
+    "itemSlug": "bicycle",
+    "isCollectible": true,
+    "statusLabel": "粗大ごみ（1点1,200円・電話予約/持込）",
+    "officialSummary": "50cm以上のため「粗大ごみ」。専用回線（南足柄衛生）への電話予約（水曜収集・1点1,200円）または直接搬入で処分します。",
+    "exceptions": [
+      "1回の申込みで最大5点まで"
+    ],
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "municipalitySlug": "yokohama",
+    "itemSlug": "futon-carpet",
+    "isCollectible": true,
+    "statusLabel": "粗大ごみ（事前申込・有料）",
+    "officialSummary": "サイズが大きいため「粗大ごみ」に該当します。粗大ごみ受付センターへ事前申込のうえ収集または自己搬入で処分します。",
+    "exceptions": [
+      "シーツやカバー、きれいな毛布は古布等の資源回収を確認"
+    ],
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "municipalitySlug": "kawasaki",
+    "itemSlug": "futon-carpet",
+    "isCollectible": true,
+    "statusLabel": "粗大ごみ（最長辺50cm以上）",
+    "officialSummary": "最長辺が50cm以上の布団・カーペットは「粗大ごみ」となり、粗大ごみ受付センターへの事前申込が必要です。",
+    "exceptions": [
+      "50cm未満に小さく裁断した場合の扱いは市案内を確認"
+    ],
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "municipalitySlug": "sagamihara",
+    "itemSlug": "futon-carpet",
+    "isCollectible": true,
+    "statusLabel": "粗大ごみ（羽毛布団含む・直接持込可）",
+    "officialSummary": "大きさや種類（羽毛布団等）にかかわらず「粗大ごみ」対象。戸別収集または市内3か所の受入施設へ直接持ち込めます。",
+    "exceptions": [
+      "ジモティースポット相模原等のリユース拠点も活用可能"
+    ],
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "municipalitySlug": "fujisawa",
+    "itemSlug": "futon-carpet",
+    "isCollectible": true,
+    "statusLabel": "大型ごみ（一辺50cm以上・予約制）",
+    "officialSummary": "一辺50cm以上の布団・カーペットは「大型ごみ（粗大ごみ）」となります。事前予約のうえ戸別収集または施設持込で処分。",
+    "exceptions": [
+      "小型の座布団等で50cm未満に収まるものは一般ごみ区分を確認"
+    ],
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "municipalitySlug": "yokosuka",
+    "itemSlug": "futon-carpet",
+    "isCollectible": true,
+    "statusLabel": "粗大ごみ（50cm以上・古布回収不可）",
+    "officialSummary": "わたや羽毛入りの布団・ダウン等は「古布類」には出せず、おおむね50cm以上は「粗大ごみ」（有料・事前申込）となります。",
+    "exceptions": [
+      "古着・古布の資源回収には布団を出せない"
+    ],
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "municipalitySlug": "hiratsuka",
+    "itemSlug": "futon-carpet",
+    "isCollectible": true,
+    "statusLabel": "粗大ごみ・環境事業センター持込（協同組合特例あり）",
+    "officialSummary": "電話予約の粗大ごみ各戸収集または環境事業センター持込で処分。平塚市資源回収協同組合での無料再資源化（条件あり）も利用可。",
+    "exceptions": [
+      "スプリング入りマットレスは粗大ごみ破砕処理場へ"
+    ],
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "municipalitySlug": "atsugi",
+    "itemSlug": "futon-carpet",
+    "isCollectible": true,
+    "statusLabel": "粗大ごみ（1枚1点）／50cm未満切断でもえるごみ可",
+    "officialSummary": "布団は1枚で1点の「粗大ごみ」ですが、長さ50cm未満に小さく切断した場合は「もえるごみ」として出すこともできます。",
+    "exceptions": [
+      "市による羽毛布団の回収施策が実施される場合あり"
+    ],
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "municipalitySlug": "ebina",
+    "itemSlug": "futon-carpet",
+    "isCollectible": true,
+    "statusLabel": "粗大ごみ（戸別収集・美化センター持込可）",
+    "officialSummary": "一辺50cm以上の布団・カーペットは「粗大ごみ」です。電話予約による戸別収集または美化センター直接持込で処分します。",
+    "exceptions": [
+      "美化センターへの自己搬入は事前予約不要"
+    ],
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "municipalitySlug": "kamakura",
+    "itemSlug": "futon-carpet",
+    "isCollectible": true,
+    "statusLabel": "粗大ごみ（1枚600円）／50cm未満切断で燃やす可",
+    "officialSummary": "1枚につき粗大ごみシール600円。ただし50cm未満に切り、40Lまでの指定袋に入って口が縛れれば「燃やすごみ」に出せます。",
+    "exceptions": [
+      "ウレタン製中身で50cm未満にした場合は「製品プラスチック」"
+    ],
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "municipalitySlug": "chigasaki",
+    "itemSlug": "futon-carpet",
+    "isCollectible": true,
+    "statusLabel": "大型ごみ（布団は3枚まで1点・700円）",
+    "officialSummary": "「大型ごみ」扱いで、布団は3枚までまとめて1点（700円）として出せます。きれいな毛布は「衣類・布類」資源物に出せる場合あり。",
+    "exceptions": [
+      "LINEまたは電話予約、または環境事業センターへ自己搬入"
+    ],
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "municipalitySlug": "yamato",
+    "itemSlug": "futon-carpet",
+    "isCollectible": true,
+    "statusLabel": "粗大ごみ（布団1〜3枚で500円）",
+    "officialSummary": "「粗大ごみ」に該当。布団は1〜3枚をまとめて1点（粗大ごみ証紙500円）として電話・電子申請または持込で処分できます。",
+    "exceptions": [
+      "紐などでまとめて1束にして出す"
+    ],
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "municipalitySlug": "odawara",
+    "itemSlug": "futon-carpet",
+    "isCollectible": true,
+    "statusLabel": "大型ごみ（3枚で1個1,000円／持込25円/kg）",
+    "officialSummary": "「大型ごみ」扱いで、戸別収集は布団3枚で1個（1,000円）。環境事業センターへ直接持ち込めば1kgあたり25円で処分できます。",
+    "exceptions": [
+      "直接持ち込みなら枚数が多くても重量制で割安になりやすい"
+    ],
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "municipalitySlug": "hadano",
+    "itemSlug": "futon-carpet",
+    "isCollectible": true,
+    "statusLabel": "粗大ごみ（自己搬入・電話予約収集）",
+    "officialSummary": "「粗大ごみ」に該当します。環境資源センターへの自己搬入または電話予約による戸別収集（有料）で処分します。",
+    "exceptions": [
+      "材質・大きさにより細かい区分は秦野市分別辞典を確認"
+    ],
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "municipalitySlug": "zama",
+    "itemSlug": "futon-carpet",
+    "isCollectible": true,
+    "statusLabel": "大きさにかかわらず「粗大ごみ」（1点500円）",
+    "officialSummary": "座間市では布団やじゅうたん・電気カーペットは大きさにかかわらず「粗大ごみ」（1点500円・戸別収集のみ）となります。",
+    "exceptions": [
+      "直接持ち込み施設はないためLINEまたは電話で戸別収集を予約"
+    ],
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "municipalitySlug": "isehara",
+    "itemSlug": "futon-carpet",
+    "isCollectible": true,
+    "statusLabel": "粗大ごみ（2枚までで1点・500円）",
+    "officialSummary": "「粗大ごみ」扱いで、布団は2枚までを1点（戸別回収500円）としてまとめ出しが可能。環境美化センター持ち込みもできます。",
+    "exceptions": [
+      "紐で縛って1点にまとめる"
+    ],
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "municipalitySlug": "ayase",
+    "itemSlug": "futon-carpet",
+    "isCollectible": true,
+    "statusLabel": "粗大ごみ（敷・掛布団は2枚で1セット）",
+    "officialSummary": "「粗大ごみ」扱い（2枚で1セット）。収集所には出せないため、電話予約による戸別収集またはリサイクルプラザへの自己搬入が必要です。",
+    "exceptions": [
+      "リサイクルプラザへ直接持ち込むことも可能"
+    ],
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "municipalitySlug": "zushi",
+    "itemSlug": "futon-carpet",
+    "isCollectible": true,
+    "statusLabel": "粗大ごみ（要事前予約・処理券貼付）",
+    "officialSummary": "50cm以上は「粗大ごみ」（1m以上は大型粗大ごみ）となり、事前の電話予約と粗大ごみ処理券の購入、またはクリーンセンター持込が必要です。",
+    "exceptions": [
+      "羽毛布団等も粗大ごみ手数料の対象"
+    ],
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "municipalitySlug": "miura",
+    "itemSlug": "futon-carpet",
+    "isCollectible": true,
+    "statusLabel": "粗大ごみ（原則3枚1組・要予約）",
+    "officialSummary": "原則として「3枚1組」で粗大ごみ（有料・事前予約制）になります。少量の薄いもの以外は粗大ごみとして申し込んでください。",
+    "exceptions": [
+      "電話または電子申請で予約し納付券を貼付"
+    ],
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "municipalitySlug": "minamiashigara",
+    "itemSlug": "futon-carpet",
+    "isCollectible": true,
+    "statusLabel": "粗大ごみ（1点1,200円）／50cm未満切断で可燃",
+    "officialSummary": "50cm以上は「粗大ごみ」（1点1,200円・電話予約または直接搬入）。50cm未満に切断し指定袋に入る場合は「燃えるごみ」も可。",
+    "exceptions": [
+      "粗大ごみは毎週水曜日収集（最大5点まで）"
+    ],
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "municipalitySlug": "yokohama",
+    "itemSlug": "home-appliances-4",
+    "isCollectible": false,
+    "statusLabel": "市で収集不可（家電リサイクル法）",
+    "officialSummary": "市では収集しません。購入・買替店舗への引き取り依頼、横浜家電リサイクル推進協議会等、または指定引取場所（都筑区・瀬谷区・鶴見区等）へ持込。",
+    "exceptions": [
+      "郵便局で家電リサイクル券を購入して指定引取場所へ自己搬入すれば運搬費不要"
+    ],
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "municipalitySlug": "kawasaki",
+    "itemSlug": "home-appliances-4",
+    "isCollectible": false,
+    "statusLabel": "市で収集不可（家電リサイクル法）",
+    "officialSummary": "市の収集・粗大ごみには出せません。購入・買替店舗への依頼、または指定引取場所（川崎区・宮前区等周辺拠点）へ持ち込みます。",
+    "exceptions": [
+      "家電リサイクル券の事前購入が必要"
+    ],
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "municipalitySlug": "sagamihara",
+    "itemSlug": "home-appliances-4",
+    "isCollectible": false,
+    "statusLabel": "市で収集不可（家電リサイクル法）",
+    "officialSummary": "市では収集・処理できません。購入・買替店舗へ依頼するか、市の引き取り協力店、または指定引取場所（中央区上溝等）へ持ち込みます。",
+    "exceptions": [
+      "リサイクル料金＋収集運搬費（持込時はリサイクル料金のみ）"
+    ],
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "municipalitySlug": "fujisawa",
+    "itemSlug": "home-appliances-4",
+    "isCollectible": false,
+    "statusLabel": "市で収集不可（家電リサイクル法）",
+    "officialSummary": "大型ごみ・小型家電回収には出せません。販売店引取、指定引取場所（茅ヶ崎・大和方面等）への自己搬入、または市の許可業者へ依頼。",
+    "exceptions": [
+      "市の一般廃棄物収集運搬許可業者へ収集依頼が可能"
+    ],
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "municipalitySlug": "yokosuka",
+    "itemSlug": "home-appliances-4",
+    "isCollectible": false,
+    "statusLabel": "市で収集不可（家電リサイクル法）",
+    "officialSummary": "不燃ごみ・粗大ごみでは出せません。購入・買替店舗への依頼、または郵便局でリサイクル券を購入し指定引取場所へ持ち込みます。",
+    "exceptions": [
+      "市内の一般廃棄物収集運搬許可業者への相談も可能"
+    ],
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "municipalitySlug": "hiratsuka",
+    "itemSlug": "home-appliances-4",
+    "isCollectible": false,
+    "statusLabel": "市で収集不可（家電リサイクル法）",
+    "officialSummary": "市では収集しません。購入・買替店舗への依頼、または郵便局でリサイクル券を購入し指定引取場所（平塚市大神・茅ヶ崎等）へ持ち込みます。",
+    "exceptions": [
+      "事前にメーカー・サイズを確認してリサイクル券を手配"
+    ],
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "municipalitySlug": "atsugi",
+    "itemSlug": "home-appliances-4",
+    "isCollectible": false,
+    "statusLabel": "市・環境センター持込不可（家電リサイクル法）",
+    "officialSummary": "厚木市環境センターへの持ち込みも不可。購入・買替店舗への引き取り依頼、市の家電小売協力店への依頼、または指定引取場所へ持込。",
+    "exceptions": [
+      "厚木市内の家電小売協力店へ収集運搬を相談可能"
+    ],
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "municipalitySlug": "ebina",
+    "itemSlug": "home-appliances-4",
+    "isCollectible": false,
+    "statusLabel": "市で収集不可（家電リサイクル法）",
+    "officialSummary": "市では収集・処分できません。購入・買替店舗への引き取り依頼、または郵便局でリサイクル券を購入し指定引取場所へ持ち込みます。",
+    "exceptions": [
+      "美化工センターへも持ち込み不可のため注意"
+    ],
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "municipalitySlug": "kamakura",
+    "itemSlug": "home-appliances-4",
+    "isCollectible": false,
+    "statusLabel": "市で収集不可（許可業者・指定引取場所等）",
+    "officialSummary": "市では収集しません。購入・買替店舗への依頼、鎌倉市の家電リサイクル券対応許可業者への依頼、または指定引取場所へ自己搬入します。",
+    "exceptions": [
+      "市の許可業者（家電リサイクル券対応）リストを公式ページで確認可能"
+    ],
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "municipalitySlug": "chigasaki",
+    "itemSlug": "home-appliances-4",
+    "isCollectible": false,
+    "statusLabel": "市で収集不可（西濃運輸 茅ヶ崎指定引取場所等）",
+    "officialSummary": "市の収集・大型ごみ対象外。販売店へ依頼するか、郵便局でリサイクル券を購入し市内の「西濃運輸（株）茅ヶ崎指定引取場所」等へ持ち込みます。",
+    "exceptions": [
+      "市内に指定引取場所があるため自己搬入しやすい"
+    ],
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "municipalitySlug": "yamato",
+    "itemSlug": "home-appliances-4",
+    "isCollectible": false,
+    "statusLabel": "市で収集不可（東亜物流 瀬谷等・協同組合代行）",
+    "officialSummary": "粗大ごみに出せません。販売店引取、指定引取場所（東亜物流 神奈川営業所／横浜市瀬谷区等）への持込、または市の環境事業協同組合の運搬代行を利用。",
+    "exceptions": [
+      "市の環境事業協同組合等による運搬代行（有料）あり"
+    ],
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "municipalitySlug": "odawara",
+    "itemSlug": "home-appliances-4",
+    "isCollectible": false,
+    "statusLabel": "市・環境事業センター持込不可（西濃運輸 小田原等）",
+    "officialSummary": "市では処分不可。販売店引取、または郵便局でリサイクル券を購入し市内の「西濃運輸（株）小田原指定引取場所（下大井660）」等へ持ち込みます。",
+    "exceptions": [
+      "小田原市下大井に指定引取場所があるため自己搬入が可能"
+    ],
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "municipalitySlug": "hadano",
+    "itemSlug": "home-appliances-4",
+    "isCollectible": false,
+    "statusLabel": "市で収集不可（家電リサイクル法）",
+    "officialSummary": "市では収集・処理できません。販売店引取、指定引取場所への直接持ち込み、または市の一般廃棄物収集運搬許可業者へ依頼します。",
+    "exceptions": [
+      "リサイクル料金＋収集運搬費が必要"
+    ],
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "municipalitySlug": "zama",
+    "itemSlug": "home-appliances-4",
+    "isCollectible": false,
+    "statusLabel": "市で収集不可（許可業者・指定引取場所等）",
+    "officialSummary": "市では収集できません。購入・買替店舗への依頼、市の収集運搬許可業者への依頼、または指定引取場所へ自己搬入して処分します。",
+    "exceptions": [
+      "家電リサイクル券の事前手配が必要"
+    ],
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "municipalitySlug": "isehara",
+    "itemSlug": "home-appliances-4",
+    "isCollectible": false,
+    "statusLabel": "市で収集不可（家電リサイクル法）",
+    "officialSummary": "市では収集・処理できません。購入・買替店舗への依頼、または指定引取場所・許可業者を通じてリサイクル処分します。",
+    "exceptions": [
+      "リサイクル料金と収集運搬料が必要"
+    ],
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "municipalitySlug": "ayase",
+    "itemSlug": "home-appliances-4",
+    "isCollectible": false,
+    "statusLabel": "市で収集不可（家電リサイクル法）",
+    "officialSummary": "市では収集を行っていません。購入店・買い替え店への依頼、またはリサイクル券を購入して指定引取場所へ持ち込みます。",
+    "exceptions": [
+      "リサイクルプラザへの持ち込みも不可"
+    ],
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "municipalitySlug": "zushi",
+    "itemSlug": "home-appliances-4",
+    "isCollectible": false,
+    "statusLabel": "市で収集不可（家電リサイクル法）",
+    "officialSummary": "市では収集・処理できません。購入・買い替えの販売店へ引き取りを依頼するか、指定引取場所への持ち込み等を手配してください。",
+    "exceptions": [
+      "販売店が不明な場合は市公式案内の協力業者へ相談"
+    ],
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "municipalitySlug": "miura",
+    "itemSlug": "home-appliances-4",
+    "isCollectible": false,
+    "statusLabel": "市で収集不可（家電リサイクル法）",
+    "officialSummary": "粗大ごみ等に出せない品目です。購入店・買い替え店舗への依頼、または指定引取場所へ持ち込んで処分します。",
+    "exceptions": [
+      "リサイクル料金と収集運搬費が必要"
+    ],
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "municipalitySlug": "minamiashigara",
+    "itemSlug": "home-appliances-4",
+    "isCollectible": false,
+    "statusLabel": "市で収集不可（特例：戸別収集依頼の規定あり）",
+    "officialSummary": "通常ごみ・粗大ごみ不可。原則は販売店引取か指定引取場所持込ですが、市の案内で戸別収集（1点2,400円＋収集運搬料）の規定もあります。",
+    "exceptions": [
+      "自力で運べない場合は市の最新案内で戸別収集窓口を確認"
+    ],
+    "lastChecked": "2026-12-27"
   }
 ]

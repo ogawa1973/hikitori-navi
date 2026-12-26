@@ -3,7 +3,11 @@
     "providerId": "hc-cainz",
     "name": "カインズ（CAINZ）",
     "category": "ホームセンター",
-    "supportedItems": ["gardening-soil", "car-battery", "fire-extinguisher"],
+    "supportedItems": [
+      "gardening-soil",
+      "car-battery",
+      "fire-extinguisher"
+    ],
     "conditions": {
       "gardening-soil": {
         "isFree": true,
@@ -24,14 +28,38 @@
         "limitNote": "新規購入時のみ引き取り対応の店舗が多いため要事前確認"
       }
     },
-    "serviceAreas": ["yokohama", "kawasaki", "sagamihara", "fujisawa", "yokosuka", "hiratsuka", "atsugi", "ebina", "kamakura", "chigasaki", "yamato", "odawara", "hadano", "zama", "isehara", "ayase", "zushi", "miura", "minamiashigara"],
+    "serviceAreas": [
+      "yokohama",
+      "kawasaki",
+      "sagamihara",
+      "fujisawa",
+      "yokosuka",
+      "hiratsuka",
+      "atsugi",
+      "ebina",
+      "kamakura",
+      "chigasaki",
+      "yamato",
+      "odawara",
+      "hadano",
+      "zama",
+      "isehara",
+      "ayase",
+      "zushi",
+      "miura",
+      "minamiashigara"
+    ],
     "url": "https://map.cainz.com/"
   },
   {
     "providerId": "hc-kohnan",
     "name": "コーナン・コーナンPRO",
     "category": "ホームセンター",
-    "supportedItems": ["gardening-soil", "car-battery", "fire-extinguisher"],
+    "supportedItems": [
+      "gardening-soil",
+      "car-battery",
+      "fire-extinguisher"
+    ],
     "conditions": {
       "gardening-soil": {
         "isFree": true,
@@ -52,14 +80,38 @@
         "limitNote": "店舗ごとの対応差が大きいため事前電話確認を推奨"
       }
     },
-    "serviceAreas": ["yokohama", "kawasaki", "sagamihara", "fujisawa", "yokosuka", "hiratsuka", "atsugi", "ebina", "kamakura", "chigasaki", "yamato", "odawara", "hadano", "zama", "isehara", "ayase", "zushi", "miura", "minamiashigara"],
+    "serviceAreas": [
+      "yokohama",
+      "kawasaki",
+      "sagamihara",
+      "fujisawa",
+      "yokosuka",
+      "hiratsuka",
+      "atsugi",
+      "ebina",
+      "kamakura",
+      "chigasaki",
+      "yamato",
+      "odawara",
+      "hadano",
+      "zama",
+      "isehara",
+      "ayase",
+      "zushi",
+      "miura",
+      "minamiashigara"
+    ],
     "url": "https://www.hc-kohnan.com/shop/"
   },
   {
     "providerId": "hc-shimachu-homes",
     "name": "島忠ホームズ（Shimachu HOME'S）",
     "category": "ホームセンター",
-    "supportedItems": ["gardening-soil", "car-battery", "spring-mattress"],
+    "supportedItems": [
+      "gardening-soil",
+      "car-battery",
+      "spring-mattress"
+    ],
     "conditions": {
       "gardening-soil": {
         "isFree": true,
@@ -80,14 +132,37 @@
         "limitNote": "同等品の配送購入時に限り引き取り可（引取料はサイズ・配送条件による）"
       }
     },
-    "serviceAreas": ["yokohama", "kawasaki", "sagamihara", "fujisawa", "yokosuka", "hiratsuka", "atsugi", "ebina", "kamakura", "chigasaki", "yamato", "odawara", "hadano", "zama", "isehara", "ayase", "zushi", "miura", "minamiashigara"],
+    "serviceAreas": [
+      "yokohama",
+      "kawasaki",
+      "sagamihara",
+      "fujisawa",
+      "yokosuka",
+      "hiratsuka",
+      "atsugi",
+      "ebina",
+      "kamakura",
+      "chigasaki",
+      "yamato",
+      "odawara",
+      "hadano",
+      "zama",
+      "isehara",
+      "ayase",
+      "zushi",
+      "miura",
+      "minamiashigara"
+    ],
     "url": "https://www.shimachu.co.jp/shop/"
   },
   {
     "providerId": "auto-autobacs",
     "name": "オートバックス（AUTOBACS）",
     "category": "カー用品店",
-    "supportedItems": ["car-battery", "tires"],
+    "supportedItems": [
+      "car-battery",
+      "tires"
+    ],
     "conditions": {
       "car-battery": {
         "isFree": true,
@@ -102,14 +177,37 @@
         "limitNote": "タイヤ交換時または持ち込み廃棄として受付"
       }
     },
-    "serviceAreas": ["yokohama", "kawasaki", "sagamihara", "fujisawa", "yokosuka", "hiratsuka", "atsugi", "ebina", "kamakura", "chigasaki", "yamato", "odawara", "hadano", "zama", "isehara", "ayase", "zushi", "miura", "minamiashigara"],
+    "serviceAreas": [
+      "yokohama",
+      "kawasaki",
+      "sagamihara",
+      "fujisawa",
+      "yokosuka",
+      "hiratsuka",
+      "atsugi",
+      "ebina",
+      "kamakura",
+      "chigasaki",
+      "yamato",
+      "odawara",
+      "hadano",
+      "zama",
+      "isehara",
+      "ayase",
+      "zushi",
+      "miura",
+      "minamiashigara"
+    ],
     "url": "https://www.autobacs.com/store/top"
   },
   {
     "providerId": "auto-yellowhat",
     "name": "イエローハット（Yellow Hat）",
     "category": "カー用品店",
-    "supportedItems": ["car-battery", "tires"],
+    "supportedItems": [
+      "car-battery",
+      "tires"
+    ],
     "conditions": {
       "car-battery": {
         "isFree": true,
@@ -124,14 +222,36 @@
         "limitNote": "サイズやホイール有無により料金が異なります"
       }
     },
-    "serviceAreas": ["yokohama", "kawasaki", "sagamihara", "fujisawa", "yokosuka", "hiratsuka", "atsugi", "ebina", "kamakura", "chigasaki", "yamato", "odawara", "hadano", "zama", "isehara", "ayase", "zushi", "miura", "minamiashigara"],
+    "serviceAreas": [
+      "yokohama",
+      "kawasaki",
+      "sagamihara",
+      "fujisawa",
+      "yokosuka",
+      "hiratsuka",
+      "atsugi",
+      "ebina",
+      "kamakura",
+      "chigasaki",
+      "yamato",
+      "odawara",
+      "hadano",
+      "zama",
+      "isehara",
+      "ayase",
+      "zushi",
+      "miura",
+      "minamiashigara"
+    ],
     "url": "https://www.yellowhat.jp/yellowhat/store/search"
   },
   {
     "providerId": "rec-fire-extinguisher-center",
     "name": "消火器リサイクル推進センター（特定窓口）",
     "category": "法定リサイクル窓口",
-    "supportedItems": ["fire-extinguisher"],
+    "supportedItems": [
+      "fire-extinguisher"
+    ],
     "conditions": {
       "fire-extinguisher": {
         "isFree": false,
@@ -140,14 +260,36 @@
         "limitNote": "市内の防災設備会社・販売代理店などの特定窓口を検索して持ち込み"
       }
     },
-    "serviceAreas": ["yokohama", "kawasaki", "sagamihara", "fujisawa", "yokosuka", "hiratsuka", "atsugi", "ebina", "kamakura", "chigasaki", "yamato", "odawara", "hadano", "zama", "isehara", "ayase", "zushi", "miura", "minamiashigara"],
+    "serviceAreas": [
+      "yokohama",
+      "kawasaki",
+      "sagamihara",
+      "fujisawa",
+      "yokosuka",
+      "hiratsuka",
+      "atsugi",
+      "ebina",
+      "kamakura",
+      "chigasaki",
+      "yamato",
+      "odawara",
+      "hadano",
+      "zama",
+      "isehara",
+      "ayase",
+      "zushi",
+      "miura",
+      "minamiashigara"
+    ],
     "url": "https://www.ferpc.jp/accept/"
   },
   {
     "providerId": "rec-renet",
     "name": "リネットジャパン（国認定 宅配回収）",
     "category": "認定宅配回収",
-    "supportedItems": ["pc-small-appliances"],
+    "supportedItems": [
+      "pc-small-appliances"
+    ],
     "conditions": {
       "pc-small-appliances": {
         "isFree": true,
@@ -156,14 +298,36 @@
         "limitNote": "佐川急便が自宅まで集荷。データ消去証明書等は有料オプション"
       }
     },
-    "serviceAreas": ["yokohama", "kawasaki", "sagamihara", "fujisawa", "yokosuka", "hiratsuka", "atsugi", "ebina", "kamakura", "chigasaki", "yamato", "odawara", "hadano", "zama", "isehara", "ayase", "zushi", "miura", "minamiashigara"],
+    "serviceAreas": [
+      "yokohama",
+      "kawasaki",
+      "sagamihara",
+      "fujisawa",
+      "yokosuka",
+      "hiratsuka",
+      "atsugi",
+      "ebina",
+      "kamakura",
+      "chigasaki",
+      "yamato",
+      "odawara",
+      "hadano",
+      "zama",
+      "isehara",
+      "ayase",
+      "zushi",
+      "miura",
+      "minamiashigara"
+    ],
     "url": "https://www.renet.jp/"
   },
   {
     "providerId": "rec-nmr",
     "name": "二輪車リサイクルコールセンター（指定引取場所）",
     "category": "法定リサイクル窓口",
-    "supportedItems": ["motorcycle"],
+    "supportedItems": [
+      "motorcycle"
+    ],
     "conditions": {
       "motorcycle": {
         "isFree": true,
@@ -172,14 +336,36 @@
         "limitNote": "事前に自治体で廃車手続き（ナンバー返納）を済ませ、指定引取場所へ自己搬入"
       }
     },
-    "serviceAreas": ["yokohama", "kawasaki", "sagamihara", "fujisawa", "yokosuka", "hiratsuka", "atsugi", "ebina", "kamakura", "chigasaki", "yamato", "odawara", "hadano", "zama", "isehara", "ayase", "zushi", "miura", "minamiashigara"],
+    "serviceAreas": [
+      "yokohama",
+      "kawasaki",
+      "sagamihara",
+      "fujisawa",
+      "yokosuka",
+      "hiratsuka",
+      "atsugi",
+      "ebina",
+      "kamakura",
+      "chigasaki",
+      "yamato",
+      "odawara",
+      "hadano",
+      "zama",
+      "isehara",
+      "ayase",
+      "zushi",
+      "miura",
+      "minamiashigara"
+    ],
     "url": "https://www.jarc.or.jp/motorcycle/"
   },
   {
     "providerId": "retail-nitori",
     "name": "ニトリ（引取サービス）",
     "category": "家具量販店",
-    "supportedItems": ["spring-mattress"],
+    "supportedItems": [
+      "spring-mattress"
+    ],
     "conditions": {
       "spring-mattress": {
         "isFree": false,
@@ -188,7 +374,155 @@
         "limitNote": "新規購入した商品と同数量・同容量のものに限り配送時に引き取り"
       }
     },
-    "serviceAreas": ["yokohama", "kawasaki", "sagamihara", "fujisawa", "yokosuka", "hiratsuka", "atsugi", "ebina", "kamakura", "chigasaki", "yamato", "odawara", "hadano", "zama", "isehara", "ayase", "zushi", "miura", "minamiashigara"],
+    "serviceAreas": [
+      "yokohama",
+      "kawasaki",
+      "sagamihara",
+      "fujisawa",
+      "yokosuka",
+      "hiratsuka",
+      "atsugi",
+      "ebina",
+      "kamakura",
+      "chigasaki",
+      "yamato",
+      "odawara",
+      "hadano",
+      "zama",
+      "isehara",
+      "ayase",
+      "zushi",
+      "miura",
+      "minamiashigara"
+    ],
     "url": "https://www.nitori-net.jp/ec/userguide/delivery/#hikitori"
+  },
+  {
+    "providerId": "jbrc-electronics-stores",
+    "name": "家電量販店（JBRC回収協力店：ヤマダ・ヨドバシ・ビック・ノジマ等）",
+    "category": "家電量販店・回収協力店",
+    "supportedItems": [
+      "mobile-battery",
+      "small-appliances",
+      "home-appliances-4"
+    ],
+    "conditions": {
+      "mobile-battery": {
+        "isFree": true,
+        "feeNote": "無料（JBRC回収BOX）",
+        "receiptRequired": false,
+        "limitNote": "JBRC会員企業の充電式電池が対象。膨張・破損品や分解品は対象外（店舗カウンターへ要確認）"
+      },
+      "small-appliances": {
+        "isFree": false,
+        "feeNote": "無料〜1,100円前後（店舗・品目による）",
+        "receiptRequired": false,
+        "limitNote": "小型家電リサイクル回収を実施している店舗あり（サイズ・対象品目は店舗により異なる）"
+      },
+      "home-appliances-4": {
+        "isFree": false,
+        "feeNote": "リサイクル料金＋収集運搬料",
+        "receiptRequired": false,
+        "limitNote": "買い替え時または店頭持ち込みで受付。処分のみ出張引き取りは別途出張費がかかる場合あり"
+      }
+    },
+    "serviceAreas": [
+      "yokohama",
+      "kawasaki",
+      "sagamihara",
+      "fujisawa",
+      "yokosuka",
+      "hiratsuka",
+      "atsugi",
+      "ebina",
+      "kamakura",
+      "chigasaki",
+      "yamato",
+      "odawara",
+      "hadano",
+      "zama",
+      "isehara",
+      "ayase",
+      "zushi",
+      "miura",
+      "minamiashigara"
+    ],
+    "url": "https://www.jbrc.com/"
+  },
+  {
+    "providerId": "kaden-designated-dropoff",
+    "name": "家電リサイクル 指定引取場所（西濃運輸・東亜物流など県内拠点）",
+    "category": "指定引取場所（自己搬入）",
+    "supportedItems": [
+      "home-appliances-4"
+    ],
+    "conditions": {
+      "home-appliances-4": {
+        "isFree": false,
+        "feeNote": "リサイクル料金のみ（収集運搬料不要）",
+        "receiptRequired": true,
+        "limitNote": "事前に郵便局で「家電リサイクル券」を購入・貼付して持ち込む（横浜・川崎・相模原・茅ヶ崎・小田原・厚木周辺等に拠点あり）"
+      }
+    },
+    "serviceAreas": [
+      "yokohama",
+      "kawasaki",
+      "sagamihara",
+      "fujisawa",
+      "yokosuka",
+      "hiratsuka",
+      "atsugi",
+      "ebina",
+      "kamakura",
+      "chigasaki",
+      "yamato",
+      "odawara",
+      "hadano",
+      "zama",
+      "isehara",
+      "ayase",
+      "zushi",
+      "miura",
+      "minamiashigara"
+    ],
+    "url": "https://www.rkc.aeha.or.jp/"
+  },
+  {
+    "providerId": "cycle-shop-registration",
+    "name": "自転車販売店・ホームセンター（買替引取・防犯登録抹消）",
+    "category": "自転車店・防犯登録所",
+    "supportedItems": [
+      "bicycle"
+    ],
+    "conditions": {
+      "bicycle": {
+        "isFree": true,
+        "feeNote": "新車購入時は無料〜1,000円前後",
+        "receiptRequired": true,
+        "limitNote": "防犯登録抹消手続き（手数料無料〜600円程度）も店頭で対応可能。本人確認書類と登録控えを持参"
+      }
+    },
+    "serviceAreas": [
+      "yokohama",
+      "kawasaki",
+      "sagamihara",
+      "fujisawa",
+      "yokosuka",
+      "hiratsuka",
+      "atsugi",
+      "ebina",
+      "kamakura",
+      "chigasaki",
+      "yamato",
+      "odawara",
+      "hadano",
+      "zama",
+      "isehara",
+      "ayase",
+      "zushi",
+      "miura",
+      "minamiashigara"
+    ],
+    "url": "https://www.kanagawa-jitensha.jp/"
   }
 ]
