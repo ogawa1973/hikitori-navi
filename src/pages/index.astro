@@ -167,8 +167,50 @@ const searchIndex = rules.map((rule) => {
     </div>
   </section>
 
+  <section class="fun-grid" aria-label="お片付けおみくじと豆知識">
+    <div class="fun-card is-mint">
+      <div class="fun-head">
+        <span class="fun-pill">🎲 今日のお片付け1品目</span>
+        <button type="button" id="omikuji-btn" class="fun-action-btn">別の品目をひく 🎲</button>
+      </div>
+      <div>
+        <div id="omikuji-title" style="font-size: 1.05rem; font-weight: 800; margin-bottom: 4px;">
+          🔋 モバイルバッテリー・充電式電池
+        </div>
+        <p id="omikuji-desc" class="meta-note" style="margin: 0;">
+          引き出しに眠っている膨張・古いバッテリーを1つ手放すだけで安心感がアップ！
+        </p>
+      </div>
+      <div>
+        <a id="omikuji-link" href="/setagaya/mobile-battery/" class="quick-btn" style="display:inline-block; font-size:0.84rem; padding:7px 14px;">
+          世田谷区の出し方を見る →
+        </a>
+      </div>
+    </div>
+
+    <div class="fun-card">
+      <div class="fun-head">
+        <span class="fun-pill">💡 ごみの意外な豆知識</span>
+        <button type="button" id="trivia-btn" class="fun-action-btn">次の豆知識 →</button>
+      </div>
+      <div>
+        <div id="trivia-title" style="font-size: 1.02rem; font-weight: 800; margin-bottom: 4px;">
+          小平市は「布団」を古布類（資源）で無料回収！
+        </div>
+        <p id="trivia-desc" class="meta-note" style="margin: 0;">
+          多くの自治体では有料の粗大ごみになる布団も、小平市では透明袋に入れて資源の日に無料で出せます。
+        </p>
+      </div>
+      <div>
+        <a id="trivia-link" href="/kodaira/futon-carpet/" style="font-size:0.84rem; font-weight:700;">
+          詳しい公式ルールを見る →
+        </a>
+      </div>
+    </div>
+  </section>
+
   <section id="cities" class="card">
-    <h2>自治体から探す</h2>
+    <h2>🏙️ 自治体から探す</h2>
     <div class="pref-tabs" role="tablist" aria-label="表示する都県を切り替え">
       <button type="button" class="pref-tab is-active" data-pref-switch="東京都" aria-selected="true">
         東京都（全{tokyoList.length}区市町村）
@@ -620,5 +662,97 @@ const searchIndex = rules.map((rule) => {
         window.location.href = `/${quickCity.value}/${quickItem.value}/`;
       }
     });
+
+    const triviaList = [
+      {
+        title: '小平市は「布団」を古布類（資源）で無料回収！',
+        desc: '多くの自治体では有料の粗大ごみになる布団も、小平市では透明袋に入れて資源の日に無料で出せます。',
+        url: '/kodaira/futon-carpet/',
+      },
+      {
+        title: '三鷹市は40cm未満のブロック・レンガが不燃ごみ可！',
+        desc: '原則収集不可が多いブロック類ですが、三鷹市では40cm未満なら不燃ごみとして出せます。',
+        url: '/mitaka/blocks-bricks/',
+      },
+      {
+        title: '羽村市はコンクリートブロックも粗大ごみでOK！',
+        desc: '事前予約やリサイクルセンターへの持ち込みで、有料の粗大ごみとして処分可能です。',
+        url: '/hamura/blocks-bricks/',
+      },
+      {
+        title: '町田市・八王子市は袋に入れば布団を可燃ごみ出し可！',
+        desc: '指定袋に収まり口が結べるサイズ（八王子市は5kg未満）なら、粗大ごみ予約なしで出せます。',
+        url: '/machida/futon-carpet/',
+      },
+      {
+        title: '世田谷区・横浜市などはパソコン宅配回収と公式連携！',
+        desc: '国の認定事業者（リネットジャパン等）なら、自宅回収1箱分の料金が無料になる特例があります。',
+        url: '/setagaya/pc-small-appliances/',
+      },
+      {
+        title: 'スプレー缶は「穴あけ不要」が今の主流！',
+        desc: '東京・神奈川のほとんどの自治体では火災防止のため穴あけ不要（神津島村・小笠原村など一部例外あり）。',
+        url: '/items/batteries-spray-fluorescent/',
+      },
+    ];
+
+    const omikujiTips = {
+      'gardening-soil': 'ベランダの古い鉢植え土を整理すると、空間が一気にスッキリします！',
+      'blocks-bricks': 'お庭の端に残ったブロック、販売店や特例ルートをチェックしてみましょう。',
+      'car-battery': '物置に置きっぱなしの廃バッテリーはカー用品店の無料回収が便利です。',
+      tires: 'スタッドレスや古いタイヤは専門店・ガソリンスタンドへの持ち込みがスムーズです。',
+      'fire-extinguisher': '使用期限切れの古い消火器は特定窓口・ゆうパック回収で安全に手放せます。',
+      'pc-small-appliances': '古いノートPCはデータ消去して宅配無料回収に出すと気持ちも軽くなります！',
+      motorcycle: '乗らなくなった原付・バイクは廃車手続きのうえ出張買取・リサイクルへ。',
+      'fireproof-safe': '手提げ金庫と耐火金庫では捨て方が大きく変わるので要チェックです。',
+      piano: '使わなくなった電子ピアノやアップライトピアノは無料査定から試せます。',
+      'spring-mattress': '大型寝具は自治体の粗大ごみと買替引取を比べるとお得が見つかります。',
+      'small-appliances': '壊れた炊飯器やトースター、回収ボックスなら無料になる自治体も！',
+      'batteries-spray-fluorescent': '溜まりがちな乾電池やスプレー缶、正しい別出しルールでスッキリ処分。',
+      'mobile-battery': '引き出しに眠っている膨張・古いバッテリーを1つ手放すだけで安心感がアップ！',
+      bicycle: '乗らない自転車は防犯登録を抹消してから粗大ごみ・リユースに出せます。',
+      'futon-carpet': '押し入れを占領している古い布団、自治体ごとの切断・古布特例も必見です。',
+      'home-appliances-4': 'テレビ・冷蔵庫などは指定引取場所への持ち込みで運搬費を節約できます。',
+    };
+
+    let triviaIndex = 0;
+    const triviaBtn = document.getElementById('trivia-btn');
+    const triviaTitle = document.getElementById('trivia-title');
+    const triviaDesc = document.getElementById('trivia-desc');
+    const triviaLink = document.getElementById('trivia-link');
+
+    triviaBtn?.addEventListener('click', () => {
+      triviaIndex = (triviaIndex + 1) % triviaList.length;
+      const t = triviaList[triviaIndex];
+      if (triviaTitle) triviaTitle.textContent = t.title;
+      if (triviaDesc) triviaDesc.textContent = t.desc;
+      if (triviaLink) triviaLink.setAttribute('href', t.url);
+    });
+
+    const omikujiBtn = document.getElementById('omikuji-btn');
+    const omikujiTitle = document.getElementById('omikuji-title');
+    const omikujiDesc = document.getElementById('omikuji-desc');
+    const omikujiLink = document.getElementById('omikuji-link');
+
+    function updateOmikuji(randomPick = false) {
+      if (!items.length) return;
+      const currentSlug = omikujiLink?.getAttribute('href')?.split('/')[2] || 'mobile-battery';
+      let picked = items.find((i) => i.slug === currentSlug) || items[0];
+      if (randomPick && items.length > 1) {
+        const candidates = items.filter((i) => i.slug !== currentSlug);
+        picked = candidates[Math.floor(Math.random() * candidates.length)];
+      }
+      const citySlug = quickCity?.value || 'setagaya';
+      const cityName = quickCity?.options[quickCity.selectedIndex]?.textContent || '世田谷区';
+      if (omikujiTitle) omikujiTitle.textContent = `${itemIcons[picked.slug] ?? '📦'} ${picked.name}`;
+      if (omikujiDesc) omikujiDesc.textContent = omikujiTips[picked.slug] || picked.description;
+      if (omikujiLink) {
+        omikujiLink.setAttribute('href', `/${citySlug}/${picked.slug}/`);
+        omikujiLink.textContent = `${cityName}の出し方を見る →`;
+      }
+    }
+
+    omikujiBtn?.addEventListener('click', () => updateOmikuji(true));
+    quickCity?.addEventListener('change', () => updateOmikuji(false));
   </script>
 </BaseLayout>

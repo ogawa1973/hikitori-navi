@@ -26,7 +26,8 @@
 body {
   margin: 0;
   font-family: "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", "Yu Gothic", sans-serif;
-  background-color: var(--bg);
+  background: linear-gradient(180deg, #ecfdf5 0%, #f8fafc 32%, #fffbeb 100%);
+  background-attachment: fixed;
   color: var(--text);
   line-height: 1.75;
   -webkit-font-smoothing: antialiased;
@@ -124,9 +125,9 @@ main {
 .card {
   background: var(--surface);
   border: 1px solid var(--border);
-  border-radius: var(--radius);
+  border-radius: 14px;
   padding: 22px;
-  box-shadow: var(--shadow);
+  box-shadow: 0 4px 14px rgba(15, 118, 110, 0.06);
   margin-bottom: 20px;
   overflow-wrap: anywhere;
 }
@@ -271,10 +272,10 @@ th {
   min-width: 0;
   background: var(--surface);
   border: 1px solid var(--border);
-  border-radius: var(--radius);
+  border-radius: 12px;
   padding: 14px 16px;
   color: var(--text);
-  transition: border-color 0.15s, transform 0.15s;
+  transition: border-color 0.18s ease, transform 0.18s ease, box-shadow 0.18s ease;
 }
 
 .link-tile .badge {
@@ -284,9 +285,20 @@ th {
 }
 
 .link-tile:hover {
-  border-color: var(--primary);
+  border-color: #14b8a6;
   text-decoration: none;
-  transform: translateY(-1px);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(15, 118, 110, 0.1);
+}
+
+.link-tile .city-icon,
+.link-tile .item-icon {
+  transition: transform 0.2s ease;
+}
+
+.link-tile:hover .city-icon,
+.link-tile:hover .item-icon {
+  transform: scale(1.08) rotate(-3deg);
 }
 
 .link-tile-title {
@@ -411,18 +423,22 @@ th {
 }
 
 .quick-btn {
-  padding: 9px 16px;
+  padding: 9px 18px;
   font-size: 0.92rem;
   font-weight: 700;
   border: none;
   border-radius: 8px;
-  background: var(--primary);
+  background: linear-gradient(135deg, #0f766e 0%, #0d9488 100%);
   color: #fff;
   cursor: pointer;
+  box-shadow: 0 2px 8px rgba(15, 118, 110, 0.24);
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
 }
 
 .quick-btn:hover {
-  background: var(--primary-dark);
+  background: linear-gradient(135deg, #115e59 0%, #0f766e 100%);
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(15, 118, 110, 0.3);
 }
 
 /* Footer links & Forms & FAQ */
@@ -612,9 +628,93 @@ th {
 }
 
 .item-icon {
-  font-size: 1.25rem;
-  line-height: 1.2;
+  width: 34px;
+  height: 34px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 10px;
+  background: linear-gradient(135deg, #f0fdfa 0%, #fef3c7 100%);
+  border: 1px solid #fde68a;
+  font-size: 1.15rem;
+  line-height: 1;
   flex-shrink: 0;
+}
+
+.fun-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 14px;
+  margin-bottom: 20px;
+}
+
+.fun-card {
+  background: linear-gradient(135deg, #ffffff 0%, #fffbeb 100%);
+  border: 1px solid #fde68a;
+  border-radius: 14px;
+  padding: 18px;
+  box-shadow: 0 4px 14px rgba(217, 119, 6, 0.08);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.fun-card.is-mint {
+  background: linear-gradient(135deg, #ffffff 0%, #f0fdfa 100%);
+  border-color: #99f6e4;
+  box-shadow: 0 4px 14px rgba(15, 118, 110, 0.08);
+}
+
+.fun-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.fun-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 0.78rem;
+  font-weight: 800;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: #fef3c7;
+  color: #b45309;
+}
+
+.fun-card.is-mint .fun-pill {
+  background: #ccfbf1;
+  color: #0f766e;
+}
+
+.fun-action-btn {
+  appearance: none;
+  border: 1px solid #fcd34d;
+  background: #fff;
+  color: #b45309;
+  font-size: 0.82rem;
+  font-weight: 700;
+  padding: 6px 12px;
+  border-radius: 999px;
+  cursor: pointer;
+  transition: transform 0.15s ease, background-color 0.15s ease;
+}
+
+.fun-action-btn:hover {
+  background: #fef3c7;
+  transform: translateY(-1px);
+}
+
+.fun-card.is-mint .fun-action-btn {
+  border-color: #5eead4;
+  color: #0f766e;
+}
+
+.fun-card.is-mint .fun-action-btn:hover {
+  background: #ccfbf1;
 }
 
 @media (max-width: 780px) {
