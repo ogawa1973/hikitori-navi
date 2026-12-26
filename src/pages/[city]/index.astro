@@ -54,20 +54,21 @@ const jsonLd = {
   </section>
 
   <section class="card">
-    <h2>品目別の収集可否と詳細ガイド</h2>
+    <h2>{city.name}の品目別収集可否と詳細ガイド</h2>
     <div class="grid-2">
       {items.map((item) => {
         const rule = getRule(city.slug, item.slug);
+        const unit = city.name.slice(-1);
         return (
           <a href={`/${city.slug}/${item.slug}/`} class="link-tile">
             <div style="margin-bottom: 6px;">
               {rule?.isCollectible ? (
-                <span class="badge badge-success">市で収集・受入可（条件あり）</span>
+                <span class="badge badge-success">{unit}で収集・受入可（条件あり）</span>
               ) : (
-                <span class="badge badge-danger">市では収集不可</span>
+                <span class="badge badge-danger">{unit}では収集不可</span>
               )}
             </div>
-            <span class="link-tile-title">{city.name} × {item.name}</span>
+            <span class="link-tile-title">{item.name}</span>
             <span class="link-tile-meta">{rule?.statusLabel}</span>
           </a>
         );
