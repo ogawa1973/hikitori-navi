@@ -63,6 +63,7 @@ const searchIndex = rules.map((rule) => {
   const item = items.find((i) => i.slug === rule.itemSlug)!;
   return {
     municipalitySlug: city.slug,
+    itemName: item.shortName,
     url: `/${city.slug}/${item.slug}/`,
     title: `${city.name} × ${item.name}`,
     status: rule.statusLabel,
@@ -582,6 +583,28 @@ const searchIndex = rules.map((rule) => {
     });
 
     input?.addEventListener('keydown', (e) => {
+      if (e.key === 'Tab' && !e.shiftKey) {
+        const current = input.value.trim();
+        if (!current) {
+          e.preventDefault();
+          input.value = '土';
+          renderResults(input.value);
+          return;
+        }
+        const selectedCitySlug = quickCity?.value || '';
+        const terms = current.toLowerCase().split(/[\s\u3000]+/).filter(Boolean);
+        const topMatch = searchIndex.find(
+          (entry) =>
+            (!selectedCitySlug || entry.municipalitySlug === selectedCitySlug) &&
+            terms.every((t) => entry.searchText.includes(t))
+        );
+        if (topMatch && topMatch.itemName && topMatch.itemName !== current) {
+          e.preventDefault();
+          input.value = topMatch.itemName;
+          renderResults(input.value);
+          return;
+        }
+      }
       if (e.key === 'Enter') {
         const firstLink = resultsEl?.querySelector('a.search-result-item');
         if (firstLink) {
