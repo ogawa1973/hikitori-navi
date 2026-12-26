@@ -502,5 +502,356 @@
     "officialWastePortal": "https://www.city.edogawa.tokyo.jp/kurashi/gomi/",
     "department": "環境部清掃課（粗大ごみ受付センター）",
     "phone": "03-6744-5700"
+  },
+  {
+    "slug": "hachioji",
+    "name": "八王子市",
+    "prefecture": "東京都",
+    "populationNote": "多摩地域・中核市（人口約58万人／有料指定袋制・粗大ごみ予約制）",
+    "officialWastePortal": "https://www.city.hachioji.tokyo.jp/kurashi/gomi/index.html",
+    "department": "ごみ総合相談センター（資源循環部）",
+    "phone": "0570-550-530"
+  },
+  {
+    "slug": "tachikawa",
+    "name": "立川市",
+    "prefecture": "東京都",
+    "populationNote": "多摩地域・人口約18万人（30cm超が粗大ごみ／緑色不燃袋）",
+    "officialWastePortal": "https://www.city.tachikawa.lg.jp/kurashi/gomi/index.html",
+    "department": "環境対策課・ごみ対策課",
+    "phone": "042-523-2111"
+  },
+  {
+    "slug": "musashino",
+    "name": "武蔵野市",
+    "prefecture": "東京都",
+    "populationNote": "多摩地域・人口約15万人（赤色「危険・有害ごみ袋」あり）",
+    "officialWastePortal": "https://www.city.musashino.lg.jp/kurashi_tetsuzuki/gomi_recycle/index.html",
+    "department": "ごみ総合対策課（粗大ごみ受付）",
+    "phone": "0422-60-1844"
+  },
+  {
+    "slug": "mitaka",
+    "name": "三鷹市",
+    "prefecture": "東京都",
+    "populationNote": "多摩地域・人口約19万人（40cm未満ブロック不燃可／土一部拠点回収）",
+    "officialWastePortal": "https://www.city.mitaka.lg.jp/c_categories/index02003.html",
+    "department": "ごみ対策課（粗大ごみ受付センター）",
+    "phone": "03-5715-1212"
+  },
+  {
+    "slug": "ome",
+    "name": "青梅市",
+    "prefecture": "東京都",
+    "populationNote": "多摩地域・人口約13万人（50cm以上が粗大ごみ／オレンジ不燃袋）",
+    "officialWastePortal": "https://www.city.ome.tokyo.jp/site/gomi-recycle/",
+    "department": "清掃リサイクル課（青梅資源リサイクル事業協同組合）",
+    "phone": "0428-33-9221"
+  },
+  {
+    "slug": "fuchu",
+    "name": "府中市",
+    "prefecture": "東京都",
+    "populationNote": "多摩地域・人口約26万人（2週1回リチウムイオン電池収集）",
+    "officialWastePortal": "https://www.city.fuchu.tokyo.jp/kurashi/gomirisaikuru/index.html",
+    "department": "資源循環推進課（粗大ごみコールセンター）",
+    "phone": "03-6424-4645"
+  },
+  {
+    "slug": "akishima",
+    "name": "昭島市",
+    "prefecture": "東京都",
+    "populationNote": "多摩地域・人口約11万人（30cm超粗大ごみ／小型家電BOX18か所）",
+    "officialWastePortal": "https://www.city.akishima.lg.jp/s052/010/index.html",
+    "department": "環境部ごみ対策課",
+    "phone": "042-544-5111"
+  },
+  {
+    "slug": "chofu",
+    "name": "調布市",
+    "prefecture": "東京都",
+    "populationNote": "多摩地域・人口約24万人（40cm以上が粗大ごみ／隔週有害ごみ）",
+    "officialWastePortal": "https://www.city.chofu.lg.jp/kurashi/gomi/index.html",
+    "department": "資源循環推進課（粗大ごみ受付センター）",
+    "phone": "042-306-7731"
+  },
+  {
+    "slug": "machida",
+    "name": "町田市",
+    "prefecture": "東京都",
+    "populationNote": "多摩地域・人口約43万人（30cm超粗大ごみ／40L袋布団可燃可）",
+    "officialWastePortal": "https://www.city.machida.tokyo.jp/kurashi/kankyo/gomi/index.html",
+    "department": "ごみ収集課（まちだエコライフ推進公社）",
+    "phone": "042-797-1651"
+  },
+  {
+    "slug": "koganei",
+    "name": "小金井市",
+    "prefecture": "東京都",
+    "populationNote": "多摩地域・人口約12万人（40cm以上が粗大ごみ）",
+    "officialWastePortal": "https://www.city.koganei.lg.jp/kurashi/479/gomi/index.html",
+    "department": "ごみ対策課（粗大ごみ受付センター）",
+    "phone": "042-387-9829"
+  },
+  {
+    "slug": "kodaira",
+    "name": "小平市",
+    "prefecture": "東京都",
+    "populationNote": "多摩地域・人口約19万人（布団は「古布類」資源出し可）",
+    "officialWastePortal": "https://www.city.kodaira.lg.jp/kurashi/gomi/index.html",
+    "department": "資源循環課（リサイクルセンター）",
+    "phone": "042-346-9535"
+  },
+  {
+    "slug": "hino",
+    "name": "日野市",
+    "prefecture": "東京都",
+    "populationNote": "多摩地域・人口約19万人（45L袋/5kg超が粗大ごみ）",
+    "officialWastePortal": "https://www.city.hino.lg.jp/kurashi/gomi/index.html",
+    "department": "ごみゼロ推進課（粗大ごみ受付）",
+    "phone": "042-581-4331"
+  },
+  {
+    "slug": "higashimurayama",
+    "name": "東村山市",
+    "prefecture": "東京都",
+    "populationNote": "多摩地域・人口約15万人（10L橙不燃袋外が粗大ごみ）",
+    "officialWastePortal": "https://www.city.higashimurayama.tokyo.jp/kurashi/gomi/index.html",
+    "department": "ごみ減量推進課（粗大ごみ受付）",
+    "phone": "042-306-0912"
+  },
+  {
+    "slug": "kokubunji",
+    "name": "国分寺市",
+    "prefecture": "東京都",
+    "populationNote": "多摩地域・人口約13万人（30cm以上が粗大ごみ）",
+    "officialWastePortal": "https://www.city.kokubunji.tokyo.jp/kurashi/gomi/index.html",
+    "department": "ごみ減量課（粗大ごみ受付）",
+    "phone": "042-538-1153"
+  },
+  {
+    "slug": "kunitachi",
+    "name": "国立市",
+    "prefecture": "東京都",
+    "populationNote": "多摩地域・人口約7.6万人（50cm以上が粗大ごみ）",
+    "officialWastePortal": "https://www.city.kunitachi.tokyo.jp/soshiki/Dept05/Div02/Sec02/index.html",
+    "department": "ごみ減量課（粗大ごみ受付）",
+    "phone": "042-505-5109"
+  },
+  {
+    "slug": "fussa",
+    "name": "福生市",
+    "prefecture": "東京都",
+    "populationNote": "多摩地域・人口約5.6万人（50cm以上が粗大ごみ）",
+    "officialWastePortal": "https://www.city.fussa.tokyo.jp/life/environment/gomi/index.html",
+    "department": "環境課ごみ減量対策係",
+    "phone": "042-551-1511"
+  },
+  {
+    "slug": "komae",
+    "name": "狛江市",
+    "prefecture": "東京都",
+    "populationNote": "多摩地域・人口約8.4万人（品目名明記で有害ごみ出し）",
+    "officialWastePortal": "https://www.city.komae.tokyo.jp/index.cfm/44,0,348,2006,html",
+    "department": "環境部清掃課",
+    "phone": "03-3488-5300"
+  },
+  {
+    "slug": "higashiyamato",
+    "name": "東大和市",
+    "prefecture": "東京都",
+    "populationNote": "多摩地域・人口約8.4万人（50〜180cm粗大ごみ／40L袋布団可燃可）",
+    "officialWastePortal": "https://www.city.higashiyamato.lg.jp/kurashi/gomi/index.html",
+    "department": "環境対策課（粗大ごみ受付）",
+    "phone": "042-562-6500"
+  },
+  {
+    "slug": "kiyose",
+    "name": "清瀬市",
+    "prefecture": "東京都",
+    "populationNote": "多摩地域・人口約7.5万人（30cm以上粗大ごみ／公共施設有害BOX）",
+    "officialWastePortal": "https://www.city.kiyose.lg.jp/kurashi/gomi/index.html",
+    "department": "ごみ減量推進課（粗大ごみ受付）",
+    "phone": "042-493-3750"
+  },
+  {
+    "slug": "higashikurume",
+    "name": "東久留米市",
+    "prefecture": "東京都",
+    "populationNote": "多摩地域・人口約11万人（30cm以上粗大ごみ／特定4品目有害ごみ）",
+    "officialWastePortal": "https://www.city.higashikurume.lg.jp/kurashi/gomi/index.html",
+    "department": "ごみ対策課（粗大ごみ受付）",
+    "phone": "042-473-2118"
+  },
+  {
+    "slug": "musashimurayama",
+    "name": "武蔵村山市",
+    "prefecture": "東京都",
+    "populationNote": "多摩地域・人口約7万人（50cm超粗大ごみ／透明袋「有害物」明記）",
+    "officialWastePortal": "https://www.city.musashimurayama.lg.jp/kurashi/gomi/index.html",
+    "department": "ごみ対策課",
+    "phone": "042-565-1111"
+  },
+  {
+    "slug": "tama",
+    "name": "多摩市",
+    "prefecture": "東京都",
+    "populationNote": "多摩地域・人口約14万人（60cm以下小型家電「多摩市」表記でカゴ出し）",
+    "officialWastePortal": "https://www.city.tama.lg.jp/kurashi/gomi/index.html",
+    "department": "ごみ対策課",
+    "phone": "042-338-6836"
+  },
+  {
+    "slug": "inagi",
+    "name": "稲城市",
+    "prefecture": "東京都",
+    "populationNote": "多摩地域・人口約9.3万人（小型家電17品目は「稲城市」表記で月2回）",
+    "officialWastePortal": "https://www.city.inagi.lg.jp/kurashi/gomi/index.html",
+    "department": "生活環境課（粗大ごみ受付）",
+    "phone": "042-370-5505"
+  },
+  {
+    "slug": "hamura",
+    "name": "羽村市",
+    "prefecture": "東京都",
+    "populationNote": "多摩地域・人口約5.4万人（ブロック・レンガは粗大ごみ可）",
+    "officialWastePortal": "https://www.city.hamura.tokyo.jp/category/2-1-0-0-0-0-0-0-0-0.html",
+    "department": "環境保全課（リサイクルセンター・粗大ごみ受付）",
+    "phone": "042-570-7733"
+  },
+  {
+    "slug": "akiruno",
+    "name": "あきる野市",
+    "prefecture": "東京都",
+    "populationNote": "多摩地域・人口約7.9万人（小型家電17品目は「あきる野市」表記）",
+    "officialWastePortal": "https://www.city.akiruno.tokyo.jp/category/1-6-0-0-0-0-0-0-0-0.html",
+    "department": "環境政策課",
+    "phone": "042-558-1111"
+  },
+  {
+    "slug": "nishitokyo",
+    "name": "西東京市",
+    "prefecture": "東京都",
+    "populationNote": "多摩地域・人口約20万人（30cm超粗大ごみ／小型家電カゴ出し）",
+    "officialWastePortal": "https://www.city.nishitokyo.lg.jp/kurashi/gomi_recycle/index.html",
+    "department": "ごみ減量推進課（粗大ごみ受付）",
+    "phone": "042-421-5411"
+  },
+  {
+    "slug": "mizuho",
+    "name": "瑞穂町",
+    "prefecture": "東京都",
+    "populationNote": "西多摩郡・人口約3.1万人（50cm以上粗大ごみ／みずほリサイクルプラザ）",
+    "officialWastePortal": "https://www.town.mizuho.tokyo.jp/kurashi/gomi/index.html",
+    "department": "環境課 ごみ対策係（みずほリサイクルプラザ）",
+    "phone": "042-557-7706"
+  },
+  {
+    "slug": "hinode",
+    "name": "日の出町",
+    "prefecture": "東京都",
+    "populationNote": "西多摩郡・人口約1.7万人（指定17品目小型家電収集／地区別業者予約）",
+    "officialWastePortal": "https://www.town.hinode.tokyo.jp/category/2-1-0-0-0-0.html",
+    "department": "環境政策係（役場）",
+    "phone": "042-588-5068"
+  },
+  {
+    "slug": "hinohara",
+    "name": "檜原村",
+    "prefecture": "東京都",
+    "populationNote": "西多摩郡・人口約2千人（東京本土唯一の村／めるか檜原で粗大受付）",
+    "officialWastePortal": "https://www.vill.hinohara.tokyo.jp/category/2-1-0-0-0-0.html",
+    "department": "産業環境課 生活環境係（粗大受付：めるか檜原 042-519-9601）",
+    "phone": "042-598-1011"
+  },
+  {
+    "slug": "okutama",
+    "name": "奥多摩町",
+    "prefecture": "東京都",
+    "populationNote": "西多摩郡・人口約4.5千人（奥多摩町クリーンセンター予約・直接搬入）",
+    "officialWastePortal": "https://www.town.okutama.tokyo.jp/kurashi/gomi_kankyo/index.html",
+    "department": "奥多摩町クリーンセンター（住民課）",
+    "phone": "0428-83-2110"
+  },
+  {
+    "slug": "oshima",
+    "name": "大島町",
+    "prefecture": "東京都",
+    "populationNote": "伊豆諸島・大島（粗大ごみはリサイクルセンターへ直接搬入制）",
+    "officialWastePortal": "https://www.town.oshima.tokyo.jp/soshiki/suidou/gomi.html",
+    "department": "水道環境課 生活環境係（大島リサイクルセンター 04992-2-0051）",
+    "phone": "04992-2-1478"
+  },
+  {
+    "slug": "toshima-mura",
+    "name": "利島村",
+    "prefecture": "東京都",
+    "populationNote": "伊豆諸島・利島（25種類以上の細分別／粗大ごみは前週金曜予約）",
+    "officialWastePortal": "https://www.toshimamura.org/kurashi/gomi/",
+    "department": "利島村役場 環境建設課",
+    "phone": "04992-9-0014"
+  },
+  {
+    "slug": "niijima",
+    "name": "新島村",
+    "prefecture": "東京都",
+    "populationNote": "伊豆諸島・新島／式根島（有害ごみは清掃センター・支所回収箱へ）",
+    "officialWastePortal": "https://www.niijima.com/kurashi/gomi/",
+    "department": "民生課 民生係（新島村清掃センター 04992-5-1187）",
+    "phone": "04992-5-0243"
+  },
+  {
+    "slug": "kozushima",
+    "name": "神津島村",
+    "prefecture": "東京都",
+    "populationNote": "伊豆諸島・神津島（スプレー缶穴あけ要／粗大は清掃センター持込）",
+    "officialWastePortal": "https://vill.kouzushima.tokyo.jp/life/gomi/",
+    "department": "環境衛生課",
+    "phone": "04992-8-0011"
+  },
+  {
+    "slug": "miyake",
+    "name": "三宅村",
+    "prefecture": "東京都",
+    "populationNote": "伊豆諸島・三宅島（粗大ごみはクリーンセンターへ曜日別直接持込）",
+    "officialWastePortal": "https://www.miyake.tokyo.jp/kurashi/gomi/",
+    "department": "地域整備課 環境整備係（クリーンセンター 04994-2-0279）",
+    "phone": "04994-5-0938"
+  },
+  {
+    "slug": "mikurajima",
+    "name": "御蔵島村",
+    "prefecture": "東京都",
+    "populationNote": "伊豆諸島・御蔵島（役場横ダストボックス随時受入／粗大は役場申請）",
+    "officialWastePortal": "https://www.mikurasima.tokyo.jp/kurashi/gomi/",
+    "department": "御蔵島村役場（総務課）",
+    "phone": "04994-8-2121"
+  },
+  {
+    "slug": "hachijo",
+    "name": "八丈町",
+    "prefecture": "東京都",
+    "populationNote": "伊豆諸島・八丈島（南原処理場持込10kg/220円・戸別収集あり）",
+    "officialWastePortal": "https://www.town.hachijo.tokyo.jp/kakuka/juumin/gomi/",
+    "department": "住民課 環境係",
+    "phone": "04996-2-1123"
+  },
+  {
+    "slug": "aogashima",
+    "name": "青ヶ島村",
+    "prefecture": "東京都",
+    "populationNote": "伊豆諸島・青ヶ島（池之沢仮置場・粗大ごみ置場へ随時持ち込み）",
+    "officialWastePortal": "https://www.vill.aogashima.tokyo.jp/kurashi/gomi/",
+    "department": "青ヶ島村役場（総務課）",
+    "phone": "04996-9-0111"
+  },
+  {
+    "slug": "ogasawara",
+    "name": "小笠原村",
+    "prefecture": "東京都",
+    "populationNote": "小笠原諸島・父島／母島（スプレー缶穴あけ要／父島第2水曜・母島年3回）",
+    "officialWastePortal": "https://www.vill.ogasawara.tokyo.jp/kurashi/gomi/",
+    "department": "環境課（父島クリーンセンター 04998-2-2894／母島支所 04998-3-2111）",
+    "phone": "04998-2-2270"
   }
 ]
