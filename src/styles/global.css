@@ -152,11 +152,18 @@ h3 {
 /* Badges */
 .badge {
   display: inline-block;
+  max-width: 100%;
   font-size: 0.78rem;
   font-weight: 700;
   padding: 4px 10px;
   border-radius: 999px;
   white-space: nowrap;
+}
+
+.hero-card .badge {
+  white-space: normal;
+  line-height: 1.45;
+  border-radius: 14px;
 }
 
 .badge-danger {
