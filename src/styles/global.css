@@ -722,10 +722,32 @@ th {
     grid-template-columns: 1fr;
   }
   .hero-visual {
-    order: -1;
+    display: none;
   }
-  .hero-visual img {
-    max-width: 280px;
+  .hero-card {
+    padding: 16px;
+  }
+  .hero-card h1 {
+    font-size: 1.32rem;
+    line-height: 1.35;
+  }
+  .hero-card .hero-grid p {
+    font-size: 0.86rem;
+    line-height: 1.55;
+  }
+  .step-strip {
+    display: none;
+  }
+  .search-panel {
+    margin-top: 12px;
+    padding: 12px;
+  }
+  .pref-tabs {
+    gap: 6px;
+  }
+  .pref-tab {
+    font-size: 0.8rem;
+    padding: 7px 11px;
   }
 }
 
