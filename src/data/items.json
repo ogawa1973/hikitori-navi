@@ -198,9 +198,9 @@
       "小型家電"
     ],
     "typicalAction": "自治体ごみ（燃やす・不燃・金属類・回収ボックス）または50cm以上は粗大ごみ",
-    "monetizationType": "renet",
-    "ctaTitle": "パソコンと一緒に箱詰めして無料で自宅回収したい場合",
-    "ctaDescription": "国認定の宅配回収（リネットジャパン）なら、パソコン本体を含む段ボール1箱に小型家電をまとめて詰め放題で無料回収してもらえます。"
+    "monetizationType": "recommerce",
+    "ctaTitle": "まだ使える小型・中型家電を売って手放したい場合",
+    "ctaDescription": "自治体で捨てる前に、Amazonアカウントで簡単に申し込める宅配買取（リコマース）で買取対象になるか確認するのもおすすめです。"
   },
   {
     "slug": "batteries-spray-fluorescent",

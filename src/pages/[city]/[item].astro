@@ -240,9 +240,11 @@ const jsonLd = [
       </>
     )}
 
-    <section class="cta-card">
-      <div class="pr-note">PR・広告枠（外部サービスの案内を含みます）</div>
-      <h2 style="border-left-color: var(--accent); margin-bottom: 8px;">{item.ctaTitle}</h2>
+    <section class={ctaConfig?.url ? 'cta-card' : 'card'}>
+      {ctaConfig?.url && (
+        <div class="pr-note">PR・広告枠（外部サービスの案内を含みます）</div>
+      )}
+      <h2 style={ctaConfig?.url ? 'border-left-color: var(--accent); margin-bottom: 8px;' : 'margin-bottom: 8px;'}>{item.ctaTitle}</h2>
       <p style="margin: 0 0 8px;">{item.ctaDescription}</p>
       {ctaConfig?.url && (
         <>

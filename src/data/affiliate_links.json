@@ -1,9 +1,14 @@
 {
   "fuyohin": {
-    "buttonLabel": "不用品回収の無料見積もり・相談をする",
-    "url": "https://px.a8.net/svt/ejp?a8mat=4BJ0PH+C2MGDU+3XHM+5YJRM",
-    "trackingPixelUrl": "https://www15.a8.net/0.gif?a8mat=4BJ0PH+C2MGDU+3XHM+5YJRM",
+    "buttonLabel": "不用品回収の一括見積もり・相談先を探す",
+    "url": "",
     "note": "一般廃棄物収集運搬業の許可有無と、事前の無料見積もりで追加料金（階段搬出・出張費など）が発生しないかを確認するのが安心です。"
+  },
+  "recommerce": {
+    "buttonLabel": "Amazonアカウントで簡単申込【リコマース宅配買取サービス】",
+    "url": "https://px.a8.net/svt/ejp?a8mat=4BJ0PH+C2MGDU+3XHM+5ZMCI",
+    "trackingPixelUrl": "https://www16.a8.net/0.gif?a8mat=4BJ0PH+C2MGDU+3XHM+5ZMCI",
+    "note": "家電・オーディオ・カメラ・ホビー等の買取に対応しており、査定額に納得できない場合の返送料も無料です。事前に対象品目・状態をご確認ください。"
   },
   "kaitori": {
     "buttonLabel": "タイヤ・車用品の買取査定を試す",
