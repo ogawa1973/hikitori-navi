@@ -113,15 +113,27 @@ const searchIndex = rules.map((rule) => {
             <option value={city.slug}>{city.name}</option>
           ))}
         </select>
-        <select id="quick-item" class="quick-select" aria-label="品目を選択">
-          {items.map((item) => (
-            <option value={item.slug}>{itemIcons[item.slug] ?? '📦'} {item.shortName}</option>
-          ))}
-        </select>
-        <button type="submit" class="quick-btn">ルールを見る</button>
+
+        <div class="search-mode-tabs" role="tablist" aria-label="品目の探し方を選択">
+          <button type="button" class="search-mode-tab is-active" data-search-mode="select" aria-selected="true">
+            📋 リストから選ぶ
+          </button>
+          <button type="button" class="search-mode-tab" data-search-mode="keyword" aria-selected="false">
+            🔍 文字で検索
+          </button>
+        </div>
+
+        <div id="mode-panel-select" class="mode-panel-select">
+          <select id="quick-item" class="quick-select" aria-label="品目を選択">
+            {items.map((item) => (
+              <option value={item.slug}>{itemIcons[item.slug] ?? '📦'} {item.shortName}</option>
+            ))}
+          </select>
+          <button type="submit" class="quick-btn">ルールを見る</button>
+        </div>
       </form>
 
-      <div class="search-input-wrap" style="margin-top: 12px;">
+      <div id="mode-panel-keyword" class="search-input-wrap is-hidden" style="margin-top: 10px;">
         <input
           id="guide-search"
           type="search"
@@ -158,6 +170,26 @@ const searchIndex = rules.map((rule) => {
     const quickForm = document.getElementById('quick-jump-form');
     const quickCity = document.getElementById('quick-city');
     const quickItem = document.getElementById('quick-item');
+    const modeSelectPanel = document.getElementById('mode-panel-select');
+    const modeKeywordPanel = document.getElementById('mode-panel-keyword');
+    const modeButtons = document.querySelectorAll('[data-search-mode]');
+
+    modeButtons.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const mode = btn.getAttribute('data-search-mode');
+        const isKeyword = mode === 'keyword';
+        modeButtons.forEach((b) => {
+          const active = b === btn;
+          b.classList.toggle('is-active', active);
+          b.setAttribute('aria-selected', active ? 'true' : 'false');
+        });
+        modeSelectPanel?.classList.toggle('is-hidden', isKeyword);
+        modeKeywordPanel?.classList.toggle('is-hidden', !isKeyword);
+        if (isKeyword) {
+          setTimeout(() => input?.focus(), 50);
+        }
+      });
+    });
 
     function switchPrefecture(pref) {
       document.querySelectorAll('[data-pref-switch]').forEach((btn) => {
