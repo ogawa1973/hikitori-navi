@@ -29,6 +29,7 @@ const searchIndex = rules.map((rule) => {
   const item = items.find((i) => i.slug === rule.itemSlug)!;
   return {
     municipalitySlug: city.slug,
+    itemSlug: item.slug,
     itemName: item.shortName,
     url: `/${city.slug}/${item.slug}/`,
     title: `${city.name} × ${item.name}`,
@@ -263,13 +264,20 @@ const searchIndex = rules.map((rule) => {
         return;
       }
 
+      if (quickItem && matches[0]?.itemSlug) {
+        quickItem.value = matches[0].itemSlug;
+      }
+
       resultsEl.innerHTML = matches
         .map(
           (m) => `
           <a href="${m.url}" class="search-result-item">
             <span><strong>${m.title}</strong></span>
-            <span class="badge ${m.isCollectible ? 'badge-success' : 'badge-danger'}">
-              ${m.isCollectible ? '条件付/可' : '収集不可'}
+            <span style="display:flex; align-items:center; gap:6px;">
+              <span class="badge ${m.isCollectible ? 'badge-success' : 'badge-danger'}">
+                ${m.isCollectible ? '条件付/可' : '収集不可'}
+              </span>
+              <span aria-hidden="true">→</span>
             </span>
           </a>`
         )
