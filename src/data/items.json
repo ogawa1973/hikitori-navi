@@ -19,188 +19,25 @@
     "ctaDescription": "ホームセンターの引き取り上限を超える場合や、車がなく運べない場合は、土・砂利対応の不用品回収業者へ一括見積もりするのが確実です。"
   },
   {
-    "slug": "blocks-bricks",
-    "name": "ブロック・レンガ・石",
-    "shortName": "ブロック・レンガ",
-    "category": "home_center",
-    "categoryLabel": "店舗持ち込み・民間回収系",
-    "yokohamaCategory": "市で収集しないもの（処理困難物）",
-    "description": "コンクリートブロック、レンガ、敷石、庭石などの重量物の処分方法。自治体の収集可否と専門業者・店舗ルートを解説します。",
-    "keywords": [
-      "コンクリートブロック",
-      "レンガ",
-      "庭石",
-      "砕石"
-    ],
-    "typicalAction": "自治体（少量可の場合あり）または建材店・不用品回収・産廃業者",
-    "monetizationType": "fuyohin",
-    "ctaTitle": "ブロック・レンガを運べない・大量にある場合",
-    "ctaDescription": "重量があり自治体でも原則収集不可となるケースが多いため、積み放題プランや重量物対応の回収業者に相談するのが安全です。"
-  },
-  {
-    "slug": "car-battery",
-    "name": "自動車用バッテリー",
-    "shortName": "車用バッテリー",
-    "category": "home_center",
-    "categoryLabel": "店舗持ち込み・無料回収系",
-    "yokohamaCategory": "市で収集しないもの（販売店回収等）",
-    "description": "廃バッテリー（鉛蓄電池）の無料回収ルートと注意点。カー用品店やホームセンターでの引き取り条件をまとめています。",
-    "keywords": [
-      "廃バッテリー",
-      "車バッテリー",
-      "鉛蓄電池"
-    ],
-    "typicalAction": "カー用品店・ホームセンターでの無料回収（購入条件の有無は店舗により異なる）",
-    "monetizationType": "kaitori",
-    "ctaTitle": "バッテリー上がりの車ごと手放す・乗り換えを検討している場合",
-    "ctaDescription": "古い車や乗らなくなった車をそのまま処分・売却したい場合は、電話一本で無料査定できる車買取・廃車サービスも利用できます。"
-  },
-  {
-    "slug": "tires",
-    "name": "タイヤ（ホイール付き含む）",
-    "shortName": "タイヤ",
-    "category": "home_center",
-    "categoryLabel": "店舗持ち込み・買取系",
-    "yokohamaCategory": "市で収集しないもの（処理困難物）",
-    "description": "スタッドレスタイヤや古タイヤの処分方法。カー用品店・ガソリンスタンドの処分費用相場と買取の目安を解説。",
-    "keywords": [
-      "古タイヤ",
-      "スタッドレス",
-      "ホイール付きタイヤ"
-    ],
-    "typicalAction": "カー用品店・ガソリンスタンド（有料処分）またはタイヤ買取",
-    "monetizationType": "kaitori",
-    "ctaTitle": "タイヤ交換や車の乗り換え・売却もあわせて検討している場合",
-    "ctaDescription": "スタッドレスや古タイヤの処分を機に車本体の売却・廃車も検討している場合は、電話一本で無料査定できる買取サービスで価値を確認できます。"
-  },
-  {
-    "slug": "fire-extinguisher",
-    "name": "消火器",
-    "shortName": "消火器",
+    "slug": "home-appliances-4",
+    "name": "家電4品目（テレビ・冷蔵庫・洗濯機・エアコン）",
+    "shortName": "家電4品目",
     "category": "recycle",
-    "categoryLabel": "法定・専門リサイクル系",
-    "yokohamaCategory": "市で収集しないもの（専門リサイクル）",
-    "description": "期限切れ・古い消火器の処分方法。消火器リサイクル推進センターの特定窓口やゆうパック回収の手順を解説。",
+    "categoryLabel": "家電リサイクル法・指定引取場所系",
+    "yokohamaCategory": "市で収集しないもの（家電リサイクル法）",
+    "description": "テレビ、冷蔵庫・冷凍庫、洗濯機・衣類乾燥機、エアコンの処分方法。自治体では収集できないため、販売店引取・指定引取場所持込・許可業者の手順を解説します。",
     "keywords": [
-      "古い消火器",
-      "消火器リサイクル",
-      "エアゾール式消火具"
+      "テレビ処分",
+      "冷蔵庫処分",
+      "洗濯機処分",
+      "エアコン処分",
+      "家電リサイクル券",
+      "指定引取場所"
     ],
-    "typicalAction": "特定窓口への持ち込み（リサイクルシール代＋収集費）またはゆうパック回収",
+    "typicalAction": "購入・買替店舗への引き取り依頼、または郵便局でリサイクル券購入し指定引取場所へ持ち込み",
     "monetizationType": "fuyohin",
-    "ctaTitle": "自宅から手間なく消火器を回収してほしい場合",
-    "ctaDescription": "特定窓口へ運ぶのが難しい場合や他の防災用品・不用品もまとめて片付けたい場合は、回収対応の専門業者に依頼できます。"
-  },
-  {
-    "slug": "pc-small-appliances",
-    "name": "パソコン・小型家電",
-    "shortName": "パソコン・小型家電",
-    "category": "recycle",
-    "categoryLabel": "法定・宅配無料回収系",
-    "yokohamaCategory": "市で収集しないもの（PC）／燃やすごみ（小型家電）",
-    "description": "不要になったデスクトップPC、ノートPC、スマホ・小型家電の処分方法。自治体の回収ボックスと宅配無料回収を比較。",
-    "keywords": [
-      "パソコン処分",
-      "ノートPC",
-      "小型家電リサイクル"
-    ],
-    "typicalAction": "認定事業者（リネットジャパン等）の宅配無料回収または自治体回収ボックス",
-    "monetizationType": "renet",
-    "ctaTitle": "箱に詰めるだけで自宅から無料回収（データ消去対応）",
-    "ctaDescription": "国認定の宅配回収サービスなら、パソコンを含む段ボール1箱分を自宅まで無料で回収してもらえます（HDDデータ消去証明書オプションあり）。"
-  },
-  {
-    "slug": "motorcycle",
-    "name": "バイク・原付",
-    "shortName": "バイク・原付",
-    "category": "recycle",
-    "categoryLabel": "二輪車リサイクル・買取系",
-    "yokohamaCategory": "市で収集しないもの（二輪車リサイクル）",
-    "description": "動かなくなった原付やバイクの処分方法。自治体でのナンバー返納手続きと、無料引取・出張買取のルートを整理。",
-    "keywords": [
-      "原付処分",
-      "不動バイク",
-      "廃車手続き"
-    ],
-    "typicalAction": "二輪車リサイクル指定引取場所への持ち込み、またはバイク出張買取・無料回収",
-    "monetizationType": "bike_kaitori",
-    "ctaTitle": "不動車・鍵なしでもまずは無料出張査定",
-    "ctaDescription": "指定引取場所まで運ぶ手間や軽トラ手配を考えると、出張費無料のバイク買取業者に査定・廃車代行を任せる方が手間なく済むケースが多くあります。"
-  },
-  {
-    "slug": "fireproof-safe",
-    "name": "耐火金庫",
-    "shortName": "耐火金庫",
-    "category": "specialist",
-    "categoryLabel": "重量物・専門業者系",
-    "yokohamaCategory": "市で収集しないもの（処理困難物）",
-    "description": "家庭用・業務用の耐火金庫の処分方法。手提げ金庫との違いや、鍵・暗証番号が不明な場合の引き取り方法。",
-    "keywords": [
-      "耐火金庫",
-      "金庫処分",
-      "開かない金庫"
-    ],
-    "typicalAction": "金庫専門業者または重量物対応の不用品回収業者",
-    "monetizationType": "fuyohin",
-    "ctaTitle": "重くて運べない・鍵がない耐火金庫の処分",
-    "ctaDescription": "耐火金庫は数十kg〜100kg超あり自治体では収集できません。屋内からの搬出にも対応した専門業者へ見積もりを依頼しましょう。"
-  },
-  {
-    "slug": "piano",
-    "name": "ピアノ・電子ピアノ",
-    "shortName": "ピアノ",
-    "category": "specialist",
-    "categoryLabel": "専門買取・搬出業者系",
-    "yokohamaCategory": "市で収集しないもの（ピアノ）／粗大ごみ（電子一部）",
-    "description": "アップライトピアノ・グランドピアノ・電子ピアノの処分方法。自治体での電子ピアノの扱いと専門買取の活用法。",
-    "keywords": [
-      "アップライトピアノ",
-      "電子ピアノ",
-      "エレクトーン"
-    ],
-    "typicalAction": "ピアノ専門買取業者への査定依頼（電子ピアノは一部自治体で粗大ごみ可）",
-    "monetizationType": "piano_kaitori",
-    "ctaTitle": "数十年前のピアノでも値が付く可能性があります",
-    "ctaDescription": "処分費を払う前に、複数のピアノ専門買取業者で一括査定することで、搬出費込みで無料〜高値買取になるケースがあります。"
-  },
-  {
-    "slug": "spring-mattress",
-    "name": "スプリング入りマットレス",
-    "shortName": "スプリングマットレス",
-    "category": "specialist",
-    "categoryLabel": "適正処理困難物・搬出系",
-    "yokohamaCategory": "粗大ごみ（自治体により収集不可）",
-    "description": "コイル・スプリング入りマットレスの処分方法。自治体での収集可否（地域差が大きい）と買替引き取り・不用品回収を比較。",
-    "keywords": [
-      "コイルマットレス",
-      "ベッドマットレス",
-      "適正処理困難物"
-    ],
-    "typicalAction": "自治体（収集可だが高額・要予約の場合あり）または買替引き取り・不用品回収",
-    "monetizationType": "fuyohin",
-    "ctaTitle": "部屋から運び出せない・自治体不可エリアの場合",
-    "ctaDescription": "スプリングマットレスは重く階段からの搬出が困難なため、室内搬出に対応した不用品回収業者の利用が便利です。"
-  },
-  {
-    "slug": "small-appliances",
-    "name": "小型・中型家電（電子レンジ・炊飯器・掃除機など）",
-    "shortName": "小型・中型家電",
-    "category": "home_center",
-    "categoryLabel": "自治体ごみ・回収ボックス系",
-    "yokohamaCategory": "燃やす・燃えない／粗大ごみ（サイズ基準あり）",
-    "description": "電子レンジ、炊飯器、掃除機、扇風機、ドライヤーなどの捨て方。自治体ごとのサイズ基準（30cm/50cm）や小型家電回収ボックスの条件を比較できます。",
-    "keywords": [
-      "電子レンジ",
-      "炊飯器",
-      "掃除機",
-      "扇風機",
-      "トースター",
-      "小型家電"
-    ],
-    "typicalAction": "自治体ごみ（燃やす・不燃・金属類・回収ボックス）または50cm以上は粗大ごみ",
-    "monetizationType": "recommerce",
-    "ctaTitle": "まだ使える小型・中型家電を売って手放したい場合",
-    "ctaDescription": "自治体で捨てる前に、Amazonアカウントで簡単に申し込める宅配買取（リコマース）で買取対象になるか確認するのもおすすめです。"
+    "ctaTitle": "自力で運べない・買替予定がない家電4品目の処分",
+    "ctaDescription": "大型の冷蔵庫や洗濯機を部屋から運び出せない場合は、一般廃棄物収集運搬許可業者や家電回収対応業者へ収集を依頼しましょう。"
   },
   {
     "slug": "batteries-spray-fluorescent",
@@ -224,24 +61,25 @@
     "ctaDescription": "使い切れないスプレー缶や大量の不用品が一度に出た場合は、自治体窓口への相談または不用品回収業者の利用も検討しましょう。"
   },
   {
-    "slug": "mobile-battery",
-    "name": "モバイルバッテリー・充電式電池",
-    "shortName": "モバイルバッテリー",
-    "category": "recycle",
-    "categoryLabel": "発火防止・回収ボックス系",
-    "yokohamaCategory": "電池類（絶縁）／家電量販店回収ボックス",
-    "description": "モバイルバッテリーやリチウムイオン電池、充電式ハンディファンの処分方法。通常ごみでの火災事故を防ぐための自治体ルールとJBRC回収協力店を解説します。",
+    "slug": "small-appliances",
+    "name": "小型・中型家電（電子レンジ・炊飯器・掃除機など）",
+    "shortName": "小型・中型家電",
+    "category": "home_center",
+    "categoryLabel": "自治体ごみ・回収ボックス系",
+    "yokohamaCategory": "燃やす・燃えない／粗大ごみ（サイズ基準あり）",
+    "description": "電子レンジ、炊飯器、掃除機、扇風機、ドライヤーなどの捨て方。自治体ごとのサイズ基準（30cm/50cm）や小型家電回収ボックスの条件を比較できます。",
     "keywords": [
-      "モバイルバッテリー",
-      "リチウムイオン電池",
-      "小型充電式電池",
-      "膨張バッテリー",
-      "加熱式タバコ"
+      "電子レンジ",
+      "炊飯器",
+      "掃除機",
+      "扇風機",
+      "トースター",
+      "小型家電"
     ],
-    "typicalAction": "端子をテープで絶縁し、自治体の指定回収・回収ボックスまたはJBRC協力店へ持ち込み",
-    "monetizationType": "fuyohin",
-    "ctaTitle": "小型家電や充電式製品をまとめて片付けたい場合",
-    "ctaDescription": "膨張・破損したバッテリーは自治体の窓口持込が基本です。その他の家電や不用品をまとめて片付けたい場合は回収業者へご相談ください。"
+    "typicalAction": "自治体ごみ（燃やす・不燃・金属類・回収ボックス）または50cm以上は粗大ごみ",
+    "monetizationType": "recommerce",
+    "ctaTitle": "まだ使える小型・中型家電を売って手放したい場合",
+    "ctaDescription": "自治体で捨てる前に、Amazonアカウントで簡単に申し込める宅配買取（リコマース）で買取対象になるか確認するのもおすすめです。"
   },
   {
     "slug": "bicycle",
@@ -261,6 +99,150 @@
     "monetizationType": "fuyohin",
     "ctaTitle": "複数台の自転車や他の大型不用品をまとめて処分したい場合",
     "ctaDescription": "壊れた自転車が複数台ある場合や、粗大ごみ置き場まで運べない場合は、自宅まで引き取りに来る回収業者の利用が便利です。"
+  },
+  {
+    "slug": "car-battery",
+    "name": "自動車用バッテリー",
+    "shortName": "車用バッテリー",
+    "category": "home_center",
+    "categoryLabel": "店舗持ち込み・無料回収系",
+    "yokohamaCategory": "市で収集しないもの（販売店回収等）",
+    "description": "廃バッテリー（鉛蓄電池）の無料回収ルートと注意点。カー用品店やホームセンターでの引き取り条件をまとめています。",
+    "keywords": [
+      "廃バッテリー",
+      "車バッテリー",
+      "鉛蓄電池"
+    ],
+    "typicalAction": "カー用品店・ホームセンターでの無料回収（購入条件の有無は店舗により異なる）",
+    "monetizationType": "kaitori",
+    "ctaTitle": "バッテリー上がりの車ごと手放す・乗り換えを検討している場合",
+    "ctaDescription": "古い車や乗らなくなった車をそのまま処分・売却したい場合は、電話一本で無料査定できる車買取・廃車サービスも利用できます。"
+  },
+  {
+    "slug": "fire-extinguisher",
+    "name": "消火器",
+    "shortName": "消火器",
+    "category": "recycle",
+    "categoryLabel": "法定・専門リサイクル系",
+    "yokohamaCategory": "市で収集しないもの（専門リサイクル）",
+    "description": "期限切れ・古い消火器の処分方法。消火器リサイクル推進センターの特定窓口やゆうパック回収の手順を解説。",
+    "keywords": [
+      "古い消火器",
+      "消火器リサイクル",
+      "エアゾール式消火具"
+    ],
+    "typicalAction": "特定窓口への持ち込み（リサイクルシール代＋収集費）またはゆうパック回収",
+    "monetizationType": "fuyohin",
+    "ctaTitle": "自宅から手間なく消火器を回収してほしい場合",
+    "ctaDescription": "特定窓口へ運ぶのが難しい場合や他の防災用品・不用品もまとめて片付けたい場合は、回収対応の専門業者に依頼できます。"
+  },
+  {
+    "slug": "spring-mattress",
+    "name": "スプリング入りマットレス",
+    "shortName": "スプリングマットレス",
+    "category": "specialist",
+    "categoryLabel": "適正処理困難物・搬出系",
+    "yokohamaCategory": "粗大ごみ（自治体により収集不可）",
+    "description": "コイル・スプリング入りマットレスの処分方法。自治体での収集可否（地域差が大きい）と買替引き取り・不用品回収を比較。",
+    "keywords": [
+      "コイルマットレス",
+      "ベッドマットレス",
+      "適正処理困難物"
+    ],
+    "typicalAction": "自治体（収集可だが高額・要予約の場合あり）または買替引き取り・不用品回収",
+    "monetizationType": "fuyohin",
+    "ctaTitle": "部屋から運び出せない・自治体不可エリアの場合",
+    "ctaDescription": "スプリングマットレスは重く階段からの搬出が困難なため、室内搬出に対応した不用品回収業者の利用が便利です。"
+  },
+  {
+    "slug": "fireproof-safe",
+    "name": "耐火金庫",
+    "shortName": "耐火金庫",
+    "category": "specialist",
+    "categoryLabel": "重量物・専門業者系",
+    "yokohamaCategory": "市で収集しないもの（処理困難物）",
+    "description": "家庭用・業務用の耐火金庫の処分方法。手提げ金庫との違いや、鍵・暗証番号が不明な場合の引き取り方法。",
+    "keywords": [
+      "耐火金庫",
+      "金庫処分",
+      "開かない金庫"
+    ],
+    "typicalAction": "金庫専門業者または重量物対応の不用品回収業者",
+    "monetizationType": "fuyohin",
+    "ctaTitle": "重くて運べない・鍵がない耐火金庫の処分",
+    "ctaDescription": "耐火金庫は数十kg〜100kg超あり自治体では収集できません。屋内からの搬出にも対応した専門業者へ見積もりを依頼しましょう。"
+  },
+  {
+    "slug": "tires",
+    "name": "タイヤ（ホイール付き含む）",
+    "shortName": "タイヤ",
+    "category": "home_center",
+    "categoryLabel": "店舗持ち込み・買取系",
+    "yokohamaCategory": "市で収集しないもの（処理困難物）",
+    "description": "スタッドレスタイヤや古タイヤの処分方法。カー用品店・ガソリンスタンドの処分費用相場と買取の目安を解説。",
+    "keywords": [
+      "古タイヤ",
+      "スタッドレス",
+      "ホイール付きタイヤ"
+    ],
+    "typicalAction": "カー用品店・ガソリンスタンド（有料処分）またはタイヤ買取",
+    "monetizationType": "kaitori",
+    "ctaTitle": "タイヤ交換や車の乗り換え・売却もあわせて検討している場合",
+    "ctaDescription": "スタッドレスや古タイヤの処分を機に車本体の売却・廃車も検討している場合は、電話一本で無料査定できる買取サービスで価値を確認できます。"
+  },
+  {
+    "slug": "motorcycle",
+    "name": "バイク・原付",
+    "shortName": "バイク・原付",
+    "category": "recycle",
+    "categoryLabel": "二輪車リサイクル・買取系",
+    "yokohamaCategory": "市で収集しないもの（二輪車リサイクル）",
+    "description": "動かなくなった原付やバイクの処分方法。自治体でのナンバー返納手続きと、無料引取・出張買取のルートを整理。",
+    "keywords": [
+      "原付処分",
+      "不動バイク",
+      "廃車手続き"
+    ],
+    "typicalAction": "二輪車リサイクル指定引取場所への持ち込み、またはバイク出張買取・無料回収",
+    "monetizationType": "bike_kaitori",
+    "ctaTitle": "不動車・鍵なしでもまずは無料出張査定",
+    "ctaDescription": "指定引取場所まで運ぶ手間や軽トラ手配を考えると、出張費無料のバイク買取業者に査定・廃車代行を任せる方が手間なく済むケースが多くあります。"
+  },
+  {
+    "slug": "pc-small-appliances",
+    "name": "パソコン・小型家電",
+    "shortName": "パソコン・小型家電",
+    "category": "recycle",
+    "categoryLabel": "法定・宅配無料回収系",
+    "yokohamaCategory": "市で収集しないもの（PC）／燃やすごみ（小型家電）",
+    "description": "不要になったデスクトップPC、ノートPC、スマホ・小型家電の処分方法。自治体の回収ボックスと宅配無料回収を比較。",
+    "keywords": [
+      "パソコン処分",
+      "ノートPC",
+      "小型家電リサイクル"
+    ],
+    "typicalAction": "認定事業者（リネットジャパン等）の宅配無料回収または自治体回収ボックス",
+    "monetizationType": "renet",
+    "ctaTitle": "箱に詰めるだけで自宅から無料回収（データ消去対応）",
+    "ctaDescription": "国認定の宅配回収サービスなら、パソコンを含む段ボール1箱分を自宅まで無料で回収してもらえます（HDDデータ消去証明書オプションあり）。"
+  },
+  {
+    "slug": "piano",
+    "name": "ピアノ・電子ピアノ",
+    "shortName": "ピアノ",
+    "category": "specialist",
+    "categoryLabel": "専門買取・搬出業者系",
+    "yokohamaCategory": "市で収集しないもの（ピアノ）／粗大ごみ（電子一部）",
+    "description": "アップライトピアノ・グランドピアノ・電子ピアノの処分方法。自治体での電子ピアノの扱いと専門買取の活用法。",
+    "keywords": [
+      "アップライトピアノ",
+      "電子ピアノ",
+      "エレクトーン"
+    ],
+    "typicalAction": "ピアノ専門買取業者への査定依頼（電子ピアノは一部自治体で粗大ごみ可）",
+    "monetizationType": "piano_kaitori",
+    "ctaTitle": "数十年前のピアノでも値が付く可能性があります",
+    "ctaDescription": "処分費を払う前に、複数のピアノ専門買取業者で一括査定することで、搬出費込みで無料〜高値買取になるケースがあります。"
   },
   {
     "slug": "futon-carpet",
@@ -284,24 +266,42 @@
     "ctaDescription": "押し入れ一式分の布団やベッド・家具をまとめて処分したい場合は、運び出し対応の不用品回収業者が手軽です。"
   },
   {
-    "slug": "home-appliances-4",
-    "name": "家電4品目（テレビ・冷蔵庫・洗濯機・エアコン）",
-    "shortName": "家電4品目",
-    "category": "recycle",
-    "categoryLabel": "家電リサイクル法・指定引取場所系",
-    "yokohamaCategory": "市で収集しないもの（家電リサイクル法）",
-    "description": "テレビ、冷蔵庫・冷凍庫、洗濯機・衣類乾燥機、エアコンの処分方法。自治体では収集できないため、販売店引取・指定引取場所持込・許可業者の手順を解説します。",
+    "slug": "blocks-bricks",
+    "name": "ブロック・レンガ・石",
+    "shortName": "ブロック・レンガ",
+    "category": "home_center",
+    "categoryLabel": "店舗持ち込み・民間回収系",
+    "yokohamaCategory": "市で収集しないもの（処理困難物）",
+    "description": "コンクリートブロック、レンガ、敷石、庭石などの重量物の処分方法。自治体の収集可否と専門業者・店舗ルートを解説します。",
     "keywords": [
-      "テレビ処分",
-      "冷蔵庫処分",
-      "洗濯機処分",
-      "エアコン処分",
-      "家電リサイクル券",
-      "指定引取場所"
+      "コンクリートブロック",
+      "レンガ",
+      "庭石",
+      "砕石"
     ],
-    "typicalAction": "購入・買替店舗への引き取り依頼、または郵便局でリサイクル券購入し指定引取場所へ持ち込み",
+    "typicalAction": "自治体（少量可の場合あり）または建材店・不用品回収・産廃業者",
     "monetizationType": "fuyohin",
-    "ctaTitle": "自力で運べない・買替予定がない家電4品目の処分",
-    "ctaDescription": "大型の冷蔵庫や洗濯機を部屋から運び出せない場合は、一般廃棄物収集運搬許可業者や家電回収対応業者へ収集を依頼しましょう。"
+    "ctaTitle": "ブロック・レンガを運べない・大量にある場合",
+    "ctaDescription": "重量があり自治体でも原則収集不可となるケースが多いため、積み放題プランや重量物対応の回収業者に相談するのが安全です。"
+  },
+  {
+    "slug": "mobile-battery",
+    "name": "モバイルバッテリー・充電式電池",
+    "shortName": "モバイルバッテリー",
+    "category": "recycle",
+    "categoryLabel": "発火防止・回収ボックス系",
+    "yokohamaCategory": "電池類（絶縁）／家電量販店回収ボックス",
+    "description": "モバイルバッテリーやリチウムイオン電池、充電式ハンディファンの処分方法。通常ごみでの火災事故を防ぐための自治体ルールとJBRC回収協力店を解説します。",
+    "keywords": [
+      "モバイルバッテリー",
+      "リチウムイオン電池",
+      "小型充電式電池",
+      "膨張バッテリー",
+      "加熱式タバコ"
+    ],
+    "typicalAction": "端子をテープで絶縁し、自治体の指定回収・回収ボックスまたはJBRC協力店へ持ち込み",
+    "monetizationType": "fuyohin",
+    "ctaTitle": "小型家電や充電式製品をまとめて片付けたい場合",
+    "ctaDescription": "膨張・破損したバッテリーは自治体の窓口持込が基本です。その他の家電や不用品をまとめて片付けたい場合は回収業者へご相談ください。"
   }
 ]
