@@ -40,6 +40,8 @@ const relatedCityObjs = col.relatedCities.map(getMunicipalityBySlug).filter(Bool
 const otherColumns = columns.filter((c) => c.slug !== col.slug);
 const ctaItem = relatedItemObjs.find((it) => it && affiliateLinks[it.monetizationType]?.url);
 const ctaConfig = ctaItem ? affiliateLinks[ctaItem.monetizationType] : undefined;
+const subCtaConfig =
+  col.slug === 'piano-bike-appraisal-before-disposal' ? affiliateLinks.jewelry_kaitori : undefined;
 ---
 
 <BaseLayout
@@ -147,6 +149,31 @@ const ctaConfig = ctaItem ? affiliateLinks[ctaItem.monetizationType] : undefined
       <p class="meta-note" style="margin-top: 10px; margin-bottom: 0;">
         {ctaConfig.note}
       </p>
+    </section>
+  )}
+
+  {subCtaConfig?.url && (
+    <section class="cta-card">
+      <div class="pr-note">PR・広告枠（関連サービスの案内を含みます）</div>
+      <h2 style="border-left-color: var(--accent); margin-bottom: 8px;">片付け・整理で出たアクセサリー・貴金属の査定も確認</h2>
+      <p style="margin: 0 0 8px;">{subCtaConfig.note}</p>
+      <a
+        href={subCtaConfig.url}
+        class="cta-button"
+        target="_blank"
+        rel="nofollow sponsored noopener noreferrer"
+      >
+        {subCtaConfig.buttonLabel} ↗
+      </a>
+      {subCtaConfig.trackingPixelUrl && (
+        <img
+          width="1"
+          height="1"
+          src={subCtaConfig.trackingPixelUrl}
+          alt=""
+          style="border:0;width:1px;height:1px;display:inline-block;"
+        />
+      )}
     </section>
   )}
 

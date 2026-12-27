@@ -30,6 +30,22 @@ const localProviders = getProvidersFor(city.slug, item.slug);
 const otherCities = municipalities.filter((m) => m.slug !== city.slug);
 const otherItems = items.filter((i) => i.slug !== item.slug).slice(0, 4);
 const ctaConfig = affiliateLinks[item.monetizationType];
+const subCtaMap: Record<string, { title: string; key: string }> = {
+  'fireproof-safe': {
+    title: '金庫の中身を整理して出た貴金属・アクセサリーがある場合',
+    key: 'jewelry_kaitori',
+  },
+  'car-battery': {
+    title: '車両メンテナンス・ヘッドライト交換も検討している場合',
+    key: 'car_lighting',
+  },
+  tires: {
+    title: '車両メンテナンス・ヘッドライト交換も検討している場合',
+    key: 'car_lighting',
+  },
+};
+const subCtaMeta = subCtaMap[item.slug];
+const subCtaConfig = subCtaMeta ? affiliateLinks[subCtaMeta.key] : undefined;
 const guide = getItemGuide(item.slug);
 const relatedColumns = getColumnsForItem(item.slug);
 
@@ -271,6 +287,31 @@ const jsonLd = [
         {ctaConfig?.note ?? '業者を選ぶ際は、自治体の一般廃棄物収集運搬業の許可有無や、事前の無料見積もりで追加料金が発生しないかを確認するのが安心です。'}
       </p>
     </section>
+
+    {subCtaMeta && subCtaConfig?.url && (
+      <section class="cta-card">
+        <div class="pr-note">PR・広告枠（関連サービスの案内を含みます）</div>
+        <h2 style="border-left-color: var(--accent); margin-bottom: 8px;">{subCtaMeta.title}</h2>
+        <p style="margin: 0 0 8px;">{subCtaConfig.note}</p>
+        <a
+          href={subCtaConfig.url}
+          class="cta-button"
+          target="_blank"
+          rel="nofollow sponsored noopener noreferrer"
+        >
+          {subCtaConfig.buttonLabel} ↗
+        </a>
+        {subCtaConfig.trackingPixelUrl && (
+          <img
+            width="1"
+            height="1"
+            src={subCtaConfig.trackingPixelUrl}
+            alt=""
+            style="border:0;width:1px;height:1px;display:inline-block;"
+          />
+        )}
+      </section>
+    )}
 
     <section class="card">
       <h2>よくある質問（{city.name} × {item.shortName}）</h2>
