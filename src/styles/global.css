@@ -412,6 +412,35 @@ th {
   flex-shrink: 0;
 }
 
+.search-candidate-btn {
+  width: 100%;
+  appearance: none;
+  border: none;
+  border-bottom: 1px solid var(--border);
+  background: var(--surface);
+  font-family: inherit;
+  font-size: 0.92rem;
+  text-align: left;
+  cursor: pointer;
+}
+
+.search-candidate-btn.is-selected {
+  background: var(--primary-light);
+  color: var(--primary-dark);
+}
+
+.candidate-check {
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--text-muted);
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.search-candidate-btn.is-selected .candidate-check {
+  color: var(--primary-dark);
+}
+
 .search-mode-tabs {
   display: grid;
   grid-template-columns: 1fr 1fr;
