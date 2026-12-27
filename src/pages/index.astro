@@ -179,23 +179,6 @@ const searchIndex = rules.map((rule) => {
           ))}
         </select>
 
-        <div class="search-mode-tabs" role="tablist" aria-label="品目の探し方を選択">
-          <button type="button" class="search-mode-tab is-active" data-search-mode="keyword" aria-selected="true">
-            🔍 文字で検索
-          </button>
-          <button type="button" class="search-mode-tab" data-search-mode="select" aria-selected="false">
-            📋 リストから選ぶ
-          </button>
-        </div>
-
-        <div id="mode-panel-select" class="mode-panel-select is-hidden">
-          <select id="quick-item" class="quick-select" aria-label="品目を選択">
-            {items.map((item) => (
-              <option value={item.slug}>{itemIcons[item.slug] ?? '📦'} {item.shortName}</option>
-            ))}
-          </select>
-        </div>
-
         <div id="mode-panel-keyword" class="search-input-wrap">
           <input
             id="guide-search"
@@ -245,31 +228,8 @@ const searchIndex = rules.map((rule) => {
     const resultsEl = document.getElementById('search-results');
     const quickForm = document.getElementById('quick-jump-form');
     const quickCity = document.getElementById('quick-city');
-    const quickItem = document.getElementById('quick-item');
-    const modeSelectPanel = document.getElementById('mode-panel-select');
-    const modeKeywordPanel = document.getElementById('mode-panel-keyword');
-    const modeButtons = document.querySelectorAll('[data-search-mode]');
 
-    let activeSearchMode = 'keyword';
     let selectedKeywordSlug = '';
-
-    modeButtons.forEach((btn) => {
-      btn.addEventListener('click', () => {
-        const mode = btn.getAttribute('data-search-mode') || 'select';
-        activeSearchMode = mode;
-        const isKeyword = mode === 'keyword';
-        modeButtons.forEach((b) => {
-          const active = b === btn;
-          b.classList.toggle('is-active', active);
-          b.setAttribute('aria-selected', active ? 'true' : 'false');
-        });
-        modeSelectPanel?.classList.toggle('is-hidden', isKeyword);
-        modeKeywordPanel?.classList.toggle('is-hidden', !isKeyword);
-        if (isKeyword) {
-          setTimeout(() => input?.focus(), 50);
-        }
-      });
-    });
 
     function switchPrefecture(pref) {
       document.querySelectorAll('[data-pref-switch]').forEach((btn) => {
@@ -344,9 +304,6 @@ const searchIndex = rules.map((rule) => {
       if (!matches.some((m) => m.itemSlug === selectedKeywordSlug)) {
         selectedKeywordSlug = matches[0].itemSlug;
       }
-      if (quickItem && selectedKeywordSlug) {
-        quickItem.value = selectedKeywordSlug;
-      }
 
       resultsEl.innerHTML = matches
         .map((m) => {
@@ -368,9 +325,6 @@ const searchIndex = rules.map((rule) => {
         btn.addEventListener('click', () => {
           const slug = btn.getAttribute('data-candidate-slug') || '';
           selectedKeywordSlug = slug;
-          if (quickItem && slug) {
-            quickItem.value = slug;
-          }
           resultsEl.querySelectorAll('[data-candidate-slug]').forEach((other) => {
             const active = other === btn;
             other.classList.toggle('is-selected', active);
@@ -418,17 +372,11 @@ const searchIndex = rules.map((rule) => {
 
     quickForm?.addEventListener('submit', (e) => {
       e.preventDefault();
-      if (activeSearchMode === 'keyword') {
-        if (quickCity?.value && selectedKeywordSlug) {
-          window.location.href = `/${quickCity.value}/${selectedKeywordSlug}/`;
-          return;
-        }
-        input?.focus();
+      if (quickCity?.value && selectedKeywordSlug) {
+        window.location.href = `/${quickCity.value}/${selectedKeywordSlug}/`;
         return;
       }
-      if (quickCity?.value && quickItem?.value) {
-        window.location.href = `/${quickCity.value}/${quickItem.value}/`;
-      }
+      input?.focus();
     });
   </script>
 </BaseLayout>
