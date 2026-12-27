@@ -1,5 +1,6 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import CityIconSvg from '../../components/CityIconSvg.astro';
 import { municipalities } from '../../lib/data';
 
 const tokyoList = municipalities.filter((m) => m.prefecture === '東京都');
@@ -40,7 +41,13 @@ const jsonLd = {
     <div class="grid-3">
       {tokyoList.map((city) => (
         <a href={`/${city.slug}/`} class="link-tile">
-          <span class="link-tile-title">{city.name}</span>
+          <div class="city-tile-head">
+            <CityIconSvg slug={city.slug} />
+            <div>
+              <span class="badge badge-neutral" style="margin-bottom: 3px;">{city.prefecture}</span>
+              <span class="link-tile-title" style="margin-bottom: 0;">{city.name}</span>
+            </div>
+          </div>
           <span class="link-tile-meta">{city.populationNote}</span>
         </a>
       ))}
@@ -52,7 +59,13 @@ const jsonLd = {
     <div class="grid-3">
       {kanagawaList.map((city) => (
         <a href={`/${city.slug}/`} class="link-tile">
-          <span class="link-tile-title">{city.name}</span>
+          <div class="city-tile-head">
+            <CityIconSvg slug={city.slug} />
+            <div>
+              <span class="badge badge-neutral" style="margin-bottom: 3px;">{city.prefecture}</span>
+              <span class="link-tile-title" style="margin-bottom: 0;">{city.name}</span>
+            </div>
+          </div>
           <span class="link-tile-meta">{city.populationNote}</span>
         </a>
       ))}
