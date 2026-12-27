@@ -2,7 +2,6 @@
 import BaseLayout from '../layouts/BaseLayout.astro';
 import { items, municipalities, rules, columns } from '../lib/data';
 
-const totalPages = rules.length;
 const kanagawaList = municipalities.filter((m) => m.prefecture === '神奈川県');
 const tokyoList = municipalities.filter((m) => m.prefecture === '東京都');
 
@@ -56,10 +55,10 @@ const searchIndex = rules.map((rule) => {
   <section class="card hero-card">
     <div class="hero-grid">
       <div>
-        <span class="badge badge-neutral">東京都 全62区市町村 ＋ 神奈川県 全33市町村（{totalPages}ガイド）</span>
-        <h1 style="margin-top: 10px;">「これ、自治体で捨てられる？」がすぐわかる処分ナビ</h1>
+        <span class="badge badge-neutral">東京都 全62区市町村 ＋ 神奈川県 全33市町村</span>
+        <h1 style="margin-top: 8px;">「自治体で捨てられる？」処分ナビ</h1>
         <p style="margin-bottom: 0; color: var(--text-muted);">
-          自治体で捨てられるゴミ（燃やす・燃えない・粗大ごみ等）か、自治体で収集できない特殊ゴミ（持ち込み・回収が必要）かを東京・神奈川の公式ルールで一発判定。近隣の持ち込み先や処分ルートも中立に比較しています。
+          東京・神奈川の公式ごみルールと、特殊ゴミの持ち込み先・回収ルートをすぐ確認できます。
         </p>
       </div>
       <div class="hero-visual">
