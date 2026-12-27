@@ -46,6 +46,29 @@ const searchIndex = rules.map((rule) => {
       .toLowerCase(),
   };
 });
+
+const itemCategories = [
+  {
+    id: 'home_center',
+    title: '🏪 店舗持ち込み・ホームセンター系',
+    subtitle: '買替時の引き取りや店頭回収ボックスが使える品目',
+    items: items.filter((i) => i.category === 'home_center'),
+  },
+  {
+    id: 'recycle',
+    title: '♻️ 法定リサイクル・回収ボックス・有害ごみ系',
+    subtitle: 'メーカー回収・指定引取場所・有害ごみルールがある品目',
+    items: items.filter((i) => i.category === 'recycle'),
+  },
+  {
+    id: 'specialist',
+    title: '🚚 専門業者・重量物・粗大ごみ系',
+    subtitle: '自治体では収集不可になりやすい大型・重量物・専門買取対象',
+    items: items.filter((i) => i.category === 'specialist'),
+  },
+];
+
+const featuredColumns = columns.slice(0, 5);
 ---
 
 <BaseLayout
@@ -97,7 +120,7 @@ const searchIndex = rules.map((rule) => {
       </div>
     </div>
 
-    <div id="home-search-panel" class="search-panel">
+    <div id="cities" class="search-panel">
       <div class="pref-tabs" style="margin-top: 0; margin-bottom: 10px;" role="tablist" aria-label="対象都県を選択">
         <button type="button" class="pref-tab is-active" data-pref-switch="東京都" aria-selected="true">
           東京都
@@ -129,33 +152,55 @@ const searchIndex = rules.map((rule) => {
               <option value={item.slug}>{itemIcons[item.slug] ?? '📦'} {item.shortName}</option>
             ))}
           </select>
-          <button type="submit" class="quick-btn">ルールを見る</button>
         </div>
-      </form>
 
-      <div id="mode-panel-keyword" class="search-input-wrap is-hidden" style="margin-top: 10px;">
-        <input
-          id="guide-search"
-          type="search"
-          class="search-input"
-          placeholder="世田谷区で品目検索（例：テレビ、電子レンジ、土）"
-          autocomplete="off"
-        />
-        <p class="meta-note" style="margin: 6px 0 0; font-size: 0.78rem;">
-          ※「テレビ」「ドライヤー」「布団」「ハンディファン」など具体的な品名でも探せます
-        </p>
-        <div id="search-results" class="search-results" aria-live="polite"></div>
-      </div>
+        <div id="mode-panel-keyword" class="search-input-wrap is-hidden">
+          <input
+            id="guide-search"
+            type="search"
+            class="search-input"
+            placeholder="世田谷区で品目検索（例：テレビ、電子レンジ、土）"
+            autocomplete="off"
+          />
+          <p class="meta-note" style="margin: 6px 0 0; font-size: 0.78rem;">
+            ※「テレビ」「ドライヤー」「布団」「ハンディファン」など具体的な品名でも探せます
+          </p>
+          <div id="search-results" class="search-results" aria-live="polite"></div>
+        </div>
+
+        <button type="submit" class="quick-btn">ルールを見る</button>
+      </form>
     </div>
   </section>
+
+  <div id="items">
+    {itemCategories.map((cat) => (
+      <section class="card">
+        <div style="display:flex; justify-content:space-between; align-items:baseline; gap:10px; flex-wrap:wrap; margin-bottom:12px;">
+          <h2 style="margin:0;">{cat.title}</h2>
+          <span class="meta-note" style="margin:0;">{cat.subtitle}</span>
+        </div>
+        <div class="column-list">
+          {cat.items.map((item) => (
+            <a href={`/items/${item.slug}/`} class="column-list-item">
+              <span class="column-list-title">
+                {itemIcons[item.slug] ?? '📦'} {item.name}
+              </span>
+              <span class="column-list-arrow" aria-hidden="true">→</span>
+            </a>
+          ))}
+        </div>
+      </section>
+    ))}
+  </div>
 
   <section class="card">
     <div style="display:flex; justify-content:space-between; align-items:center; gap:10px; margin-bottom:14px;">
       <h2 style="margin:0; white-space:nowrap;">📝 お役立ちコラム</h2>
-      <a href="/columns/" style="font-size:0.86rem; font-weight:700; white-space:nowrap; flex-shrink:0;">すべて見る →</a>
+      <a href="/columns/" style="font-size:0.86rem; font-weight:700; white-space:nowrap; flex-shrink:0;">すべて見る（全{columns.length}件） →</a>
     </div>
     <div class="column-list">
-      {columns.map((col) => (
+      {featuredColumns.map((col) => (
         <a href={`/columns/${col.slug}/`} class="column-list-item">
           <span class="column-list-title">{col.title}</span>
           <span class="column-list-arrow" aria-hidden="true">→</span>
@@ -174,9 +219,12 @@ const searchIndex = rules.map((rule) => {
     const modeKeywordPanel = document.getElementById('mode-panel-keyword');
     const modeButtons = document.querySelectorAll('[data-search-mode]');
 
+    let activeSearchMode = 'select';
+
     modeButtons.forEach((btn) => {
       btn.addEventListener('click', () => {
-        const mode = btn.getAttribute('data-search-mode');
+        const mode = btn.getAttribute('data-search-mode') || 'select';
+        activeSearchMode = mode;
         const isKeyword = mode === 'keyword';
         modeButtons.forEach((b) => {
           const active = b === btn;
@@ -312,6 +360,15 @@ const searchIndex = rules.map((rule) => {
 
     quickForm?.addEventListener('submit', (e) => {
       e.preventDefault();
+      if (activeSearchMode === 'keyword') {
+        const firstLink = resultsEl?.querySelector('a.search-result-item');
+        if (firstLink) {
+          window.location.href = firstLink.getAttribute('href');
+          return;
+        }
+        input?.focus();
+        return;
+      }
       if (quickCity?.value && quickItem?.value) {
         window.location.href = `/${quickCity.value}/${quickItem.value}/`;
       }

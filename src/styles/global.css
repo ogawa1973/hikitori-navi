@@ -353,6 +353,11 @@ th {
 
 .search-input-wrap {
   position: relative;
+  width: 100%;
+}
+
+.search-input-wrap.is-hidden {
+  display: none;
 }
 
 .search-input {
@@ -439,7 +444,8 @@ th {
   display: flex;
   flex-wrap: wrap;
   gap: 8px;
-  width: 100%;
+  flex: 1 1 180px;
+  min-width: 0;
   align-items: center;
 }
 
@@ -857,13 +863,10 @@ th {
     display: none;
   }
   .search-panel {
-    display: flex;
-    flex-direction: column;
     margin-top: 12px;
     padding: 12px;
   }
   .search-panel .pref-tabs {
-    order: 1;
     display: grid;
     grid-template-columns: 1fr 1fr;
     gap: 8px;
@@ -877,9 +880,12 @@ th {
   .search-panel .quick-jump {
     display: flex;
     flex-direction: column;
+    align-items: stretch;
     gap: 8px;
   }
   .search-panel .mode-panel-select {
+    flex: none;
+    width: 100%;
     flex-direction: column;
     align-items: stretch;
   }
