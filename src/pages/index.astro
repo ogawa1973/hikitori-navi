@@ -64,6 +64,30 @@ const itemIcons: Record<string, string> = {
   'home-appliances-4': '📺',
 };
 
+const hiraganaReadings: Record<string, string[]> = {
+  'gardening-soil': ['つち', 'すな', 'じゃり', 'うえきばち', 'ばいようど', 'ざんど'],
+  'home-appliances-4': ['てれび', 'れいぞうこ', 'れいとうこ', 'せんたくき', 'かんそうき', 'えあこん', 'くーらー'],
+  'batteries-spray-fluorescent': ['かんでんち', 'でんち', 'すぷれーかん', 'けいこうとう', 'でんきゅう'],
+  'small-appliances': ['でんしれんじ', 'すいはんき', 'そうじき', 'せんぷうき', 'どらいやー', 'あいろん', 'かしつき'],
+  bicycle: ['じてんしゃ', 'ままちゃり', 'でんどうじてんしゃ'],
+  'car-battery': ['ばってりー', 'くるまばってりー'],
+  'fire-extinguisher': ['しょうかき'],
+  'spring-mattress': ['まっとれす', 'べっど'],
+  'fireproof-safe': ['きんこ', 'たいかきんこ'],
+  tires: ['たいや', 'ほいーる'],
+  motorcycle: ['ばいく', 'げんつき', 'すくーたー'],
+  'pc-small-appliances': ['ぱそこん', 'すまほ', 'たぶれっと', 'げーむき', 'もにたー'],
+  piano: ['ぴあの', 'でんしぴあの'],
+  'futon-carpet': ['ふとん', 'もうふ', 'かーぺっと', 'じゅうたん', 'らぐ', 'ざぶとん', 'まくら'],
+  'blocks-bricks': ['ぶろっく', 'れんが', 'いし', 'にわいし'],
+  'mobile-battery': ['もばいるばってりー', 'じゅうでんち', 'はんでぃふぁん', 'でんしたばこ'],
+};
+
+const toHiragana = (str: string) =>
+  str
+    .toLowerCase()
+    .replace(/[\u30a1-\u30f6]/g, (ch) => String.fromCharCode(ch.charCodeAt(0) - 0x60));
+
 const searchIndex = rules.map((rule) => {
   const city = municipalities.find((m) => m.slug === rule.municipalitySlug)!;
   const item = items.find((i) => i.slug === rule.itemSlug)!;
@@ -75,15 +99,16 @@ const searchIndex = rules.map((rule) => {
     title: `${city.name} × ${item.name}`,
     status: rule.statusLabel,
     isCollectible: rule.isCollectible,
-    searchText: [
-      city.name,
-      city.slug,
-      item.name,
-      item.shortName,
-      ...item.keywords,
-    ]
-      .join(' ')
-      .toLowerCase(),
+    searchText: toHiragana(
+      [
+        city.name,
+        city.slug,
+        item.name,
+        item.shortName,
+        ...item.keywords,
+        ...(hiraganaReadings[item.slug] ?? []),
+      ].join(' ')
+    ),
   };
 });
 ---
@@ -155,15 +180,15 @@ const searchIndex = rules.map((rule) => {
         </select>
 
         <div class="search-mode-tabs" role="tablist" aria-label="品目の探し方を選択">
-          <button type="button" class="search-mode-tab is-active" data-search-mode="select" aria-selected="true">
-            📋 リストから選ぶ
-          </button>
-          <button type="button" class="search-mode-tab" data-search-mode="keyword" aria-selected="false">
+          <button type="button" class="search-mode-tab is-active" data-search-mode="keyword" aria-selected="true">
             🔍 文字で検索
+          </button>
+          <button type="button" class="search-mode-tab" data-search-mode="select" aria-selected="false">
+            📋 リストから選ぶ
           </button>
         </div>
 
-        <div id="mode-panel-select" class="mode-panel-select">
+        <div id="mode-panel-select" class="mode-panel-select is-hidden">
           <select id="quick-item" class="quick-select" aria-label="品目を選択">
             {items.map((item) => (
               <option value={item.slug}>{itemIcons[item.slug] ?? '📦'} {item.shortName}</option>
@@ -171,7 +196,7 @@ const searchIndex = rules.map((rule) => {
           </select>
         </div>
 
-        <div id="mode-panel-keyword" class="search-input-wrap is-hidden">
+        <div id="mode-panel-keyword" class="search-input-wrap">
           <input
             id="guide-search"
             type="search"
@@ -225,7 +250,7 @@ const searchIndex = rules.map((rule) => {
     const modeKeywordPanel = document.getElementById('mode-panel-keyword');
     const modeButtons = document.querySelectorAll('[data-search-mode]');
 
-    let activeSearchMode = 'select';
+    let activeSearchMode = 'keyword';
     let selectedKeywordSlug = '';
 
     modeButtons.forEach((btn) => {
@@ -283,8 +308,14 @@ const searchIndex = rules.map((rule) => {
       });
     });
 
+    function normalizeQuery(str) {
+      return str
+        .toLowerCase()
+        .replace(/[\u30a1-\u30f6]/g, (ch) => String.fromCharCode(ch.charCodeAt(0) - 0x60));
+    }
+
     function renderResults(query) {
-      const terms = query.trim().toLowerCase().split(/[\s\u3000]+/).filter(Boolean);
+      const terms = normalizeQuery(query).trim().split(/[\s\u3000]+/).filter(Boolean);
       if (terms.length === 0) {
         selectedKeywordSlug = '';
         resultsEl.innerHTML = '';
