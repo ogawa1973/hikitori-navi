@@ -31,6 +31,10 @@ const fullTitle = title === siteName ? title : `${title} | ${siteName}`;
     <meta name="twitter:card" content="summary" />
     <meta name="twitter:title" content={fullTitle} />
     <meta name="twitter:description" content={description} />
+    <link rel="dns-prefetch" href="https://www.googletagmanager.com" />
+    <link rel="preconnect" href="https://www.googletagmanager.com" crossorigin />
+    <link rel="dns-prefetch" href="https://pagead2.googlesyndication.com" />
+    <link rel="preconnect" href="https://pagead2.googlesyndication.com" crossorigin />
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-ZJWL75ER3D"></script>
     <script is:inline>
       window.dataLayer = window.dataLayer || [];
