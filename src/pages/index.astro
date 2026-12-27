@@ -97,15 +97,7 @@ const searchIndex = rules.map((rule) => {
       </div>
     </div>
 
-    <div id="mobile-search-backdrop" class="mobile-search-backdrop" hidden></div>
-
     <div id="home-search-panel" class="search-panel">
-      <div class="mobile-sheet-head">
-        <strong>🔍 自治体・品目から検索</strong>
-        <button type="button" id="mobile-search-close" class="mobile-sheet-close" aria-label="検索パネルを閉じる">
-          ✕ 閉じる
-        </button>
-      </div>
       <div class="pref-tabs" style="margin-top: 0; margin-bottom: 10px;" role="tablist" aria-label="対象都県を選択">
         <button type="button" class="pref-tab is-active" data-pref-switch="東京都" aria-selected="true">
           東京都
@@ -143,17 +135,6 @@ const searchIndex = rules.map((rule) => {
         <div id="search-results" class="search-results" aria-live="polite"></div>
       </div>
     </div>
-
-    <button
-      type="button"
-      id="mobile-search-bar"
-      class="mobile-search-bar"
-      aria-expanded="false"
-      aria-controls="home-search-panel"
-    >
-      <span class="mobile-search-bar-label">🔍 自治体別に<br />捨てたい品目を検索</span>
-      <span class="mobile-search-bar-cta">開く ▲</span>
-    </button>
   </section>
 
   <section class="card">
@@ -178,29 +159,6 @@ const searchIndex = rules.map((rule) => {
     const quickForm = document.getElementById('quick-jump-form');
     const quickCity = document.getElementById('quick-city');
     const quickItem = document.getElementById('quick-item');
-    const searchPanel = document.getElementById('home-search-panel');
-    const mobileSearchBar = document.getElementById('mobile-search-bar');
-    const mobileSearchClose = document.getElementById('mobile-search-close');
-    const mobileSearchBackdrop = document.getElementById('mobile-search-backdrop');
-
-    function setMobileSheetOpen(open) {
-      if (!searchPanel || !mobileSearchBar || !mobileSearchBackdrop) return;
-      searchPanel.classList.toggle('is-sheet-open', open);
-      mobileSearchBar.setAttribute('aria-expanded', open ? 'true' : 'false');
-      mobileSearchBackdrop.hidden = !open;
-      if (open) {
-        setTimeout(() => input?.focus(), 180);
-      }
-    }
-
-    mobileSearchBar?.addEventListener('click', () => setMobileSheetOpen(true));
-    mobileSearchClose?.addEventListener('click', () => setMobileSheetOpen(false));
-    mobileSearchBackdrop?.addEventListener('click', () => setMobileSheetOpen(false));
-    document.addEventListener('keydown', (e) => {
-      if (e.key === 'Escape' && searchPanel?.classList.contains('is-sheet-open')) {
-        setMobileSheetOpen(false);
-      }
-    });
 
     function switchPrefecture(pref) {
       document.querySelectorAll('[data-pref-switch]').forEach((btn) => {

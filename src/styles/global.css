@@ -718,18 +718,6 @@ th {
   background: #ccfbf1;
 }
 
-.mobile-sheet-head,
-.mobile-search-bar {
-  display: none;
-}
-
-.mobile-search-backdrop {
-  position: fixed;
-  inset: 0;
-  background: rgba(15, 23, 42, 0.45);
-  z-index: 65;
-}
-
 @media (max-width: 780px) {
   .header-inner {
     gap: 8px;
@@ -778,40 +766,10 @@ th {
     display: none;
   }
   .search-panel {
-    position: fixed;
-    left: 10px;
-    right: 10px;
-    top: 64px;
-    bottom: auto;
-    z-index: 70;
     display: flex;
     flex-direction: column;
-    margin-top: 0;
-    padding: 14px;
-    border-radius: 14px;
-    border: 1px solid #99f6e4;
-    max-height: calc(100dvh - 80px);
-    overflow-y: auto;
-    box-shadow: 0 12px 32px rgba(15, 23, 42, 0.24);
-    opacity: 0;
-    pointer-events: none;
-    transform: translateY(18px);
-    transition: transform 0.2s ease, opacity 0.2s ease;
-  }
-  .search-panel.is-sheet-open {
-    opacity: 1;
-    pointer-events: auto;
-    transform: translateY(0);
-  }
-  .mobile-sheet-head {
-    order: 0;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 10px;
-    margin-bottom: 10px;
-    color: var(--primary-dark);
-    font-size: 0.95rem;
+    margin-top: 12px;
+    padding: 12px;
   }
   .search-panel .pref-tabs {
     order: 1;
@@ -845,61 +803,12 @@ th {
     order: 5;
     width: 100%;
   }
-  .mobile-sheet-close {
-    appearance: none;
-    border: 1px solid var(--border);
-    background: var(--surface);
-    color: var(--text);
-    border-radius: 999px;
-    padding: 5px 12px;
-    font-family: inherit;
-    font-size: 0.8rem;
-    font-weight: 700;
-    cursor: pointer;
-  }
-  .mobile-search-bar {
-    position: fixed;
-    left: 12px;
-    right: 12px;
-    bottom: max(12px, env(safe-area-inset-bottom, 0px));
-    z-index: 60;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 10px;
-    width: auto;
-    padding: 12px 14px;
-    background: var(--primary);
-    color: #ffffff;
-    border: 1px solid #99f6e4;
-    border-radius: 12px;
-    box-shadow: 0 8px 24px rgba(15, 23, 42, 0.24);
-    font-family: inherit;
-    cursor: pointer;
-  }
-  .mobile-search-bar-label {
-    font-size: 0.95rem;
-    font-weight: 700;
-    text-align: left;
-  }
-  .mobile-search-bar-cta {
-    background: #ffffff;
-    color: var(--primary-dark);
-    font-size: 0.8rem;
-    font-weight: 800;
-    padding: 5px 11px;
-    border-radius: 999px;
-    white-space: nowrap;
-  }
   .pref-tabs {
     gap: 6px;
   }
   .pref-tab {
     font-size: 0.8rem;
     padding: 7px 11px;
-  }
-  .site-footer {
-    padding-bottom: 78px;
   }
 }
 
