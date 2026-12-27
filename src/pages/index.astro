@@ -133,9 +133,12 @@ const searchIndex = rules.map((rule) => {
           id="guide-search"
           type="search"
           class="search-input"
-          placeholder="世田谷区で捨てたい品目を検索（例：土、消火器、モバイルバッテリー）"
+          placeholder="世田谷区で品目検索（例：テレビ、電子レンジ、土）"
           autocomplete="off"
         />
+        <p class="meta-note" style="margin: 6px 0 0; font-size: 0.78rem;">
+          ※「テレビ」「ドライヤー」「布団」「ハンディファン」など具体的な品名でも探せます
+        </p>
         <div id="search-results" class="search-results" aria-live="polite"></div>
       </div>
     </div>
@@ -220,7 +223,7 @@ const searchIndex = rules.map((rule) => {
       if (!input || !quickCity) return;
       const selectedOption = quickCity.options[quickCity.selectedIndex];
       const cityName = selectedOption ? selectedOption.textContent : '選択中の自治体';
-      input.placeholder = `${cityName}で捨てたい品目を検索（例：土、消火器、モバイルバッテリー）`;
+      input.placeholder = `${cityName}で品目検索（例：テレビ、電子レンジ、土）`;
       if (input.value.trim()) {
         renderResults(input.value);
       }
