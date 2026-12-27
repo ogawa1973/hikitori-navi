@@ -50,6 +50,7 @@ const guide = getItemGuide(item.slug);
 const relatedColumns = getColumnsForItem(item.slug);
 
 const siteOrigin = Astro.site?.toString().replace(/\/$/, '') ?? '';
+const titleItemName = item.name.length > 18 ? item.shortName : item.name;
 const jsonLd = [
   {
     '@context': 'https://schema.org',
@@ -89,8 +90,8 @@ const jsonLd = [
 ---
 
 <BaseLayout
-  title={`${city.name}で「${item.name}」を処分する方法【公式ルール＋持ち込み先】`}
-  description={`${city.name}の${item.name}のゴミ出し可否、例外条件、近隣のホームセンター・リサイクル窓口の引き取り条件、民間回収ルートをわかりやすく解説。`}
+  title={`${city.name}の${titleItemName}の捨て方・処分方法【${rule.statusLabel}｜公式ルール】`}
+  description={`${city.name}で「${item.name}」は自治体収集できる？（判定：${rule.statusLabel}）${rule.officialSummary} 例外条件や持ち込み先・民間回収ルートも比較解説。`}
   canonicalPath={`/${city.slug}/${item.slug}/`}
   jsonLd={jsonLd}
 >

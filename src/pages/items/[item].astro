@@ -29,6 +29,7 @@ const subCtaMap: Record<string, { title: string; key: string }> = {
 const subCtaMeta = subCtaMap[item.slug];
 const subCtaConfig = subCtaMeta ? affiliateLinks[subCtaMeta.key] : undefined;
 const siteOrigin = Astro.site?.toString().replace(/\/$/, '') ?? '';
+const titleItemName = item.name.length > 18 ? item.shortName : item.name;
 const jsonLd = {
   '@context': 'https://schema.org',
   '@type': 'BreadcrumbList',
@@ -40,8 +41,8 @@ const jsonLd = {
 ---
 
 <BaseLayout
-  title={`${item.name}の処分方法（東京・神奈川 全${municipalities.length}自治体比較）`}
-  description={`${item.name}を東京都・神奈川県の全${municipalities.length}区市町村で処分する方法。自治体ごとの例外ルールとホームセンター等の持ち込み条件を比較。`}
+  title={`${titleItemName}の捨て方・処分方法（東京・神奈川 全${municipalities.length}自治体比較）`}
+  description={`${item.name}を東京都・神奈川県の全${municipalities.length}区市町村で処分する方法・捨て方を一覧比較。自治体ごとの収集可否や特例、店舗持ち込み・回収ルートを案内。`}
   canonicalPath={`/items/${item.slug}/`}
   jsonLd={jsonLd}
 >
