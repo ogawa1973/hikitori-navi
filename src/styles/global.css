@@ -740,8 +740,9 @@ th {
     padding: 16px;
   }
   .hero-card h1 {
-    font-size: 1.32rem;
+    font-size: clamp(0.98rem, 4.5vw, 1.25rem);
     line-height: 1.35;
+    white-space: nowrap;
   }
   .hero-card .hero-grid p {
     font-size: 0.86rem;
