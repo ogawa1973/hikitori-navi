@@ -5,6 +5,46 @@ import { items, municipalities, rules, columns } from '../lib/data';
 const kanagawaList = municipalities.filter((m) => m.prefecture === '神奈川県');
 const tokyoList = municipalities.filter((m) => m.prefecture === '東京都');
 
+const columnGroups = [
+  {
+    title: '⚡ 家電・パソコン・電池',
+    subtitle: '無料回収・リサイクル料金を抑えるコツ',
+    slugs: [
+      'home-appliances-4-recycle-cost-guide',
+      'pc-small-appliances-renet-guide',
+      'mobile-battery-disposal-tokyo-kanagawa',
+    ],
+  },
+  {
+    title: '🛋️ 大型・特殊ゴミ（寝具・金庫・消火器）',
+    subtitle: '自治体で迷いやすい大物・危険物のルール',
+    slugs: [
+      'spring-mattress-disposal-kanagawa-guide',
+      'futon-carpet-tokyo-kanagawa-saving',
+      'fireproof-safe-disposal-cost-guide',
+      'fire-extinguisher-recycle-seal-guide',
+    ],
+  },
+  {
+    title: '💰 持ち込み・業者比較・買取',
+    subtitle: '損しない処分ルート選びと節約術',
+    slugs: [
+      'homecenter-kanagawa-guide',
+      'fuyohin-vs-self-disposal',
+      'piano-bike-appraisal-before-disposal',
+    ],
+  },
+];
+
+const groupedColumns = columnGroups
+  .map((g) => ({
+    ...g,
+    items: g.slugs
+      .map((slug) => columns.find((c) => c.slug === slug))
+      .filter((c): c is NonNullable<typeof c> => Boolean(c)),
+  }))
+  .filter((g) => g.items.length > 0);
+
 const itemIcons: Record<string, string> = {
   'gardening-soil': '🌱',
   'blocks-bricks': '🧱',
@@ -155,12 +195,22 @@ const searchIndex = rules.map((rule) => {
       <h2 style="margin:0; white-space:nowrap;">📝 お役立ちコラム</h2>
       <a href="/columns/" style="font-size:0.86rem; font-weight:700; white-space:nowrap; flex-shrink:0;">すべて見る →</a>
     </div>
-    <div class="column-list">
-      {columns.map((col) => (
-        <a href={`/columns/${col.slug}/`} class="column-list-item">
-          <span class="column-list-title">{col.title}</span>
-          <span class="column-list-arrow" aria-hidden="true">→</span>
-        </a>
+    <div class="column-groups">
+      {groupedColumns.map((group) => (
+        <div class="column-group">
+          <div class="column-group-head">
+            <h3>{group.title}</h3>
+            <span class="meta-note">{group.subtitle}</span>
+          </div>
+          <div class="column-list">
+            {group.items.map((col) => (
+              <a href={`/columns/${col.slug}/`} class="column-list-item">
+                <span class="column-list-title">{col.title}</span>
+                <span class="column-list-arrow" aria-hidden="true">→</span>
+              </a>
+            ))}
+          </div>
+        </div>
       ))}
     </div>
   </section>

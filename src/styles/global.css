@@ -798,6 +798,27 @@ th {
   background: #ccfbf1;
 }
 
+.column-groups {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.column-group-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 4px 10px;
+  margin-bottom: 8px;
+}
+
+.column-group-head h3 {
+  margin: 0;
+  font-size: 0.96rem;
+  color: var(--primary-dark);
+}
+
 .column-list {
   display: flex;
   flex-direction: column;
