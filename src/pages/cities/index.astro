@@ -1,0 +1,61 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { municipalities } from '../../lib/data';
+
+const tokyoList = municipalities.filter((m) => m.prefecture === '東京都');
+const kanagawaList = municipalities.filter((m) => m.prefecture === '神奈川県');
+
+const siteOrigin = Astro.site?.toString().replace(/\/$/, '') ?? '';
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'トップ', item: `${siteOrigin}/` },
+    { '@type': 'ListItem', position: 2, name: '自治体一覧', item: `${siteOrigin}/cities/` },
+  ],
+};
+---
+
+<BaseLayout
+  title="対応自治体一覧（東京都62区市町村・神奈川県33市町村）"
+  description="東京都 全62区市町村・神奈川県 全33市町村の公式ごみルールと特殊ゴミ持ち込み先・回収案内の一覧ページです。"
+  canonicalPath="/cities/"
+  jsonLd={jsonLd}
+>
+  <nav class="breadcrumbs" aria-label="パンくずリスト">
+    <a href="/">トップ</a>
+    <span>›</span>
+    <span>自治体一覧</span>
+  </nav>
+
+  <section class="card">
+    <h1 style="margin-top: 0;">対応自治体一覧（全{municipalities.length}区市町村）</h1>
+    <p style="margin-bottom: 0; color: var(--text-muted);">
+      東京都 全{tokyoList.length}区市町村・神奈川県 全{kanagawaList.length}市町村の自治体公式ごみルールと特殊ゴミ持ち込み先を確認できます。
+    </p>
+  </section>
+
+  <section class="card">
+    <h2>東京都（全{tokyoList.length}区市町村）</h2>
+    <div class="grid-3">
+      {tokyoList.map((city) => (
+        <a href={`/${city.slug}/`} class="link-tile">
+          <span class="link-tile-title">{city.name}</span>
+          <span class="link-tile-meta">{city.populationNote}</span>
+        </a>
+      ))}
+    </div>
+  </section>
+
+  <section class="card">
+    <h2>神奈川県（全{kanagawaList.length}市町村）</h2>
+    <div class="grid-3">
+      {kanagawaList.map((city) => (
+        <a href={`/${city.slug}/`} class="link-tile">
+          <span class="link-tile-title">{city.name}</span>
+          <span class="link-tile-meta">{city.populationNote}</span>
+        </a>
+      ))}
+    </div>
+  </section>
+</BaseLayout>

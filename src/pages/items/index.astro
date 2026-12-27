@@ -1,0 +1,48 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { items } from '../../lib/data';
+
+const siteOrigin = Astro.site?.toString().replace(/\/$/, '') ?? '';
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'トップ', item: `${siteOrigin}/` },
+    { '@type': 'ListItem', position: 2, name: '品目別一覧', item: `${siteOrigin}/items/` },
+  ],
+};
+---
+
+<BaseLayout
+  title="品目別処分ガイド一覧（全16品目）"
+  description="園芸用の土・ブロック・消火器・タイヤ・モバイルバッテリー・耐火金庫・ピアノなど、自治体で捨てにくい16品目の処分ガイド一覧です。"
+  canonicalPath="/items/"
+  jsonLd={jsonLd}
+>
+  <nav class="breadcrumbs" aria-label="パンくずリスト">
+    <a href="/">トップ</a>
+    <span>›</span>
+    <span>品目別一覧</span>
+  </nav>
+
+  <section class="card">
+    <h1 style="margin-top: 0;">品目別処分ガイド一覧（全{items.length}品目）</h1>
+    <p style="margin-bottom: 0; color: var(--text-muted);">
+      自治体で収集できない特殊ゴミや、出し方に迷いやすい16品目の処分ルール・持ち込み先を確認できます。
+    </p>
+  </section>
+
+  <section class="card">
+    <div class="grid-2">
+      {items.map((item) => (
+        <a href={`/items/${item.slug}/`} class="link-tile">
+          <span class="badge badge-neutral" style="margin-bottom: 6px;">
+            {item.yokohamaCategory ?? item.categoryLabel}
+          </span>
+          <span class="link-tile-title">{item.name}</span>
+          <span class="link-tile-meta">{item.description}</span>
+        </a>
+      ))}
+    </div>
+  </section>
+</BaseLayout>
