@@ -972,7 +972,8 @@
     "name": "ニトリ（引取サービス）",
     "category": "家具量販店",
     "supportedItems": [
-      "spring-mattress"
+      "spring-mattress",
+      "large-furniture"
     ],
     "conditions": {
       "spring-mattress": {
@@ -980,6 +981,12 @@
         "feeNote": "有料（配送員設置商品購入時に1注文につき4,400円前後〜※要最新確認）",
         "receiptRequired": true,
         "limitNote": "新規購入した商品と同数量・同容量のものに限り配送時に引き取り"
+      },
+      "large-furniture": {
+        "isFree": false,
+        "feeNote": "4,400円前後（買替条件・店舗規定による）",
+        "receiptRequired": true,
+        "limitNote": "購入した家具と同数量・同容量までの引き取り（配送同時申込が必要）"
       }
     },
     "serviceAreas": [
