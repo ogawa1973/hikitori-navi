@@ -794,6 +794,14 @@ th {
   }
   .search-panel .pref-tabs {
     order: 2;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+  }
+  .search-panel .pref-tab {
+    text-align: center;
+    padding: 8px 10px;
+    font-size: 0.88rem;
   }
   .search-panel .quick-jump {
     order: 3;
