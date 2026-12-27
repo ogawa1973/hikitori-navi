@@ -223,6 +223,20 @@ const searchIndex = rules.map((rule) => {
     </div>
   </section>
 
+  <section class="card">
+    <h2 style="margin-bottom: 12px;">🗂️ 一覧ページから探す</h2>
+    <div class="column-list">
+      <a href="/cities/" class="column-list-item">
+        <span class="column-list-title">🏙️ 自治体一覧から探す（東京{tokyoList.length}区市町村・神奈川{kanagawaList.length}市町村）</span>
+        <span class="column-list-arrow" aria-hidden="true">→</span>
+      </a>
+      <a href="/items/" class="column-list-item">
+        <span class="column-list-title">📦 品目別一覧から探す（全{items.length}品目）</span>
+        <span class="column-list-arrow" aria-hidden="true">→</span>
+      </a>
+    </div>
+  </section>
+
   <script define:vars={{ searchIndex, municipalities }}>
     const input = document.getElementById('guide-search');
     const resultsEl = document.getElementById('search-results');

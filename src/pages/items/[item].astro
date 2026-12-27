@@ -1,6 +1,6 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
-import { items, municipalities, providers, getRule } from '../../lib/data';
+import { affiliateLinks, items, municipalities, providers, getRule } from '../../lib/data';
 
 export function getStaticPaths() {
   return items.map((item) => ({
@@ -11,6 +11,23 @@ export function getStaticPaths() {
 
 const { item } = Astro.props;
 const itemProviders = providers.filter((p) => p.supportedItems.includes(item.slug));
+const ctaConfig = affiliateLinks[item.monetizationType];
+const subCtaMap: Record<string, { title: string; key: string }> = {
+  'fireproof-safe': {
+    title: '金庫の中身を整理して出た貴金属・アクセサリーがある場合',
+    key: 'jewelry_kaitori',
+  },
+  'car-battery': {
+    title: '車両メンテナンス・ヘッドライト交換も検討している場合',
+    key: 'car_lighting',
+  },
+  tires: {
+    title: 'タイヤ交換やドライブ準備にあわせて車内環境も整えたい場合',
+    key: 'car_ottocast',
+  },
+};
+const subCtaMeta = subCtaMap[item.slug];
+const subCtaConfig = subCtaMeta ? affiliateLinks[subCtaMeta.key] : undefined;
 const siteOrigin = Astro.site?.toString().replace(/\/$/, '') ?? '';
 const jsonLd = {
   '@context': 'https://schema.org',
@@ -23,25 +40,27 @@ const jsonLd = {
 ---
 
 <BaseLayout
-  title={`${item.name}の処分方法（神奈川県 全19市比較）`}
-  description={`${item.name}を神奈川県全19市で処分する方法。自治体ごとの例外ルールとホームセンター等の持ち込み条件を比較。`}
+  title={`${item.name}の処分方法（東京・神奈川 全${municipalities.length}自治体比較）`}
+  description={`${item.name}を東京都・神奈川県の全${municipalities.length}区市町村で処分する方法。自治体ごとの例外ルールとホームセンター等の持ち込み条件を比較。`}
   canonicalPath={`/items/${item.slug}/`}
   jsonLd={jsonLd}
 >
   <nav class="breadcrumbs" aria-label="パンくずリスト">
     <a href="/">トップ</a>
     <span>›</span>
+    <a href="/items/">品目別一覧</a>
+    <span>›</span>
     <span>{item.name}</span>
   </nav>
 
   <section class="card">
     <span class="badge badge-neutral">{item.categoryLabel}</span>
-    <h1 style="margin-top: 10px;">{item.name}の処分方法（神奈川19市比較）</h1>
+    <h1 style="margin-top: 10px;">{item.name}の処分方法（東京・神奈川 全{municipalities.length}自治体）</h1>
     <p style="color: var(--text-muted); margin-bottom: 0;">{item.description}</p>
   </section>
 
   <section class="card">
-    <h2>神奈川県 全19市の公式ルール比較</h2>
+    <h2>東京・神奈川 全{municipalities.length}自治体の公式ルール比較</h2>
     <div class="table-wrap">
       <table class="stack-table">
         <thead>
@@ -107,6 +126,63 @@ const jsonLd = {
           </tbody>
         </table>
       </div>
+    </section>
+  )}
+
+  <section class={ctaConfig?.url ? 'cta-card' : 'card'}>
+    {ctaConfig?.url && (
+      <div class="pr-note">PR・広告枠（外部サービスの案内を含みます）</div>
+    )}
+    <h2 style={ctaConfig?.url ? 'border-left-color: var(--accent); margin-bottom: 8px;' : 'margin-bottom: 8px;'}>{item.ctaTitle}</h2>
+    <p style="margin: 0 0 8px;">{item.ctaDescription}</p>
+    {ctaConfig?.url && (
+      <>
+        <a
+          href={ctaConfig.url}
+          class="cta-button"
+          target="_blank"
+          rel="nofollow sponsored noopener noreferrer"
+        >
+          {ctaConfig.buttonLabel} ↗
+        </a>
+        {ctaConfig.trackingPixelUrl && (
+          <img
+            width="1"
+            height="1"
+            src={ctaConfig.trackingPixelUrl}
+            alt=""
+            style="border:0;width:1px;height:1px;display:inline-block;"
+          />
+        )}
+      </>
+    )}
+    <p class="meta-note" style="margin-top: 10px; margin-bottom: 0;">
+      {ctaConfig?.note ?? '業者を選ぶ際は、自治体の一般廃棄物収集運搬業の許可有無や、事前の無料見積もりで追加料金が発生しないかを確認するのが安心です。'}
+    </p>
+  </section>
+
+  {subCtaMeta && subCtaConfig?.url && (
+    <section class="cta-card">
+      <div class="pr-note">PR・広告枠（関連サービスの案内を含みます）</div>
+      <h2 style="border-left-color: var(--accent); margin-bottom: 8px;">{subCtaMeta.title}</h2>
+      <p style="margin: 0 0 8px;">{subCtaConfig.note}</p>
+      <a
+        href={subCtaConfig.url}
+        class="cta-button"
+        target="_blank"
+        rel="nofollow sponsored noopener noreferrer"
+      >
+        {subCtaConfig.buttonLabel} ↗
+      </a>
+      {subCtaConfig.trackingPixelUrl && (
+        <img
+          width="1"
+          height="1"
+          src={subCtaConfig.trackingPixelUrl}
+          alt=""
+          style="border:0;width:1px;height:1px;display:inline-block;"
+        />
+      )}
     </section>
   )}
 </BaseLayout>
