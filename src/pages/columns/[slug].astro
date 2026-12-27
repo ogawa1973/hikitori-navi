@@ -142,7 +142,7 @@ const otherColumns = columns.filter((c) => c.slug !== col.slug);
 
   {otherColumns.length > 0 && (
     <section class="card">
-      <h2>あわせて読みたい比較コラム</h2>
+      <h2>あわせて読みたいお役立ちコラム</h2>
       <div class="grid-2">
         {otherColumns.map((oc) => (
           <a href={`/columns/${oc.slug}/`} class="link-tile">
