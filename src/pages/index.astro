@@ -46,29 +46,6 @@ const searchIndex = rules.map((rule) => {
       .toLowerCase(),
   };
 });
-
-const itemCategories = [
-  {
-    id: 'home_center',
-    title: '🏪 店舗持ち込み・ホームセンター系',
-    subtitle: '買替時の引き取りや店頭回収ボックスが使える品目',
-    items: items.filter((i) => i.category === 'home_center'),
-  },
-  {
-    id: 'recycle',
-    title: '♻️ 法定リサイクル・回収ボックス・有害ごみ系',
-    subtitle: 'メーカー回収・指定引取場所・有害ごみルールがある品目',
-    items: items.filter((i) => i.category === 'recycle'),
-  },
-  {
-    id: 'specialist',
-    title: '🚚 専門業者・重量物・粗大ごみ系',
-    subtitle: '自治体では収集不可になりやすい大型・重量物・専門買取対象',
-    items: items.filter((i) => i.category === 'specialist'),
-  },
-];
-
-const featuredColumns = columns.slice(0, 5);
 ---
 
 <BaseLayout
@@ -173,34 +150,13 @@ const featuredColumns = columns.slice(0, 5);
     </div>
   </section>
 
-  <div id="items">
-    {itemCategories.map((cat) => (
-      <section class="card">
-        <div style="display:flex; justify-content:space-between; align-items:baseline; gap:10px; flex-wrap:wrap; margin-bottom:12px;">
-          <h2 style="margin:0;">{cat.title}</h2>
-          <span class="meta-note" style="margin:0;">{cat.subtitle}</span>
-        </div>
-        <div class="column-list">
-          {cat.items.map((item) => (
-            <a href={`/items/${item.slug}/`} class="column-list-item">
-              <span class="column-list-title">
-                {itemIcons[item.slug] ?? '📦'} {item.name}
-              </span>
-              <span class="column-list-arrow" aria-hidden="true">→</span>
-            </a>
-          ))}
-        </div>
-      </section>
-    ))}
-  </div>
-
   <section class="card">
     <div style="display:flex; justify-content:space-between; align-items:center; gap:10px; margin-bottom:14px;">
       <h2 style="margin:0; white-space:nowrap;">📝 お役立ちコラム</h2>
-      <a href="/columns/" style="font-size:0.86rem; font-weight:700; white-space:nowrap; flex-shrink:0;">すべて見る（全{columns.length}件） →</a>
+      <a href="/columns/" style="font-size:0.86rem; font-weight:700; white-space:nowrap; flex-shrink:0;">すべて見る →</a>
     </div>
     <div class="column-list">
-      {featuredColumns.map((col) => (
+      {columns.map((col) => (
         <a href={`/columns/${col.slug}/`} class="column-list-item">
           <span class="column-list-title">{col.title}</span>
           <span class="column-list-arrow" aria-hidden="true">→</span>
