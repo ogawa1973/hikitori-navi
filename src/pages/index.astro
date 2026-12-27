@@ -142,12 +142,11 @@ const searchIndex = rules.map((rule) => {
       <h2 style="margin:0; white-space:nowrap;">📝 お役立ちコラム</h2>
       <a href="/columns/" style="font-size:0.86rem; font-weight:700; white-space:nowrap; flex-shrink:0;">すべて見る →</a>
     </div>
-    <div class="grid-3">
+    <div class="column-list">
       {columns.map((col) => (
-        <a href={`/columns/${col.slug}/`} class="link-tile">
-          <span class="badge badge-neutral" style="margin-bottom: 6px;">{col.category}</span>
-          <span class="link-tile-title">{col.title}</span>
-          <span class="link-tile-meta">約{col.readMinutes}分で読めます</span>
+        <a href={`/columns/${col.slug}/`} class="column-list-item">
+          <span class="column-list-title">{col.title}</span>
+          <span class="column-list-arrow" aria-hidden="true">→</span>
         </a>
       ))}
     </div>
