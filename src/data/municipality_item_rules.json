@@ -26501,5 +26501,1591 @@
     ],
     "officialNote": "小笠原村公式サイトのごみ分別辞典で、傘の分解要否や粗大ごみサイズ基準をご確認のうえ出してください。",
     "lastCheckedAt": "2026-12-28"
+  },
+  {
+    "id": "saitama__gardening-soil",
+    "municipalitySlug": "saitama",
+    "itemSlug": "gardening-soil",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": false,
+    "statusLabel": "市では収集不可（適正処理困難物）",
+    "officialSummary": "さいたま市では土・砂・石は処理困難物に指定されており、ごみ集積所への排出や処理施設への持ち込みができません。購入店（ホームセンター等）の引き取りや専門業者をご検討ください。",
+    "exceptions": [],
+    "officialNote": "さいたま市公式ごみ案内で最新ルールをご確認ください。"
+  },
+  {
+    "id": "saitama__home-appliances-4",
+    "municipalitySlug": "saitama",
+    "itemSlug": "home-appliances-4",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": false,
+    "statusLabel": "市では収集不可（家電リサイクル法対象）",
+    "officialSummary": "さいたま市では「大型家電（テレビ・冷蔵庫・洗濯機・エアコン／家電4品目）」は原則として通常のごみ・粗大ごみ収集の対象外（または法制度・専用回収ルート対象）です。購入・買替店舗への引き取り依頼、または郵便局でリサイクル券購入し指定引取場所へ持ち込みをご利用ください。",
+    "exceptions": [],
+    "officialNote": "さいたま市公式案内（さいたま市環境局資源循環推進部（ごみ持込みコールセンター））で最新条件をご確認ください。"
+  },
+  {
+    "id": "saitama__batteries-spray-fluorescent",
+    "municipalitySlug": "saitama",
+    "itemSlug": "batteries-spray-fluorescent",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": true,
+    "statusLabel": "さいたま市の粗大ごみ・分別ルールで収集可",
+    "officialSummary": "さいたま市では「乾電池・スプレー缶・蛍光灯」は最大の辺または径が90cm以上2m未満が粗大ごみ（戸別申込または直接持込み完全予約制）等の公式区分に従って処分できます。",
+    "exceptions": [
+      "乾電池・スプレー缶（穴開け不要の自治体あり）・蛍光管は有害・危険ごみ等の指定区分を確認してください。"
+    ],
+    "officialNote": "詳細な手数料・収集日はさいたま市公式サイト（さいたま市環境局資源循環推進部（ごみ持込みコールセンター））で要事前確認。"
+  },
+  {
+    "id": "saitama__small-appliances",
+    "municipalitySlug": "saitama",
+    "itemSlug": "small-appliances",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": true,
+    "statusLabel": "さいたま市の粗大ごみ・分別ルールで収集可",
+    "officialSummary": "さいたま市では「小型・中型家電（電子レンジ・炊飯器・掃除機など）」は最大の辺または径が90cm以上2m未満が粗大ごみ（戸別申込または直接持込み完全予約制）等の公式区分に従って処分できます。",
+    "exceptions": [],
+    "officialNote": "詳細な手数料・収集日はさいたま市公式サイト（さいたま市環境局資源循環推進部（ごみ持込みコールセンター））で要事前確認。"
+  },
+  {
+    "id": "saitama__bicycle",
+    "municipalitySlug": "saitama",
+    "itemSlug": "bicycle",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": true,
+    "statusLabel": "さいたま市の粗大ごみ・分別ルールで収集可",
+    "officialSummary": "さいたま市では「自転車（電動アシスト含む）」は最大の辺または径が90cm以上2m未満が粗大ごみ（戸別申込または直接持込み完全予約制）等の公式区分に従って処分できます。",
+    "exceptions": [],
+    "officialNote": "詳細な手数料・収集日はさいたま市公式サイト（さいたま市環境局資源循環推進部（ごみ持込みコールセンター））で要事前確認。"
+  },
+  {
+    "id": "saitama__car-battery",
+    "municipalitySlug": "saitama",
+    "itemSlug": "car-battery",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": false,
+    "statusLabel": "集積所不可（清掃センター直接持込は有料可・販売店相談）",
+    "officialSummary": "さいたま市では自動車・バイク用バッテリー単体はごみ集積所に出せませんが、市の清掃センターへ直接持ち込む場合は有料（1個あたり550円目安・要予約）で受け入れています。無料処分を希望する場合はカー用品店や購入店へご相談ください。",
+    "exceptions": [
+      "清掃センター直接持込みは完全予約制（ごみ持込みコールセンター 050-3033-8229）です。"
+    ],
+    "officialNote": "電動アシスト自転車用バッテリーは自転車本体に付けたままなら粗大ごみとして排出可能です。"
+  },
+  {
+    "id": "saitama__fire-extinguisher",
+    "municipalitySlug": "saitama",
+    "itemSlug": "fire-extinguisher",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": false,
+    "statusLabel": "市では収集不可（消火器リサイクル窓口へ）",
+    "officialSummary": "さいたま市では消火器（高圧容器）の収集・施設受入を行っていません。消火器リサイクル推進センターの特定窓口・指定引取場所、またはゆうパック回収をご利用ください。",
+    "exceptions": [
+      "スプレー式消火器はさいたま市の「有害危険ごみ」として排出可能です。"
+    ],
+    "officialNote": "リサイクルシール未貼付の古い消火器は窓口でシール購入が必要です。"
+  },
+  {
+    "id": "saitama__spring-mattress",
+    "municipalitySlug": "saitama",
+    "itemSlug": "spring-mattress",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": true,
+    "statusLabel": "さいたま市の粗大ごみ・分別ルールで収集可",
+    "officialSummary": "さいたま市では「スプリング入りマットレス」は最大の辺または径が90cm以上2m未満が粗大ごみ（戸別申込または直接持込み完全予約制）等の公式区分に従って処分できます。",
+    "exceptions": [],
+    "officialNote": "詳細な手数料・収集日はさいたま市公式サイト（さいたま市環境局資源循環推進部（ごみ持込みコールセンター））で要事前確認。"
+  },
+  {
+    "id": "saitama__fireproof-safe",
+    "municipalitySlug": "saitama",
+    "itemSlug": "fireproof-safe",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": false,
+    "statusLabel": "市では収集不可（販売店・専門回収業者へ）",
+    "officialSummary": "さいたま市では「耐火金庫」は原則として通常のごみ・粗大ごみ収集の対象外（または法制度・専用回収ルート対象）です。金庫専門業者または重量物対応の不用品回収業者をご利用ください。",
+    "exceptions": [],
+    "officialNote": "さいたま市公式案内（さいたま市環境局資源循環推進部（ごみ持込みコールセンター））で最新条件をご確認ください。"
+  },
+  {
+    "id": "saitama__tires",
+    "municipalitySlug": "saitama",
+    "itemSlug": "tires",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": false,
+    "statusLabel": "市では収集不可（適正処理困難物・販売店等へ）",
+    "officialSummary": "さいたま市では「タイヤ（ホイール付き含む）」は原則として通常のごみ・粗大ごみ収集の対象外（または法制度・専用回収ルート対象）です。カー用品店・ガソリンスタンド（有料処分）またはタイヤ買取をご利用ください。",
+    "exceptions": [],
+    "officialNote": "さいたま市公式案内（さいたま市環境局資源循環推進部（ごみ持込みコールセンター））で最新条件をご確認ください。"
+  },
+  {
+    "id": "saitama__motorcycle",
+    "municipalitySlug": "saitama",
+    "itemSlug": "motorcycle",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": false,
+    "statusLabel": "市では収集不可（廃棄二輪車取扱店等へ）",
+    "officialSummary": "さいたま市では「バイク・原付」は原則として通常のごみ・粗大ごみ収集の対象外（または法制度・専用回収ルート対象）です。二輪車リサイクル指定引取場所への持ち込み、またはバイク出張買取・無料回収をご利用ください。",
+    "exceptions": [],
+    "officialNote": "さいたま市公式案内（さいたま市環境局資源循環推進部（ごみ持込みコールセンター））で最新条件をご確認ください。"
+  },
+  {
+    "id": "saitama__pc-small-appliances",
+    "municipalitySlug": "saitama",
+    "itemSlug": "pc-small-appliances",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": false,
+    "statusLabel": "小型家電回収／メーカー・宅配回収（リネット等）",
+    "officialSummary": "さいたま市では「パソコン・小型家電」は原則として通常のごみ・粗大ごみ収集の対象外（または法制度・専用回収ルート対象）です。認定事業者（リネットジャパン等）の宅配無料回収または自治体回収ボックスをご利用ください。",
+    "exceptions": [
+      "さいたま市の小型家電回収ボックス（サイズ規定あり）や、宅配回収サービス（リネットジャパン等）が利用可能です（要事前確認）。"
+    ],
+    "officialNote": "さいたま市公式案内（さいたま市環境局資源循環推進部（ごみ持込みコールセンター））で最新条件をご確認ください。"
+  },
+  {
+    "id": "saitama__piano",
+    "municipalitySlug": "saitama",
+    "itemSlug": "piano",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": false,
+    "statusLabel": "市では収集不可（専門買取・引取業者へ）",
+    "officialSummary": "さいたま市では「ピアノ・電子ピアノ」は原則として通常のごみ・粗大ごみ収集の対象外（または法制度・専用回収ルート対象）です。ピアノ専門買取業者への査定依頼（電子ピアノは一部自治体で粗大ごみ可）をご利用ください。",
+    "exceptions": [],
+    "officialNote": "さいたま市公式案内（さいたま市環境局資源循環推進部（ごみ持込みコールセンター））で最新条件をご確認ください。"
+  },
+  {
+    "id": "saitama__futon-carpet",
+    "municipalitySlug": "saitama",
+    "itemSlug": "futon-carpet",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": true,
+    "statusLabel": "さいたま市の粗大ごみ・分別ルールで収集可",
+    "officialSummary": "さいたま市では「布団・毛布・カーペット」は最大の辺または径が90cm以上2m未満が粗大ごみ（戸別申込または直接持込み完全予約制）等の公式区分に従って処分できます。",
+    "exceptions": [],
+    "officialNote": "詳細な手数料・収集日はさいたま市公式サイト（さいたま市環境局資源循環推進部（ごみ持込みコールセンター））で要事前確認。"
+  },
+  {
+    "id": "saitama__blocks-bricks",
+    "municipalitySlug": "saitama",
+    "itemSlug": "blocks-bricks",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": false,
+    "statusLabel": "市では収集不可（適正処理困難物・販売店等へ）",
+    "officialSummary": "さいたま市では「ブロック・レンガ・石」は原則として通常のごみ・粗大ごみ収集の対象外（または法制度・専用回収ルート対象）です。自治体（少量可の場合あり）または建材店・不用品回収・産廃業者をご利用ください。",
+    "exceptions": [],
+    "officialNote": "さいたま市公式案内（さいたま市環境局資源循環推進部（ごみ持込みコールセンター））で最新条件をご確認ください。"
+  },
+  {
+    "id": "saitama__mobile-battery",
+    "municipalitySlug": "saitama",
+    "itemSlug": "mobile-battery",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": true,
+    "statusLabel": "有害危険ごみ・拠点回収・協力店回収",
+    "officialSummary": "さいたま市ではモバイルバッテリー等の充電式電池は通常の可燃・不燃ごみに出せません。家電量販店・ホームセンター等のJBRCリサイクル協力店回収ボックス、またはさいたま市の有害・拠点回収ルールに従って出してください。",
+    "exceptions": [
+      "膨張・破損したバッテリーは協力店回収ボックスに入れられないため、市の環境センター・担当窓口へご相談ください。"
+    ],
+    "officialNote": "さいたま市公式案内で最新の回収場所・出し方をご確認ください。"
+  },
+  {
+    "id": "saitama__stove-heater-konro",
+    "municipalitySlug": "saitama",
+    "itemSlug": "stove-heater-konro",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": true,
+    "statusLabel": "さいたま市の粗大ごみ・分別ルールで収集可",
+    "officialSummary": "さいたま市では「石油ストーブ・ファンヒーター・ガスコンロ」は最大の辺または径が90cm以上2m未満が粗大ごみ（戸別申込または直接持込み完全予約制）等の公式区分に従って処分できます。",
+    "exceptions": [
+      "石油ストーブ・ファンヒーターは必ず灯油と乾電池を完全に抜いて出してください。"
+    ],
+    "officialNote": "詳細な手数料・収集日はさいたま市公式サイト（さいたま市環境局資源循環推進部（ごみ持込みコールセンター））で要事前確認。"
+  },
+  {
+    "id": "saitama__large-furniture",
+    "municipalitySlug": "saitama",
+    "itemSlug": "large-furniture",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": true,
+    "statusLabel": "さいたま市の粗大ごみ・分別ルールで収集可",
+    "officialSummary": "さいたま市では「ソファ・タンス・ベッドフレーム（大型家具）」は最大の辺または径が90cm以上2m未満が粗大ごみ（戸別申込または直接持込み完全予約制）等の公式区分に従って処分できます。",
+    "exceptions": [],
+    "officialNote": "詳細な手数料・収集日はさいたま市公式サイト（さいたま市環境局資源循環推進部（ごみ持込みコールセンター））で要事前確認。"
+  },
+  {
+    "id": "saitama__suitcase",
+    "municipalitySlug": "saitama",
+    "itemSlug": "suitcase",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": true,
+    "statusLabel": "さいたま市の粗大ごみ・分別ルールで収集可",
+    "officialSummary": "さいたま市では「スーツケース・キャリーバッグ」は最大の辺または径が90cm以上2m未満が粗大ごみ（戸別申込または直接持込み完全予約制）等の公式区分に従って処分できます。",
+    "exceptions": [],
+    "officialNote": "詳細な手数料・収集日はさいたま市公式サイト（さいたま市環境局資源循環推進部（ごみ持込みコールセンター））で要事前確認。"
+  },
+  {
+    "id": "saitama__kerosene-paint-oil",
+    "municipalitySlug": "saitama",
+    "itemSlug": "kerosene-paint-oil",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": false,
+    "statusLabel": "灯油・塗料は市で収集不可（廃食用油は要確認）",
+    "officialSummary": "さいたま市では「灯油・ペンキ（塗料）・廃油」は原則として通常のごみ・粗大ごみ収集の対象外（または法制度・専用回収ルート対象）です。灯油・エンジンオイルはガソリンスタンドや販売店へ相談（塗料は固化・乾燥の自治体ルール要確認）をご利用ください。",
+    "exceptions": [],
+    "officialNote": "さいたま市公式案内（さいたま市環境局資源循環推進部（ごみ持込みコールセンター））で最新条件をご確認ください。"
+  },
+  {
+    "id": "saitama__childseat-stroller",
+    "municipalitySlug": "saitama",
+    "itemSlug": "childseat-stroller",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": true,
+    "statusLabel": "さいたま市の粗大ごみ・分別ルールで収集可",
+    "officialSummary": "さいたま市では「チャイルドシート・ベビーカー」は最大の辺または径が90cm以上2m未満が粗大ごみ（戸別申込または直接持込み完全予約制）等の公式区分に従って処分できます。",
+    "exceptions": [],
+    "officialNote": "詳細な手数料・収集日はさいたま市公式サイト（さいたま市環境局資源循環推進部（ごみ持込みコールセンター））で要事前確認。"
+  },
+  {
+    "id": "saitama__kitchen-metal",
+    "municipalitySlug": "saitama",
+    "itemSlug": "kitchen-metal",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": true,
+    "statusLabel": "もえないごみ（90cm未満）／粗大ごみ（90cm以上）",
+    "officialSummary": "さいたま市ではフライパン・鍋・やかん・包丁等は「もえないごみ」（最大の辺または径が90cm以上の超大型品は粗大ごみ）として収集しています。包丁等の刃物は厚紙等で包んで出します。",
+    "exceptions": [
+      "さいたま市の粗大ごみ基準は「最大の辺または径が90cm以上2m未満」です。"
+    ],
+    "officialNote": "刃物は紙で包み「キケン・包丁」と表示してください。"
+  },
+  {
+    "id": "saitama__daily-goods",
+    "municipalitySlug": "saitama",
+    "itemSlug": "daily-goods",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": true,
+    "statusLabel": "さいたま市の粗大ごみ・分別ルールで収集可",
+    "officialSummary": "さいたま市では「傘・衣装ケース・照明器具・鏡」は最大の辺または径が90cm以上2m未満が粗大ごみ（戸別申込または直接持込み完全予約制）等の公式区分に従って処分できます。",
+    "exceptions": [],
+    "officialNote": "詳細な手数料・収集日はさいたま市公式サイト（さいたま市環境局資源循環推進部（ごみ持込みコールセンター））で要事前確認。"
+  },
+  {
+    "id": "kawaguchi__gardening-soil",
+    "municipalitySlug": "kawaguchi",
+    "itemSlug": "gardening-soil",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": false,
+    "statusLabel": "市では収集不可（適正処理困難物）",
+    "officialSummary": "川口市では土・砂・石は処理困難物に指定されており、ごみ集積所への排出や処理施設への持ち込みができません。購入店（ホームセンター等）の引き取りや専門業者をご検討ください。",
+    "exceptions": [],
+    "officialNote": "川口市公式ごみ案内で最新ルールをご確認ください。"
+  },
+  {
+    "id": "kawaguchi__home-appliances-4",
+    "municipalitySlug": "kawaguchi",
+    "itemSlug": "home-appliances-4",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": false,
+    "statusLabel": "市では収集不可（家電リサイクル法対象）",
+    "officialSummary": "川口市では「大型家電（テレビ・冷蔵庫・洗濯機・エアコン／家電4品目）」は原則として通常のごみ・粗大ごみ収集の対象外（または法制度・専用回収ルート対象）です。購入・買替店舗への引き取り依頼、または郵便局でリサイクル券購入し指定引取場所へ持ち込みをご利用ください。",
+    "exceptions": [],
+    "officialNote": "川口市公式案内（川口市環境部収集業務課・資源循環課）で最新条件をご確認ください。"
+  },
+  {
+    "id": "kawaguchi__batteries-spray-fluorescent",
+    "municipalitySlug": "kawaguchi",
+    "itemSlug": "batteries-spray-fluorescent",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": true,
+    "statusLabel": "川口市の粗大ごみ・分別ルールで収集可",
+    "officialSummary": "川口市では「乾電池・スプレー缶・蛍光灯」は一辺40cm超が粗大ごみ（事前申込・納付券制）等の公式区分に従って処分できます。",
+    "exceptions": [
+      "乾電池・スプレー缶（穴開け不要の自治体あり）・蛍光管は有害・危険ごみ等の指定区分を確認してください。"
+    ],
+    "officialNote": "詳細な手数料・収集日は川口市公式サイト（川口市環境部収集業務課・資源循環課）で要事前確認。"
+  },
+  {
+    "id": "kawaguchi__small-appliances",
+    "municipalitySlug": "kawaguchi",
+    "itemSlug": "small-appliances",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": true,
+    "statusLabel": "川口市の粗大ごみ・分別ルールで収集可",
+    "officialSummary": "川口市では「小型・中型家電（電子レンジ・炊飯器・掃除機など）」は一辺40cm超が粗大ごみ（事前申込・納付券制）等の公式区分に従って処分できます。",
+    "exceptions": [],
+    "officialNote": "詳細な手数料・収集日は川口市公式サイト（川口市環境部収集業務課・資源循環課）で要事前確認。"
+  },
+  {
+    "id": "kawaguchi__bicycle",
+    "municipalitySlug": "kawaguchi",
+    "itemSlug": "bicycle",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": true,
+    "statusLabel": "川口市の粗大ごみ・分別ルールで収集可",
+    "officialSummary": "川口市では「自転車（電動アシスト含む）」は一辺40cm超が粗大ごみ（事前申込・納付券制）等の公式区分に従って処分できます。",
+    "exceptions": [],
+    "officialNote": "詳細な手数料・収集日は川口市公式サイト（川口市環境部収集業務課・資源循環課）で要事前確認。"
+  },
+  {
+    "id": "kawaguchi__car-battery",
+    "municipalitySlug": "kawaguchi",
+    "itemSlug": "car-battery",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": false,
+    "statusLabel": "市では収集不可（販売店・カー用品店へ）",
+    "officialSummary": "川口市では自動車用・バイク用バッテリーの収集および施設での処理を行っていません。購入店、カー用品店、ガソリンスタンドまたは専門業者へ引き取りを依頼してください。",
+    "exceptions": [],
+    "officialNote": "鉛バッテリーは発火・希硫酸漏洩の危険があるため家庭ごみに出さないでください。"
+  },
+  {
+    "id": "kawaguchi__fire-extinguisher",
+    "municipalitySlug": "kawaguchi",
+    "itemSlug": "fire-extinguisher",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": false,
+    "statusLabel": "市では収集不可（消火器リサイクル窓口へ）",
+    "officialSummary": "川口市では消火器（高圧容器）の収集・施設受入を行っていません。消火器リサイクル推進センターの特定窓口・指定引取場所、またはゆうパック回収をご利用ください。",
+    "exceptions": [],
+    "officialNote": "リサイクルシール未貼付の古い消火器は窓口でシール購入が必要です。"
+  },
+  {
+    "id": "kawaguchi__spring-mattress",
+    "municipalitySlug": "kawaguchi",
+    "itemSlug": "spring-mattress",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": true,
+    "statusLabel": "川口市の粗大ごみ・分別ルールで収集可",
+    "officialSummary": "川口市では「スプリング入りマットレス」は一辺40cm超が粗大ごみ（事前申込・納付券制）等の公式区分に従って処分できます。",
+    "exceptions": [],
+    "officialNote": "詳細な手数料・収集日は川口市公式サイト（川口市環境部収集業務課・資源循環課）で要事前確認。"
+  },
+  {
+    "id": "kawaguchi__fireproof-safe",
+    "municipalitySlug": "kawaguchi",
+    "itemSlug": "fireproof-safe",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": false,
+    "statusLabel": "市では収集不可（販売店・専門回収業者へ）",
+    "officialSummary": "川口市では「耐火金庫」は原則として通常のごみ・粗大ごみ収集の対象外（または法制度・専用回収ルート対象）です。金庫専門業者または重量物対応の不用品回収業者をご利用ください。",
+    "exceptions": [],
+    "officialNote": "川口市公式案内（川口市環境部収集業務課・資源循環課）で最新条件をご確認ください。"
+  },
+  {
+    "id": "kawaguchi__tires",
+    "municipalitySlug": "kawaguchi",
+    "itemSlug": "tires",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": false,
+    "statusLabel": "市では収集不可（適正処理困難物・販売店等へ）",
+    "officialSummary": "川口市では「タイヤ（ホイール付き含む）」は原則として通常のごみ・粗大ごみ収集の対象外（または法制度・専用回収ルート対象）です。カー用品店・ガソリンスタンド（有料処分）またはタイヤ買取をご利用ください。",
+    "exceptions": [],
+    "officialNote": "川口市公式案内（川口市環境部収集業務課・資源循環課）で最新条件をご確認ください。"
+  },
+  {
+    "id": "kawaguchi__motorcycle",
+    "municipalitySlug": "kawaguchi",
+    "itemSlug": "motorcycle",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": false,
+    "statusLabel": "市では収集不可（廃棄二輪車取扱店等へ）",
+    "officialSummary": "川口市では「バイク・原付」は原則として通常のごみ・粗大ごみ収集の対象外（または法制度・専用回収ルート対象）です。二輪車リサイクル指定引取場所への持ち込み、またはバイク出張買取・無料回収をご利用ください。",
+    "exceptions": [],
+    "officialNote": "川口市公式案内（川口市環境部収集業務課・資源循環課）で最新条件をご確認ください。"
+  },
+  {
+    "id": "kawaguchi__pc-small-appliances",
+    "municipalitySlug": "kawaguchi",
+    "itemSlug": "pc-small-appliances",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": false,
+    "statusLabel": "小型家電回収／メーカー・宅配回収（リネット等）",
+    "officialSummary": "川口市では「パソコン・小型家電」は原則として通常のごみ・粗大ごみ収集の対象外（または法制度・専用回収ルート対象）です。認定事業者（リネットジャパン等）の宅配無料回収または自治体回収ボックスをご利用ください。",
+    "exceptions": [
+      "川口市の小型家電回収ボックス（サイズ規定あり）や、宅配回収サービス（リネットジャパン等）が利用可能です（要事前確認）。"
+    ],
+    "officialNote": "川口市公式案内（川口市環境部収集業務課・資源循環課）で最新条件をご確認ください。"
+  },
+  {
+    "id": "kawaguchi__piano",
+    "municipalitySlug": "kawaguchi",
+    "itemSlug": "piano",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": false,
+    "statusLabel": "市では収集不可（専門買取・引取業者へ）",
+    "officialSummary": "川口市では「ピアノ・電子ピアノ」は原則として通常のごみ・粗大ごみ収集の対象外（または法制度・専用回収ルート対象）です。ピアノ専門買取業者への査定依頼（電子ピアノは一部自治体で粗大ごみ可）をご利用ください。",
+    "exceptions": [],
+    "officialNote": "川口市公式案内（川口市環境部収集業務課・資源循環課）で最新条件をご確認ください。"
+  },
+  {
+    "id": "kawaguchi__futon-carpet",
+    "municipalitySlug": "kawaguchi",
+    "itemSlug": "futon-carpet",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": true,
+    "statusLabel": "川口市の粗大ごみ・分別ルールで収集可",
+    "officialSummary": "川口市では「布団・毛布・カーペット」は一辺40cm超が粗大ごみ（事前申込・納付券制）等の公式区分に従って処分できます。",
+    "exceptions": [],
+    "officialNote": "詳細な手数料・収集日は川口市公式サイト（川口市環境部収集業務課・資源循環課）で要事前確認。"
+  },
+  {
+    "id": "kawaguchi__blocks-bricks",
+    "municipalitySlug": "kawaguchi",
+    "itemSlug": "blocks-bricks",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": false,
+    "statusLabel": "市では収集不可（適正処理困難物・販売店等へ）",
+    "officialSummary": "川口市では「ブロック・レンガ・石」は原則として通常のごみ・粗大ごみ収集の対象外（または法制度・専用回収ルート対象）です。自治体（少量可の場合あり）または建材店・不用品回収・産廃業者をご利用ください。",
+    "exceptions": [],
+    "officialNote": "川口市公式案内（川口市環境部収集業務課・資源循環課）で最新条件をご確認ください。"
+  },
+  {
+    "id": "kawaguchi__mobile-battery",
+    "municipalitySlug": "kawaguchi",
+    "itemSlug": "mobile-battery",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": true,
+    "statusLabel": "回収ボックス／「金属類」の日に排出可（絶縁必須）",
+    "officialSummary": "川口市ではリチウムイオン電池・モバイルバッテリーの金属端子をテープ等で絶縁し、第一本庁舎・環境センター等の専用回収ボックス、または「金属類」の日に資源物ステーションへ出せます（発熱時は朝日・戸塚環境センターへ持込）。",
+    "exceptions": [
+      "発熱しているものは回収ボックスに入れず朝日環境センターまたは戸塚環境センターへ直接持ち込んでください。"
+    ],
+    "officialNote": "必ず端子部分をビニールテープ等で覆って絶縁してください。"
+  },
+  {
+    "id": "kawaguchi__stove-heater-konro",
+    "municipalitySlug": "kawaguchi",
+    "itemSlug": "stove-heater-konro",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": true,
+    "statusLabel": "川口市の粗大ごみ・分別ルールで収集可",
+    "officialSummary": "川口市では「石油ストーブ・ファンヒーター・ガスコンロ」は一辺40cm超が粗大ごみ（事前申込・納付券制）等の公式区分に従って処分できます。",
+    "exceptions": [
+      "石油ストーブ・ファンヒーターは必ず灯油と乾電池を完全に抜いて出してください。"
+    ],
+    "officialNote": "詳細な手数料・収集日は川口市公式サイト（川口市環境部収集業務課・資源循環課）で要事前確認。"
+  },
+  {
+    "id": "kawaguchi__large-furniture",
+    "municipalitySlug": "kawaguchi",
+    "itemSlug": "large-furniture",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": true,
+    "statusLabel": "川口市の粗大ごみ・分別ルールで収集可",
+    "officialSummary": "川口市では「ソファ・タンス・ベッドフレーム（大型家具）」は一辺40cm超が粗大ごみ（事前申込・納付券制）等の公式区分に従って処分できます。",
+    "exceptions": [],
+    "officialNote": "詳細な手数料・収集日は川口市公式サイト（川口市環境部収集業務課・資源循環課）で要事前確認。"
+  },
+  {
+    "id": "kawaguchi__suitcase",
+    "municipalitySlug": "kawaguchi",
+    "itemSlug": "suitcase",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": true,
+    "statusLabel": "川口市の粗大ごみ・分別ルールで収集可",
+    "officialSummary": "川口市では「スーツケース・キャリーバッグ」は一辺40cm超が粗大ごみ（事前申込・納付券制）等の公式区分に従って処分できます。",
+    "exceptions": [],
+    "officialNote": "詳細な手数料・収集日は川口市公式サイト（川口市環境部収集業務課・資源循環課）で要事前確認。"
+  },
+  {
+    "id": "kawaguchi__kerosene-paint-oil",
+    "municipalitySlug": "kawaguchi",
+    "itemSlug": "kerosene-paint-oil",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": false,
+    "statusLabel": "灯油・塗料は市で収集不可（廃食用油は要確認）",
+    "officialSummary": "川口市では「灯油・ペンキ（塗料）・廃油」は原則として通常のごみ・粗大ごみ収集の対象外（または法制度・専用回収ルート対象）です。灯油・エンジンオイルはガソリンスタンドや販売店へ相談（塗料は固化・乾燥の自治体ルール要確認）をご利用ください。",
+    "exceptions": [],
+    "officialNote": "川口市公式案内（川口市環境部収集業務課・資源循環課）で最新条件をご確認ください。"
+  },
+  {
+    "id": "kawaguchi__childseat-stroller",
+    "municipalitySlug": "kawaguchi",
+    "itemSlug": "childseat-stroller",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": true,
+    "statusLabel": "川口市の粗大ごみ・分別ルールで収集可",
+    "officialSummary": "川口市では「チャイルドシート・ベビーカー」は一辺40cm超が粗大ごみ（事前申込・納付券制）等の公式区分に従って処分できます。",
+    "exceptions": [],
+    "officialNote": "詳細な手数料・収集日は川口市公式サイト（川口市環境部収集業務課・資源循環課）で要事前確認。"
+  },
+  {
+    "id": "kawaguchi__kitchen-metal",
+    "municipalitySlug": "kawaguchi",
+    "itemSlug": "kitchen-metal",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": true,
+    "statusLabel": "「金属類」（40cm以下）／粗大ごみ（40cm超）",
+    "officialSummary": "川口市では一辺40cm以下のフライパン・鍋・金属調理器具は月2回の「金属類」の日に透明袋で資源物ステーションへ、40cmを超える大型品は「粗大ごみ（有料・事前申込）」に出します。",
+    "exceptions": [
+      "40cm境界が川口市の粗大ごみ基準です。"
+    ],
+    "officialNote": "包丁等の刃物は危険がないよう厚紙等で包んで表示してください。"
+  },
+  {
+    "id": "kawaguchi__daily-goods",
+    "municipalitySlug": "kawaguchi",
+    "itemSlug": "daily-goods",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": true,
+    "statusLabel": "川口市の粗大ごみ・分別ルールで収集可",
+    "officialSummary": "川口市では「傘・衣装ケース・照明器具・鏡」は一辺40cm超が粗大ごみ（事前申込・納付券制）等の公式区分に従って処分できます。",
+    "exceptions": [],
+    "officialNote": "詳細な手数料・収集日は川口市公式サイト（川口市環境部収集業務課・資源循環課）で要事前確認。"
+  },
+  {
+    "id": "kawagoe__gardening-soil",
+    "municipalitySlug": "kawagoe",
+    "itemSlug": "gardening-soil",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": false,
+    "statusLabel": "原則収集不可（一握り程度の少量なら可燃ごみ可）",
+    "officialSummary": "川越市では園芸用の土を集積所にそのまま出すことや処理施設への持ち込みはできません。やむを得ない場合は一握り程度ずつ少量なら可燃ごみに混ぜて出せますが、多量の場合は園芸店や専門業者へ相談してください。",
+    "exceptions": [
+      "一握り程度ずつの少量であれば可燃ごみに混ぜて排出可能（市公式案内）。"
+    ],
+    "officialNote": "大量の土・砂利は一般ごみ・粗大ごみには出せません。"
+  },
+  {
+    "id": "kawagoe__home-appliances-4",
+    "municipalitySlug": "kawagoe",
+    "itemSlug": "home-appliances-4",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": false,
+    "statusLabel": "市では収集不可（家電リサイクル法対象）",
+    "officialSummary": "川越市では「大型家電（テレビ・冷蔵庫・洗濯機・エアコン／家電4品目）」は原則として通常のごみ・粗大ごみ収集の対象外（または法制度・専用回収ルート対象）です。購入・買替店舗への引き取り依頼、または郵便局でリサイクル券購入し指定引取場所へ持ち込みをご利用ください。",
+    "exceptions": [],
+    "officialNote": "川越市公式案内（川越市環境部資源循環推進課・東清掃センター）で最新条件をご確認ください。"
+  },
+  {
+    "id": "kawagoe__batteries-spray-fluorescent",
+    "municipalitySlug": "kawagoe",
+    "itemSlug": "batteries-spray-fluorescent",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": true,
+    "statusLabel": "川越市の粗大ごみ・分別ルールで収集可",
+    "officialSummary": "川越市では「乾電池・スプレー缶・蛍光灯」は事前電話予約制・後払い納付書（東清掃センター等への自己搬入は40kg以下無料）等の公式区分に従って処分できます。",
+    "exceptions": [
+      "乾電池・スプレー缶（穴開け不要の自治体あり）・蛍光管は有害・危険ごみ等の指定区分を確認してください。"
+    ],
+    "officialNote": "詳細な手数料・収集日は川越市公式サイト（川越市環境部資源循環推進課・東清掃センター）で要事前確認。"
+  },
+  {
+    "id": "kawagoe__small-appliances",
+    "municipalitySlug": "kawagoe",
+    "itemSlug": "small-appliances",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": true,
+    "statusLabel": "川越市の粗大ごみ・分別ルールで収集可",
+    "officialSummary": "川越市では「小型・中型家電（電子レンジ・炊飯器・掃除機など）」は事前電話予約制・後払い納付書（東清掃センター等への自己搬入は40kg以下無料）等の公式区分に従って処分できます。",
+    "exceptions": [],
+    "officialNote": "詳細な手数料・収集日は川越市公式サイト（川越市環境部資源循環推進課・東清掃センター）で要事前確認。"
+  },
+  {
+    "id": "kawagoe__bicycle",
+    "municipalitySlug": "kawagoe",
+    "itemSlug": "bicycle",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": true,
+    "statusLabel": "川越市の粗大ごみ・分別ルールで収集可",
+    "officialSummary": "川越市では「自転車（電動アシスト含む）」は事前電話予約制・後払い納付書（東清掃センター等への自己搬入は40kg以下無料）等の公式区分に従って処分できます。",
+    "exceptions": [],
+    "officialNote": "詳細な手数料・収集日は川越市公式サイト（川越市環境部資源循環推進課・東清掃センター）で要事前確認。"
+  },
+  {
+    "id": "kawagoe__car-battery",
+    "municipalitySlug": "kawagoe",
+    "itemSlug": "car-battery",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": false,
+    "statusLabel": "市では収集不可（販売店・カー用品店へ）",
+    "officialSummary": "川越市では自動車用・バイク用バッテリーの収集および施設での処理を行っていません。購入店、カー用品店、ガソリンスタンドまたは専門業者へ引き取りを依頼してください。",
+    "exceptions": [],
+    "officialNote": "鉛バッテリーは発火・希硫酸漏洩の危険があるため家庭ごみに出さないでください。"
+  },
+  {
+    "id": "kawagoe__fire-extinguisher",
+    "municipalitySlug": "kawagoe",
+    "itemSlug": "fire-extinguisher",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": false,
+    "statusLabel": "市では収集不可（消火器リサイクル窓口へ）",
+    "officialSummary": "川越市では消火器（高圧容器）の収集・施設受入を行っていません。消火器リサイクル推進センターの特定窓口・指定引取場所、またはゆうパック回収をご利用ください。",
+    "exceptions": [],
+    "officialNote": "リサイクルシール未貼付の古い消火器は窓口でシール購入が必要です。"
+  },
+  {
+    "id": "kawagoe__spring-mattress",
+    "municipalitySlug": "kawagoe",
+    "itemSlug": "spring-mattress",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": true,
+    "statusLabel": "川越市の粗大ごみ・分別ルールで収集可",
+    "officialSummary": "川越市では「スプリング入りマットレス」は事前電話予約制・後払い納付書（東清掃センター等への自己搬入は40kg以下無料）等の公式区分に従って処分できます。",
+    "exceptions": [],
+    "officialNote": "詳細な手数料・収集日は川越市公式サイト（川越市環境部資源循環推進課・東清掃センター）で要事前確認。"
+  },
+  {
+    "id": "kawagoe__fireproof-safe",
+    "municipalitySlug": "kawagoe",
+    "itemSlug": "fireproof-safe",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": false,
+    "statusLabel": "市では収集不可（販売店・専門回収業者へ）",
+    "officialSummary": "川越市では「耐火金庫」は原則として通常のごみ・粗大ごみ収集の対象外（または法制度・専用回収ルート対象）です。金庫専門業者または重量物対応の不用品回収業者をご利用ください。",
+    "exceptions": [],
+    "officialNote": "川越市公式案内（川越市環境部資源循環推進課・東清掃センター）で最新条件をご確認ください。"
+  },
+  {
+    "id": "kawagoe__tires",
+    "municipalitySlug": "kawagoe",
+    "itemSlug": "tires",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": false,
+    "statusLabel": "市では収集不可（適正処理困難物・販売店等へ）",
+    "officialSummary": "川越市では「タイヤ（ホイール付き含む）」は原則として通常のごみ・粗大ごみ収集の対象外（または法制度・専用回収ルート対象）です。カー用品店・ガソリンスタンド（有料処分）またはタイヤ買取をご利用ください。",
+    "exceptions": [],
+    "officialNote": "川越市公式案内（川越市環境部資源循環推進課・東清掃センター）で最新条件をご確認ください。"
+  },
+  {
+    "id": "kawagoe__motorcycle",
+    "municipalitySlug": "kawagoe",
+    "itemSlug": "motorcycle",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": false,
+    "statusLabel": "市では収集不可（廃棄二輪車取扱店等へ）",
+    "officialSummary": "川越市では「バイク・原付」は原則として通常のごみ・粗大ごみ収集の対象外（または法制度・専用回収ルート対象）です。二輪車リサイクル指定引取場所への持ち込み、またはバイク出張買取・無料回収をご利用ください。",
+    "exceptions": [],
+    "officialNote": "川越市公式案内（川越市環境部資源循環推進課・東清掃センター）で最新条件をご確認ください。"
+  },
+  {
+    "id": "kawagoe__pc-small-appliances",
+    "municipalitySlug": "kawagoe",
+    "itemSlug": "pc-small-appliances",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": false,
+    "statusLabel": "小型家電回収／メーカー・宅配回収（リネット等）",
+    "officialSummary": "川越市では「パソコン・小型家電」は原則として通常のごみ・粗大ごみ収集の対象外（または法制度・専用回収ルート対象）です。認定事業者（リネットジャパン等）の宅配無料回収または自治体回収ボックスをご利用ください。",
+    "exceptions": [
+      "川越市の小型家電回収ボックス（サイズ規定あり）や、宅配回収サービス（リネットジャパン等）が利用可能です（要事前確認）。"
+    ],
+    "officialNote": "川越市公式案内（川越市環境部資源循環推進課・東清掃センター）で最新条件をご確認ください。"
+  },
+  {
+    "id": "kawagoe__piano",
+    "municipalitySlug": "kawagoe",
+    "itemSlug": "piano",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": false,
+    "statusLabel": "市では収集不可（専門買取・引取業者へ）",
+    "officialSummary": "川越市では「ピアノ・電子ピアノ」は原則として通常のごみ・粗大ごみ収集の対象外（または法制度・専用回収ルート対象）です。ピアノ専門買取業者への査定依頼（電子ピアノは一部自治体で粗大ごみ可）をご利用ください。",
+    "exceptions": [],
+    "officialNote": "川越市公式案内（川越市環境部資源循環推進課・東清掃センター）で最新条件をご確認ください。"
+  },
+  {
+    "id": "kawagoe__futon-carpet",
+    "municipalitySlug": "kawagoe",
+    "itemSlug": "futon-carpet",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": true,
+    "statusLabel": "川越市の粗大ごみ・分別ルールで収集可",
+    "officialSummary": "川越市では「布団・毛布・カーペット」は事前電話予約制・後払い納付書（東清掃センター等への自己搬入は40kg以下無料）等の公式区分に従って処分できます。",
+    "exceptions": [],
+    "officialNote": "詳細な手数料・収集日は川越市公式サイト（川越市環境部資源循環推進課・東清掃センター）で要事前確認。"
+  },
+  {
+    "id": "kawagoe__blocks-bricks",
+    "municipalitySlug": "kawagoe",
+    "itemSlug": "blocks-bricks",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": false,
+    "statusLabel": "市では収集不可（適正処理困難物・販売店等へ）",
+    "officialSummary": "川越市では「ブロック・レンガ・石」は原則として通常のごみ・粗大ごみ収集の対象外（または法制度・専用回収ルート対象）です。自治体（少量可の場合あり）または建材店・不用品回収・産廃業者をご利用ください。",
+    "exceptions": [],
+    "officialNote": "川越市公式案内（川越市環境部資源循環推進課・東清掃センター）で最新条件をご確認ください。"
+  },
+  {
+    "id": "kawagoe__mobile-battery",
+    "municipalitySlug": "kawagoe",
+    "itemSlug": "mobile-battery",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": true,
+    "statusLabel": "「有害ごみ」または協力店舗回収ボックスへ",
+    "officialSummary": "川越市ではモバイルバッテリー・小型充電式電池は極力JBRC等の店頭回収を利用し、家庭ごみとして出す場合は品名を明記して「有害ごみ」の日に排出できます（膨張・変形品は有害ごみまたは処理施設へ持込可）。",
+    "exceptions": [
+      "家庭ごみに出す際は中身が分かるよう品名明記が必要です。"
+    ],
+    "officialNote": "他のごみと混ぜると車両火災の原因になります。"
+  },
+  {
+    "id": "kawagoe__stove-heater-konro",
+    "municipalitySlug": "kawagoe",
+    "itemSlug": "stove-heater-konro",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": true,
+    "statusLabel": "川越市の粗大ごみ・分別ルールで収集可",
+    "officialSummary": "川越市では「石油ストーブ・ファンヒーター・ガスコンロ」は事前電話予約制・後払い納付書（東清掃センター等への自己搬入は40kg以下無料）等の公式区分に従って処分できます。",
+    "exceptions": [
+      "石油ストーブ・ファンヒーターは必ず灯油と乾電池を完全に抜いて出してください。"
+    ],
+    "officialNote": "詳細な手数料・収集日は川越市公式サイト（川越市環境部資源循環推進課・東清掃センター）で要事前確認。"
+  },
+  {
+    "id": "kawagoe__large-furniture",
+    "municipalitySlug": "kawagoe",
+    "itemSlug": "large-furniture",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": true,
+    "statusLabel": "川越市の粗大ごみ・分別ルールで収集可",
+    "officialSummary": "川越市では「ソファ・タンス・ベッドフレーム（大型家具）」は事前電話予約制・後払い納付書（東清掃センター等への自己搬入は40kg以下無料）等の公式区分に従って処分できます。",
+    "exceptions": [],
+    "officialNote": "詳細な手数料・収集日は川越市公式サイト（川越市環境部資源循環推進課・東清掃センター）で要事前確認。"
+  },
+  {
+    "id": "kawagoe__suitcase",
+    "municipalitySlug": "kawagoe",
+    "itemSlug": "suitcase",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": true,
+    "statusLabel": "川越市の粗大ごみ・分別ルールで収集可",
+    "officialSummary": "川越市では「スーツケース・キャリーバッグ」は事前電話予約制・後払い納付書（東清掃センター等への自己搬入は40kg以下無料）等の公式区分に従って処分できます。",
+    "exceptions": [],
+    "officialNote": "詳細な手数料・収集日は川越市公式サイト（川越市環境部資源循環推進課・東清掃センター）で要事前確認。"
+  },
+  {
+    "id": "kawagoe__kerosene-paint-oil",
+    "municipalitySlug": "kawagoe",
+    "itemSlug": "kerosene-paint-oil",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": false,
+    "statusLabel": "灯油・塗料は市で収集不可（廃食用油は要確認）",
+    "officialSummary": "川越市では「灯油・ペンキ（塗料）・廃油」は原則として通常のごみ・粗大ごみ収集の対象外（または法制度・専用回収ルート対象）です。灯油・エンジンオイルはガソリンスタンドや販売店へ相談（塗料は固化・乾燥の自治体ルール要確認）をご利用ください。",
+    "exceptions": [],
+    "officialNote": "川越市公式案内（川越市環境部資源循環推進課・東清掃センター）で最新条件をご確認ください。"
+  },
+  {
+    "id": "kawagoe__childseat-stroller",
+    "municipalitySlug": "kawagoe",
+    "itemSlug": "childseat-stroller",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": true,
+    "statusLabel": "川越市の粗大ごみ・分別ルールで収集可",
+    "officialSummary": "川越市では「チャイルドシート・ベビーカー」は事前電話予約制・後払い納付書（東清掃センター等への自己搬入は40kg以下無料）等の公式区分に従って処分できます。",
+    "exceptions": [],
+    "officialNote": "詳細な手数料・収集日は川越市公式サイト（川越市環境部資源循環推進課・東清掃センター）で要事前確認。"
+  },
+  {
+    "id": "kawagoe__kitchen-metal",
+    "municipalitySlug": "kawagoe",
+    "itemSlug": "kitchen-metal",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": true,
+    "statusLabel": "不燃ごみ（透明・半透明袋）",
+    "officialSummary": "川越市ではフライパン・鍋等は無色透明または白色半透明の袋に入れて「不燃ごみ」の日に集積所へ出せます（大型品は粗大ごみ）。",
+    "exceptions": [
+      "包丁等の刃物は刃先を紙で包み品名・危険表示をして出してください。"
+    ],
+    "officialNote": "粗大ごみ対象サイズの場合は事前電話予約（049-239-5056）が必要です。"
+  },
+  {
+    "id": "kawagoe__daily-goods",
+    "municipalitySlug": "kawagoe",
+    "itemSlug": "daily-goods",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": true,
+    "statusLabel": "川越市の粗大ごみ・分別ルールで収集可",
+    "officialSummary": "川越市では「傘・衣装ケース・照明器具・鏡」は事前電話予約制・後払い納付書（東清掃センター等への自己搬入は40kg以下無料）等の公式区分に従って処分できます。",
+    "exceptions": [],
+    "officialNote": "詳細な手数料・収集日は川越市公式サイト（川越市環境部資源循環推進課・東清掃センター）で要事前確認。"
+  },
+  {
+    "id": "tokorozawa__gardening-soil",
+    "municipalitySlug": "tokorozawa",
+    "itemSlug": "gardening-soil",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": false,
+    "statusLabel": "市では収集不可（適正処理困難物）",
+    "officialSummary": "所沢市では土・砂・石は処理困難物に指定されており、ごみ集積所への排出や処理施設への持ち込みができません。購入店（ホームセンター等）の引き取りや専門業者をご検討ください。",
+    "exceptions": [
+      "所沢市の一般廃棄物収集運搬業許可業者へ相談する方法があります。"
+    ],
+    "officialNote": "所沢市公式ごみ案内で最新ルールをご確認ください。"
+  },
+  {
+    "id": "tokorozawa__home-appliances-4",
+    "municipalitySlug": "tokorozawa",
+    "itemSlug": "home-appliances-4",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": false,
+    "statusLabel": "市では収集不可（家電リサイクル法対象）",
+    "officialSummary": "所沢市では「大型家電（テレビ・冷蔵庫・洗濯機・エアコン／家電4品目）」は原則として通常のごみ・粗大ごみ収集の対象外（または法制度・専用回収ルート対象）です。購入・買替店舗への引き取り依頼、または郵便局でリサイクル券購入し指定引取場所へ持ち込みをご利用ください。",
+    "exceptions": [],
+    "officialNote": "所沢市公式案内（所沢市環境クリーン部資源循環推進課）で最新条件をご確認ください。"
+  },
+  {
+    "id": "tokorozawa__batteries-spray-fluorescent",
+    "municipalitySlug": "tokorozawa",
+    "itemSlug": "batteries-spray-fluorescent",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": true,
+    "statusLabel": "所沢市の粗大ごみ・分別ルールで収集可",
+    "officialSummary": "所沢市では「乾電池・スプレー缶・蛍光灯」は事前電話申込制（04-2951-1153）の有料収集・クリーンセンター自己搬入等の公式区分に従って処分できます。",
+    "exceptions": [
+      "乾電池・スプレー缶（穴開け不要の自治体あり）・蛍光管は有害・危険ごみ等の指定区分を確認してください。"
+    ],
+    "officialNote": "詳細な手数料・収集日は所沢市公式サイト（所沢市環境クリーン部資源循環推進課）で要事前確認。"
+  },
+  {
+    "id": "tokorozawa__small-appliances",
+    "municipalitySlug": "tokorozawa",
+    "itemSlug": "small-appliances",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": true,
+    "statusLabel": "所沢市の粗大ごみ・分別ルールで収集可",
+    "officialSummary": "所沢市では「小型・中型家電（電子レンジ・炊飯器・掃除機など）」は事前電話申込制（04-2951-1153）の有料収集・クリーンセンター自己搬入等の公式区分に従って処分できます。",
+    "exceptions": [],
+    "officialNote": "詳細な手数料・収集日は所沢市公式サイト（所沢市環境クリーン部資源循環推進課）で要事前確認。"
+  },
+  {
+    "id": "tokorozawa__bicycle",
+    "municipalitySlug": "tokorozawa",
+    "itemSlug": "bicycle",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": true,
+    "statusLabel": "所沢市の粗大ごみ・分別ルールで収集可",
+    "officialSummary": "所沢市では「自転車（電動アシスト含む）」は事前電話申込制（04-2951-1153）の有料収集・クリーンセンター自己搬入等の公式区分に従って処分できます。",
+    "exceptions": [],
+    "officialNote": "詳細な手数料・収集日は所沢市公式サイト（所沢市環境クリーン部資源循環推進課）で要事前確認。"
+  },
+  {
+    "id": "tokorozawa__car-battery",
+    "municipalitySlug": "tokorozawa",
+    "itemSlug": "car-battery",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": false,
+    "statusLabel": "市では収集不可（販売店・カー用品店へ）",
+    "officialSummary": "所沢市では自動車用・バイク用バッテリーの収集および施設での処理を行っていません。購入店、カー用品店、ガソリンスタンドまたは専門業者へ引き取りを依頼してください。",
+    "exceptions": [],
+    "officialNote": "鉛バッテリーは発火・希硫酸漏洩の危険があるため家庭ごみに出さないでください。"
+  },
+  {
+    "id": "tokorozawa__fire-extinguisher",
+    "municipalitySlug": "tokorozawa",
+    "itemSlug": "fire-extinguisher",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": false,
+    "statusLabel": "市では収集不可（消火器リサイクル窓口へ）",
+    "officialSummary": "所沢市では消火器（高圧容器）の収集・施設受入を行っていません。消火器リサイクル推進センターの特定窓口・指定引取場所、またはゆうパック回収をご利用ください。",
+    "exceptions": [],
+    "officialNote": "リサイクルシール未貼付の古い消火器は窓口でシール購入が必要です。"
+  },
+  {
+    "id": "tokorozawa__spring-mattress",
+    "municipalitySlug": "tokorozawa",
+    "itemSlug": "spring-mattress",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": true,
+    "statusLabel": "所沢市の粗大ごみ・分別ルールで収集可",
+    "officialSummary": "所沢市では「スプリング入りマットレス」は事前電話申込制（04-2951-1153）の有料収集・クリーンセンター自己搬入等の公式区分に従って処分できます。",
+    "exceptions": [],
+    "officialNote": "詳細な手数料・収集日は所沢市公式サイト（所沢市環境クリーン部資源循環推進課）で要事前確認。"
+  },
+  {
+    "id": "tokorozawa__fireproof-safe",
+    "municipalitySlug": "tokorozawa",
+    "itemSlug": "fireproof-safe",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": false,
+    "statusLabel": "市では収集不可（販売店・専門回収業者へ）",
+    "officialSummary": "所沢市では「耐火金庫」は原則として通常のごみ・粗大ごみ収集の対象外（または法制度・専用回収ルート対象）です。金庫専門業者または重量物対応の不用品回収業者をご利用ください。",
+    "exceptions": [],
+    "officialNote": "所沢市公式案内（所沢市環境クリーン部資源循環推進課）で最新条件をご確認ください。"
+  },
+  {
+    "id": "tokorozawa__tires",
+    "municipalitySlug": "tokorozawa",
+    "itemSlug": "tires",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": false,
+    "statusLabel": "市では収集不可（適正処理困難物・販売店等へ）",
+    "officialSummary": "所沢市では「タイヤ（ホイール付き含む）」は原則として通常のごみ・粗大ごみ収集の対象外（または法制度・専用回収ルート対象）です。カー用品店・ガソリンスタンド（有料処分）またはタイヤ買取をご利用ください。",
+    "exceptions": [],
+    "officialNote": "所沢市公式案内（所沢市環境クリーン部資源循環推進課）で最新条件をご確認ください。"
+  },
+  {
+    "id": "tokorozawa__motorcycle",
+    "municipalitySlug": "tokorozawa",
+    "itemSlug": "motorcycle",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": false,
+    "statusLabel": "市では収集不可（廃棄二輪車取扱店等へ）",
+    "officialSummary": "所沢市では「バイク・原付」は原則として通常のごみ・粗大ごみ収集の対象外（または法制度・専用回収ルート対象）です。二輪車リサイクル指定引取場所への持ち込み、またはバイク出張買取・無料回収をご利用ください。",
+    "exceptions": [],
+    "officialNote": "所沢市公式案内（所沢市環境クリーン部資源循環推進課）で最新条件をご確認ください。"
+  },
+  {
+    "id": "tokorozawa__pc-small-appliances",
+    "municipalitySlug": "tokorozawa",
+    "itemSlug": "pc-small-appliances",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": false,
+    "statusLabel": "小型家電回収／メーカー・宅配回収（リネット等）",
+    "officialSummary": "所沢市では「パソコン・小型家電」は原則として通常のごみ・粗大ごみ収集の対象外（または法制度・専用回収ルート対象）です。認定事業者（リネットジャパン等）の宅配無料回収または自治体回収ボックスをご利用ください。",
+    "exceptions": [
+      "所沢市の小型家電回収ボックス（サイズ規定あり）や、宅配回収サービス（リネットジャパン等）が利用可能です（要事前確認）。"
+    ],
+    "officialNote": "所沢市公式案内（所沢市環境クリーン部資源循環推進課）で最新条件をご確認ください。"
+  },
+  {
+    "id": "tokorozawa__piano",
+    "municipalitySlug": "tokorozawa",
+    "itemSlug": "piano",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": false,
+    "statusLabel": "市では収集不可（専門買取・引取業者へ）",
+    "officialSummary": "所沢市では「ピアノ・電子ピアノ」は原則として通常のごみ・粗大ごみ収集の対象外（または法制度・専用回収ルート対象）です。ピアノ専門買取業者への査定依頼（電子ピアノは一部自治体で粗大ごみ可）をご利用ください。",
+    "exceptions": [],
+    "officialNote": "所沢市公式案内（所沢市環境クリーン部資源循環推進課）で最新条件をご確認ください。"
+  },
+  {
+    "id": "tokorozawa__futon-carpet",
+    "municipalitySlug": "tokorozawa",
+    "itemSlug": "futon-carpet",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": true,
+    "statusLabel": "所沢市の粗大ごみ・分別ルールで収集可",
+    "officialSummary": "所沢市では「布団・毛布・カーペット」は事前電話申込制（04-2951-1153）の有料収集・クリーンセンター自己搬入等の公式区分に従って処分できます。",
+    "exceptions": [],
+    "officialNote": "詳細な手数料・収集日は所沢市公式サイト（所沢市環境クリーン部資源循環推進課）で要事前確認。"
+  },
+  {
+    "id": "tokorozawa__blocks-bricks",
+    "municipalitySlug": "tokorozawa",
+    "itemSlug": "blocks-bricks",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": false,
+    "statusLabel": "市では収集不可（適正処理困難物・販売店等へ）",
+    "officialSummary": "所沢市では「ブロック・レンガ・石」は原則として通常のごみ・粗大ごみ収集の対象外（または法制度・専用回収ルート対象）です。自治体（少量可の場合あり）または建材店・不用品回収・産廃業者をご利用ください。",
+    "exceptions": [],
+    "officialNote": "所沢市公式案内（所沢市環境クリーン部資源循環推進課）で最新条件をご確認ください。"
+  },
+  {
+    "id": "tokorozawa__mobile-battery",
+    "municipalitySlug": "tokorozawa",
+    "itemSlug": "mobile-battery",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": true,
+    "statusLabel": "「小型家電製品」の日に透明袋（膨張品はクリーンセンターへ）",
+    "officialSummary": "所沢市ではリチウムイオン電池・モバイルバッテリーを「小型家電製品」の日に他製品と分けて無色透明袋で出せます。膨張・変形・破損しているものは東部または西部クリーンセンターへ直接持ち込んでください。",
+    "exceptions": [
+      "家電量販店等のリサイクル協力店回収ボックスも利用可能です。"
+    ],
+    "officialNote": "通常の可燃・不燃ごみには絶対に混ぜないでください。"
+  },
+  {
+    "id": "tokorozawa__stove-heater-konro",
+    "municipalitySlug": "tokorozawa",
+    "itemSlug": "stove-heater-konro",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": true,
+    "statusLabel": "所沢市の粗大ごみ・分別ルールで収集可",
+    "officialSummary": "所沢市では「石油ストーブ・ファンヒーター・ガスコンロ」は事前電話申込制（04-2951-1153）の有料収集・クリーンセンター自己搬入等の公式区分に従って処分できます。",
+    "exceptions": [
+      "石油ストーブ・ファンヒーターは必ず灯油と乾電池を完全に抜いて出してください。"
+    ],
+    "officialNote": "詳細な手数料・収集日は所沢市公式サイト（所沢市環境クリーン部資源循環推進課）で要事前確認。"
+  },
+  {
+    "id": "tokorozawa__large-furniture",
+    "municipalitySlug": "tokorozawa",
+    "itemSlug": "large-furniture",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": true,
+    "statusLabel": "所沢市の粗大ごみ・分別ルールで収集可",
+    "officialSummary": "所沢市では「ソファ・タンス・ベッドフレーム（大型家具）」は事前電話申込制（04-2951-1153）の有料収集・クリーンセンター自己搬入等の公式区分に従って処分できます。",
+    "exceptions": [],
+    "officialNote": "詳細な手数料・収集日は所沢市公式サイト（所沢市環境クリーン部資源循環推進課）で要事前確認。"
+  },
+  {
+    "id": "tokorozawa__suitcase",
+    "municipalitySlug": "tokorozawa",
+    "itemSlug": "suitcase",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": true,
+    "statusLabel": "所沢市の粗大ごみ・分別ルールで収集可",
+    "officialSummary": "所沢市では「スーツケース・キャリーバッグ」は事前電話申込制（04-2951-1153）の有料収集・クリーンセンター自己搬入等の公式区分に従って処分できます。",
+    "exceptions": [],
+    "officialNote": "詳細な手数料・収集日は所沢市公式サイト（所沢市環境クリーン部資源循環推進課）で要事前確認。"
+  },
+  {
+    "id": "tokorozawa__kerosene-paint-oil",
+    "municipalitySlug": "tokorozawa",
+    "itemSlug": "kerosene-paint-oil",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": false,
+    "statusLabel": "灯油・塗料は市で収集不可（廃食用油は要確認）",
+    "officialSummary": "所沢市では「灯油・ペンキ（塗料）・廃油」は原則として通常のごみ・粗大ごみ収集の対象外（または法制度・専用回収ルート対象）です。灯油・エンジンオイルはガソリンスタンドや販売店へ相談（塗料は固化・乾燥の自治体ルール要確認）をご利用ください。",
+    "exceptions": [],
+    "officialNote": "所沢市公式案内（所沢市環境クリーン部資源循環推進課）で最新条件をご確認ください。"
+  },
+  {
+    "id": "tokorozawa__childseat-stroller",
+    "municipalitySlug": "tokorozawa",
+    "itemSlug": "childseat-stroller",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": true,
+    "statusLabel": "所沢市の粗大ごみ・分別ルールで収集可",
+    "officialSummary": "所沢市では「チャイルドシート・ベビーカー」は事前電話申込制（04-2951-1153）の有料収集・クリーンセンター自己搬入等の公式区分に従って処分できます。",
+    "exceptions": [],
+    "officialNote": "詳細な手数料・収集日は所沢市公式サイト（所沢市環境クリーン部資源循環推進課）で要事前確認。"
+  },
+  {
+    "id": "tokorozawa__kitchen-metal",
+    "municipalitySlug": "tokorozawa",
+    "itemSlug": "kitchen-metal",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": true,
+    "statusLabel": "「破砕ごみ類」（透明・半透明袋）",
+    "officialSummary": "所沢市ではフライパン・鍋等は「破砕ごみ類」として無色透明または白色半透明の袋に入れて集積所へ出します。充電式電池やスプレー缶は絶対に混ぜないでください。",
+    "exceptions": [
+      "大型で破砕ごみに入らないものは粗大ごみ受付センターへご相談ください。"
+    ],
+    "officialNote": "刃物は紙等で包んで安全に出してください。"
+  },
+  {
+    "id": "tokorozawa__daily-goods",
+    "municipalitySlug": "tokorozawa",
+    "itemSlug": "daily-goods",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": true,
+    "statusLabel": "所沢市の粗大ごみ・分別ルールで収集可",
+    "officialSummary": "所沢市では「傘・衣装ケース・照明器具・鏡」は事前電話申込制（04-2951-1153）の有料収集・クリーンセンター自己搬入等の公式区分に従って処分できます。",
+    "exceptions": [],
+    "officialNote": "詳細な手数料・収集日は所沢市公式サイト（所沢市環境クリーン部資源循環推進課）で要事前確認。"
+  },
+  {
+    "id": "koshigaya__gardening-soil",
+    "municipalitySlug": "koshigaya",
+    "itemSlug": "gardening-soil",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": false,
+    "statusLabel": "市では収集不可（適正処理困難物）",
+    "officialSummary": "越谷市では土・砂・石は処理困難物に指定されており、ごみ集積所への排出や処理施設への持ち込みができません。購入店（ホームセンター等）の引き取りや専門業者をご検討ください。",
+    "exceptions": [],
+    "officialNote": "越谷市公式ごみ案内で最新ルールをご確認ください。"
+  },
+  {
+    "id": "koshigaya__home-appliances-4",
+    "municipalitySlug": "koshigaya",
+    "itemSlug": "home-appliances-4",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": false,
+    "statusLabel": "市では収集不可（家電リサイクル法対象）",
+    "officialSummary": "越谷市では「大型家電（テレビ・冷蔵庫・洗濯機・エアコン／家電4品目）」は原則として通常のごみ・粗大ごみ収集の対象外（または法制度・専用回収ルート対象）です。購入・買替店舗への引き取り依頼、または郵便局でリサイクル券購入し指定引取場所へ持ち込みをご利用ください。",
+    "exceptions": [],
+    "officialNote": "越谷市公式案内（越谷市環境経済部資源循環推進課）で最新条件をご確認ください。"
+  },
+  {
+    "id": "koshigaya__batteries-spray-fluorescent",
+    "municipalitySlug": "koshigaya",
+    "itemSlug": "batteries-spray-fluorescent",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": true,
+    "statusLabel": "越谷市の粗大ごみ・分別ルールで収集可",
+    "officialSummary": "越谷市では「乾電池・スプレー缶・蛍光灯」は一辺50cm以上または10kg以上が粗大ごみ（事前予約制・直接持込可）等の公式区分に従って処分できます。",
+    "exceptions": [
+      "乾電池・スプレー缶（穴開け不要の自治体あり）・蛍光管は有害・危険ごみ等の指定区分を確認してください。"
+    ],
+    "officialNote": "詳細な手数料・収集日は越谷市公式サイト（越谷市環境経済部資源循環推進課）で要事前確認。"
+  },
+  {
+    "id": "koshigaya__small-appliances",
+    "municipalitySlug": "koshigaya",
+    "itemSlug": "small-appliances",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": true,
+    "statusLabel": "越谷市の粗大ごみ・分別ルールで収集可",
+    "officialSummary": "越谷市では「小型・中型家電（電子レンジ・炊飯器・掃除機など）」は一辺50cm以上または10kg以上が粗大ごみ（事前予約制・直接持込可）等の公式区分に従って処分できます。",
+    "exceptions": [],
+    "officialNote": "詳細な手数料・収集日は越谷市公式サイト（越谷市環境経済部資源循環推進課）で要事前確認。"
+  },
+  {
+    "id": "koshigaya__bicycle",
+    "municipalitySlug": "koshigaya",
+    "itemSlug": "bicycle",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": true,
+    "statusLabel": "越谷市の粗大ごみ・分別ルールで収集可",
+    "officialSummary": "越谷市では「自転車（電動アシスト含む）」は一辺50cm以上または10kg以上が粗大ごみ（事前予約制・直接持込可）等の公式区分に従って処分できます。",
+    "exceptions": [],
+    "officialNote": "詳細な手数料・収集日は越谷市公式サイト（越谷市環境経済部資源循環推進課）で要事前確認。"
+  },
+  {
+    "id": "koshigaya__car-battery",
+    "municipalitySlug": "koshigaya",
+    "itemSlug": "car-battery",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": false,
+    "statusLabel": "市では収集不可（販売店・カー用品店へ）",
+    "officialSummary": "越谷市では自動車用・バイク用バッテリーの収集および施設での処理を行っていません。購入店、カー用品店、ガソリンスタンドまたは専門業者へ引き取りを依頼してください。",
+    "exceptions": [],
+    "officialNote": "鉛バッテリーは発火・希硫酸漏洩の危険があるため家庭ごみに出さないでください。"
+  },
+  {
+    "id": "koshigaya__fire-extinguisher",
+    "municipalitySlug": "koshigaya",
+    "itemSlug": "fire-extinguisher",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": false,
+    "statusLabel": "市では収集不可（消火器リサイクル窓口へ）",
+    "officialSummary": "越谷市では消火器（高圧容器）の収集・施設受入を行っていません。消火器リサイクル推進センターの特定窓口・指定引取場所、またはゆうパック回収をご利用ください。",
+    "exceptions": [],
+    "officialNote": "リサイクルシール未貼付の古い消火器は窓口でシール購入が必要です。"
+  },
+  {
+    "id": "koshigaya__spring-mattress",
+    "municipalitySlug": "koshigaya",
+    "itemSlug": "spring-mattress",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": true,
+    "statusLabel": "越谷市の粗大ごみ・分別ルールで収集可",
+    "officialSummary": "越谷市では「スプリング入りマットレス」は一辺50cm以上または10kg以上が粗大ごみ（事前予約制・直接持込可）等の公式区分に従って処分できます。",
+    "exceptions": [],
+    "officialNote": "詳細な手数料・収集日は越谷市公式サイト（越谷市環境経済部資源循環推進課）で要事前確認。"
+  },
+  {
+    "id": "koshigaya__fireproof-safe",
+    "municipalitySlug": "koshigaya",
+    "itemSlug": "fireproof-safe",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": false,
+    "statusLabel": "市では収集不可（販売店・専門回収業者へ）",
+    "officialSummary": "越谷市では「耐火金庫」は原則として通常のごみ・粗大ごみ収集の対象外（または法制度・専用回収ルート対象）です。金庫専門業者または重量物対応の不用品回収業者をご利用ください。",
+    "exceptions": [],
+    "officialNote": "越谷市公式案内（越谷市環境経済部資源循環推進課）で最新条件をご確認ください。"
+  },
+  {
+    "id": "koshigaya__tires",
+    "municipalitySlug": "koshigaya",
+    "itemSlug": "tires",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": false,
+    "statusLabel": "市では収集不可（適正処理困難物・販売店等へ）",
+    "officialSummary": "越谷市では「タイヤ（ホイール付き含む）」は原則として通常のごみ・粗大ごみ収集の対象外（または法制度・専用回収ルート対象）です。カー用品店・ガソリンスタンド（有料処分）またはタイヤ買取をご利用ください。",
+    "exceptions": [],
+    "officialNote": "越谷市公式案内（越谷市環境経済部資源循環推進課）で最新条件をご確認ください。"
+  },
+  {
+    "id": "koshigaya__motorcycle",
+    "municipalitySlug": "koshigaya",
+    "itemSlug": "motorcycle",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": false,
+    "statusLabel": "市では収集不可（廃棄二輪車取扱店等へ）",
+    "officialSummary": "越谷市では「バイク・原付」は原則として通常のごみ・粗大ごみ収集の対象外（または法制度・専用回収ルート対象）です。二輪車リサイクル指定引取場所への持ち込み、またはバイク出張買取・無料回収をご利用ください。",
+    "exceptions": [],
+    "officialNote": "越谷市公式案内（越谷市環境経済部資源循環推進課）で最新条件をご確認ください。"
+  },
+  {
+    "id": "koshigaya__pc-small-appliances",
+    "municipalitySlug": "koshigaya",
+    "itemSlug": "pc-small-appliances",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": false,
+    "statusLabel": "小型家電回収／メーカー・宅配回収（リネット等）",
+    "officialSummary": "越谷市では「パソコン・小型家電」は原則として通常のごみ・粗大ごみ収集の対象外（または法制度・専用回収ルート対象）です。認定事業者（リネットジャパン等）の宅配無料回収または自治体回収ボックスをご利用ください。",
+    "exceptions": [
+      "越谷市の小型家電回収ボックス（サイズ規定あり）や、宅配回収サービス（リネットジャパン等）が利用可能です（要事前確認）。"
+    ],
+    "officialNote": "越谷市公式案内（越谷市環境経済部資源循環推進課）で最新条件をご確認ください。"
+  },
+  {
+    "id": "koshigaya__piano",
+    "municipalitySlug": "koshigaya",
+    "itemSlug": "piano",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": false,
+    "statusLabel": "市では収集不可（専門買取・引取業者へ）",
+    "officialSummary": "越谷市では「ピアノ・電子ピアノ」は原則として通常のごみ・粗大ごみ収集の対象外（または法制度・専用回収ルート対象）です。ピアノ専門買取業者への査定依頼（電子ピアノは一部自治体で粗大ごみ可）をご利用ください。",
+    "exceptions": [],
+    "officialNote": "越谷市公式案内（越谷市環境経済部資源循環推進課）で最新条件をご確認ください。"
+  },
+  {
+    "id": "koshigaya__futon-carpet",
+    "municipalitySlug": "koshigaya",
+    "itemSlug": "futon-carpet",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": true,
+    "statusLabel": "越谷市の粗大ごみ・分別ルールで収集可",
+    "officialSummary": "越谷市では「布団・毛布・カーペット」は一辺50cm以上または10kg以上が粗大ごみ（事前予約制・直接持込可）等の公式区分に従って処分できます。",
+    "exceptions": [],
+    "officialNote": "詳細な手数料・収集日は越谷市公式サイト（越谷市環境経済部資源循環推進課）で要事前確認。"
+  },
+  {
+    "id": "koshigaya__blocks-bricks",
+    "municipalitySlug": "koshigaya",
+    "itemSlug": "blocks-bricks",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": false,
+    "statusLabel": "市では収集不可（適正処理困難物・販売店等へ）",
+    "officialSummary": "越谷市では「ブロック・レンガ・石」は原則として通常のごみ・粗大ごみ収集の対象外（または法制度・専用回収ルート対象）です。自治体（少量可の場合あり）または建材店・不用品回収・産廃業者をご利用ください。",
+    "exceptions": [],
+    "officialNote": "越谷市公式案内（越谷市環境経済部資源循環推進課）で最新条件をご確認ください。"
+  },
+  {
+    "id": "koshigaya__mobile-battery",
+    "municipalitySlug": "koshigaya",
+    "itemSlug": "mobile-battery",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": false,
+    "statusLabel": "協力店回収ボックスまたは市指定方法（要事前確認）",
+    "officialSummary": "越谷市ではモバイルバッテリー等の充電式電池は通常の可燃・不燃ごみに出せません。家電量販店・ホームセンター等のJBRCリサイクル協力店回収ボックス、または越谷市の有害・拠点回収ルールに従って出してください。",
+    "exceptions": [
+      "膨張・破損したバッテリーは協力店回収ボックスに入れられないため、市の環境センター・担当窓口へご相談ください。"
+    ],
+    "officialNote": "越谷市公式案内で最新の回収場所・出し方をご確認ください。"
+  },
+  {
+    "id": "koshigaya__stove-heater-konro",
+    "municipalitySlug": "koshigaya",
+    "itemSlug": "stove-heater-konro",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": true,
+    "statusLabel": "越谷市の粗大ごみ・分別ルールで収集可",
+    "officialSummary": "越谷市では「石油ストーブ・ファンヒーター・ガスコンロ」は一辺50cm以上または10kg以上が粗大ごみ（事前予約制・直接持込可）等の公式区分に従って処分できます。",
+    "exceptions": [
+      "石油ストーブ・ファンヒーターは必ず灯油と乾電池を完全に抜いて出してください。"
+    ],
+    "officialNote": "詳細な手数料・収集日は越谷市公式サイト（越谷市環境経済部資源循環推進課）で要事前確認。"
+  },
+  {
+    "id": "koshigaya__large-furniture",
+    "municipalitySlug": "koshigaya",
+    "itemSlug": "large-furniture",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": true,
+    "statusLabel": "越谷市の粗大ごみ・分別ルールで収集可",
+    "officialSummary": "越谷市では「ソファ・タンス・ベッドフレーム（大型家具）」は一辺50cm以上または10kg以上が粗大ごみ（事前予約制・直接持込可）等の公式区分に従って処分できます。",
+    "exceptions": [],
+    "officialNote": "詳細な手数料・収集日は越谷市公式サイト（越谷市環境経済部資源循環推進課）で要事前確認。"
+  },
+  {
+    "id": "koshigaya__suitcase",
+    "municipalitySlug": "koshigaya",
+    "itemSlug": "suitcase",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": true,
+    "statusLabel": "越谷市の粗大ごみ・分別ルールで収集可",
+    "officialSummary": "越谷市では「スーツケース・キャリーバッグ」は一辺50cm以上または10kg以上が粗大ごみ（事前予約制・直接持込可）等の公式区分に従って処分できます。",
+    "exceptions": [],
+    "officialNote": "詳細な手数料・収集日は越谷市公式サイト（越谷市環境経済部資源循環推進課）で要事前確認。"
+  },
+  {
+    "id": "koshigaya__kerosene-paint-oil",
+    "municipalitySlug": "koshigaya",
+    "itemSlug": "kerosene-paint-oil",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": false,
+    "statusLabel": "灯油・塗料は市で収集不可（廃食用油は要確認）",
+    "officialSummary": "越谷市では「灯油・ペンキ（塗料）・廃油」は原則として通常のごみ・粗大ごみ収集の対象外（または法制度・専用回収ルート対象）です。灯油・エンジンオイルはガソリンスタンドや販売店へ相談（塗料は固化・乾燥の自治体ルール要確認）をご利用ください。",
+    "exceptions": [],
+    "officialNote": "越谷市公式案内（越谷市環境経済部資源循環推進課）で最新条件をご確認ください。"
+  },
+  {
+    "id": "koshigaya__childseat-stroller",
+    "municipalitySlug": "koshigaya",
+    "itemSlug": "childseat-stroller",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": true,
+    "statusLabel": "越谷市の粗大ごみ・分別ルールで収集可",
+    "officialSummary": "越谷市では「チャイルドシート・ベビーカー」は一辺50cm以上または10kg以上が粗大ごみ（事前予約制・直接持込可）等の公式区分に従って処分できます。",
+    "exceptions": [],
+    "officialNote": "詳細な手数料・収集日は越谷市公式サイト（越谷市環境経済部資源循環推進課）で要事前確認。"
+  },
+  {
+    "id": "koshigaya__kitchen-metal",
+    "municipalitySlug": "koshigaya",
+    "itemSlug": "kitchen-metal",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": true,
+    "statusLabel": "不燃ごみ（50cm・10kg未満）／粗大ごみ（50cm以上等）",
+    "officialSummary": "越谷市では一辺50cm未満・重さ10kg未満のフライパン・鍋等は「不燃ごみ（燃えないごみ）」、それを超える大型品は「粗大ごみ（事前予約制）」として収集しています。",
+    "exceptions": [
+      "包丁等の刃物は新聞紙・厚紙等で包み「キケン」等の表示をして出してください。"
+    ],
+    "officialNote": "越谷市公式ごみカレンダーで収集曜日・指定袋を確認してください。"
+  },
+  {
+    "id": "koshigaya__daily-goods",
+    "municipalitySlug": "koshigaya",
+    "itemSlug": "daily-goods",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": true,
+    "statusLabel": "越谷市の粗大ごみ・分別ルールで収集可",
+    "officialSummary": "越谷市では「傘・衣装ケース・照明器具・鏡」は一辺50cm以上または10kg以上が粗大ごみ（事前予約制・直接持込可）等の公式区分に従って処分できます。",
+    "exceptions": [],
+    "officialNote": "詳細な手数料・収集日は越谷市公式サイト（越谷市環境経済部資源循環推進課）で要事前確認。"
+  },
+  {
+    "id": "soka__gardening-soil",
+    "municipalitySlug": "soka",
+    "itemSlug": "gardening-soil",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": false,
+    "statusLabel": "市では収集不可（適正処理困難物）",
+    "officialSummary": "草加市では土・砂・石は処理困難物に指定されており、ごみ集積所への排出や処理施設への持ち込みができません。購入店（ホームセンター等）の引き取りや専門業者をご検討ください。",
+    "exceptions": [],
+    "officialNote": "草加市公式ごみ案内で最新ルールをご確認ください。"
+  },
+  {
+    "id": "soka__home-appliances-4",
+    "municipalitySlug": "soka",
+    "itemSlug": "home-appliances-4",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": false,
+    "statusLabel": "市では収集不可（家電リサイクル法対象）",
+    "officialSummary": "草加市では「大型家電（テレビ・冷蔵庫・洗濯機・エアコン／家電4品目）」は原則として通常のごみ・粗大ごみ収集の対象外（または法制度・専用回収ルート対象）です。購入・買替店舗への引き取り依頼、または郵便局でリサイクル券購入し指定引取場所へ持ち込みをご利用ください。",
+    "exceptions": [],
+    "officialNote": "草加市公式案内（草加市環境業務センター（廃棄物資源課））で最新条件をご確認ください。"
+  },
+  {
+    "id": "soka__batteries-spray-fluorescent",
+    "municipalitySlug": "soka",
+    "itemSlug": "batteries-spray-fluorescent",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": true,
+    "statusLabel": "草加市の粗大ごみ・分別ルールで収集可",
+    "officialSummary": "草加市では「乾電池・スプレー缶・蛍光灯」は一辺50cm以上または10kg以上が粗大ごみ（事前予約制・直接持込可）等の公式区分に従って処分できます。",
+    "exceptions": [
+      "乾電池・スプレー缶（穴開け不要の自治体あり）・蛍光管は有害・危険ごみ等の指定区分を確認してください。"
+    ],
+    "officialNote": "詳細な手数料・収集日は草加市公式サイト（草加市環境業務センター（廃棄物資源課））で要事前確認。"
+  },
+  {
+    "id": "soka__small-appliances",
+    "municipalitySlug": "soka",
+    "itemSlug": "small-appliances",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": true,
+    "statusLabel": "草加市の粗大ごみ・分別ルールで収集可",
+    "officialSummary": "草加市では「小型・中型家電（電子レンジ・炊飯器・掃除機など）」は一辺50cm以上または10kg以上が粗大ごみ（事前予約制・直接持込可）等の公式区分に従って処分できます。",
+    "exceptions": [],
+    "officialNote": "詳細な手数料・収集日は草加市公式サイト（草加市環境業務センター（廃棄物資源課））で要事前確認。"
+  },
+  {
+    "id": "soka__bicycle",
+    "municipalitySlug": "soka",
+    "itemSlug": "bicycle",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": true,
+    "statusLabel": "草加市の粗大ごみ・分別ルールで収集可",
+    "officialSummary": "草加市では「自転車（電動アシスト含む）」は一辺50cm以上または10kg以上が粗大ごみ（事前予約制・直接持込可）等の公式区分に従って処分できます。",
+    "exceptions": [],
+    "officialNote": "詳細な手数料・収集日は草加市公式サイト（草加市環境業務センター（廃棄物資源課））で要事前確認。"
+  },
+  {
+    "id": "soka__car-battery",
+    "municipalitySlug": "soka",
+    "itemSlug": "car-battery",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": false,
+    "statusLabel": "市では収集不可（販売店・カー用品店へ）",
+    "officialSummary": "草加市では自動車用・バイク用バッテリーの収集および施設での処理を行っていません。購入店、カー用品店、ガソリンスタンドまたは専門業者へ引き取りを依頼してください。",
+    "exceptions": [],
+    "officialNote": "鉛バッテリーは発火・希硫酸漏洩の危険があるため家庭ごみに出さないでください。"
+  },
+  {
+    "id": "soka__fire-extinguisher",
+    "municipalitySlug": "soka",
+    "itemSlug": "fire-extinguisher",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": false,
+    "statusLabel": "市では収集不可（消火器リサイクル窓口へ）",
+    "officialSummary": "草加市では消火器（高圧容器）の収集・施設受入を行っていません。消火器リサイクル推進センターの特定窓口・指定引取場所、またはゆうパック回収をご利用ください。",
+    "exceptions": [],
+    "officialNote": "リサイクルシール未貼付の古い消火器は窓口でシール購入が必要です。"
+  },
+  {
+    "id": "soka__spring-mattress",
+    "municipalitySlug": "soka",
+    "itemSlug": "spring-mattress",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": true,
+    "statusLabel": "草加市の粗大ごみ・分別ルールで収集可",
+    "officialSummary": "草加市では「スプリング入りマットレス」は一辺50cm以上または10kg以上が粗大ごみ（事前予約制・直接持込可）等の公式区分に従って処分できます。",
+    "exceptions": [],
+    "officialNote": "詳細な手数料・収集日は草加市公式サイト（草加市環境業務センター（廃棄物資源課））で要事前確認。"
+  },
+  {
+    "id": "soka__fireproof-safe",
+    "municipalitySlug": "soka",
+    "itemSlug": "fireproof-safe",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": false,
+    "statusLabel": "市では収集不可（販売店・専門回収業者へ）",
+    "officialSummary": "草加市では「耐火金庫」は原則として通常のごみ・粗大ごみ収集の対象外（または法制度・専用回収ルート対象）です。金庫専門業者または重量物対応の不用品回収業者をご利用ください。",
+    "exceptions": [],
+    "officialNote": "草加市公式案内（草加市環境業務センター（廃棄物資源課））で最新条件をご確認ください。"
+  },
+  {
+    "id": "soka__tires",
+    "municipalitySlug": "soka",
+    "itemSlug": "tires",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": false,
+    "statusLabel": "市では収集不可（適正処理困難物・販売店等へ）",
+    "officialSummary": "草加市では「タイヤ（ホイール付き含む）」は原則として通常のごみ・粗大ごみ収集の対象外（または法制度・専用回収ルート対象）です。カー用品店・ガソリンスタンド（有料処分）またはタイヤ買取をご利用ください。",
+    "exceptions": [],
+    "officialNote": "草加市公式案内（草加市環境業務センター（廃棄物資源課））で最新条件をご確認ください。"
+  },
+  {
+    "id": "soka__motorcycle",
+    "municipalitySlug": "soka",
+    "itemSlug": "motorcycle",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": false,
+    "statusLabel": "市では収集不可（廃棄二輪車取扱店等へ）",
+    "officialSummary": "草加市では「バイク・原付」は原則として通常のごみ・粗大ごみ収集の対象外（または法制度・専用回収ルート対象）です。二輪車リサイクル指定引取場所への持ち込み、またはバイク出張買取・無料回収をご利用ください。",
+    "exceptions": [],
+    "officialNote": "草加市公式案内（草加市環境業務センター（廃棄物資源課））で最新条件をご確認ください。"
+  },
+  {
+    "id": "soka__pc-small-appliances",
+    "municipalitySlug": "soka",
+    "itemSlug": "pc-small-appliances",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": false,
+    "statusLabel": "小型家電回収／メーカー・宅配回収（リネット等）",
+    "officialSummary": "草加市では「パソコン・小型家電」は原則として通常のごみ・粗大ごみ収集の対象外（または法制度・専用回収ルート対象）です。認定事業者（リネットジャパン等）の宅配無料回収または自治体回収ボックスをご利用ください。",
+    "exceptions": [
+      "草加市の小型家電回収ボックス（サイズ規定あり）や、宅配回収サービス（リネットジャパン等）が利用可能です（要事前確認）。"
+    ],
+    "officialNote": "草加市公式案内（草加市環境業務センター（廃棄物資源課））で最新条件をご確認ください。"
+  },
+  {
+    "id": "soka__piano",
+    "municipalitySlug": "soka",
+    "itemSlug": "piano",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": false,
+    "statusLabel": "市では収集不可（専門買取・引取業者へ）",
+    "officialSummary": "草加市では「ピアノ・電子ピアノ」は原則として通常のごみ・粗大ごみ収集の対象外（または法制度・専用回収ルート対象）です。ピアノ専門買取業者への査定依頼（電子ピアノは一部自治体で粗大ごみ可）をご利用ください。",
+    "exceptions": [],
+    "officialNote": "草加市公式案内（草加市環境業務センター（廃棄物資源課））で最新条件をご確認ください。"
+  },
+  {
+    "id": "soka__futon-carpet",
+    "municipalitySlug": "soka",
+    "itemSlug": "futon-carpet",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": true,
+    "statusLabel": "草加市の粗大ごみ・分別ルールで収集可",
+    "officialSummary": "草加市では「布団・毛布・カーペット」は一辺50cm以上または10kg以上が粗大ごみ（事前予約制・直接持込可）等の公式区分に従って処分できます。",
+    "exceptions": [],
+    "officialNote": "詳細な手数料・収集日は草加市公式サイト（草加市環境業務センター（廃棄物資源課））で要事前確認。"
+  },
+  {
+    "id": "soka__blocks-bricks",
+    "municipalitySlug": "soka",
+    "itemSlug": "blocks-bricks",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": false,
+    "statusLabel": "市では収集不可（適正処理困難物・販売店等へ）",
+    "officialSummary": "草加市では「ブロック・レンガ・石」は原則として通常のごみ・粗大ごみ収集の対象外（または法制度・専用回収ルート対象）です。自治体（少量可の場合あり）または建材店・不用品回収・産廃業者をご利用ください。",
+    "exceptions": [],
+    "officialNote": "草加市公式案内（草加市環境業務センター（廃棄物資源課））で最新条件をご確認ください。"
+  },
+  {
+    "id": "soka__mobile-battery",
+    "municipalitySlug": "soka",
+    "itemSlug": "mobile-battery",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": false,
+    "statusLabel": "協力店回収ボックスまたは市指定方法（要事前確認）",
+    "officialSummary": "草加市ではモバイルバッテリー等の充電式電池は通常の可燃・不燃ごみに出せません。家電量販店・ホームセンター等のJBRCリサイクル協力店回収ボックス、または草加市の有害・拠点回収ルールに従って出してください。",
+    "exceptions": [
+      "膨張・破損したバッテリーは協力店回収ボックスに入れられないため、市の環境センター・担当窓口へご相談ください。"
+    ],
+    "officialNote": "草加市公式案内で最新の回収場所・出し方をご確認ください。"
+  },
+  {
+    "id": "soka__stove-heater-konro",
+    "municipalitySlug": "soka",
+    "itemSlug": "stove-heater-konro",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": true,
+    "statusLabel": "草加市の粗大ごみ・分別ルールで収集可",
+    "officialSummary": "草加市では「石油ストーブ・ファンヒーター・ガスコンロ」は一辺50cm以上または10kg以上が粗大ごみ（事前予約制・直接持込可）等の公式区分に従って処分できます。",
+    "exceptions": [
+      "石油ストーブ・ファンヒーターは必ず灯油と乾電池を完全に抜いて出してください。"
+    ],
+    "officialNote": "詳細な手数料・収集日は草加市公式サイト（草加市環境業務センター（廃棄物資源課））で要事前確認。"
+  },
+  {
+    "id": "soka__large-furniture",
+    "municipalitySlug": "soka",
+    "itemSlug": "large-furniture",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": true,
+    "statusLabel": "草加市の粗大ごみ・分別ルールで収集可",
+    "officialSummary": "草加市では「ソファ・タンス・ベッドフレーム（大型家具）」は一辺50cm以上または10kg以上が粗大ごみ（事前予約制・直接持込可）等の公式区分に従って処分できます。",
+    "exceptions": [],
+    "officialNote": "詳細な手数料・収集日は草加市公式サイト（草加市環境業務センター（廃棄物資源課））で要事前確認。"
+  },
+  {
+    "id": "soka__suitcase",
+    "municipalitySlug": "soka",
+    "itemSlug": "suitcase",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": true,
+    "statusLabel": "草加市の粗大ごみ・分別ルールで収集可",
+    "officialSummary": "草加市では「スーツケース・キャリーバッグ」は一辺50cm以上または10kg以上が粗大ごみ（事前予約制・直接持込可）等の公式区分に従って処分できます。",
+    "exceptions": [],
+    "officialNote": "詳細な手数料・収集日は草加市公式サイト（草加市環境業務センター（廃棄物資源課））で要事前確認。"
+  },
+  {
+    "id": "soka__kerosene-paint-oil",
+    "municipalitySlug": "soka",
+    "itemSlug": "kerosene-paint-oil",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": false,
+    "statusLabel": "灯油・塗料は市で収集不可（廃食用油は要確認）",
+    "officialSummary": "草加市では「灯油・ペンキ（塗料）・廃油」は原則として通常のごみ・粗大ごみ収集の対象外（または法制度・専用回収ルート対象）です。灯油・エンジンオイルはガソリンスタンドや販売店へ相談（塗料は固化・乾燥の自治体ルール要確認）をご利用ください。",
+    "exceptions": [],
+    "officialNote": "草加市公式案内（草加市環境業務センター（廃棄物資源課））で最新条件をご確認ください。"
+  },
+  {
+    "id": "soka__childseat-stroller",
+    "municipalitySlug": "soka",
+    "itemSlug": "childseat-stroller",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": true,
+    "statusLabel": "草加市の粗大ごみ・分別ルールで収集可",
+    "officialSummary": "草加市では「チャイルドシート・ベビーカー」は一辺50cm以上または10kg以上が粗大ごみ（事前予約制・直接持込可）等の公式区分に従って処分できます。",
+    "exceptions": [],
+    "officialNote": "詳細な手数料・収集日は草加市公式サイト（草加市環境業務センター（廃棄物資源課））で要事前確認。"
+  },
+  {
+    "id": "soka__kitchen-metal",
+    "municipalitySlug": "soka",
+    "itemSlug": "kitchen-metal",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": true,
+    "statusLabel": "不燃ごみ（50cm・10kg未満）／粗大ごみ（50cm以上等）",
+    "officialSummary": "草加市では一辺50cm未満・重さ10kg未満のフライパン・鍋等は「不燃ごみ（燃えないごみ）」、それを超える大型品は「粗大ごみ（事前予約制）」として収集しています。",
+    "exceptions": [
+      "包丁等の刃物は新聞紙・厚紙等で包み「キケン」等の表示をして出してください。"
+    ],
+    "officialNote": "草加市公式ごみカレンダーで収集曜日・指定袋を確認してください。"
+  },
+  {
+    "id": "soka__daily-goods",
+    "municipalitySlug": "soka",
+    "itemSlug": "daily-goods",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": true,
+    "statusLabel": "草加市の粗大ごみ・分別ルールで収集可",
+    "officialSummary": "草加市では「傘・衣装ケース・照明器具・鏡」は一辺50cm以上または10kg以上が粗大ごみ（事前予約制・直接持込可）等の公式区分に従って処分できます。",
+    "exceptions": [],
+    "officialNote": "詳細な手数料・収集日は草加市公式サイト（草加市環境業務センター（廃棄物資源課））で要事前確認。"
   }
 ]

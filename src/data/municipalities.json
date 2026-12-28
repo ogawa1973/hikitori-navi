@@ -853,5 +853,59 @@
     "officialWastePortal": "https://www.vill.ogasawara.tokyo.jp/kurashi/gomi/",
     "department": "環境課（父島クリーンセンター 04998-2-2894／母島支所 04998-3-2111）",
     "phone": "04998-2-2270"
+  },
+  {
+    "slug": "saitama",
+    "name": "さいたま市",
+    "prefecture": "埼玉県",
+    "populationNote": "政令指定都市（約135万人・10区）",
+    "officialWastePortal": "https://www.city.saitama.lg.jp/001/006/010/index.html",
+    "department": "さいたま市環境局資源循環推進部（ごみ持込みコールセンター）",
+    "phone": "050-3033-8229（直接持込み予約）／各区くらし応援室"
+  },
+  {
+    "slug": "kawaguchi",
+    "name": "川口市",
+    "prefecture": "埼玉県",
+    "populationNote": "中核市・県南エリア（約60万人）",
+    "officialWastePortal": "https://www.city.kawaguchi.lg.jp/soshiki/01100/030/gomi_recycle/index.html",
+    "department": "川口市環境部収集業務課・資源循環課",
+    "phone": "048-251-1111（粗大ごみ受付）／048-228-5370（資源循環課）"
+  },
+  {
+    "slug": "kawagoe",
+    "name": "川越市",
+    "prefecture": "埼玉県",
+    "populationNote": "中核市・県西エリア（約35万人）",
+    "officialWastePortal": "https://www.city.kawagoe.saitama.jp/kurashi/gomi/index.html",
+    "department": "川越市環境部資源循環推進課・東清掃センター",
+    "phone": "049-239-5056（粗大ごみ予約専用）"
+  },
+  {
+    "slug": "tokorozawa",
+    "name": "所沢市",
+    "prefecture": "埼玉県",
+    "populationNote": "施行時特例市・県西エリア（約34万人）",
+    "officialWastePortal": "https://www.city.tokorozawa.saitama.jp/kurashi/gomi/",
+    "department": "所沢市環境クリーン部資源循環推進課",
+    "phone": "04-2951-1153（粗大ごみ受付）／04-2998-9146（資源循環推進課）"
+  },
+  {
+    "slug": "koshigaya",
+    "name": "越谷市",
+    "prefecture": "埼玉県",
+    "populationNote": "中核市・県東エリア（約34万人）",
+    "officialWastePortal": "https://www.city.koshigaya.saitama.jp/kurashi_shisei/kurashi/gomi_recycle/",
+    "department": "越谷市環境経済部資源循環推進課",
+    "phone": "048-973-5300（粗大ごみ予約）／048-963-9181（資源循環推進課）"
+  },
+  {
+    "slug": "soka",
+    "name": "草加市",
+    "prefecture": "埼玉県",
+    "populationNote": "施行時特例市・県東エリア（約25万人）",
+    "officialWastePortal": "https://www.city.soka.saitama.jp/li/040/010/index.html",
+    "department": "草加市環境業務センター（廃棄物資源課）",
+    "phone": "048-931-5374（粗大ごみ受付）／048-931-3972（環境業務センター）"
   }
 ]
