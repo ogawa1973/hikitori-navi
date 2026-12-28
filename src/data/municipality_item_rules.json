@@ -28087,5 +28087,1575 @@
     "officialSummary": "草加市では「傘・衣装ケース・照明器具・鏡」は一辺50cm以上または10kg以上が粗大ごみ（事前予約制・直接持込可）等の公式区分に従って処分できます。",
     "exceptions": [],
     "officialNote": "詳細な手数料・収集日は草加市公式サイト（草加市環境業務センター（廃棄物資源課））で要事前確認。"
+  },
+  {
+    "id": "kasukabe__gardening-soil",
+    "municipalitySlug": "kasukabe",
+    "itemSlug": "gardening-soil",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": false,
+    "statusLabel": "市では収集・持込不可（処理困難物）",
+    "officialSummary": "春日部市では「園芸用の土・砂」は処理困難物に指定されており、集積所への排出や清掃センター等への自己搬入はできません。購入店（ホームセンター等）の引き取りや専門業者へご相談ください。",
+    "exceptions": [],
+    "officialNote": "春日部市公式サイトのごみ分別案内をご確認ください。"
+  },
+  {
+    "id": "kasukabe__home-appliances-4",
+    "municipalitySlug": "kasukabe",
+    "itemSlug": "home-appliances-4",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": false,
+    "statusLabel": "市では収集不可（家電リサイクル法対象）",
+    "officialSummary": "春日部市では「大型家電（テレビ・冷蔵庫・洗濯機・エアコン／家電4品目）」は原則として通常の集積所や粗大ごみ収集の対象外（または法制度・専用回収ルート対象）です。購入・買替店舗への引き取り依頼、または郵便局でリサイクル券購入し指定引取場所へ持ち込みをご利用ください。",
+    "exceptions": [],
+    "officialNote": "春日部市公式案内（春日部市環境センター（粗大ごみ受付コールセンター））で最新条件をご確認ください。"
+  },
+  {
+    "id": "kasukabe__batteries-spray-fluorescent",
+    "municipalitySlug": "kasukabe",
+    "itemSlug": "batteries-spray-fluorescent",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": true,
+    "statusLabel": "春日部市の粗大ごみ（戸別収集・自己搬入）等で収集可",
+    "officialSummary": "春日部市では「乾電池・スプレー缶・蛍光灯」を自治体の粗大ごみ（戸別収集または処理施設への自己搬入）や該当分別区分で処分できます。",
+    "exceptions": [],
+    "officialNote": "詳細な手数料・搬入条件は春日部市公式ページ（048-734-3196（粗大・分別）／048-734-2111（環境センター））で要事前確認。"
+  },
+  {
+    "id": "kasukabe__small-appliances",
+    "municipalitySlug": "kasukabe",
+    "itemSlug": "small-appliances",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": true,
+    "statusLabel": "春日部市の粗大ごみ（戸別収集・自己搬入）等で収集可",
+    "officialSummary": "春日部市では「小型・中型家電（電子レンジ・炊飯器・掃除機など）」を自治体の粗大ごみ（戸別収集または処理施設への自己搬入）や該当分別区分で処分できます。",
+    "exceptions": [],
+    "officialNote": "詳細な手数料・搬入条件は春日部市公式ページ（048-734-3196（粗大・分別）／048-734-2111（環境センター））で要事前確認。"
+  },
+  {
+    "id": "kasukabe__bicycle",
+    "municipalitySlug": "kasukabe",
+    "itemSlug": "bicycle",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": true,
+    "statusLabel": "春日部市の粗大ごみ（戸別収集・自己搬入）等で収集可",
+    "officialSummary": "春日部市では「自転車（電動アシスト含む）」を自治体の粗大ごみ（戸別収集または処理施設への自己搬入）や該当分別区分で処分できます。",
+    "exceptions": [],
+    "officialNote": "詳細な手数料・搬入条件は春日部市公式ページ（048-734-3196（粗大・分別）／048-734-2111（環境センター））で要事前確認。"
+  },
+  {
+    "id": "kasukabe__car-battery",
+    "municipalitySlug": "kasukabe",
+    "itemSlug": "car-battery",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": false,
+    "statusLabel": "市では収集・持込不可（販売店・カー用品店へ）",
+    "officialSummary": "春日部市では自動車用・バイク用バッテリーの収集および施設処理を行っていません。購入店、カー用品店、ガソリンスタンド、専門業者へ引き取りを依頼してください。",
+    "exceptions": [],
+    "officialNote": "危険物・処理困難物のため一般ごみには出せません。"
+  },
+  {
+    "id": "kasukabe__fire-extinguisher",
+    "municipalitySlug": "kasukabe",
+    "itemSlug": "fire-extinguisher",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": false,
+    "statusLabel": "市では収集・持込不可（消火器リサイクル窓口へ）",
+    "officialSummary": "春日部市では消火器の収集および清掃センターでの受入を行っていません。消火器リサイクル推進センターの特定窓口・指定引取場所、またはゆうパック回収をご利用ください。",
+    "exceptions": [],
+    "officialNote": "リサイクルシール購入・貼付が必要になる場合があります。"
+  },
+  {
+    "id": "kasukabe__spring-mattress",
+    "municipalitySlug": "kasukabe",
+    "itemSlug": "spring-mattress",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": true,
+    "statusLabel": "春日部市の粗大ごみ（戸別収集・自己搬入）等で収集可",
+    "officialSummary": "春日部市では「スプリング入りマットレス」を自治体の粗大ごみ（戸別収集または処理施設への自己搬入）や該当分別区分で処分できます。",
+    "exceptions": [],
+    "officialNote": "詳細な手数料・搬入条件は春日部市公式ページ（048-734-3196（粗大・分別）／048-734-2111（環境センター））で要事前確認。"
+  },
+  {
+    "id": "kasukabe__fireproof-safe",
+    "municipalitySlug": "kasukabe",
+    "itemSlug": "fireproof-safe",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": false,
+    "statusLabel": "市では収集・持込不可（販売店・専門回収業者へ）",
+    "officialSummary": "春日部市では「耐火金庫」は原則として通常の集積所や粗大ごみ収集の対象外（または法制度・専用回収ルート対象）です。金庫専門業者または重量物対応の不用品回収業者をご利用ください。",
+    "exceptions": [],
+    "officialNote": "春日部市公式案内（春日部市環境センター（粗大ごみ受付コールセンター））で最新条件をご確認ください。"
+  },
+  {
+    "id": "kasukabe__tires",
+    "municipalitySlug": "kasukabe",
+    "itemSlug": "tires",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": false,
+    "statusLabel": "市では収集・持込不可（販売店・専門業者へ）",
+    "officialSummary": "春日部市では「タイヤ（ホイール付き含む）」は原則として通常の集積所や粗大ごみ収集の対象外（または法制度・専用回収ルート対象）です。カー用品店・ガソリンスタンド（有料処分）またはタイヤ買取をご利用ください。",
+    "exceptions": [],
+    "officialNote": "春日部市公式案内（春日部市環境センター（粗大ごみ受付コールセンター））で最新条件をご確認ください。"
+  },
+  {
+    "id": "kasukabe__motorcycle",
+    "municipalitySlug": "kasukabe",
+    "itemSlug": "motorcycle",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": false,
+    "statusLabel": "市では収集・持込不可（廃棄二輪車取扱店へ）",
+    "officialSummary": "春日部市では「バイク・原付」は原則として通常の集積所や粗大ごみ収集の対象外（または法制度・専用回収ルート対象）です。二輪車リサイクル指定引取場所への持ち込み、またはバイク出張買取・無料回収をご利用ください。",
+    "exceptions": [],
+    "officialNote": "春日部市公式案内（春日部市環境センター（粗大ごみ受付コールセンター））で最新条件をご確認ください。"
+  },
+  {
+    "id": "kasukabe__pc-small-appliances",
+    "municipalitySlug": "kasukabe",
+    "itemSlug": "pc-small-appliances",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": false,
+    "statusLabel": "小型家電回収／メーカー・宅配回収（リネット等）",
+    "officialSummary": "春日部市では「パソコン・小型家電」は原則として通常の集積所や粗大ごみ収集の対象外（または法制度・専用回収ルート対象）です。認定事業者（リネットジャパン等）の宅配無料回収または自治体回収ボックスをご利用ください。",
+    "exceptions": [
+      "春日部市の小型家電回収ボックスや宅配回収（リネットジャパン等）が利用可能な場合があります（要事前確認）。"
+    ],
+    "officialNote": "春日部市公式案内（春日部市環境センター（粗大ごみ受付コールセンター））で最新条件をご確認ください。"
+  },
+  {
+    "id": "kasukabe__piano",
+    "municipalitySlug": "kasukabe",
+    "itemSlug": "piano",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": false,
+    "statusLabel": "市では収集・持込不可（専門買取・引取業者へ）",
+    "officialSummary": "春日部市では「ピアノ・電子ピアノ」は原則として通常の集積所や粗大ごみ収集の対象外（または法制度・専用回収ルート対象）です。ピアノ専門買取業者への査定依頼（電子ピアノは一部自治体で粗大ごみ可）をご利用ください。",
+    "exceptions": [],
+    "officialNote": "春日部市公式案内（春日部市環境センター（粗大ごみ受付コールセンター））で最新条件をご確認ください。"
+  },
+  {
+    "id": "kasukabe__futon-carpet",
+    "municipalitySlug": "kasukabe",
+    "itemSlug": "futon-carpet",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": true,
+    "statusLabel": "春日部市の粗大ごみ（戸別収集・自己搬入）等で収集可",
+    "officialSummary": "春日部市では「布団・毛布・カーペット」を自治体の粗大ごみ（戸別収集または処理施設への自己搬入）や該当分別区分で処分できます。",
+    "exceptions": [],
+    "officialNote": "詳細な手数料・搬入条件は春日部市公式ページ（048-734-3196（粗大・分別）／048-734-2111（環境センター））で要事前確認。"
+  },
+  {
+    "id": "kasukabe__blocks-bricks",
+    "municipalitySlug": "kasukabe",
+    "itemSlug": "blocks-bricks",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": false,
+    "statusLabel": "市では収集・持込不可（処理困難物）",
+    "officialSummary": "春日部市では「ブロック・レンガ・石」は処理困難物に指定されており、集積所への排出や清掃センター等への自己搬入はできません。購入店（ホームセンター等）の引き取りや専門業者へご相談ください。",
+    "exceptions": [],
+    "officialNote": "春日部市公式サイトのごみ分別案内をご確認ください。"
+  },
+  {
+    "id": "kasukabe__mobile-battery",
+    "municipalitySlug": "kasukabe",
+    "itemSlug": "mobile-battery",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": true,
+    "statusLabel": "拠点回収ボックス・有害ごみ／協力店回収",
+    "officialSummary": "春日部市では小型充電式電池・モバイルバッテリーは市役所等の回収ボックス、または「有害・危険ごみ」の日の指定ルールに従って処分します。",
+    "exceptions": [
+      "膨張・破損したリチウムイオン電池は回収ボックスに入れず、市の担当窓口へご相談ください。"
+    ],
+    "officialNote": "端子部分はテープ等で絶縁してから持ち込んでください。"
+  },
+  {
+    "id": "kasukabe__stove-heater-konro",
+    "municipalitySlug": "kasukabe",
+    "itemSlug": "stove-heater-konro",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": true,
+    "statusLabel": "春日部市の粗大ごみ（戸別収集・自己搬入）等で収集可",
+    "officialSummary": "春日部市では「石油ストーブ・ファンヒーター・ガスコンロ」を自治体の粗大ごみ（戸別収集または処理施設への自己搬入）や該当分別区分で処分できます。",
+    "exceptions": [
+      "石油ストーブ・ファンヒーターは必ず灯油と乾電池を完全に抜いて出してください。"
+    ],
+    "officialNote": "詳細な手数料・搬入条件は春日部市公式ページ（048-734-3196（粗大・分別）／048-734-2111（環境センター））で要事前確認。"
+  },
+  {
+    "id": "kasukabe__large-furniture",
+    "municipalitySlug": "kasukabe",
+    "itemSlug": "large-furniture",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": true,
+    "statusLabel": "春日部市の粗大ごみ（戸別収集・自己搬入）等で収集可",
+    "officialSummary": "春日部市では「ソファ・タンス・ベッドフレーム（大型家具）」を自治体の粗大ごみ（戸別収集または処理施設への自己搬入）や該当分別区分で処分できます。",
+    "exceptions": [],
+    "officialNote": "詳細な手数料・搬入条件は春日部市公式ページ（048-734-3196（粗大・分別）／048-734-2111（環境センター））で要事前確認。"
+  },
+  {
+    "id": "kasukabe__suitcase",
+    "municipalitySlug": "kasukabe",
+    "itemSlug": "suitcase",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": true,
+    "statusLabel": "春日部市の粗大ごみ（戸別収集・自己搬入）等で収集可",
+    "officialSummary": "春日部市では「スーツケース・キャリーバッグ」を自治体の粗大ごみ（戸別収集または処理施設への自己搬入）や該当分別区分で処分できます。",
+    "exceptions": [],
+    "officialNote": "詳細な手数料・搬入条件は春日部市公式ページ（048-734-3196（粗大・分別）／048-734-2111（環境センター））で要事前確認。"
+  },
+  {
+    "id": "kasukabe__kerosene-paint-oil",
+    "municipalitySlug": "kasukabe",
+    "itemSlug": "kerosene-paint-oil",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": false,
+    "statusLabel": "灯油・塗料は市で収集不可（廃食用油は要確認）",
+    "officialSummary": "春日部市では「灯油・ペンキ（塗料）・廃油」は原則として通常の集積所や粗大ごみ収集の対象外（または法制度・専用回収ルート対象）です。灯油・エンジンオイルはガソリンスタンドや販売店へ相談（塗料は固化・乾燥の自治体ルール要確認）をご利用ください。",
+    "exceptions": [],
+    "officialNote": "春日部市公式案内（春日部市環境センター（粗大ごみ受付コールセンター））で最新条件をご確認ください。"
+  },
+  {
+    "id": "kasukabe__childseat-stroller",
+    "municipalitySlug": "kasukabe",
+    "itemSlug": "childseat-stroller",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": true,
+    "statusLabel": "春日部市の粗大ごみ（戸別収集・自己搬入）等で収集可",
+    "officialSummary": "春日部市では「チャイルドシート・ベビーカー」を自治体の粗大ごみ（戸別収集または処理施設への自己搬入）や該当分別区分で処分できます。",
+    "exceptions": [],
+    "officialNote": "詳細な手数料・搬入条件は春日部市公式ページ（048-734-3196（粗大・分別）／048-734-2111（環境センター））で要事前確認。"
+  },
+  {
+    "id": "kasukabe__kitchen-metal",
+    "municipalitySlug": "kasukabe",
+    "itemSlug": "kitchen-metal",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": true,
+    "statusLabel": "不燃ごみ（基準超は粗大ごみ）",
+    "officialSummary": "春日部市では一辺50cm未満のフライパン・鍋等は「不燃ごみ」の日に集積所へ出せます（50cmを超える大型品は粗大ごみ）。",
+    "exceptions": [
+      "包丁等の刃物は刃先を厚紙や新聞紙でしっかり包み、「包丁」「キケン」等と表示して出してください。"
+    ],
+    "officialNote": "春日部市公式ごみカレンダーで収集曜日・指定袋をご確認ください。"
+  },
+  {
+    "id": "kasukabe__daily-goods",
+    "municipalitySlug": "kasukabe",
+    "itemSlug": "daily-goods",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": true,
+    "statusLabel": "春日部市の粗大ごみ（戸別収集・自己搬入）等で収集可",
+    "officialSummary": "春日部市では「傘・衣装ケース・照明器具・鏡」を自治体の粗大ごみ（戸別収集または処理施設への自己搬入）や該当分別区分で処分できます。",
+    "exceptions": [],
+    "officialNote": "詳細な手数料・搬入条件は春日部市公式ページ（048-734-3196（粗大・分別）／048-734-2111（環境センター））で要事前確認。"
+  },
+  {
+    "id": "ageo__gardening-soil",
+    "municipalitySlug": "ageo",
+    "itemSlug": "gardening-soil",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": false,
+    "statusLabel": "市では収集・持込不可（処理困難物）",
+    "officialSummary": "上尾市では「園芸用の土・砂」は処理困難物に指定されており、集積所への排出や清掃センター等への自己搬入はできません。購入店（ホームセンター等）の引き取りや専門業者へご相談ください。",
+    "exceptions": [],
+    "officialNote": "上尾市公式サイトのごみ分別案内をご確認ください。"
+  },
+  {
+    "id": "ageo__home-appliances-4",
+    "municipalitySlug": "ageo",
+    "itemSlug": "home-appliances-4",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": false,
+    "statusLabel": "市では収集不可（家電リサイクル法対象）",
+    "officialSummary": "上尾市では「大型家電（テレビ・冷蔵庫・洗濯機・エアコン／家電4品目）」は原則として通常の集積所や粗大ごみ収集の対象外（または法制度・専用回収ルート対象）です。購入・買替店舗への引き取り依頼、または郵便局でリサイクル券購入し指定引取場所へ持ち込みをご利用ください。",
+    "exceptions": [],
+    "officialNote": "上尾市公式案内（上尾市西貝塚環境センター）で最新条件をご確認ください。"
+  },
+  {
+    "id": "ageo__batteries-spray-fluorescent",
+    "municipalitySlug": "ageo",
+    "itemSlug": "batteries-spray-fluorescent",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": true,
+    "statusLabel": "上尾市の粗大ごみ（戸別収集・自己搬入）等で収集可",
+    "officialSummary": "上尾市では「乾電池・スプレー缶・蛍光灯」を自治体の粗大ごみ（戸別収集または処理施設への自己搬入）や該当分別区分で処分できます。",
+    "exceptions": [],
+    "officialNote": "詳細な手数料・搬入条件は上尾市公式ページ（048-781-9141）で要事前確認。"
+  },
+  {
+    "id": "ageo__small-appliances",
+    "municipalitySlug": "ageo",
+    "itemSlug": "small-appliances",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": true,
+    "statusLabel": "上尾市の粗大ごみ（戸別収集・自己搬入）等で収集可",
+    "officialSummary": "上尾市では「小型・中型家電（電子レンジ・炊飯器・掃除機など）」を自治体の粗大ごみ（戸別収集または処理施設への自己搬入）や該当分別区分で処分できます。",
+    "exceptions": [],
+    "officialNote": "詳細な手数料・搬入条件は上尾市公式ページ（048-781-9141）で要事前確認。"
+  },
+  {
+    "id": "ageo__bicycle",
+    "municipalitySlug": "ageo",
+    "itemSlug": "bicycle",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": true,
+    "statusLabel": "上尾市の粗大ごみ（戸別収集・自己搬入）等で収集可",
+    "officialSummary": "上尾市では「自転車（電動アシスト含む）」を自治体の粗大ごみ（戸別収集または処理施設への自己搬入）や該当分別区分で処分できます。",
+    "exceptions": [],
+    "officialNote": "詳細な手数料・搬入条件は上尾市公式ページ（048-781-9141）で要事前確認。"
+  },
+  {
+    "id": "ageo__car-battery",
+    "municipalitySlug": "ageo",
+    "itemSlug": "car-battery",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": false,
+    "statusLabel": "市では収集・持込不可（販売店・カー用品店へ）",
+    "officialSummary": "上尾市では自動車用・バイク用バッテリーの収集および施設処理を行っていません。購入店、カー用品店、ガソリンスタンド、専門業者へ引き取りを依頼してください。",
+    "exceptions": [],
+    "officialNote": "危険物・処理困難物のため一般ごみには出せません。"
+  },
+  {
+    "id": "ageo__fire-extinguisher",
+    "municipalitySlug": "ageo",
+    "itemSlug": "fire-extinguisher",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": false,
+    "statusLabel": "市では収集・持込不可（消火器リサイクル窓口へ）",
+    "officialSummary": "上尾市では消火器の収集および清掃センターでの受入を行っていません。消火器リサイクル推進センターの特定窓口・指定引取場所、またはゆうパック回収をご利用ください。",
+    "exceptions": [],
+    "officialNote": "リサイクルシール購入・貼付が必要になる場合があります。"
+  },
+  {
+    "id": "ageo__spring-mattress",
+    "municipalitySlug": "ageo",
+    "itemSlug": "spring-mattress",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": true,
+    "statusLabel": "上尾市の粗大ごみ（戸別収集・自己搬入）等で収集可",
+    "officialSummary": "上尾市では「スプリング入りマットレス」を自治体の粗大ごみ（戸別収集または処理施設への自己搬入）や該当分別区分で処分できます。",
+    "exceptions": [],
+    "officialNote": "詳細な手数料・搬入条件は上尾市公式ページ（048-781-9141）で要事前確認。"
+  },
+  {
+    "id": "ageo__fireproof-safe",
+    "municipalitySlug": "ageo",
+    "itemSlug": "fireproof-safe",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": false,
+    "statusLabel": "市では収集・持込不可（販売店・専門回収業者へ）",
+    "officialSummary": "上尾市では「耐火金庫」は原則として通常の集積所や粗大ごみ収集の対象外（または法制度・専用回収ルート対象）です。金庫専門業者または重量物対応の不用品回収業者をご利用ください。",
+    "exceptions": [],
+    "officialNote": "上尾市公式案内（上尾市西貝塚環境センター）で最新条件をご確認ください。"
+  },
+  {
+    "id": "ageo__tires",
+    "municipalitySlug": "ageo",
+    "itemSlug": "tires",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": false,
+    "statusLabel": "市では収集・持込不可（販売店・専門業者へ）",
+    "officialSummary": "上尾市では「タイヤ（ホイール付き含む）」は原則として通常の集積所や粗大ごみ収集の対象外（または法制度・専用回収ルート対象）です。カー用品店・ガソリンスタンド（有料処分）またはタイヤ買取をご利用ください。",
+    "exceptions": [],
+    "officialNote": "上尾市公式案内（上尾市西貝塚環境センター）で最新条件をご確認ください。"
+  },
+  {
+    "id": "ageo__motorcycle",
+    "municipalitySlug": "ageo",
+    "itemSlug": "motorcycle",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": false,
+    "statusLabel": "市では収集・持込不可（廃棄二輪車取扱店へ）",
+    "officialSummary": "上尾市では「バイク・原付」は原則として通常の集積所や粗大ごみ収集の対象外（または法制度・専用回収ルート対象）です。二輪車リサイクル指定引取場所への持ち込み、またはバイク出張買取・無料回収をご利用ください。",
+    "exceptions": [],
+    "officialNote": "上尾市公式案内（上尾市西貝塚環境センター）で最新条件をご確認ください。"
+  },
+  {
+    "id": "ageo__pc-small-appliances",
+    "municipalitySlug": "ageo",
+    "itemSlug": "pc-small-appliances",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": false,
+    "statusLabel": "小型家電回収／メーカー・宅配回収（リネット等）",
+    "officialSummary": "上尾市では「パソコン・小型家電」は原則として通常の集積所や粗大ごみ収集の対象外（または法制度・専用回収ルート対象）です。認定事業者（リネットジャパン等）の宅配無料回収または自治体回収ボックスをご利用ください。",
+    "exceptions": [
+      "上尾市の小型家電回収ボックスや宅配回収（リネットジャパン等）が利用可能な場合があります（要事前確認）。"
+    ],
+    "officialNote": "上尾市公式案内（上尾市西貝塚環境センター）で最新条件をご確認ください。"
+  },
+  {
+    "id": "ageo__piano",
+    "municipalitySlug": "ageo",
+    "itemSlug": "piano",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": false,
+    "statusLabel": "市では収集・持込不可（専門買取・引取業者へ）",
+    "officialSummary": "上尾市では「ピアノ・電子ピアノ」は原則として通常の集積所や粗大ごみ収集の対象外（または法制度・専用回収ルート対象）です。ピアノ専門買取業者への査定依頼（電子ピアノは一部自治体で粗大ごみ可）をご利用ください。",
+    "exceptions": [],
+    "officialNote": "上尾市公式案内（上尾市西貝塚環境センター）で最新条件をご確認ください。"
+  },
+  {
+    "id": "ageo__futon-carpet",
+    "municipalitySlug": "ageo",
+    "itemSlug": "futon-carpet",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": true,
+    "statusLabel": "上尾市の粗大ごみ（戸別収集・自己搬入）等で収集可",
+    "officialSummary": "上尾市では「布団・毛布・カーペット」を自治体の粗大ごみ（戸別収集または処理施設への自己搬入）や該当分別区分で処分できます。",
+    "exceptions": [],
+    "officialNote": "詳細な手数料・搬入条件は上尾市公式ページ（048-781-9141）で要事前確認。"
+  },
+  {
+    "id": "ageo__blocks-bricks",
+    "municipalitySlug": "ageo",
+    "itemSlug": "blocks-bricks",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": false,
+    "statusLabel": "市では収集・持込不可（処理困難物）",
+    "officialSummary": "上尾市では「ブロック・レンガ・石」は処理困難物に指定されており、集積所への排出や清掃センター等への自己搬入はできません。購入店（ホームセンター等）の引き取りや専門業者へご相談ください。",
+    "exceptions": [],
+    "officialNote": "上尾市公式サイトのごみ分別案内をご確認ください。"
+  },
+  {
+    "id": "ageo__mobile-battery",
+    "municipalitySlug": "ageo",
+    "itemSlug": "mobile-battery",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": true,
+    "statusLabel": "拠点回収ボックス・有害ごみ／協力店回収",
+    "officialSummary": "上尾市では小型充電式電池・モバイルバッテリーは市役所・支所・出張所の「小型家電回収ボックス」または家電量販店等のJBRC回収協力店へお出しください。",
+    "exceptions": [
+      "膨張・破損したリチウムイオン電池は回収ボックスに入れず、市の担当窓口へご相談ください。"
+    ],
+    "officialNote": "端子部分はテープ等で絶縁してから持ち込んでください。"
+  },
+  {
+    "id": "ageo__stove-heater-konro",
+    "municipalitySlug": "ageo",
+    "itemSlug": "stove-heater-konro",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": true,
+    "statusLabel": "上尾市の粗大ごみ（戸別収集・自己搬入）等で収集可",
+    "officialSummary": "上尾市では「石油ストーブ・ファンヒーター・ガスコンロ」を自治体の粗大ごみ（戸別収集または処理施設への自己搬入）や該当分別区分で処分できます。",
+    "exceptions": [
+      "石油ストーブ・ファンヒーターは必ず灯油と乾電池を完全に抜いて出してください。"
+    ],
+    "officialNote": "詳細な手数料・搬入条件は上尾市公式ページ（048-781-9141）で要事前確認。"
+  },
+  {
+    "id": "ageo__large-furniture",
+    "municipalitySlug": "ageo",
+    "itemSlug": "large-furniture",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": true,
+    "statusLabel": "上尾市の粗大ごみ（戸別収集・自己搬入）等で収集可",
+    "officialSummary": "上尾市では「ソファ・タンス・ベッドフレーム（大型家具）」を自治体の粗大ごみ（戸別収集または処理施設への自己搬入）や該当分別区分で処分できます。",
+    "exceptions": [],
+    "officialNote": "詳細な手数料・搬入条件は上尾市公式ページ（048-781-9141）で要事前確認。"
+  },
+  {
+    "id": "ageo__suitcase",
+    "municipalitySlug": "ageo",
+    "itemSlug": "suitcase",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": true,
+    "statusLabel": "上尾市の粗大ごみ（戸別収集・自己搬入）等で収集可",
+    "officialSummary": "上尾市では「スーツケース・キャリーバッグ」を自治体の粗大ごみ（戸別収集または処理施設への自己搬入）や該当分別区分で処分できます。",
+    "exceptions": [],
+    "officialNote": "詳細な手数料・搬入条件は上尾市公式ページ（048-781-9141）で要事前確認。"
+  },
+  {
+    "id": "ageo__kerosene-paint-oil",
+    "municipalitySlug": "ageo",
+    "itemSlug": "kerosene-paint-oil",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": false,
+    "statusLabel": "灯油・塗料は市で収集不可（廃食用油は要確認）",
+    "officialSummary": "上尾市では「灯油・ペンキ（塗料）・廃油」は原則として通常の集積所や粗大ごみ収集の対象外（または法制度・専用回収ルート対象）です。灯油・エンジンオイルはガソリンスタンドや販売店へ相談（塗料は固化・乾燥の自治体ルール要確認）をご利用ください。",
+    "exceptions": [],
+    "officialNote": "上尾市公式案内（上尾市西貝塚環境センター）で最新条件をご確認ください。"
+  },
+  {
+    "id": "ageo__childseat-stroller",
+    "municipalitySlug": "ageo",
+    "itemSlug": "childseat-stroller",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": true,
+    "statusLabel": "上尾市の粗大ごみ（戸別収集・自己搬入）等で収集可",
+    "officialSummary": "上尾市では「チャイルドシート・ベビーカー」を自治体の粗大ごみ（戸別収集または処理施設への自己搬入）や該当分別区分で処分できます。",
+    "exceptions": [],
+    "officialNote": "詳細な手数料・搬入条件は上尾市公式ページ（048-781-9141）で要事前確認。"
+  },
+  {
+    "id": "ageo__kitchen-metal",
+    "municipalitySlug": "ageo",
+    "itemSlug": "kitchen-metal",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": true,
+    "statusLabel": "「金属・陶器」の日で収集可",
+    "officialSummary": "上尾市ではフライパン・鍋・ポット等は「金属・陶器」の日に透明または半透明の袋に入れて集積所へ出します（ガラス蓋や取っ手等の分別規定も要確認）。",
+    "exceptions": [
+      "包丁等の刃物は刃先を厚紙や新聞紙でしっかり包み、「包丁」「キケン」等と表示して出してください。"
+    ],
+    "officialNote": "上尾市公式ごみカレンダーで収集曜日・指定袋をご確認ください。"
+  },
+  {
+    "id": "ageo__daily-goods",
+    "municipalitySlug": "ageo",
+    "itemSlug": "daily-goods",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": true,
+    "statusLabel": "上尾市の粗大ごみ（戸別収集・自己搬入）等で収集可",
+    "officialSummary": "上尾市では「傘・衣装ケース・照明器具・鏡」を自治体の粗大ごみ（戸別収集または処理施設への自己搬入）や該当分別区分で処分できます。",
+    "exceptions": [],
+    "officialNote": "詳細な手数料・搬入条件は上尾市公式ページ（048-781-9141）で要事前確認。"
+  },
+  {
+    "id": "kumagaya__gardening-soil",
+    "municipalitySlug": "kumagaya",
+    "itemSlug": "gardening-soil",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": false,
+    "statusLabel": "市では収集・持込不可（処理困難物）",
+    "officialSummary": "熊谷市では「園芸用の土・砂」は処理困難物に指定されており、集積所への排出や清掃センター等への自己搬入はできません。購入店（ホームセンター等）の引き取りや専門業者へご相談ください。",
+    "exceptions": [],
+    "officialNote": "熊谷市公式サイトのごみ分別案内をご確認ください。"
+  },
+  {
+    "id": "kumagaya__home-appliances-4",
+    "municipalitySlug": "kumagaya",
+    "itemSlug": "home-appliances-4",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": false,
+    "statusLabel": "市では収集不可（家電リサイクル法対象）",
+    "officialSummary": "熊谷市では「大型家電（テレビ・冷蔵庫・洗濯機・エアコン／家電4品目）」は原則として通常の集積所や粗大ごみ収集の対象外（または法制度・専用回収ルート対象）です。購入・買替店舗への引き取り依頼、または郵便局でリサイクル券購入し指定引取場所へ持ち込みをご利用ください。",
+    "exceptions": [],
+    "officialNote": "熊谷市公式案内（熊谷市環境美化センター（有料リクエスト収集受付））で最新条件をご確認ください。"
+  },
+  {
+    "id": "kumagaya__batteries-spray-fluorescent",
+    "municipalitySlug": "kumagaya",
+    "itemSlug": "batteries-spray-fluorescent",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": true,
+    "statusLabel": "熊谷市の粗大ごみ（戸別収集・自己搬入）等で収集可",
+    "officialSummary": "熊谷市では「乾電池・スプレー缶・蛍光灯」を自治体の粗大ごみ（戸別収集または処理施設への自己搬入）や該当分別区分で処分できます。",
+    "exceptions": [],
+    "officialNote": "詳細な手数料・搬入条件は熊谷市公式ページ（048-524-7121（戸別収集）／048-533-4046（最終処分場））で要事前確認。"
+  },
+  {
+    "id": "kumagaya__small-appliances",
+    "municipalitySlug": "kumagaya",
+    "itemSlug": "small-appliances",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": true,
+    "statusLabel": "熊谷市の粗大ごみ（戸別収集・自己搬入）等で収集可",
+    "officialSummary": "熊谷市では「小型・中型家電（電子レンジ・炊飯器・掃除機など）」を自治体の粗大ごみ（戸別収集または処理施設への自己搬入）や該当分別区分で処分できます。",
+    "exceptions": [],
+    "officialNote": "詳細な手数料・搬入条件は熊谷市公式ページ（048-524-7121（戸別収集）／048-533-4046（最終処分場））で要事前確認。"
+  },
+  {
+    "id": "kumagaya__bicycle",
+    "municipalitySlug": "kumagaya",
+    "itemSlug": "bicycle",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": true,
+    "statusLabel": "熊谷市の粗大ごみ（戸別収集・自己搬入）等で収集可",
+    "officialSummary": "熊谷市では「自転車（電動アシスト含む）」を自治体の粗大ごみ（戸別収集または処理施設への自己搬入）や該当分別区分で処分できます。",
+    "exceptions": [],
+    "officialNote": "詳細な手数料・搬入条件は熊谷市公式ページ（048-524-7121（戸別収集）／048-533-4046（最終処分場））で要事前確認。"
+  },
+  {
+    "id": "kumagaya__car-battery",
+    "municipalitySlug": "kumagaya",
+    "itemSlug": "car-battery",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": false,
+    "statusLabel": "市では収集・持込不可（販売店・カー用品店へ）",
+    "officialSummary": "熊谷市では自動車用・バイク用バッテリーの収集および施設処理を行っていません。購入店、カー用品店、ガソリンスタンド、専門業者へ引き取りを依頼してください。",
+    "exceptions": [],
+    "officialNote": "危険物・処理困難物のため一般ごみには出せません。"
+  },
+  {
+    "id": "kumagaya__fire-extinguisher",
+    "municipalitySlug": "kumagaya",
+    "itemSlug": "fire-extinguisher",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": false,
+    "statusLabel": "市では収集・持込不可（消火器リサイクル窓口へ）",
+    "officialSummary": "熊谷市では消火器の収集および清掃センターでの受入を行っていません。消火器リサイクル推進センターの特定窓口・指定引取場所、またはゆうパック回収をご利用ください。",
+    "exceptions": [],
+    "officialNote": "リサイクルシール購入・貼付が必要になる場合があります。"
+  },
+  {
+    "id": "kumagaya__spring-mattress",
+    "municipalitySlug": "kumagaya",
+    "itemSlug": "spring-mattress",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": true,
+    "statusLabel": "熊谷市の粗大ごみ（戸別収集・自己搬入）等で収集可",
+    "officialSummary": "熊谷市では「スプリング入りマットレス」を自治体の粗大ごみ（戸別収集または処理施設への自己搬入）や該当分別区分で処分できます。",
+    "exceptions": [],
+    "officialNote": "詳細な手数料・搬入条件は熊谷市公式ページ（048-524-7121（戸別収集）／048-533-4046（最終処分場））で要事前確認。"
+  },
+  {
+    "id": "kumagaya__fireproof-safe",
+    "municipalitySlug": "kumagaya",
+    "itemSlug": "fireproof-safe",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": false,
+    "statusLabel": "市では収集・持込不可（販売店・専門回収業者へ）",
+    "officialSummary": "熊谷市では「耐火金庫」は原則として通常の集積所や粗大ごみ収集の対象外（または法制度・専用回収ルート対象）です。金庫専門業者または重量物対応の不用品回収業者をご利用ください。",
+    "exceptions": [],
+    "officialNote": "熊谷市公式案内（熊谷市環境美化センター（有料リクエスト収集受付））で最新条件をご確認ください。"
+  },
+  {
+    "id": "kumagaya__tires",
+    "municipalitySlug": "kumagaya",
+    "itemSlug": "tires",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": false,
+    "statusLabel": "市では収集・持込不可（販売店・専門業者へ）",
+    "officialSummary": "熊谷市では「タイヤ（ホイール付き含む）」は原則として通常の集積所や粗大ごみ収集の対象外（または法制度・専用回収ルート対象）です。カー用品店・ガソリンスタンド（有料処分）またはタイヤ買取をご利用ください。",
+    "exceptions": [],
+    "officialNote": "熊谷市公式案内（熊谷市環境美化センター（有料リクエスト収集受付））で最新条件をご確認ください。"
+  },
+  {
+    "id": "kumagaya__motorcycle",
+    "municipalitySlug": "kumagaya",
+    "itemSlug": "motorcycle",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": false,
+    "statusLabel": "市では収集・持込不可（廃棄二輪車取扱店へ）",
+    "officialSummary": "熊谷市では「バイク・原付」は原則として通常の集積所や粗大ごみ収集の対象外（または法制度・専用回収ルート対象）です。二輪車リサイクル指定引取場所への持ち込み、またはバイク出張買取・無料回収をご利用ください。",
+    "exceptions": [],
+    "officialNote": "熊谷市公式案内（熊谷市環境美化センター（有料リクエスト収集受付））で最新条件をご確認ください。"
+  },
+  {
+    "id": "kumagaya__pc-small-appliances",
+    "municipalitySlug": "kumagaya",
+    "itemSlug": "pc-small-appliances",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": false,
+    "statusLabel": "小型家電回収／メーカー・宅配回収（リネット等）",
+    "officialSummary": "熊谷市では「パソコン・小型家電」は原則として通常の集積所や粗大ごみ収集の対象外（または法制度・専用回収ルート対象）です。認定事業者（リネットジャパン等）の宅配無料回収または自治体回収ボックスをご利用ください。",
+    "exceptions": [
+      "熊谷市の小型家電回収ボックスや宅配回収（リネットジャパン等）が利用可能な場合があります（要事前確認）。"
+    ],
+    "officialNote": "熊谷市公式案内（熊谷市環境美化センター（有料リクエスト収集受付））で最新条件をご確認ください。"
+  },
+  {
+    "id": "kumagaya__piano",
+    "municipalitySlug": "kumagaya",
+    "itemSlug": "piano",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": false,
+    "statusLabel": "市では収集・持込不可（専門買取・引取業者へ）",
+    "officialSummary": "熊谷市では「ピアノ・電子ピアノ」は原則として通常の集積所や粗大ごみ収集の対象外（または法制度・専用回収ルート対象）です。ピアノ専門買取業者への査定依頼（電子ピアノは一部自治体で粗大ごみ可）をご利用ください。",
+    "exceptions": [],
+    "officialNote": "熊谷市公式案内（熊谷市環境美化センター（有料リクエスト収集受付））で最新条件をご確認ください。"
+  },
+  {
+    "id": "kumagaya__futon-carpet",
+    "municipalitySlug": "kumagaya",
+    "itemSlug": "futon-carpet",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": true,
+    "statusLabel": "熊谷市の粗大ごみ（戸別収集・自己搬入）等で収集可",
+    "officialSummary": "熊谷市では「布団・毛布・カーペット」を自治体の粗大ごみ（戸別収集または処理施設への自己搬入）や該当分別区分で処分できます。",
+    "exceptions": [],
+    "officialNote": "詳細な手数料・搬入条件は熊谷市公式ページ（048-524-7121（戸別収集）／048-533-4046（最終処分場））で要事前確認。"
+  },
+  {
+    "id": "kumagaya__blocks-bricks",
+    "municipalitySlug": "kumagaya",
+    "itemSlug": "blocks-bricks",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": false,
+    "statusLabel": "市では収集・持込不可（処理困難物）",
+    "officialSummary": "熊谷市では「ブロック・レンガ・石」は処理困難物に指定されており、集積所への排出や清掃センター等への自己搬入はできません。購入店（ホームセンター等）の引き取りや専門業者へご相談ください。",
+    "exceptions": [],
+    "officialNote": "熊谷市公式サイトのごみ分別案内をご確認ください。"
+  },
+  {
+    "id": "kumagaya__mobile-battery",
+    "municipalitySlug": "kumagaya",
+    "itemSlug": "mobile-battery",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": false,
+    "statusLabel": "市で収集不可（JBRC協力店回収ボックスへ）",
+    "officialSummary": "熊谷市では小型充電式電池（リチウムイオン電池等）は市の収集対象外のため、家電量販店やホームセンター等のJBRC協力店の回収ボックスをご利用ください。",
+    "exceptions": [
+      "膨張・破損したリチウムイオン電池は回収ボックスに入れず、市の担当窓口へご相談ください。"
+    ],
+    "officialNote": "端子部分はテープ等で絶縁してから持ち込んでください。"
+  },
+  {
+    "id": "kumagaya__stove-heater-konro",
+    "municipalitySlug": "kumagaya",
+    "itemSlug": "stove-heater-konro",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": true,
+    "statusLabel": "熊谷市の粗大ごみ（戸別収集・自己搬入）等で収集可",
+    "officialSummary": "熊谷市では「石油ストーブ・ファンヒーター・ガスコンロ」を自治体の粗大ごみ（戸別収集または処理施設への自己搬入）や該当分別区分で処分できます。",
+    "exceptions": [
+      "石油ストーブ・ファンヒーターは必ず灯油と乾電池を完全に抜いて出してください。"
+    ],
+    "officialNote": "詳細な手数料・搬入条件は熊谷市公式ページ（048-524-7121（戸別収集）／048-533-4046（最終処分場））で要事前確認。"
+  },
+  {
+    "id": "kumagaya__large-furniture",
+    "municipalitySlug": "kumagaya",
+    "itemSlug": "large-furniture",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": true,
+    "statusLabel": "熊谷市の粗大ごみ（戸別収集・自己搬入）等で収集可",
+    "officialSummary": "熊谷市では「ソファ・タンス・ベッドフレーム（大型家具）」を自治体の粗大ごみ（戸別収集または処理施設への自己搬入）や該当分別区分で処分できます。",
+    "exceptions": [],
+    "officialNote": "詳細な手数料・搬入条件は熊谷市公式ページ（048-524-7121（戸別収集）／048-533-4046（最終処分場））で要事前確認。"
+  },
+  {
+    "id": "kumagaya__suitcase",
+    "municipalitySlug": "kumagaya",
+    "itemSlug": "suitcase",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": true,
+    "statusLabel": "熊谷市の粗大ごみ（戸別収集・自己搬入）等で収集可",
+    "officialSummary": "熊谷市では「スーツケース・キャリーバッグ」を自治体の粗大ごみ（戸別収集または処理施設への自己搬入）や該当分別区分で処分できます。",
+    "exceptions": [],
+    "officialNote": "詳細な手数料・搬入条件は熊谷市公式ページ（048-524-7121（戸別収集）／048-533-4046（最終処分場））で要事前確認。"
+  },
+  {
+    "id": "kumagaya__kerosene-paint-oil",
+    "municipalitySlug": "kumagaya",
+    "itemSlug": "kerosene-paint-oil",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": false,
+    "statusLabel": "灯油・塗料は市で収集不可（廃食用油は要確認）",
+    "officialSummary": "熊谷市では「灯油・ペンキ（塗料）・廃油」は原則として通常の集積所や粗大ごみ収集の対象外（または法制度・専用回収ルート対象）です。灯油・エンジンオイルはガソリンスタンドや販売店へ相談（塗料は固化・乾燥の自治体ルール要確認）をご利用ください。",
+    "exceptions": [],
+    "officialNote": "熊谷市公式案内（熊谷市環境美化センター（有料リクエスト収集受付））で最新条件をご確認ください。"
+  },
+  {
+    "id": "kumagaya__childseat-stroller",
+    "municipalitySlug": "kumagaya",
+    "itemSlug": "childseat-stroller",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": true,
+    "statusLabel": "熊谷市の粗大ごみ（戸別収集・自己搬入）等で収集可",
+    "officialSummary": "熊谷市では「チャイルドシート・ベビーカー」を自治体の粗大ごみ（戸別収集または処理施設への自己搬入）や該当分別区分で処分できます。",
+    "exceptions": [],
+    "officialNote": "詳細な手数料・搬入条件は熊谷市公式ページ（048-524-7121（戸別収集）／048-533-4046（最終処分場））で要事前確認。"
+  },
+  {
+    "id": "kumagaya__kitchen-metal",
+    "municipalitySlug": "kumagaya",
+    "itemSlug": "kitchen-metal",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": true,
+    "statusLabel": "不燃ごみ（基準超は粗大ごみ）",
+    "officialSummary": "熊谷市では金属製のフライパン・鍋等は透明の袋に入れて「不燃ごみ」の日に集積所へ出せます。",
+    "exceptions": [
+      "包丁等の刃物は刃先を厚紙や新聞紙でしっかり包み、「包丁」「キケン」等と表示して出してください。"
+    ],
+    "officialNote": "熊谷市公式ごみカレンダーで収集曜日・指定袋をご確認ください。"
+  },
+  {
+    "id": "kumagaya__daily-goods",
+    "municipalitySlug": "kumagaya",
+    "itemSlug": "daily-goods",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": true,
+    "statusLabel": "熊谷市の粗大ごみ（戸別収集・自己搬入）等で収集可",
+    "officialSummary": "熊谷市では「傘・衣装ケース・照明器具・鏡」を自治体の粗大ごみ（戸別収集または処理施設への自己搬入）や該当分別区分で処分できます。",
+    "exceptions": [],
+    "officialNote": "詳細な手数料・搬入条件は熊谷市公式ページ（048-524-7121（戸別収集）／048-533-4046（最終処分場））で要事前確認。"
+  },
+  {
+    "id": "niiza__gardening-soil",
+    "municipalitySlug": "niiza",
+    "itemSlug": "gardening-soil",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": false,
+    "statusLabel": "市では収集・持込不可（処理困難物）",
+    "officialSummary": "新座市では「園芸用の土・砂」は処理困難物に指定されており、集積所への排出や清掃センター等への自己搬入はできません。購入店（ホームセンター等）の引き取りや専門業者へご相談ください。",
+    "exceptions": [],
+    "officialNote": "新座市公式サイトのごみ分別案内をご確認ください。"
+  },
+  {
+    "id": "niiza__home-appliances-4",
+    "municipalitySlug": "niiza",
+    "itemSlug": "home-appliances-4",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": false,
+    "statusLabel": "市では収集不可（家電リサイクル法対象）",
+    "officialSummary": "新座市では「大型家電（テレビ・冷蔵庫・洗濯機・エアコン／家電4品目）」は原則として通常の集積所や粗大ごみ収集の対象外（または法制度・専用回収ルート対象）です。購入・買替店舗への引き取り依頼、または郵便局でリサイクル券購入し指定引取場所へ持ち込みをご利用ください。",
+    "exceptions": [],
+    "officialNote": "新座市公式案内（新座市粗大ごみ受付センター）で最新条件をご確認ください。"
+  },
+  {
+    "id": "niiza__batteries-spray-fluorescent",
+    "municipalitySlug": "niiza",
+    "itemSlug": "batteries-spray-fluorescent",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": true,
+    "statusLabel": "新座市の粗大ごみ（戸別収集・自己搬入）等で収集可",
+    "officialSummary": "新座市では「乾電池・スプレー缶・蛍光灯」を自治体の粗大ごみ（戸別収集または処理施設への自己搬入）や該当分別区分で処分できます。",
+    "exceptions": [],
+    "officialNote": "詳細な手数料・搬入条件は新座市公式ページ（048-479-5300）で要事前確認。"
+  },
+  {
+    "id": "niiza__small-appliances",
+    "municipalitySlug": "niiza",
+    "itemSlug": "small-appliances",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": true,
+    "statusLabel": "新座市の粗大ごみ（戸別収集・自己搬入）等で収集可",
+    "officialSummary": "新座市では「小型・中型家電（電子レンジ・炊飯器・掃除機など）」を自治体の粗大ごみ（戸別収集または処理施設への自己搬入）や該当分別区分で処分できます。",
+    "exceptions": [],
+    "officialNote": "詳細な手数料・搬入条件は新座市公式ページ（048-479-5300）で要事前確認。"
+  },
+  {
+    "id": "niiza__bicycle",
+    "municipalitySlug": "niiza",
+    "itemSlug": "bicycle",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": true,
+    "statusLabel": "新座市の粗大ごみ（戸別収集・自己搬入）等で収集可",
+    "officialSummary": "新座市では「自転車（電動アシスト含む）」を自治体の粗大ごみ（戸別収集または処理施設への自己搬入）や該当分別区分で処分できます。",
+    "exceptions": [],
+    "officialNote": "詳細な手数料・搬入条件は新座市公式ページ（048-479-5300）で要事前確認。"
+  },
+  {
+    "id": "niiza__car-battery",
+    "municipalitySlug": "niiza",
+    "itemSlug": "car-battery",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": false,
+    "statusLabel": "市では収集・持込不可（販売店・カー用品店へ）",
+    "officialSummary": "新座市では自動車用・バイク用バッテリーの収集および施設処理を行っていません。購入店、カー用品店、ガソリンスタンド、専門業者へ引き取りを依頼してください。",
+    "exceptions": [],
+    "officialNote": "危険物・処理困難物のため一般ごみには出せません。"
+  },
+  {
+    "id": "niiza__fire-extinguisher",
+    "municipalitySlug": "niiza",
+    "itemSlug": "fire-extinguisher",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": false,
+    "statusLabel": "市では収集・持込不可（消火器リサイクル窓口へ）",
+    "officialSummary": "新座市では消火器の収集および清掃センターでの受入を行っていません。消火器リサイクル推進センターの特定窓口・指定引取場所、またはゆうパック回収をご利用ください。",
+    "exceptions": [],
+    "officialNote": "リサイクルシール購入・貼付が必要になる場合があります。"
+  },
+  {
+    "id": "niiza__spring-mattress",
+    "municipalitySlug": "niiza",
+    "itemSlug": "spring-mattress",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": true,
+    "statusLabel": "新座市の粗大ごみ（戸別収集・自己搬入）等で収集可",
+    "officialSummary": "新座市では「スプリング入りマットレス」を自治体の粗大ごみ（戸別収集または処理施設への自己搬入）や該当分別区分で処分できます。",
+    "exceptions": [],
+    "officialNote": "詳細な手数料・搬入条件は新座市公式ページ（048-479-5300）で要事前確認。"
+  },
+  {
+    "id": "niiza__fireproof-safe",
+    "municipalitySlug": "niiza",
+    "itemSlug": "fireproof-safe",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": false,
+    "statusLabel": "市では収集・持込不可（販売店・専門回収業者へ）",
+    "officialSummary": "新座市では「耐火金庫」は原則として通常の集積所や粗大ごみ収集の対象外（または法制度・専用回収ルート対象）です。金庫専門業者または重量物対応の不用品回収業者をご利用ください。",
+    "exceptions": [],
+    "officialNote": "新座市公式案内（新座市粗大ごみ受付センター）で最新条件をご確認ください。"
+  },
+  {
+    "id": "niiza__tires",
+    "municipalitySlug": "niiza",
+    "itemSlug": "tires",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": false,
+    "statusLabel": "市では収集・持込不可（販売店・専門業者へ）",
+    "officialSummary": "新座市では「タイヤ（ホイール付き含む）」は原則として通常の集積所や粗大ごみ収集の対象外（または法制度・専用回収ルート対象）です。カー用品店・ガソリンスタンド（有料処分）またはタイヤ買取をご利用ください。",
+    "exceptions": [],
+    "officialNote": "新座市公式案内（新座市粗大ごみ受付センター）で最新条件をご確認ください。"
+  },
+  {
+    "id": "niiza__motorcycle",
+    "municipalitySlug": "niiza",
+    "itemSlug": "motorcycle",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": false,
+    "statusLabel": "市では収集・持込不可（廃棄二輪車取扱店へ）",
+    "officialSummary": "新座市では「バイク・原付」は原則として通常の集積所や粗大ごみ収集の対象外（または法制度・専用回収ルート対象）です。二輪車リサイクル指定引取場所への持ち込み、またはバイク出張買取・無料回収をご利用ください。",
+    "exceptions": [],
+    "officialNote": "新座市公式案内（新座市粗大ごみ受付センター）で最新条件をご確認ください。"
+  },
+  {
+    "id": "niiza__pc-small-appliances",
+    "municipalitySlug": "niiza",
+    "itemSlug": "pc-small-appliances",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": false,
+    "statusLabel": "小型家電回収／メーカー・宅配回収（リネット等）",
+    "officialSummary": "新座市では「パソコン・小型家電」は原則として通常の集積所や粗大ごみ収集の対象外（または法制度・専用回収ルート対象）です。認定事業者（リネットジャパン等）の宅配無料回収または自治体回収ボックスをご利用ください。",
+    "exceptions": [
+      "新座市の小型家電回収ボックスや宅配回収（リネットジャパン等）が利用可能な場合があります（要事前確認）。"
+    ],
+    "officialNote": "新座市公式案内（新座市粗大ごみ受付センター）で最新条件をご確認ください。"
+  },
+  {
+    "id": "niiza__piano",
+    "municipalitySlug": "niiza",
+    "itemSlug": "piano",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": false,
+    "statusLabel": "市では収集・持込不可（専門買取・引取業者へ）",
+    "officialSummary": "新座市では「ピアノ・電子ピアノ」は原則として通常の集積所や粗大ごみ収集の対象外（または法制度・専用回収ルート対象）です。ピアノ専門買取業者への査定依頼（電子ピアノは一部自治体で粗大ごみ可）をご利用ください。",
+    "exceptions": [],
+    "officialNote": "新座市公式案内（新座市粗大ごみ受付センター）で最新条件をご確認ください。"
+  },
+  {
+    "id": "niiza__futon-carpet",
+    "municipalitySlug": "niiza",
+    "itemSlug": "futon-carpet",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": true,
+    "statusLabel": "新座市の粗大ごみ（戸別収集・自己搬入）等で収集可",
+    "officialSummary": "新座市では「布団・毛布・カーペット」を自治体の粗大ごみ（戸別収集または処理施設への自己搬入）や該当分別区分で処分できます。",
+    "exceptions": [],
+    "officialNote": "詳細な手数料・搬入条件は新座市公式ページ（048-479-5300）で要事前確認。"
+  },
+  {
+    "id": "niiza__blocks-bricks",
+    "municipalitySlug": "niiza",
+    "itemSlug": "blocks-bricks",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": false,
+    "statusLabel": "市では収集・持込不可（処理困難物）",
+    "officialSummary": "新座市では「ブロック・レンガ・石」は処理困難物に指定されており、集積所への排出や清掃センター等への自己搬入はできません。購入店（ホームセンター等）の引き取りや専門業者へご相談ください。",
+    "exceptions": [],
+    "officialNote": "新座市公式サイトのごみ分別案内をご確認ください。"
+  },
+  {
+    "id": "niiza__mobile-battery",
+    "municipalitySlug": "niiza",
+    "itemSlug": "mobile-battery",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": true,
+    "statusLabel": "拠点回収ボックス・有害ごみ／協力店回収",
+    "officialSummary": "新座市ではモバイルバッテリー・小型充電式電池は公共施設等に設置されている回収箱での拠点回収、またはリサイクル協力店をご利用ください。",
+    "exceptions": [
+      "膨張・破損したリチウムイオン電池は回収ボックスに入れず、市の担当窓口へご相談ください。"
+    ],
+    "officialNote": "端子部分はテープ等で絶縁してから持ち込んでください。"
+  },
+  {
+    "id": "niiza__stove-heater-konro",
+    "municipalitySlug": "niiza",
+    "itemSlug": "stove-heater-konro",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": true,
+    "statusLabel": "新座市の粗大ごみ（戸別収集・自己搬入）等で収集可",
+    "officialSummary": "新座市では「石油ストーブ・ファンヒーター・ガスコンロ」を自治体の粗大ごみ（戸別収集または処理施設への自己搬入）や該当分別区分で処分できます。",
+    "exceptions": [
+      "石油ストーブ・ファンヒーターは必ず灯油と乾電池を完全に抜いて出してください。"
+    ],
+    "officialNote": "詳細な手数料・搬入条件は新座市公式ページ（048-479-5300）で要事前確認。"
+  },
+  {
+    "id": "niiza__large-furniture",
+    "municipalitySlug": "niiza",
+    "itemSlug": "large-furniture",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": true,
+    "statusLabel": "新座市の粗大ごみ（戸別収集・自己搬入）等で収集可",
+    "officialSummary": "新座市では「ソファ・タンス・ベッドフレーム（大型家具）」を自治体の粗大ごみ（戸別収集または処理施設への自己搬入）や該当分別区分で処分できます。",
+    "exceptions": [],
+    "officialNote": "詳細な手数料・搬入条件は新座市公式ページ（048-479-5300）で要事前確認。"
+  },
+  {
+    "id": "niiza__suitcase",
+    "municipalitySlug": "niiza",
+    "itemSlug": "suitcase",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": true,
+    "statusLabel": "新座市の粗大ごみ（戸別収集・自己搬入）等で収集可",
+    "officialSummary": "新座市では「スーツケース・キャリーバッグ」を自治体の粗大ごみ（戸別収集または処理施設への自己搬入）や該当分別区分で処分できます。",
+    "exceptions": [],
+    "officialNote": "詳細な手数料・搬入条件は新座市公式ページ（048-479-5300）で要事前確認。"
+  },
+  {
+    "id": "niiza__kerosene-paint-oil",
+    "municipalitySlug": "niiza",
+    "itemSlug": "kerosene-paint-oil",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": false,
+    "statusLabel": "灯油・塗料は市で収集不可（廃食用油は要確認）",
+    "officialSummary": "新座市では「灯油・ペンキ（塗料）・廃油」は原則として通常の集積所や粗大ごみ収集の対象外（または法制度・専用回収ルート対象）です。灯油・エンジンオイルはガソリンスタンドや販売店へ相談（塗料は固化・乾燥の自治体ルール要確認）をご利用ください。",
+    "exceptions": [],
+    "officialNote": "新座市公式案内（新座市粗大ごみ受付センター）で最新条件をご確認ください。"
+  },
+  {
+    "id": "niiza__childseat-stroller",
+    "municipalitySlug": "niiza",
+    "itemSlug": "childseat-stroller",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": true,
+    "statusLabel": "新座市の粗大ごみ（戸別収集・自己搬入）等で収集可",
+    "officialSummary": "新座市では「チャイルドシート・ベビーカー」を自治体の粗大ごみ（戸別収集または処理施設への自己搬入）や該当分別区分で処分できます。",
+    "exceptions": [],
+    "officialNote": "詳細な手数料・搬入条件は新座市公式ページ（048-479-5300）で要事前確認。"
+  },
+  {
+    "id": "niiza__kitchen-metal",
+    "municipalitySlug": "niiza",
+    "itemSlug": "kitchen-metal",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": true,
+    "statusLabel": "不燃ごみ（基準超は粗大ごみ）",
+    "officialSummary": "新座市では一斗缶（約24×24×35cm）より小さいフライパン・鍋等は「不燃ごみ」、それを超える大型品は「粗大ごみ」となります。",
+    "exceptions": [
+      "包丁等の刃物は刃先を厚紙や新聞紙でしっかり包み、「包丁」「キケン」等と表示して出してください。"
+    ],
+    "officialNote": "新座市公式ごみカレンダーで収集曜日・指定袋をご確認ください。"
+  },
+  {
+    "id": "niiza__daily-goods",
+    "municipalitySlug": "niiza",
+    "itemSlug": "daily-goods",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": true,
+    "statusLabel": "新座市の粗大ごみ（戸別収集・自己搬入）等で収集可",
+    "officialSummary": "新座市では「傘・衣装ケース・照明器具・鏡」を自治体の粗大ごみ（戸別収集または処理施設への自己搬入）や該当分別区分で処分できます。",
+    "exceptions": [
+      "新座市では一斗缶（約24×24×35cm）を超えるものが粗大ごみ基準となります。"
+    ],
+    "officialNote": "詳細な手数料・搬入条件は新座市公式ページ（048-479-5300）で要事前確認。"
+  },
+  {
+    "id": "kuki__gardening-soil",
+    "municipalitySlug": "kuki",
+    "itemSlug": "gardening-soil",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": false,
+    "statusLabel": "市では収集・持込不可（処理困難物）",
+    "officialSummary": "久喜市では「園芸用の土・砂」は処理困難物に指定されており、集積所への排出や清掃センター等への自己搬入はできません。購入店（ホームセンター等）の引き取りや専門業者へご相談ください。",
+    "exceptions": [],
+    "officialNote": "久喜市公式サイトのごみ分別案内をご確認ください。"
+  },
+  {
+    "id": "kuki__home-appliances-4",
+    "municipalitySlug": "kuki",
+    "itemSlug": "home-appliances-4",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": false,
+    "statusLabel": "市では収集不可（家電リサイクル法対象）",
+    "officialSummary": "久喜市では「大型家電（テレビ・冷蔵庫・洗濯機・エアコン／家電4品目）」は原則として通常の集積所や粗大ごみ収集の対象外（または法制度・専用回収ルート対象）です。購入・買替店舗への引き取り依頼、または郵便局でリサイクル券購入し指定引取場所へ持ち込みをご利用ください。",
+    "exceptions": [],
+    "officialNote": "久喜市公式案内（久喜市資源循環推進課・久喜宮代衛生組合）で最新条件をご確認ください。"
+  },
+  {
+    "id": "kuki__batteries-spray-fluorescent",
+    "municipalitySlug": "kuki",
+    "itemSlug": "batteries-spray-fluorescent",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": true,
+    "statusLabel": "久喜市の粗大ごみ（戸別収集・自己搬入）等で収集可",
+    "officialSummary": "久喜市では「乾電池・スプレー缶・蛍光灯」を自治体の粗大ごみ（戸別収集または処理施設への自己搬入）や該当分別区分で処分できます。",
+    "exceptions": [],
+    "officialNote": "詳細な手数料・搬入条件は久喜市公式ページ（0480-31-8286（粗大ごみ予約）／0480-85-1111（市代表））で要事前確認。"
+  },
+  {
+    "id": "kuki__small-appliances",
+    "municipalitySlug": "kuki",
+    "itemSlug": "small-appliances",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": true,
+    "statusLabel": "久喜市の粗大ごみ（戸別収集・自己搬入）等で収集可",
+    "officialSummary": "久喜市では「小型・中型家電（電子レンジ・炊飯器・掃除機など）」を自治体の粗大ごみ（戸別収集または処理施設への自己搬入）や該当分別区分で処分できます。",
+    "exceptions": [],
+    "officialNote": "詳細な手数料・搬入条件は久喜市公式ページ（0480-31-8286（粗大ごみ予約）／0480-85-1111（市代表））で要事前確認。"
+  },
+  {
+    "id": "kuki__bicycle",
+    "municipalitySlug": "kuki",
+    "itemSlug": "bicycle",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": true,
+    "statusLabel": "久喜市の粗大ごみ（戸別収集・自己搬入）等で収集可",
+    "officialSummary": "久喜市では「自転車（電動アシスト含む）」を自治体の粗大ごみ（戸別収集または処理施設への自己搬入）や該当分別区分で処分できます。",
+    "exceptions": [],
+    "officialNote": "詳細な手数料・搬入条件は久喜市公式ページ（0480-31-8286（粗大ごみ予約）／0480-85-1111（市代表））で要事前確認。"
+  },
+  {
+    "id": "kuki__car-battery",
+    "municipalitySlug": "kuki",
+    "itemSlug": "car-battery",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": false,
+    "statusLabel": "市では収集・持込不可（販売店・カー用品店へ）",
+    "officialSummary": "久喜市では自動車用・バイク用バッテリーの収集および施設処理を行っていません。購入店、カー用品店、ガソリンスタンド、専門業者へ引き取りを依頼してください。",
+    "exceptions": [],
+    "officialNote": "危険物・処理困難物のため一般ごみには出せません。"
+  },
+  {
+    "id": "kuki__fire-extinguisher",
+    "municipalitySlug": "kuki",
+    "itemSlug": "fire-extinguisher",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": false,
+    "statusLabel": "市では収集・持込不可（消火器リサイクル窓口へ）",
+    "officialSummary": "久喜市では消火器の収集および清掃センターでの受入を行っていません。消火器リサイクル推進センターの特定窓口・指定引取場所、またはゆうパック回収をご利用ください。",
+    "exceptions": [],
+    "officialNote": "リサイクルシール購入・貼付が必要になる場合があります。"
+  },
+  {
+    "id": "kuki__spring-mattress",
+    "municipalitySlug": "kuki",
+    "itemSlug": "spring-mattress",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": true,
+    "statusLabel": "久喜市の粗大ごみ（戸別収集・自己搬入）等で収集可",
+    "officialSummary": "久喜市では「スプリング入りマットレス」を自治体の粗大ごみ（戸別収集または処理施設への自己搬入）や該当分別区分で処分できます。",
+    "exceptions": [],
+    "officialNote": "詳細な手数料・搬入条件は久喜市公式ページ（0480-31-8286（粗大ごみ予約）／0480-85-1111（市代表））で要事前確認。"
+  },
+  {
+    "id": "kuki__fireproof-safe",
+    "municipalitySlug": "kuki",
+    "itemSlug": "fireproof-safe",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": false,
+    "statusLabel": "市では収集・持込不可（販売店・専門回収業者へ）",
+    "officialSummary": "久喜市では「耐火金庫」は原則として通常の集積所や粗大ごみ収集の対象外（または法制度・専用回収ルート対象）です。金庫専門業者または重量物対応の不用品回収業者をご利用ください。",
+    "exceptions": [],
+    "officialNote": "久喜市公式案内（久喜市資源循環推進課・久喜宮代衛生組合）で最新条件をご確認ください。"
+  },
+  {
+    "id": "kuki__tires",
+    "municipalitySlug": "kuki",
+    "itemSlug": "tires",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": false,
+    "statusLabel": "市では収集・持込不可（販売店・専門業者へ）",
+    "officialSummary": "久喜市では「タイヤ（ホイール付き含む）」は原則として通常の集積所や粗大ごみ収集の対象外（または法制度・専用回収ルート対象）です。カー用品店・ガソリンスタンド（有料処分）またはタイヤ買取をご利用ください。",
+    "exceptions": [],
+    "officialNote": "久喜市公式案内（久喜市資源循環推進課・久喜宮代衛生組合）で最新条件をご確認ください。"
+  },
+  {
+    "id": "kuki__motorcycle",
+    "municipalitySlug": "kuki",
+    "itemSlug": "motorcycle",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": false,
+    "statusLabel": "市では収集・持込不可（廃棄二輪車取扱店へ）",
+    "officialSummary": "久喜市では「バイク・原付」は原則として通常の集積所や粗大ごみ収集の対象外（または法制度・専用回収ルート対象）です。二輪車リサイクル指定引取場所への持ち込み、またはバイク出張買取・無料回収をご利用ください。",
+    "exceptions": [],
+    "officialNote": "久喜市公式案内（久喜市資源循環推進課・久喜宮代衛生組合）で最新条件をご確認ください。"
+  },
+  {
+    "id": "kuki__pc-small-appliances",
+    "municipalitySlug": "kuki",
+    "itemSlug": "pc-small-appliances",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": false,
+    "statusLabel": "小型家電回収／メーカー・宅配回収（リネット等）",
+    "officialSummary": "久喜市では「パソコン・小型家電」は原則として通常の集積所や粗大ごみ収集の対象外（または法制度・専用回収ルート対象）です。認定事業者（リネットジャパン等）の宅配無料回収または自治体回収ボックスをご利用ください。",
+    "exceptions": [
+      "久喜市の小型家電回収ボックスや宅配回収（リネットジャパン等）が利用可能な場合があります（要事前確認）。"
+    ],
+    "officialNote": "久喜市公式案内（久喜市資源循環推進課・久喜宮代衛生組合）で最新条件をご確認ください。"
+  },
+  {
+    "id": "kuki__piano",
+    "municipalitySlug": "kuki",
+    "itemSlug": "piano",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": false,
+    "statusLabel": "市では収集・持込不可（専門買取・引取業者へ）",
+    "officialSummary": "久喜市では「ピアノ・電子ピアノ」は原則として通常の集積所や粗大ごみ収集の対象外（または法制度・専用回収ルート対象）です。ピアノ専門買取業者への査定依頼（電子ピアノは一部自治体で粗大ごみ可）をご利用ください。",
+    "exceptions": [],
+    "officialNote": "久喜市公式案内（久喜市資源循環推進課・久喜宮代衛生組合）で最新条件をご確認ください。"
+  },
+  {
+    "id": "kuki__futon-carpet",
+    "municipalitySlug": "kuki",
+    "itemSlug": "futon-carpet",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": true,
+    "statusLabel": "久喜市の粗大ごみ（戸別収集・自己搬入）等で収集可",
+    "officialSummary": "久喜市では「布団・毛布・カーペット」を自治体の粗大ごみ（戸別収集または処理施設への自己搬入）や該当分別区分で処分できます。",
+    "exceptions": [],
+    "officialNote": "詳細な手数料・搬入条件は久喜市公式ページ（0480-31-8286（粗大ごみ予約）／0480-85-1111（市代表））で要事前確認。"
+  },
+  {
+    "id": "kuki__blocks-bricks",
+    "municipalitySlug": "kuki",
+    "itemSlug": "blocks-bricks",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": false,
+    "statusLabel": "市では収集・持込不可（処理困難物）",
+    "officialSummary": "久喜市では「ブロック・レンガ・石」は処理困難物に指定されており、集積所への排出や清掃センター等への自己搬入はできません。購入店（ホームセンター等）の引き取りや専門業者へご相談ください。",
+    "exceptions": [],
+    "officialNote": "久喜市公式サイトのごみ分別案内をご確認ください。"
+  },
+  {
+    "id": "kuki__mobile-battery",
+    "municipalitySlug": "kuki",
+    "itemSlug": "mobile-battery",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": true,
+    "statusLabel": "拠点回収ボックス・有害ごみ／協力店回収",
+    "officialSummary": "久喜市ではモバイルバッテリー・充電式小型家電は月1回の「有害ごみ」、拠点回収、またはJBRC協力店の回収ボックスをご利用ください。",
+    "exceptions": [
+      "膨張・破損したリチウムイオン電池は回収ボックスに入れず、市の担当窓口へご相談ください。"
+    ],
+    "officialNote": "端子部分はテープ等で絶縁してから持ち込んでください。"
+  },
+  {
+    "id": "kuki__stove-heater-konro",
+    "municipalitySlug": "kuki",
+    "itemSlug": "stove-heater-konro",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": true,
+    "statusLabel": "久喜市の粗大ごみ（戸別収集・自己搬入）等で収集可",
+    "officialSummary": "久喜市では「石油ストーブ・ファンヒーター・ガスコンロ」を自治体の粗大ごみ（戸別収集または処理施設への自己搬入）や該当分別区分で処分できます。",
+    "exceptions": [
+      "石油ストーブ・ファンヒーターは必ず灯油と乾電池を完全に抜いて出してください。"
+    ],
+    "officialNote": "詳細な手数料・搬入条件は久喜市公式ページ（0480-31-8286（粗大ごみ予約）／0480-85-1111（市代表））で要事前確認。"
+  },
+  {
+    "id": "kuki__large-furniture",
+    "municipalitySlug": "kuki",
+    "itemSlug": "large-furniture",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": true,
+    "statusLabel": "久喜市の粗大ごみ（戸別収集・自己搬入）等で収集可",
+    "officialSummary": "久喜市では「ソファ・タンス・ベッドフレーム（大型家具）」を自治体の粗大ごみ（戸別収集または処理施設への自己搬入）や該当分別区分で処分できます。",
+    "exceptions": [],
+    "officialNote": "詳細な手数料・搬入条件は久喜市公式ページ（0480-31-8286（粗大ごみ予約）／0480-85-1111（市代表））で要事前確認。"
+  },
+  {
+    "id": "kuki__suitcase",
+    "municipalitySlug": "kuki",
+    "itemSlug": "suitcase",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": true,
+    "statusLabel": "久喜市の粗大ごみ（戸別収集・自己搬入）等で収集可",
+    "officialSummary": "久喜市では「スーツケース・キャリーバッグ」を自治体の粗大ごみ（戸別収集または処理施設への自己搬入）や該当分別区分で処分できます。",
+    "exceptions": [],
+    "officialNote": "詳細な手数料・搬入条件は久喜市公式ページ（0480-31-8286（粗大ごみ予約）／0480-85-1111（市代表））で要事前確認。"
+  },
+  {
+    "id": "kuki__kerosene-paint-oil",
+    "municipalitySlug": "kuki",
+    "itemSlug": "kerosene-paint-oil",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": false,
+    "statusLabel": "灯油・塗料は市で収集不可（廃食用油は要確認）",
+    "officialSummary": "久喜市では「灯油・ペンキ（塗料）・廃油」は原則として通常の集積所や粗大ごみ収集の対象外（または法制度・専用回収ルート対象）です。灯油・エンジンオイルはガソリンスタンドや販売店へ相談（塗料は固化・乾燥の自治体ルール要確認）をご利用ください。",
+    "exceptions": [],
+    "officialNote": "久喜市公式案内（久喜市資源循環推進課・久喜宮代衛生組合）で最新条件をご確認ください。"
+  },
+  {
+    "id": "kuki__childseat-stroller",
+    "municipalitySlug": "kuki",
+    "itemSlug": "childseat-stroller",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": true,
+    "statusLabel": "久喜市の粗大ごみ（戸別収集・自己搬入）等で収集可",
+    "officialSummary": "久喜市では「チャイルドシート・ベビーカー」を自治体の粗大ごみ（戸別収集または処理施設への自己搬入）や該当分別区分で処分できます。",
+    "exceptions": [],
+    "officialNote": "詳細な手数料・搬入条件は久喜市公式ページ（0480-31-8286（粗大ごみ予約）／0480-85-1111（市代表））で要事前確認。"
+  },
+  {
+    "id": "kuki__kitchen-metal",
+    "municipalitySlug": "kuki",
+    "itemSlug": "kitchen-metal",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": true,
+    "statusLabel": "不燃ごみ（基準超は粗大ごみ）",
+    "officialSummary": "久喜市では金属製のフライパン・鍋等は「燃やせないごみ」の指定袋に入れて出します（指定袋に入らない大型品は粗大ごみ）。",
+    "exceptions": [
+      "包丁等の刃物は刃先を厚紙や新聞紙でしっかり包み、「包丁」「キケン」等と表示して出してください。"
+    ],
+    "officialNote": "久喜市公式ごみカレンダーで収集曜日・指定袋をご確認ください。"
+  },
+  {
+    "id": "kuki__daily-goods",
+    "municipalitySlug": "kuki",
+    "itemSlug": "daily-goods",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": true,
+    "statusLabel": "久喜市の粗大ごみ（戸別収集・自己搬入）等で収集可",
+    "officialSummary": "久喜市では「傘・衣装ケース・照明器具・鏡」を自治体の粗大ごみ（戸別収集または処理施設への自己搬入）や該当分別区分で処分できます。",
+    "exceptions": [],
+    "officialNote": "詳細な手数料・搬入条件は久喜市公式ページ（0480-31-8286（粗大ごみ予約）／0480-85-1111（市代表））で要事前確認。"
+  },
+  {
+    "id": "iruma__gardening-soil",
+    "municipalitySlug": "iruma",
+    "itemSlug": "gardening-soil",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": false,
+    "statusLabel": "市では収集・持込不可（処理困難物）",
+    "officialSummary": "入間市では「園芸用の土・砂」は処理困難物に指定されており、集積所への排出や清掃センター等への自己搬入はできません。購入店（ホームセンター等）の引き取りや専門業者へご相談ください。",
+    "exceptions": [],
+    "officialNote": "入間市公式サイトのごみ分別案内をご確認ください。"
+  },
+  {
+    "id": "iruma__home-appliances-4",
+    "municipalitySlug": "iruma",
+    "itemSlug": "home-appliances-4",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": false,
+    "statusLabel": "市では収集不可（家電リサイクル法対象）",
+    "officialSummary": "入間市では「大型家電（テレビ・冷蔵庫・洗濯機・エアコン／家電4品目）」は原則として通常の集積所や粗大ごみ収集の対象外（または法制度・専用回収ルート対象）です。購入・買替店舗への引き取り依頼、または郵便局でリサイクル券購入し指定引取場所へ持ち込みをご利用ください。",
+    "exceptions": [],
+    "officialNote": "入間市公式案内（入間市総合クリーンセンター）で最新条件をご確認ください。"
+  },
+  {
+    "id": "iruma__batteries-spray-fluorescent",
+    "municipalitySlug": "iruma",
+    "itemSlug": "batteries-spray-fluorescent",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": true,
+    "statusLabel": "入間市の粗大ごみ（戸別収集・自己搬入）等で収集可",
+    "officialSummary": "入間市では「乾電池・スプレー缶・蛍光灯」を自治体の粗大ごみ（戸別収集または処理施設への自己搬入）や該当分別区分で処分できます。",
+    "exceptions": [],
+    "officialNote": "詳細な手数料・搬入条件は入間市公式ページ（04-2934-5546）で要事前確認。"
+  },
+  {
+    "id": "iruma__small-appliances",
+    "municipalitySlug": "iruma",
+    "itemSlug": "small-appliances",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": true,
+    "statusLabel": "入間市の粗大ごみ（戸別収集・自己搬入）等で収集可",
+    "officialSummary": "入間市では「小型・中型家電（電子レンジ・炊飯器・掃除機など）」を自治体の粗大ごみ（戸別収集または処理施設への自己搬入）や該当分別区分で処分できます。",
+    "exceptions": [],
+    "officialNote": "詳細な手数料・搬入条件は入間市公式ページ（04-2934-5546）で要事前確認。"
+  },
+  {
+    "id": "iruma__bicycle",
+    "municipalitySlug": "iruma",
+    "itemSlug": "bicycle",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": true,
+    "statusLabel": "入間市の粗大ごみ（戸別収集・自己搬入）等で収集可",
+    "officialSummary": "入間市では「自転車（電動アシスト含む）」を自治体の粗大ごみ（戸別収集または処理施設への自己搬入）や該当分別区分で処分できます。",
+    "exceptions": [],
+    "officialNote": "詳細な手数料・搬入条件は入間市公式ページ（04-2934-5546）で要事前確認。"
+  },
+  {
+    "id": "iruma__car-battery",
+    "municipalitySlug": "iruma",
+    "itemSlug": "car-battery",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": false,
+    "statusLabel": "市では収集・持込不可（販売店・カー用品店へ）",
+    "officialSummary": "入間市では自動車用・バイク用バッテリーの収集および施設処理を行っていません。購入店、カー用品店、ガソリンスタンド、専門業者へ引き取りを依頼してください。",
+    "exceptions": [],
+    "officialNote": "危険物・処理困難物のため一般ごみには出せません。"
+  },
+  {
+    "id": "iruma__fire-extinguisher",
+    "municipalitySlug": "iruma",
+    "itemSlug": "fire-extinguisher",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": false,
+    "statusLabel": "市では収集・持込不可（消火器リサイクル窓口へ）",
+    "officialSummary": "入間市では消火器の収集および清掃センターでの受入を行っていません。消火器リサイクル推進センターの特定窓口・指定引取場所、またはゆうパック回収をご利用ください。",
+    "exceptions": [
+      "エアゾール式（スプレー式）消火具等は扱いが異なるため総合クリーンセンターへご確認ください。"
+    ],
+    "officialNote": "リサイクルシール購入・貼付が必要になる場合があります。"
+  },
+  {
+    "id": "iruma__spring-mattress",
+    "municipalitySlug": "iruma",
+    "itemSlug": "spring-mattress",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": true,
+    "statusLabel": "入間市の粗大ごみ（戸別収集・自己搬入）等で収集可",
+    "officialSummary": "入間市では「スプリング入りマットレス」を自治体の粗大ごみ（戸別収集または処理施設への自己搬入）や該当分別区分で処分できます。",
+    "exceptions": [],
+    "officialNote": "詳細な手数料・搬入条件は入間市公式ページ（04-2934-5546）で要事前確認。"
+  },
+  {
+    "id": "iruma__fireproof-safe",
+    "municipalitySlug": "iruma",
+    "itemSlug": "fireproof-safe",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": false,
+    "statusLabel": "市では収集・持込不可（販売店・専門回収業者へ）",
+    "officialSummary": "入間市では「耐火金庫」は原則として通常の集積所や粗大ごみ収集の対象外（または法制度・専用回収ルート対象）です。金庫専門業者または重量物対応の不用品回収業者をご利用ください。",
+    "exceptions": [],
+    "officialNote": "入間市公式案内（入間市総合クリーンセンター）で最新条件をご確認ください。"
+  },
+  {
+    "id": "iruma__tires",
+    "municipalitySlug": "iruma",
+    "itemSlug": "tires",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": false,
+    "statusLabel": "市では収集・持込不可（販売店・専門業者へ）",
+    "officialSummary": "入間市では「タイヤ（ホイール付き含む）」は原則として通常の集積所や粗大ごみ収集の対象外（または法制度・専用回収ルート対象）です。カー用品店・ガソリンスタンド（有料処分）またはタイヤ買取をご利用ください。",
+    "exceptions": [],
+    "officialNote": "入間市公式案内（入間市総合クリーンセンター）で最新条件をご確認ください。"
+  },
+  {
+    "id": "iruma__motorcycle",
+    "municipalitySlug": "iruma",
+    "itemSlug": "motorcycle",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": false,
+    "statusLabel": "市では収集・持込不可（廃棄二輪車取扱店へ）",
+    "officialSummary": "入間市では「バイク・原付」は原則として通常の集積所や粗大ごみ収集の対象外（または法制度・専用回収ルート対象）です。二輪車リサイクル指定引取場所への持ち込み、またはバイク出張買取・無料回収をご利用ください。",
+    "exceptions": [],
+    "officialNote": "入間市公式案内（入間市総合クリーンセンター）で最新条件をご確認ください。"
+  },
+  {
+    "id": "iruma__pc-small-appliances",
+    "municipalitySlug": "iruma",
+    "itemSlug": "pc-small-appliances",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": false,
+    "statusLabel": "小型家電回収／メーカー・宅配回収（リネット等）",
+    "officialSummary": "入間市では「パソコン・小型家電」は原則として通常の集積所や粗大ごみ収集の対象外（または法制度・専用回収ルート対象）です。認定事業者（リネットジャパン等）の宅配無料回収または自治体回収ボックスをご利用ください。",
+    "exceptions": [
+      "入間市の小型家電回収ボックスや宅配回収（リネットジャパン等）が利用可能な場合があります（要事前確認）。"
+    ],
+    "officialNote": "入間市公式案内（入間市総合クリーンセンター）で最新条件をご確認ください。"
+  },
+  {
+    "id": "iruma__piano",
+    "municipalitySlug": "iruma",
+    "itemSlug": "piano",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": false,
+    "statusLabel": "市では収集・持込不可（専門買取・引取業者へ）",
+    "officialSummary": "入間市では「ピアノ・電子ピアノ」は原則として通常の集積所や粗大ごみ収集の対象外（または法制度・専用回収ルート対象）です。ピアノ専門買取業者への査定依頼（電子ピアノは一部自治体で粗大ごみ可）をご利用ください。",
+    "exceptions": [],
+    "officialNote": "入間市公式案内（入間市総合クリーンセンター）で最新条件をご確認ください。"
+  },
+  {
+    "id": "iruma__futon-carpet",
+    "municipalitySlug": "iruma",
+    "itemSlug": "futon-carpet",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": true,
+    "statusLabel": "入間市の粗大ごみ（戸別収集・自己搬入）等で収集可",
+    "officialSummary": "入間市では「布団・毛布・カーペット」を自治体の粗大ごみ（戸別収集または処理施設への自己搬入）や該当分別区分で処分できます。",
+    "exceptions": [],
+    "officialNote": "詳細な手数料・搬入条件は入間市公式ページ（04-2934-5546）で要事前確認。"
+  },
+  {
+    "id": "iruma__blocks-bricks",
+    "municipalitySlug": "iruma",
+    "itemSlug": "blocks-bricks",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": false,
+    "statusLabel": "市では収集・持込不可（処理困難物）",
+    "officialSummary": "入間市では「ブロック・レンガ・石」は処理困難物に指定されており、集積所への排出や清掃センター等への自己搬入はできません。購入店（ホームセンター等）の引き取りや専門業者へご相談ください。",
+    "exceptions": [],
+    "officialNote": "入間市公式サイトのごみ分別案内をご確認ください。"
+  },
+  {
+    "id": "iruma__mobile-battery",
+    "municipalitySlug": "iruma",
+    "itemSlug": "mobile-battery",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": false,
+    "statusLabel": "市で収集不可（JBRC協力店回収ボックスへ）",
+    "officialSummary": "入間市では充電式電池・バッテリー類は通常の燃えないごみや粗大ごみには出せません。購入した販売店や家電量販店等の店頭回収をご利用ください。",
+    "exceptions": [
+      "膨張・破損したリチウムイオン電池は回収ボックスに入れず、市の担当窓口へご相談ください。"
+    ],
+    "officialNote": "端子部分はテープ等で絶縁してから持ち込んでください。"
+  },
+  {
+    "id": "iruma__stove-heater-konro",
+    "municipalitySlug": "iruma",
+    "itemSlug": "stove-heater-konro",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": true,
+    "statusLabel": "入間市の粗大ごみ（戸別収集・自己搬入）等で収集可",
+    "officialSummary": "入間市では「石油ストーブ・ファンヒーター・ガスコンロ」を自治体の粗大ごみ（戸別収集または処理施設への自己搬入）や該当分別区分で処分できます。",
+    "exceptions": [
+      "石油ストーブ・ファンヒーターは必ず灯油と乾電池を完全に抜いて出してください。"
+    ],
+    "officialNote": "詳細な手数料・搬入条件は入間市公式ページ（04-2934-5546）で要事前確認。"
+  },
+  {
+    "id": "iruma__large-furniture",
+    "municipalitySlug": "iruma",
+    "itemSlug": "large-furniture",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": true,
+    "statusLabel": "入間市の粗大ごみ（戸別収集・自己搬入）等で収集可",
+    "officialSummary": "入間市では「ソファ・タンス・ベッドフレーム（大型家具）」を自治体の粗大ごみ（戸別収集または処理施設への自己搬入）や該当分別区分で処分できます。",
+    "exceptions": [],
+    "officialNote": "詳細な手数料・搬入条件は入間市公式ページ（04-2934-5546）で要事前確認。"
+  },
+  {
+    "id": "iruma__suitcase",
+    "municipalitySlug": "iruma",
+    "itemSlug": "suitcase",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": true,
+    "statusLabel": "入間市の粗大ごみ（戸別収集・自己搬入）等で収集可",
+    "officialSummary": "入間市では「スーツケース・キャリーバッグ」を自治体の粗大ごみ（戸別収集または処理施設への自己搬入）や該当分別区分で処分できます。",
+    "exceptions": [],
+    "officialNote": "詳細な手数料・搬入条件は入間市公式ページ（04-2934-5546）で要事前確認。"
+  },
+  {
+    "id": "iruma__kerosene-paint-oil",
+    "municipalitySlug": "iruma",
+    "itemSlug": "kerosene-paint-oil",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": false,
+    "statusLabel": "灯油・塗料は市で収集不可（廃食用油は要確認）",
+    "officialSummary": "入間市では「灯油・ペンキ（塗料）・廃油」は原則として通常の集積所や粗大ごみ収集の対象外（または法制度・専用回収ルート対象）です。灯油・エンジンオイルはガソリンスタンドや販売店へ相談（塗料は固化・乾燥の自治体ルール要確認）をご利用ください。",
+    "exceptions": [],
+    "officialNote": "入間市公式案内（入間市総合クリーンセンター）で最新条件をご確認ください。"
+  },
+  {
+    "id": "iruma__childseat-stroller",
+    "municipalitySlug": "iruma",
+    "itemSlug": "childseat-stroller",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": true,
+    "statusLabel": "入間市の粗大ごみ（戸別収集・自己搬入）等で収集可",
+    "officialSummary": "入間市では「チャイルドシート・ベビーカー」を自治体の粗大ごみ（戸別収集または処理施設への自己搬入）や該当分別区分で処分できます。",
+    "exceptions": [],
+    "officialNote": "詳細な手数料・搬入条件は入間市公式ページ（04-2934-5546）で要事前確認。"
+  },
+  {
+    "id": "iruma__kitchen-metal",
+    "municipalitySlug": "iruma",
+    "itemSlug": "kitchen-metal",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": true,
+    "statusLabel": "不燃ごみ（基準超は粗大ごみ）",
+    "officialSummary": "入間市ではフライパン・鍋等は無色透明の袋に入れて「不燃ごみ」の日に集積所へ出します。",
+    "exceptions": [
+      "包丁等の刃物は刃先を厚紙や新聞紙でしっかり包み、「包丁」「キケン」等と表示して出してください。"
+    ],
+    "officialNote": "入間市公式ごみカレンダーで収集曜日・指定袋をご確認ください。"
+  },
+  {
+    "id": "iruma__daily-goods",
+    "municipalitySlug": "iruma",
+    "itemSlug": "daily-goods",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": true,
+    "statusLabel": "入間市の粗大ごみ（戸別収集・自己搬入）等で収集可",
+    "officialSummary": "入間市では「傘・衣装ケース・照明器具・鏡」を自治体の粗大ごみ（戸別収集または処理施設への自己搬入）や該当分別区分で処分できます。",
+    "exceptions": [],
+    "officialNote": "詳細な手数料・搬入条件は入間市公式ページ（04-2934-5546）で要事前確認。"
   }
 ]

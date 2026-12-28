@@ -1005,5 +1005,101 @@
       "reservationNote": "要事前予約（048-931-5374 またはネット受付・1日1世帯10点まで・要身分証明書）",
       "feeNote": "直接持込時の処理手数料は公式案内で要事前確認"
     }
+  },
+  {
+    "slug": "kasukabe",
+    "name": "春日部市",
+    "prefecture": "埼玉県",
+    "populationNote": "県東エリア中心都市（約23万人）",
+    "officialWastePortal": "https://www.city.kasukabe.lg.jp/kurashi/gomi_recycle/",
+    "department": "春日部市環境センター（粗大ごみ受付コールセンター）",
+    "phone": "048-734-3196（粗大・分別）／048-734-2111（環境センター）",
+    "selfDropoff": {
+      "available": true,
+      "facilityName": "春日部市クリーンセンター",
+      "addressNote": "春日部市豊野町3-9-1",
+      "reservationNote": "予約不要（月〜金 9:00〜11:30 / 13:00〜16:30・祝日等休・排出者本人持込）",
+      "feeNote": "10kgにつき210円（現地現金精算・粗大ごみ処理券不可）"
+    }
+  },
+  {
+    "slug": "ageo",
+    "name": "上尾市",
+    "prefecture": "埼玉県",
+    "populationNote": "県央エリア中心都市（約23万人）",
+    "officialWastePortal": "https://www.city.ageo.lg.jp/site/gomi/",
+    "department": "上尾市西貝塚環境センター",
+    "phone": "048-781-9141",
+    "selfDropoff": {
+      "available": true,
+      "facilityName": "西貝塚環境センター",
+      "addressNote": "上尾市西貝塚35-1",
+      "reservationNote": "予約不要（平日・祝日 8:45〜11:30 / 13:00〜16:15・土日休・本人/二親等以内・要身分証）",
+      "feeNote": "10kgにつき100円（現地現金払い）"
+    }
+  },
+  {
+    "slug": "kumagaya",
+    "name": "熊谷市",
+    "prefecture": "埼玉県",
+    "populationNote": "県北エリア中心都市（約19万人）",
+    "officialWastePortal": "https://www.city.kumagaya.lg.jp/kurashi/gomi/",
+    "department": "熊谷市環境美化センター（有料リクエスト収集受付）",
+    "phone": "048-524-7121（戸別収集）／048-533-4046（最終処分場）",
+    "selfDropoff": {
+      "available": true,
+      "facilityName": "熊谷市一般廃棄物最終処分場（不燃・粗大）／大里広域熊谷・江南清掃センター（可燃大型）",
+      "addressNote": "拾六間76-1（不燃・粗大）／西別府・千代（可燃）",
+      "reservationNote": "月〜金・祝日 9:00〜12:00 / 13:00〜16:00（土日・年末年始休・本人/同居家族持込）",
+      "feeNote": "家庭ごみ10kgにつき10円（現金払い・品目により搬入先施設が異なるため要確認）"
+    }
+  },
+  {
+    "slug": "niiza",
+    "name": "新座市",
+    "prefecture": "埼玉県",
+    "populationNote": "県南西エリア（約16万人）",
+    "officialWastePortal": "https://www.city.niiza.lg.jp/life/3/13/",
+    "department": "新座市粗大ごみ受付センター",
+    "phone": "048-479-5300",
+    "selfDropoff": {
+      "available": true,
+      "facilityName": "新座環境センター（可燃系）／富士見環境センター（可燃・不燃・粗大）",
+      "addressNote": "新座市内 / 富士見市勝瀬（品目により搬入先が異なります）",
+      "reservationNote": "要事前予約（048-479-5300 または電子申請・月〜金 9:00〜11:30 / 13:00〜16:00、土 9:00〜11:30）",
+      "feeNote": "予約時に確認（家電4品目・パソコン・処理困難物は持込不可）"
+    }
+  },
+  {
+    "slug": "kuki",
+    "name": "久喜市",
+    "prefecture": "埼玉県",
+    "populationNote": "県北東エリア（約15万人）",
+    "officialWastePortal": "https://www.city.kuki.lg.jp/kurashi/gomi_kankyo/",
+    "department": "久喜市資源循環推進課・久喜宮代衛生組合",
+    "phone": "0480-31-8286（粗大ごみ予約）／0480-85-1111（市代表）",
+    "selfDropoff": {
+      "available": true,
+      "facilityName": "久喜宮代清掃センター（久喜）／菖蒲清掃センター（菖蒲）／八甫清掃センター（栗橋・鷲宮）",
+      "addressNote": "お住まいの地区により搬入施設が異なります（新施設移行情報も要確認）",
+      "reservationNote": "地区ごとの施設へ確認のうえ持ち込み",
+      "feeNote": "公式案内・久喜宮代衛生組合ホームページで要事前確認"
+    }
+  },
+  {
+    "slug": "iruma",
+    "name": "入間市",
+    "prefecture": "埼玉県",
+    "populationNote": "県南西エリア（約14万人）",
+    "officialWastePortal": "https://www.city.iruma.saitama.jp/soshiki/kankyo_keizai/sogo_clean_center/",
+    "department": "入間市総合クリーンセンター",
+    "phone": "04-2934-5546",
+    "selfDropoff": {
+      "available": true,
+      "facilityName": "入間市総合クリーンセンター",
+      "addressNote": "入間市大字新久127-1",
+      "reservationNote": "予約不要（月〜金 8:30〜11:30 / 13:00〜16:00・土日祝休・公式LINEで混雑状況確認可）",
+      "feeNote": "一般家庭ごみ50kg以下無料・超過10kgにつき50円（粗大ごみは個別料金・戸別の半額程度になる場合あり）"
+    }
   }
 ]
