@@ -629,8 +629,9 @@ th {
 }
 
 .hero-visual img {
-  width: 100%;
-  max-width: 360px;
+  width: auto;
+  max-width: 100%;
+  max-height: 135px;
   height: auto;
   border-radius: 12px;
   box-shadow: 0 8px 24px rgba(15, 118, 110, 0.1);
