@@ -20,6 +20,14 @@ export interface Item {
   ctaDescription: string;
 }
 
+export interface SelfDropoffInfo {
+  available: boolean;
+  facilityName: string;
+  addressNote: string;
+  reservationNote: string;
+  feeNote: string;
+}
+
 export interface Municipality {
   slug: string;
   name: string;
@@ -28,6 +36,7 @@ export interface Municipality {
   officialWastePortal: string;
   department: string;
   phone: string;
+  selfDropoff?: SelfDropoffInfo;
 }
 
 export interface ProviderCondition {

@@ -6,7 +6,14 @@
     "populationNote": "政令指定都市（約377万人・18区）",
     "officialWastePortal": "https://www.city.yokohama.lg.jp/kurashi/sumai-kurashi/gomi-recycle/gomi/",
     "department": "横浜市資源循環局",
-    "phone": "0570-045-112（粗大ごみ受付センター）"
+    "phone": "0570-045-112（粗大ごみ受付センター）",
+    "selfDropoff": {
+      "available": true,
+      "facilityName": "鶴見資源化センター・長坂谷・神明台・栄ストックヤード（市内4か所）",
+      "addressNote": "鶴見区末広町 / 緑区寺山 / 泉区池の谷 / 栄区上郷町",
+      "reservationNote": "要事前予約（インターネット・LINE・チャット・電話／受付9:00〜12:00・13:00〜16:00、日曜・年末年始休）",
+      "feeNote": "戸別収集と同額（事前購入の粗大ごみ収集シールまたは電子決済・現地販売なし）"
+    }
   },
   {
     "slug": "kawasaki",
@@ -15,7 +22,14 @@
     "populationNote": "政令指定都市（約154万人・7区）",
     "officialWastePortal": "https://www.city.kawasaki.jp/kurashi/category/24-1-0-0-0-0-0-0-0-0.html",
     "department": "川崎市環境局生活環境部",
-    "phone": "044-200-2580"
+    "phone": "044-200-2580",
+    "selfDropoff": {
+      "available": false,
+      "facilityName": "原則自己搬入不可（一時多量ごみ相談時は生活環境事業所案内施設）",
+      "addressNote": "各区の生活環境事業所へ事前相談",
+      "reservationNote": "通常の粗大ごみ自己搬入制度はなし（戸別収集・月2回利用）。引越し等の一時多量ごみのみ事前相談制。",
+      "feeNote": "通常の粗大ごみは戸別収集手数料（300円〜1,200円等）"
+    }
   },
   {
     "slug": "sagamihara",
@@ -24,7 +38,14 @@
     "populationNote": "政令指定都市（約72万人・3区）",
     "officialWastePortal": "https://www.city.sagamihara.kanagawa.jp/kurashi/1026489/gomi/",
     "department": "相模原市環境経済局資源循環部",
-    "phone": "042-774-9933（粗大ごみ受付事務所）"
+    "phone": "042-774-9933（粗大ごみ受付事務所）",
+    "selfDropoff": {
+      "available": true,
+      "facilityName": "南部粗大ごみ受入施設・北部粗大ごみ受入施設・津久井クリーンセンター",
+      "addressNote": "南区麻溝台1524-1 / 緑区下九沢2083-1 / 緑区青山3385-2",
+      "reservationNote": "予約不要（月〜土 9:00〜16:00、12/31〜1/3休）",
+      "feeNote": "10kgにつき240円目安（令和9年1月以降270円へ改定予定・スプリングマットレスは加算あり）"
+    }
   },
   {
     "slug": "fujisawa",
@@ -33,7 +54,14 @@
     "populationNote": "湘南エリア中核都市（約44万人）",
     "officialWastePortal": "https://www.city.fujisawa.lg.jp/kankyo-j/kurashi/gomi/",
     "department": "藤沢市環境部環境事業センター",
-    "phone": "0466-23-5301"
+    "phone": "0466-23-5301",
+    "selfDropoff": {
+      "available": true,
+      "facilityName": "リサイクルプラザ藤沢（北部環境事業所内）",
+      "addressNote": "藤沢市桐原町23-1",
+      "reservationNote": "原則戸別収集だが引越し・災害等の臨時多量ごみ時は持込可（本人確認書類必須）",
+      "feeNote": "大型ごみ1点500円・特別大型ごみ（タンス・ベッド等）1点1,000円"
+    }
   },
   {
     "slug": "yokosuka",
@@ -303,7 +331,14 @@
     "populationNote": "特別区・人口約92万人（30cm超が粗大ごみ／リネット連携）",
     "officialWastePortal": "https://www.city.setagaya.lg.jp/02210/11515.html",
     "department": "清掃・リサイクル部（世田谷区粗大ごみ受付センター）",
-    "phone": "03-5715-1133"
+    "phone": "03-5715-1133",
+    "selfDropoff": {
+      "available": true,
+      "facilityName": "船橋粗大ごみ中継所",
+      "addressNote": "世田谷区船橋7-21-15（要事前申込で案内）",
+      "reservationNote": "要事前申込（世田谷区粗大ごみ受付センター 03-5715-1133）",
+      "feeNote": "収集時の半額程度（例：収集800円の品目が持込400円等・要事前確認）"
+    }
   },
   {
     "slug": "ota",
@@ -312,7 +347,14 @@
     "populationNote": "特別区・人口約74万人（30cm以上が粗大ごみ）",
     "officialWastePortal": "https://www.city.ota.tokyo.jp/seikatsu/gomi/",
     "department": "清掃事業課（大田区粗大ごみ受付センター）",
-    "phone": "0570-037-530"
+    "phone": "0570-037-530",
+    "selfDropoff": {
+      "available": true,
+      "facilityName": "京浜島粗大ごみ持込場所",
+      "addressNote": "大田区京浜島3丁目（要事前申込で詳細案内）",
+      "reservationNote": "要事前申込（大田区粗大ごみ受付センター・区内在住本人限定）",
+      "feeNote": "収集時より減額または無料となる品目あり（申込時に要確認）"
+    }
   },
   {
     "slug": "shinagawa",
@@ -411,7 +453,14 @@
     "populationNote": "特別区・人口約75万人（30cm角超が粗大ごみ）",
     "officialWastePortal": "https://www.city.nerima.tokyo.jp/kurashi/gomi/",
     "department": "清掃リサイクル課（練馬清掃事務所）",
-    "phone": "03-3992-7141"
+    "phone": "03-3992-7141",
+    "selfDropoff": {
+      "available": true,
+      "facilityName": "練馬区資源循環センター",
+      "addressNote": "練馬区谷原1-2-20",
+      "reservationNote": "要事前申込（粗大ごみ受付センター 03-5703-5399・自家用車/レンタカー限定・運転免許証等必須）",
+      "feeNote": "収集料金の半額程度（事前購入の有料粗大ごみ処理券を貼付）"
+    }
   },
   {
     "slug": "toshima",
@@ -510,7 +559,14 @@
     "populationNote": "多摩地域・中核市（人口約58万人／有料指定袋制・粗大ごみ予約制）",
     "officialWastePortal": "https://www.city.hachioji.tokyo.jp/kurashi/gomi/index.html",
     "department": "ごみ総合相談センター（資源循環部）",
-    "phone": "0570-550-530"
+    "phone": "0570-550-530",
+    "selfDropoff": {
+      "available": true,
+      "facilityName": "戸吹クリーンセンター・館クリーンセンター・多摩清掃工場（対象地域のみ）",
+      "addressNote": "戸吹町1916 / 館町2700 / 多摩市唐木田2-1-1",
+      "reservationNote": "要事前申込（ネット・電話／平日8:30〜16:30等・本人確認書類必須）",
+      "feeNote": "10kgにつき350円（スプリングマットレスは1枚1,900円別途加算）"
+    }
   },
   {
     "slug": "tachikawa",
@@ -861,7 +917,14 @@
     "populationNote": "政令指定都市（約135万人・10区）",
     "officialWastePortal": "https://www.city.saitama.lg.jp/001/006/010/index.html",
     "department": "さいたま市環境局資源循環推進部（ごみ持込みコールセンター）",
-    "phone": "050-3033-8229（直接持込み予約）／各区くらし応援室"
+    "phone": "050-3033-8229（直接持込み予約）／各区くらし応援室",
+    "selfDropoff": {
+      "available": true,
+      "facilityName": "桜環境センター・西部環境センター・東部環境センター等",
+      "addressNote": "申込時に搬入先施設・時間帯を指定",
+      "reservationNote": "完全予約制（ごみ持込みコールセンター 050-3033-8229 またはオンライン予約）",
+      "feeNote": "重量等に応じた処理手数料（品目・重量により異なるため予約時に要確認）"
+    }
   },
   {
     "slug": "kawaguchi",
@@ -870,7 +933,14 @@
     "populationNote": "中核市・県南エリア（約60万人）",
     "officialWastePortal": "https://www.city.kawaguchi.lg.jp/soshiki/01100/030/gomi_recycle/index.html",
     "department": "川口市環境部収集業務課・資源循環課",
-    "phone": "048-251-1111（粗大ごみ受付）／048-228-5370（資源循環課）"
+    "phone": "048-251-1111（粗大ごみ受付）／048-228-5370（資源循環課）",
+    "selfDropoff": {
+      "available": true,
+      "facilityName": "鳩ヶ谷衛生センター等（※戸塚環境センターは令和8年8月〜令和12年3月頃まで自己搬入停止中）",
+      "addressNote": "朝日環境センターは40cm超の粗大ごみ受入不可",
+      "reservationNote": "要事前電話予約（自己搬入予約専用ダイヤル 050-3146-8953・2週間前〜前日平日17時・本人確認書類必須）",
+      "feeNote": "10kgにつき150円（特定処理困難物は個別手数料あり）"
+    }
   },
   {
     "slug": "kawagoe",
@@ -879,7 +949,14 @@
     "populationNote": "中核市・県西エリア（約35万人）",
     "officialWastePortal": "https://www.city.kawagoe.saitama.jp/kurashi/gomi/index.html",
     "department": "川越市環境部資源循環推進課・東清掃センター",
-    "phone": "049-239-5056（粗大ごみ予約専用）"
+    "phone": "049-239-5056（粗大ごみ予約専用）",
+    "selfDropoff": {
+      "available": true,
+      "facilityName": "東清掃センター・資源化センター",
+      "addressNote": "川越市大字芳野台等（公式サイトで案内）",
+      "reservationNote": "電話等での案内確認（収集は049-239-5056）",
+      "feeNote": "1回40kg以下は無料、40kg超過分は10kgにつき50円"
+    }
   },
   {
     "slug": "tokorozawa",
@@ -888,7 +965,14 @@
     "populationNote": "施行時特例市・県西エリア（約34万人）",
     "officialWastePortal": "https://www.city.tokorozawa.saitama.jp/kurashi/gomi/",
     "department": "所沢市環境クリーン部資源循環推進課",
-    "phone": "04-2951-1153（粗大ごみ受付）／04-2998-9146（資源循環推進課）"
+    "phone": "04-2951-1153（粗大ごみ受付）／04-2998-9146（資源循環推進課）",
+    "selfDropoff": {
+      "available": true,
+      "facilityName": "東部クリーンセンター・西部クリーンセンター",
+      "addressNote": "所沢市日比田895-1 / 所沢市林1-320-1",
+      "reservationNote": "原則予約不要（排出者本人持込）",
+      "feeNote": "50kgまで無料、50kg超は10kgにつき100円（スプリングベッドマットレスは1点1,000円）"
+    }
   },
   {
     "slug": "koshigaya",
@@ -897,7 +981,14 @@
     "populationNote": "中核市・県東エリア（約34万人）",
     "officialWastePortal": "https://www.city.koshigaya.saitama.jp/kurashi_shisei/kurashi/gomi_recycle/",
     "department": "越谷市環境経済部資源循環推進課",
-    "phone": "048-973-5300（粗大ごみ予約）／048-963-9181（資源循環推進課）"
+    "phone": "048-973-5300（粗大ごみ予約）／048-963-9181（資源循環推進課）",
+    "selfDropoff": {
+      "available": true,
+      "facilityName": "越谷市リサイクルプラザ",
+      "addressNote": "越谷市砂原355番地",
+      "reservationNote": "要電話予約（048-973-5300・月〜金9:00〜11:30 / 13:00〜15:00・月1回・自家用車限定・本人確認書類必須）",
+      "feeNote": "原則無料（一部例外品目を除く・要事前確認）"
+    }
   },
   {
     "slug": "soka",
@@ -906,6 +997,13 @@
     "populationNote": "施行時特例市・県東エリア（約25万人）",
     "officialWastePortal": "https://www.city.soka.saitama.jp/li/040/010/index.html",
     "department": "草加市環境業務センター（廃棄物資源課）",
-    "phone": "048-931-5374（粗大ごみ受付）／048-931-3972（環境業務センター）"
+    "phone": "048-931-5374（粗大ごみ受付）／048-931-3972（環境業務センター）",
+    "selfDropoff": {
+      "available": true,
+      "facilityName": "草加市環境業務センター",
+      "addressNote": "草加市青柳6-23-3等（公式案内確認）",
+      "reservationNote": "要事前予約（048-931-5374 またはネット受付・1日1世帯10点まで・要身分証明書）",
+      "feeNote": "直接持込時の処理手数料は公式案内で要事前確認"
+    }
   }
 ]

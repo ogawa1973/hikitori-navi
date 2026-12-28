@@ -169,6 +169,29 @@ const jsonLd = [
           </a>
         </div>
       </div>
+
+      {rule.isCollectible && (
+        <div style="background: #f0fdf4; border: 1px solid #bbf7d0; padding: 12px 14px; border-radius: 8px; font-size: 0.88rem; margin-top: 12px;">
+          <div style="font-weight: 700; margin-bottom: 4px; color: #166534;">
+            🏛️ {city.name}の粗大ごみ持ち込み先（自己搬入）について
+          </div>
+          {city.selfDropoff ? (
+            <>
+              <div><strong>搬入施設：</strong>{city.selfDropoff.facilityName}（{city.selfDropoff.addressNote}）</div>
+              <div><strong>予約・条件：</strong>{city.selfDropoff.reservationNote}</div>
+              <div><strong>手数料目安：</strong>{city.selfDropoff.feeNote}</div>
+            </>
+          ) : (
+            <div class="meta-note" style="margin: 0; color: #14532d;">
+              自己搬入（処理施設への直接持ち込み）ができるか、事前予約や手数料減額があるかは{' '}
+              <a href={city.officialWastePortal} target="_blank" rel="noopener noreferrer">
+                {city.name}公式ページ ↗
+              </a>
+              でご確認ください。
+            </div>
+          )}
+        </div>
+      )}
     </section>
 
     <section class="card">

@@ -54,6 +54,28 @@ const jsonLd = {
   </section>
 
   <section class="card">
+    <h2>🏛️ {city.name}の粗大ごみ持ち込み先（自己搬入）</h2>
+    {city.selfDropoff ? (
+      <div style="background: #f0fdf4; border: 1px solid #bbf7d0; border-radius: 8px; padding: 12px 14px; font-size: 0.9rem;">
+        <div style="margin-bottom: 4px;">
+          <strong>持ち込み可否：</strong>{city.selfDropoff.available ? '自己搬入可（条件・予約有無を要確認）' : '原則自己搬入不可（一時多量ごみ等の例外のみ）'}
+        </div>
+        <div style="margin-bottom: 4px;"><strong>搬入施設：</strong>{city.selfDropoff.facilityName}（{city.selfDropoff.addressNote}）</div>
+        <div style="margin-bottom: 4px;"><strong>予約・受付：</strong>{city.selfDropoff.reservationNote}</div>
+        <div><strong>手数料目安：</strong>{city.selfDropoff.feeNote}</div>
+      </div>
+    ) : (
+      <p class="meta-note" style="margin: 0;">
+        {city.name}での粗大ごみ自己搬入（処理施設への直接持ち込み）の可否・施設場所・事前予約の有無・手数料は、
+        <a href={city.officialWastePortal} target="_blank" rel="noopener noreferrer">
+          {city.name} 公式ごみ案内ページ ↗
+        </a>
+        にて最新の案内をご確認ください。
+      </p>
+    )}
+  </section>
+
+  <section class="card">
     <h2>{city.name}の品目別収集可否と詳細ガイド</h2>
     <div class="grid-2">
       {items.map((item) => {
