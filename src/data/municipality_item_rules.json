@@ -23844,5 +23844,2662 @@
     ],
     "officialNote": "小笠原村の公式ごみ案内で「ベビーカー」「チャイルドシート」の手数料を確認してください。",
     "lastCheckedAt": "2026-12-27"
+  },
+  {
+    "id": "yokohama__kitchen-metal",
+    "municipalitySlug": "yokohama",
+    "itemSlug": "kitchen-metal",
+    "isCollectible": true,
+    "statusLabel": "小さな金属類（30cm未満）／粗大ごみ（30cm以上）",
+    "officialSummary": "横浜市では、取っ手を除いた一番長い辺が30cm未満のフライパン・鍋・やかん・金属製包丁は「小さな金属類」、30cm以上は「粗大ごみ」です。土鍋・ガラス蓋・セラミック包丁は「燃えないごみ」になります。",
+    "exceptions": [
+      "包丁は柄を含めず30cm未満なら「小さな金属類」（セラミックは燃えないごみ）ですが、新聞紙や厚紙で包み「包丁」と表示してください。",
+      "電気ケトルやホットプレート等の電化製品は大きさ等により区分が異なるため横浜市分別ガイドで要確認。"
+    ],
+    "officialNote": "横浜市ではフライパン・鍋は取っ手を除いた本体サイズで30cm基準を判定します。",
+    "lastCheckedAt": "2026-12-28"
+  },
+  {
+    "id": "yokohama__daily-goods",
+    "municipalitySlug": "yokohama",
+    "itemSlug": "daily-goods",
+    "isCollectible": true,
+    "statusLabel": "傘は分解分別／衣装ケース・照明・鏡はサイズ別",
+    "officialSummary": "横浜市では、傘は「骨組み＝小さな金属類」「布・ビニール＝燃やすごみ」に分解して出します。衣装ケースは50cm以上が粗大ごみ（50cm未満のプラ単体はプラスチック資源）。照明器具は電球等を外し、金属30cm以上・その他50cm以上が粗大ごみです。",
+    "exceptions": [
+      "傘の金属骨組みは30cm以上あっても「小さな金属類」に出せます。",
+      "鏡やガラス製照明は50cm未満なら「燃えないごみ」（紙等で包み品名表示）になります。"
+    ],
+    "officialNote": "取り外した蛍光灯・電球は割れ防止のうえ「燃えないごみ」へ出してください。",
+    "lastCheckedAt": "2026-12-28"
+  },
+  {
+    "id": "kawasaki__kitchen-metal",
+    "municipalitySlug": "kawasaki",
+    "itemSlug": "kitchen-metal",
+    "isCollectible": true,
+    "statusLabel": "小物金属（30cm未満）／粗大ごみ（30cm以上）",
+    "officialSummary": "川崎市では最長辺30cm未満の金属製フライパン・鍋・やかん・包丁は「小物金属」、30cm以上の金属製品は「粗大ごみ（有料・事前申込）」となります。土鍋やガラス蓋は「普通ごみ」または「粗大ごみ」です。",
+    "exceptions": [
+      "包丁・刃物は厚紙等で刃先を覆い、「キケン・包丁」と表示して出してください。"
+    ],
+    "officialNote": "最新の手数料やサイズ計測基準は川崎市公式ごみ案内をご確認ください。",
+    "lastCheckedAt": "2026-12-28"
+  },
+  {
+    "id": "kawasaki__daily-goods",
+    "municipalitySlug": "kawasaki",
+    "itemSlug": "daily-goods",
+    "isCollectible": true,
+    "statusLabel": "普通ごみ・小物金属・プラ資源／基準以上は粗大ごみ",
+    "officialSummary": "川崎市では金属30cm以上・その他50cm以上の衣装ケース・照明器具・鏡等は「粗大ごみ」です。基準未満の傘や小型品は「小物金属」「普通ごみ」等に出せます（電球・蛍光灯は外して分別）。",
+    "exceptions": [
+      "長傘はサイズ・素材により小物金属や粗大ごみ等に分かれるため、最長辺を確認してください。"
+    ],
+    "officialNote": "川崎市のごみ分別アプリ・公式ガイドで各品目の区分をご確認のうえ排出してください。",
+    "lastCheckedAt": "2026-12-28"
+  },
+  {
+    "id": "sagamihara__kitchen-metal",
+    "municipalitySlug": "sagamihara",
+    "itemSlug": "kitchen-metal",
+    "isCollectible": true,
+    "statusLabel": "一般ごみ（不燃等）／粗大ごみ（基準以上）",
+    "officialSummary": "相模原市では規定サイズ未満のフライパン・鍋・包丁等は一般ごみ（不燃性・金属区分等）、規定サイズ以上は「粗大ごみ」として収集しています。包丁などの鋭利なものは紙等で包んで品名表示します。",
+    "exceptions": [
+      "土鍋・耐熱ガラス等の陶器・ガラス類は金属調理器具とは分別区分が異なります。"
+    ],
+    "officialNote": "詳細なサイズ基準・収集曜日は相模原市公式ごみ分別辞典をご確認ください。",
+    "lastCheckedAt": "2026-12-28"
+  },
+  {
+    "id": "sagamihara__daily-goods",
+    "municipalitySlug": "sagamihara",
+    "itemSlug": "daily-goods",
+    "isCollectible": true,
+    "statusLabel": "不燃・可燃・資源（基準未満）／粗大ごみ（基準以上）",
+    "officialSummary": "相模原市では、傘・衣装ケース・照明器具・鏡などは素材とサイズ（おおむね30cmまたは50cm基準）により「不燃ごみ」「可燃ごみ」「資源」または「粗大ごみ」に分かれます。",
+    "exceptions": [
+      "照明器具は電球・蛍光管・電池を外してから出してください。",
+      "鏡・姿見など割れやすいものは新聞紙等で包み「キケン」等の表示が必要です。"
+    ],
+    "officialNote": "相模原市公式サイトのごみ分別辞典で、傘の分解要否や粗大ごみサイズ基準をご確認のうえ出してください。",
+    "lastCheckedAt": "2026-12-28"
+  },
+  {
+    "id": "fujisawa__kitchen-metal",
+    "municipalitySlug": "fujisawa",
+    "itemSlug": "kitchen-metal",
+    "isCollectible": true,
+    "statusLabel": "不燃ごみ・金属類（基準未満）／粗大ごみ（基準以上）",
+    "officialSummary": "藤沢市では、規定サイズ未満のフライパン・鍋・やかん・包丁は「不燃ごみ（または金属類・資源）」、規定サイズ以上の大型品は「粗大ごみ」として収集しています。",
+    "exceptions": [
+      "包丁・ハサミ等の刃物は厚紙等で包み、「キケン」「包丁」と表示して出してください。",
+      "土鍋・セラミック包丁・ガラス蓋は金属類ではなく不燃ごみ等の扱いになります。"
+    ],
+    "officialNote": "藤沢市公式ごみ分別ページでサイズ基準（30cm/50cm）と指定袋の有無をご確認ください。",
+    "lastCheckedAt": "2026-12-28"
+  },
+  {
+    "id": "fujisawa__daily-goods",
+    "municipalitySlug": "fujisawa",
+    "itemSlug": "daily-goods",
+    "isCollectible": true,
+    "statusLabel": "不燃・可燃・資源（基準未満）／粗大ごみ（基準以上）",
+    "officialSummary": "藤沢市では、傘・衣装ケース・照明器具・鏡などは素材とサイズ（おおむね30cmまたは50cm基準）により「不燃ごみ」「可燃ごみ」「資源」または「粗大ごみ」に分かれます。",
+    "exceptions": [
+      "照明器具は電球・蛍光管・電池を外してから出してください。",
+      "鏡・姿見など割れやすいものは新聞紙等で包み「キケン」等の表示が必要です。"
+    ],
+    "officialNote": "藤沢市公式サイトのごみ分別辞典で、傘の分解要否や粗大ごみサイズ基準をご確認のうえ出してください。",
+    "lastCheckedAt": "2026-12-28"
+  },
+  {
+    "id": "yokosuka__kitchen-metal",
+    "municipalitySlug": "yokosuka",
+    "itemSlug": "kitchen-metal",
+    "isCollectible": true,
+    "statusLabel": "不燃ごみ・金属類（基準未満）／粗大ごみ（基準以上）",
+    "officialSummary": "横須賀市では、規定サイズ未満のフライパン・鍋・やかん・包丁は「不燃ごみ（または金属類・資源）」、規定サイズ以上の大型品は「粗大ごみ」として収集しています。",
+    "exceptions": [
+      "包丁・ハサミ等の刃物は厚紙等で包み、「キケン」「包丁」と表示して出してください。",
+      "土鍋・セラミック包丁・ガラス蓋は金属類ではなく不燃ごみ等の扱いになります。"
+    ],
+    "officialNote": "横須賀市公式ごみ分別ページでサイズ基準（30cm/50cm）と指定袋の有無をご確認ください。",
+    "lastCheckedAt": "2026-12-28"
+  },
+  {
+    "id": "yokosuka__daily-goods",
+    "municipalitySlug": "yokosuka",
+    "itemSlug": "daily-goods",
+    "isCollectible": true,
+    "statusLabel": "不燃・可燃・資源（基準未満）／粗大ごみ（基準以上）",
+    "officialSummary": "横須賀市では、傘・衣装ケース・照明器具・鏡などは素材とサイズ（おおむね30cmまたは50cm基準）により「不燃ごみ」「可燃ごみ」「資源」または「粗大ごみ」に分かれます。",
+    "exceptions": [
+      "照明器具は電球・蛍光管・電池を外してから出してください。",
+      "鏡・姿見など割れやすいものは新聞紙等で包み「キケン」等の表示が必要です。"
+    ],
+    "officialNote": "横須賀市公式サイトのごみ分別辞典で、傘の分解要否や粗大ごみサイズ基準をご確認のうえ出してください。",
+    "lastCheckedAt": "2026-12-28"
+  },
+  {
+    "id": "hiratsuka__kitchen-metal",
+    "municipalitySlug": "hiratsuka",
+    "itemSlug": "kitchen-metal",
+    "isCollectible": true,
+    "statusLabel": "不燃ごみ・金属類（基準未満）／粗大ごみ（基準以上）",
+    "officialSummary": "平塚市では、規定サイズ未満のフライパン・鍋・やかん・包丁は「不燃ごみ（または金属類・資源）」、規定サイズ以上の大型品は「粗大ごみ」として収集しています。",
+    "exceptions": [
+      "包丁・ハサミ等の刃物は厚紙等で包み、「キケン」「包丁」と表示して出してください。",
+      "土鍋・セラミック包丁・ガラス蓋は金属類ではなく不燃ごみ等の扱いになります。"
+    ],
+    "officialNote": "平塚市公式ごみ分別ページでサイズ基準（30cm/50cm）と指定袋の有無をご確認ください。",
+    "lastCheckedAt": "2026-12-28"
+  },
+  {
+    "id": "hiratsuka__daily-goods",
+    "municipalitySlug": "hiratsuka",
+    "itemSlug": "daily-goods",
+    "isCollectible": true,
+    "statusLabel": "不燃・可燃・資源（基準未満）／粗大ごみ（基準以上）",
+    "officialSummary": "平塚市では、傘・衣装ケース・照明器具・鏡などは素材とサイズ（おおむね30cmまたは50cm基準）により「不燃ごみ」「可燃ごみ」「資源」または「粗大ごみ」に分かれます。",
+    "exceptions": [
+      "照明器具は電球・蛍光管・電池を外してから出してください。",
+      "鏡・姿見など割れやすいものは新聞紙等で包み「キケン」等の表示が必要です。"
+    ],
+    "officialNote": "平塚市公式サイトのごみ分別辞典で、傘の分解要否や粗大ごみサイズ基準をご確認のうえ出してください。",
+    "lastCheckedAt": "2026-12-28"
+  },
+  {
+    "id": "atsugi__kitchen-metal",
+    "municipalitySlug": "atsugi",
+    "itemSlug": "kitchen-metal",
+    "isCollectible": true,
+    "statusLabel": "不燃ごみ・金属類（基準未満）／粗大ごみ（基準以上）",
+    "officialSummary": "厚木市では、規定サイズ未満のフライパン・鍋・やかん・包丁は「不燃ごみ（または金属類・資源）」、規定サイズ以上の大型品は「粗大ごみ」として収集しています。",
+    "exceptions": [
+      "包丁・ハサミ等の刃物は厚紙等で包み、「キケン」「包丁」と表示して出してください。",
+      "土鍋・セラミック包丁・ガラス蓋は金属類ではなく不燃ごみ等の扱いになります。"
+    ],
+    "officialNote": "厚木市公式ごみ分別ページでサイズ基準（30cm/50cm）と指定袋の有無をご確認ください。",
+    "lastCheckedAt": "2026-12-28"
+  },
+  {
+    "id": "atsugi__daily-goods",
+    "municipalitySlug": "atsugi",
+    "itemSlug": "daily-goods",
+    "isCollectible": true,
+    "statusLabel": "不燃・可燃・資源（基準未満）／粗大ごみ（基準以上）",
+    "officialSummary": "厚木市では、傘・衣装ケース・照明器具・鏡などは素材とサイズ（おおむね30cmまたは50cm基準）により「不燃ごみ」「可燃ごみ」「資源」または「粗大ごみ」に分かれます。",
+    "exceptions": [
+      "照明器具は電球・蛍光管・電池を外してから出してください。",
+      "鏡・姿見など割れやすいものは新聞紙等で包み「キケン」等の表示が必要です。"
+    ],
+    "officialNote": "厚木市公式サイトのごみ分別辞典で、傘の分解要否や粗大ごみサイズ基準をご確認のうえ出してください。",
+    "lastCheckedAt": "2026-12-28"
+  },
+  {
+    "id": "ebina__kitchen-metal",
+    "municipalitySlug": "ebina",
+    "itemSlug": "kitchen-metal",
+    "isCollectible": true,
+    "statusLabel": "不燃ごみ・金属類（基準未満）／粗大ごみ（基準以上）",
+    "officialSummary": "海老名市では、規定サイズ未満のフライパン・鍋・やかん・包丁は「不燃ごみ（または金属類・資源）」、規定サイズ以上の大型品は「粗大ごみ」として収集しています。",
+    "exceptions": [
+      "包丁・ハサミ等の刃物は厚紙等で包み、「キケン」「包丁」と表示して出してください。",
+      "土鍋・セラミック包丁・ガラス蓋は金属類ではなく不燃ごみ等の扱いになります。"
+    ],
+    "officialNote": "海老名市公式ごみ分別ページでサイズ基準（30cm/50cm）と指定袋の有無をご確認ください。",
+    "lastCheckedAt": "2026-12-28"
+  },
+  {
+    "id": "ebina__daily-goods",
+    "municipalitySlug": "ebina",
+    "itemSlug": "daily-goods",
+    "isCollectible": true,
+    "statusLabel": "不燃・可燃・資源（基準未満）／粗大ごみ（基準以上）",
+    "officialSummary": "海老名市では、傘・衣装ケース・照明器具・鏡などは素材とサイズ（おおむね30cmまたは50cm基準）により「不燃ごみ」「可燃ごみ」「資源」または「粗大ごみ」に分かれます。",
+    "exceptions": [
+      "照明器具は電球・蛍光管・電池を外してから出してください。",
+      "鏡・姿見など割れやすいものは新聞紙等で包み「キケン」等の表示が必要です。"
+    ],
+    "officialNote": "海老名市公式サイトのごみ分別辞典で、傘の分解要否や粗大ごみサイズ基準をご確認のうえ出してください。",
+    "lastCheckedAt": "2026-12-28"
+  },
+  {
+    "id": "kamakura__kitchen-metal",
+    "municipalitySlug": "kamakura",
+    "itemSlug": "kitchen-metal",
+    "isCollectible": true,
+    "statusLabel": "不燃ごみ・金属類（基準未満）／粗大ごみ（基準以上）",
+    "officialSummary": "鎌倉市では、規定サイズ未満のフライパン・鍋・やかん・包丁は「不燃ごみ（または金属類・資源）」、規定サイズ以上の大型品は「粗大ごみ」として収集しています。",
+    "exceptions": [
+      "包丁・ハサミ等の刃物は厚紙等で包み、「キケン」「包丁」と表示して出してください。",
+      "土鍋・セラミック包丁・ガラス蓋は金属類ではなく不燃ごみ等の扱いになります。"
+    ],
+    "officialNote": "鎌倉市公式ごみ分別ページでサイズ基準（30cm/50cm）と指定袋の有無をご確認ください。",
+    "lastCheckedAt": "2026-12-28"
+  },
+  {
+    "id": "kamakura__daily-goods",
+    "municipalitySlug": "kamakura",
+    "itemSlug": "daily-goods",
+    "isCollectible": true,
+    "statusLabel": "不燃・可燃・資源（基準未満）／粗大ごみ（基準以上）",
+    "officialSummary": "鎌倉市では、傘・衣装ケース・照明器具・鏡などは素材とサイズ（おおむね30cmまたは50cm基準）により「不燃ごみ」「可燃ごみ」「資源」または「粗大ごみ」に分かれます。",
+    "exceptions": [
+      "照明器具は電球・蛍光管・電池を外してから出してください。",
+      "鏡・姿見など割れやすいものは新聞紙等で包み「キケン」等の表示が必要です。"
+    ],
+    "officialNote": "鎌倉市公式サイトのごみ分別辞典で、傘の分解要否や粗大ごみサイズ基準をご確認のうえ出してください。",
+    "lastCheckedAt": "2026-12-28"
+  },
+  {
+    "id": "chigasaki__kitchen-metal",
+    "municipalitySlug": "chigasaki",
+    "itemSlug": "kitchen-metal",
+    "isCollectible": true,
+    "statusLabel": "不燃ごみ・金属類（基準未満）／粗大ごみ（基準以上）",
+    "officialSummary": "茅ヶ崎市では、規定サイズ未満のフライパン・鍋・やかん・包丁は「不燃ごみ（または金属類・資源）」、規定サイズ以上の大型品は「粗大ごみ」として収集しています。",
+    "exceptions": [
+      "包丁・ハサミ等の刃物は厚紙等で包み、「キケン」「包丁」と表示して出してください。",
+      "土鍋・セラミック包丁・ガラス蓋は金属類ではなく不燃ごみ等の扱いになります。"
+    ],
+    "officialNote": "茅ヶ崎市公式ごみ分別ページでサイズ基準（30cm/50cm）と指定袋の有無をご確認ください。",
+    "lastCheckedAt": "2026-12-28"
+  },
+  {
+    "id": "chigasaki__daily-goods",
+    "municipalitySlug": "chigasaki",
+    "itemSlug": "daily-goods",
+    "isCollectible": true,
+    "statusLabel": "不燃・可燃・資源（基準未満）／粗大ごみ（基準以上）",
+    "officialSummary": "茅ヶ崎市では、傘・衣装ケース・照明器具・鏡などは素材とサイズ（おおむね30cmまたは50cm基準）により「不燃ごみ」「可燃ごみ」「資源」または「粗大ごみ」に分かれます。",
+    "exceptions": [
+      "照明器具は電球・蛍光管・電池を外してから出してください。",
+      "鏡・姿見など割れやすいものは新聞紙等で包み「キケン」等の表示が必要です。"
+    ],
+    "officialNote": "茅ヶ崎市公式サイトのごみ分別辞典で、傘の分解要否や粗大ごみサイズ基準をご確認のうえ出してください。",
+    "lastCheckedAt": "2026-12-28"
+  },
+  {
+    "id": "yamato__kitchen-metal",
+    "municipalitySlug": "yamato",
+    "itemSlug": "kitchen-metal",
+    "isCollectible": true,
+    "statusLabel": "不燃ごみ・金属類（基準未満）／粗大ごみ（基準以上）",
+    "officialSummary": "大和市では、規定サイズ未満のフライパン・鍋・やかん・包丁は「不燃ごみ（または金属類・資源）」、規定サイズ以上の大型品は「粗大ごみ」として収集しています。",
+    "exceptions": [
+      "包丁・ハサミ等の刃物は厚紙等で包み、「キケン」「包丁」と表示して出してください。",
+      "土鍋・セラミック包丁・ガラス蓋は金属類ではなく不燃ごみ等の扱いになります。"
+    ],
+    "officialNote": "大和市公式ごみ分別ページでサイズ基準（30cm/50cm）と指定袋の有無をご確認ください。",
+    "lastCheckedAt": "2026-12-28"
+  },
+  {
+    "id": "yamato__daily-goods",
+    "municipalitySlug": "yamato",
+    "itemSlug": "daily-goods",
+    "isCollectible": true,
+    "statusLabel": "不燃・可燃・資源（基準未満）／粗大ごみ（基準以上）",
+    "officialSummary": "大和市では、傘・衣装ケース・照明器具・鏡などは素材とサイズ（おおむね30cmまたは50cm基準）により「不燃ごみ」「可燃ごみ」「資源」または「粗大ごみ」に分かれます。",
+    "exceptions": [
+      "照明器具は電球・蛍光管・電池を外してから出してください。",
+      "鏡・姿見など割れやすいものは新聞紙等で包み「キケン」等の表示が必要です。"
+    ],
+    "officialNote": "大和市公式サイトのごみ分別辞典で、傘の分解要否や粗大ごみサイズ基準をご確認のうえ出してください。",
+    "lastCheckedAt": "2026-12-28"
+  },
+  {
+    "id": "odawara__kitchen-metal",
+    "municipalitySlug": "odawara",
+    "itemSlug": "kitchen-metal",
+    "isCollectible": true,
+    "statusLabel": "不燃ごみ・金属類（基準未満）／粗大ごみ（基準以上）",
+    "officialSummary": "小田原市では、規定サイズ未満のフライパン・鍋・やかん・包丁は「不燃ごみ（または金属類・資源）」、規定サイズ以上の大型品は「粗大ごみ」として収集しています。",
+    "exceptions": [
+      "包丁・ハサミ等の刃物は厚紙等で包み、「キケン」「包丁」と表示して出してください。",
+      "土鍋・セラミック包丁・ガラス蓋は金属類ではなく不燃ごみ等の扱いになります。"
+    ],
+    "officialNote": "小田原市公式ごみ分別ページでサイズ基準（30cm/50cm）と指定袋の有無をご確認ください。",
+    "lastCheckedAt": "2026-12-28"
+  },
+  {
+    "id": "odawara__daily-goods",
+    "municipalitySlug": "odawara",
+    "itemSlug": "daily-goods",
+    "isCollectible": true,
+    "statusLabel": "不燃・可燃・資源（基準未満）／粗大ごみ（基準以上）",
+    "officialSummary": "小田原市では、傘・衣装ケース・照明器具・鏡などは素材とサイズ（おおむね30cmまたは50cm基準）により「不燃ごみ」「可燃ごみ」「資源」または「粗大ごみ」に分かれます。",
+    "exceptions": [
+      "照明器具は電球・蛍光管・電池を外してから出してください。",
+      "鏡・姿見など割れやすいものは新聞紙等で包み「キケン」等の表示が必要です。"
+    ],
+    "officialNote": "小田原市公式サイトのごみ分別辞典で、傘の分解要否や粗大ごみサイズ基準をご確認のうえ出してください。",
+    "lastCheckedAt": "2026-12-28"
+  },
+  {
+    "id": "hadano__kitchen-metal",
+    "municipalitySlug": "hadano",
+    "itemSlug": "kitchen-metal",
+    "isCollectible": true,
+    "statusLabel": "不燃ごみ・金属類（基準未満）／粗大ごみ（基準以上）",
+    "officialSummary": "秦野市では、規定サイズ未満のフライパン・鍋・やかん・包丁は「不燃ごみ（または金属類・資源）」、規定サイズ以上の大型品は「粗大ごみ」として収集しています。",
+    "exceptions": [
+      "包丁・ハサミ等の刃物は厚紙等で包み、「キケン」「包丁」と表示して出してください。",
+      "土鍋・セラミック包丁・ガラス蓋は金属類ではなく不燃ごみ等の扱いになります。"
+    ],
+    "officialNote": "秦野市公式ごみ分別ページでサイズ基準（30cm/50cm）と指定袋の有無をご確認ください。",
+    "lastCheckedAt": "2026-12-28"
+  },
+  {
+    "id": "hadano__daily-goods",
+    "municipalitySlug": "hadano",
+    "itemSlug": "daily-goods",
+    "isCollectible": true,
+    "statusLabel": "不燃・可燃・資源（基準未満）／粗大ごみ（基準以上）",
+    "officialSummary": "秦野市では、傘・衣装ケース・照明器具・鏡などは素材とサイズ（おおむね30cmまたは50cm基準）により「不燃ごみ」「可燃ごみ」「資源」または「粗大ごみ」に分かれます。",
+    "exceptions": [
+      "照明器具は電球・蛍光管・電池を外してから出してください。",
+      "鏡・姿見など割れやすいものは新聞紙等で包み「キケン」等の表示が必要です。"
+    ],
+    "officialNote": "秦野市公式サイトのごみ分別辞典で、傘の分解要否や粗大ごみサイズ基準をご確認のうえ出してください。",
+    "lastCheckedAt": "2026-12-28"
+  },
+  {
+    "id": "zama__kitchen-metal",
+    "municipalitySlug": "zama",
+    "itemSlug": "kitchen-metal",
+    "isCollectible": true,
+    "statusLabel": "不燃ごみ・金属類（基準未満）／粗大ごみ（基準以上）",
+    "officialSummary": "座間市では、規定サイズ未満のフライパン・鍋・やかん・包丁は「不燃ごみ（または金属類・資源）」、規定サイズ以上の大型品は「粗大ごみ」として収集しています。",
+    "exceptions": [
+      "包丁・ハサミ等の刃物は厚紙等で包み、「キケン」「包丁」と表示して出してください。",
+      "土鍋・セラミック包丁・ガラス蓋は金属類ではなく不燃ごみ等の扱いになります。"
+    ],
+    "officialNote": "座間市公式ごみ分別ページでサイズ基準（30cm/50cm）と指定袋の有無をご確認ください。",
+    "lastCheckedAt": "2026-12-28"
+  },
+  {
+    "id": "zama__daily-goods",
+    "municipalitySlug": "zama",
+    "itemSlug": "daily-goods",
+    "isCollectible": true,
+    "statusLabel": "不燃・可燃・資源（基準未満）／粗大ごみ（基準以上）",
+    "officialSummary": "座間市では、傘・衣装ケース・照明器具・鏡などは素材とサイズ（おおむね30cmまたは50cm基準）により「不燃ごみ」「可燃ごみ」「資源」または「粗大ごみ」に分かれます。",
+    "exceptions": [
+      "照明器具は電球・蛍光管・電池を外してから出してください。",
+      "鏡・姿見など割れやすいものは新聞紙等で包み「キケン」等の表示が必要です。"
+    ],
+    "officialNote": "座間市公式サイトのごみ分別辞典で、傘の分解要否や粗大ごみサイズ基準をご確認のうえ出してください。",
+    "lastCheckedAt": "2026-12-28"
+  },
+  {
+    "id": "isehara__kitchen-metal",
+    "municipalitySlug": "isehara",
+    "itemSlug": "kitchen-metal",
+    "isCollectible": true,
+    "statusLabel": "不燃ごみ・金属類（基準未満）／粗大ごみ（基準以上）",
+    "officialSummary": "伊勢原市では、規定サイズ未満のフライパン・鍋・やかん・包丁は「不燃ごみ（または金属類・資源）」、規定サイズ以上の大型品は「粗大ごみ」として収集しています。",
+    "exceptions": [
+      "包丁・ハサミ等の刃物は厚紙等で包み、「キケン」「包丁」と表示して出してください。",
+      "土鍋・セラミック包丁・ガラス蓋は金属類ではなく不燃ごみ等の扱いになります。"
+    ],
+    "officialNote": "伊勢原市公式ごみ分別ページでサイズ基準（30cm/50cm）と指定袋の有無をご確認ください。",
+    "lastCheckedAt": "2026-12-28"
+  },
+  {
+    "id": "isehara__daily-goods",
+    "municipalitySlug": "isehara",
+    "itemSlug": "daily-goods",
+    "isCollectible": true,
+    "statusLabel": "不燃・可燃・資源（基準未満）／粗大ごみ（基準以上）",
+    "officialSummary": "伊勢原市では、傘・衣装ケース・照明器具・鏡などは素材とサイズ（おおむね30cmまたは50cm基準）により「不燃ごみ」「可燃ごみ」「資源」または「粗大ごみ」に分かれます。",
+    "exceptions": [
+      "照明器具は電球・蛍光管・電池を外してから出してください。",
+      "鏡・姿見など割れやすいものは新聞紙等で包み「キケン」等の表示が必要です。"
+    ],
+    "officialNote": "伊勢原市公式サイトのごみ分別辞典で、傘の分解要否や粗大ごみサイズ基準をご確認のうえ出してください。",
+    "lastCheckedAt": "2026-12-28"
+  },
+  {
+    "id": "ayase__kitchen-metal",
+    "municipalitySlug": "ayase",
+    "itemSlug": "kitchen-metal",
+    "isCollectible": true,
+    "statusLabel": "不燃ごみ・金属類（基準未満）／粗大ごみ（基準以上）",
+    "officialSummary": "綾瀬市では、規定サイズ未満のフライパン・鍋・やかん・包丁は「不燃ごみ（または金属類・資源）」、規定サイズ以上の大型品は「粗大ごみ」として収集しています。",
+    "exceptions": [
+      "包丁・ハサミ等の刃物は厚紙等で包み、「キケン」「包丁」と表示して出してください。",
+      "土鍋・セラミック包丁・ガラス蓋は金属類ではなく不燃ごみ等の扱いになります。"
+    ],
+    "officialNote": "綾瀬市公式ごみ分別ページでサイズ基準（30cm/50cm）と指定袋の有無をご確認ください。",
+    "lastCheckedAt": "2026-12-28"
+  },
+  {
+    "id": "ayase__daily-goods",
+    "municipalitySlug": "ayase",
+    "itemSlug": "daily-goods",
+    "isCollectible": true,
+    "statusLabel": "不燃・可燃・資源（基準未満）／粗大ごみ（基準以上）",
+    "officialSummary": "綾瀬市では、傘・衣装ケース・照明器具・鏡などは素材とサイズ（おおむね30cmまたは50cm基準）により「不燃ごみ」「可燃ごみ」「資源」または「粗大ごみ」に分かれます。",
+    "exceptions": [
+      "照明器具は電球・蛍光管・電池を外してから出してください。",
+      "鏡・姿見など割れやすいものは新聞紙等で包み「キケン」等の表示が必要です。"
+    ],
+    "officialNote": "綾瀬市公式サイトのごみ分別辞典で、傘の分解要否や粗大ごみサイズ基準をご確認のうえ出してください。",
+    "lastCheckedAt": "2026-12-28"
+  },
+  {
+    "id": "zushi__kitchen-metal",
+    "municipalitySlug": "zushi",
+    "itemSlug": "kitchen-metal",
+    "isCollectible": true,
+    "statusLabel": "不燃ごみ・金属類（基準未満）／粗大ごみ（基準以上）",
+    "officialSummary": "逗子市では、規定サイズ未満のフライパン・鍋・やかん・包丁は「不燃ごみ（または金属類・資源）」、規定サイズ以上の大型品は「粗大ごみ」として収集しています。",
+    "exceptions": [
+      "包丁・ハサミ等の刃物は厚紙等で包み、「キケン」「包丁」と表示して出してください。",
+      "土鍋・セラミック包丁・ガラス蓋は金属類ではなく不燃ごみ等の扱いになります。"
+    ],
+    "officialNote": "逗子市公式ごみ分別ページでサイズ基準（30cm/50cm）と指定袋の有無をご確認ください。",
+    "lastCheckedAt": "2026-12-28"
+  },
+  {
+    "id": "zushi__daily-goods",
+    "municipalitySlug": "zushi",
+    "itemSlug": "daily-goods",
+    "isCollectible": true,
+    "statusLabel": "不燃・可燃・資源（基準未満）／粗大ごみ（基準以上）",
+    "officialSummary": "逗子市では、傘・衣装ケース・照明器具・鏡などは素材とサイズ（おおむね30cmまたは50cm基準）により「不燃ごみ」「可燃ごみ」「資源」または「粗大ごみ」に分かれます。",
+    "exceptions": [
+      "照明器具は電球・蛍光管・電池を外してから出してください。",
+      "鏡・姿見など割れやすいものは新聞紙等で包み「キケン」等の表示が必要です。"
+    ],
+    "officialNote": "逗子市公式サイトのごみ分別辞典で、傘の分解要否や粗大ごみサイズ基準をご確認のうえ出してください。",
+    "lastCheckedAt": "2026-12-28"
+  },
+  {
+    "id": "miura__kitchen-metal",
+    "municipalitySlug": "miura",
+    "itemSlug": "kitchen-metal",
+    "isCollectible": true,
+    "statusLabel": "不燃ごみ・金属類（基準未満）／粗大ごみ（基準以上）",
+    "officialSummary": "三浦市では、規定サイズ未満のフライパン・鍋・やかん・包丁は「不燃ごみ（または金属類・資源）」、規定サイズ以上の大型品は「粗大ごみ」として収集しています。",
+    "exceptions": [
+      "包丁・ハサミ等の刃物は厚紙等で包み、「キケン」「包丁」と表示して出してください。",
+      "土鍋・セラミック包丁・ガラス蓋は金属類ではなく不燃ごみ等の扱いになります。"
+    ],
+    "officialNote": "三浦市公式ごみ分別ページでサイズ基準（30cm/50cm）と指定袋の有無をご確認ください。",
+    "lastCheckedAt": "2026-12-28"
+  },
+  {
+    "id": "miura__daily-goods",
+    "municipalitySlug": "miura",
+    "itemSlug": "daily-goods",
+    "isCollectible": true,
+    "statusLabel": "不燃・可燃・資源（基準未満）／粗大ごみ（基準以上）",
+    "officialSummary": "三浦市では、傘・衣装ケース・照明器具・鏡などは素材とサイズ（おおむね30cmまたは50cm基準）により「不燃ごみ」「可燃ごみ」「資源」または「粗大ごみ」に分かれます。",
+    "exceptions": [
+      "照明器具は電球・蛍光管・電池を外してから出してください。",
+      "鏡・姿見など割れやすいものは新聞紙等で包み「キケン」等の表示が必要です。"
+    ],
+    "officialNote": "三浦市公式サイトのごみ分別辞典で、傘の分解要否や粗大ごみサイズ基準をご確認のうえ出してください。",
+    "lastCheckedAt": "2026-12-28"
+  },
+  {
+    "id": "minamiashigara__kitchen-metal",
+    "municipalitySlug": "minamiashigara",
+    "itemSlug": "kitchen-metal",
+    "isCollectible": true,
+    "statusLabel": "不燃ごみ・金属類（基準未満）／粗大ごみ（基準以上）",
+    "officialSummary": "南足柄市では、規定サイズ未満のフライパン・鍋・やかん・包丁は「不燃ごみ（または金属類・資源）」、規定サイズ以上の大型品は「粗大ごみ」として収集しています。",
+    "exceptions": [
+      "包丁・ハサミ等の刃物は厚紙等で包み、「キケン」「包丁」と表示して出してください。",
+      "土鍋・セラミック包丁・ガラス蓋は金属類ではなく不燃ごみ等の扱いになります。"
+    ],
+    "officialNote": "南足柄市公式ごみ分別ページでサイズ基準（30cm/50cm）と指定袋の有無をご確認ください。",
+    "lastCheckedAt": "2026-12-28"
+  },
+  {
+    "id": "minamiashigara__daily-goods",
+    "municipalitySlug": "minamiashigara",
+    "itemSlug": "daily-goods",
+    "isCollectible": true,
+    "statusLabel": "不燃・可燃・資源（基準未満）／粗大ごみ（基準以上）",
+    "officialSummary": "南足柄市では、傘・衣装ケース・照明器具・鏡などは素材とサイズ（おおむね30cmまたは50cm基準）により「不燃ごみ」「可燃ごみ」「資源」または「粗大ごみ」に分かれます。",
+    "exceptions": [
+      "照明器具は電球・蛍光管・電池を外してから出してください。",
+      "鏡・姿見など割れやすいものは新聞紙等で包み「キケン」等の表示が必要です。"
+    ],
+    "officialNote": "南足柄市公式サイトのごみ分別辞典で、傘の分解要否や粗大ごみサイズ基準をご確認のうえ出してください。",
+    "lastCheckedAt": "2026-12-28"
+  },
+  {
+    "id": "oiso__kitchen-metal",
+    "municipalitySlug": "oiso",
+    "itemSlug": "kitchen-metal",
+    "isCollectible": true,
+    "statusLabel": "不燃ごみ・金属類（基準未満）／粗大ごみ（基準以上）",
+    "officialSummary": "大磯町では、規定サイズ未満のフライパン・鍋・やかん・包丁は「不燃ごみ（または金属類・資源）」、規定サイズ以上の大型品は「粗大ごみ」として収集しています。",
+    "exceptions": [
+      "包丁・ハサミ等の刃物は厚紙等で包み、「キケン」「包丁」と表示して出してください。",
+      "土鍋・セラミック包丁・ガラス蓋は金属類ではなく不燃ごみ等の扱いになります。"
+    ],
+    "officialNote": "大磯町公式ごみ分別ページでサイズ基準（30cm/50cm）と指定袋の有無をご確認ください。",
+    "lastCheckedAt": "2026-12-28"
+  },
+  {
+    "id": "oiso__daily-goods",
+    "municipalitySlug": "oiso",
+    "itemSlug": "daily-goods",
+    "isCollectible": true,
+    "statusLabel": "不燃・可燃・資源（基準未満）／粗大ごみ（基準以上）",
+    "officialSummary": "大磯町では、傘・衣装ケース・照明器具・鏡などは素材とサイズ（おおむね30cmまたは50cm基準）により「不燃ごみ」「可燃ごみ」「資源」または「粗大ごみ」に分かれます。",
+    "exceptions": [
+      "照明器具は電球・蛍光管・電池を外してから出してください。",
+      "鏡・姿見など割れやすいものは新聞紙等で包み「キケン」等の表示が必要です。"
+    ],
+    "officialNote": "大磯町公式サイトのごみ分別辞典で、傘の分解要否や粗大ごみサイズ基準をご確認のうえ出してください。",
+    "lastCheckedAt": "2026-12-28"
+  },
+  {
+    "id": "ninomiya__kitchen-metal",
+    "municipalitySlug": "ninomiya",
+    "itemSlug": "kitchen-metal",
+    "isCollectible": true,
+    "statusLabel": "不燃ごみ・金属類（基準未満）／粗大ごみ（基準以上）",
+    "officialSummary": "二宮町では、規定サイズ未満のフライパン・鍋・やかん・包丁は「不燃ごみ（または金属類・資源）」、規定サイズ以上の大型品は「粗大ごみ」として収集しています。",
+    "exceptions": [
+      "包丁・ハサミ等の刃物は厚紙等で包み、「キケン」「包丁」と表示して出してください。",
+      "土鍋・セラミック包丁・ガラス蓋は金属類ではなく不燃ごみ等の扱いになります。"
+    ],
+    "officialNote": "二宮町公式ごみ分別ページでサイズ基準（30cm/50cm）と指定袋の有無をご確認ください。",
+    "lastCheckedAt": "2026-12-28"
+  },
+  {
+    "id": "ninomiya__daily-goods",
+    "municipalitySlug": "ninomiya",
+    "itemSlug": "daily-goods",
+    "isCollectible": true,
+    "statusLabel": "不燃・可燃・資源（基準未満）／粗大ごみ（基準以上）",
+    "officialSummary": "二宮町では、傘・衣装ケース・照明器具・鏡などは素材とサイズ（おおむね30cmまたは50cm基準）により「不燃ごみ」「可燃ごみ」「資源」または「粗大ごみ」に分かれます。",
+    "exceptions": [
+      "照明器具は電球・蛍光管・電池を外してから出してください。",
+      "鏡・姿見など割れやすいものは新聞紙等で包み「キケン」等の表示が必要です。"
+    ],
+    "officialNote": "二宮町公式サイトのごみ分別辞典で、傘の分解要否や粗大ごみサイズ基準をご確認のうえ出してください。",
+    "lastCheckedAt": "2026-12-28"
+  },
+  {
+    "id": "samukawa__kitchen-metal",
+    "municipalitySlug": "samukawa",
+    "itemSlug": "kitchen-metal",
+    "isCollectible": true,
+    "statusLabel": "不燃ごみ・金属類（基準未満）／粗大ごみ（基準以上）",
+    "officialSummary": "寒川町では、規定サイズ未満のフライパン・鍋・やかん・包丁は「不燃ごみ（または金属類・資源）」、規定サイズ以上の大型品は「粗大ごみ」として収集しています。",
+    "exceptions": [
+      "包丁・ハサミ等の刃物は厚紙等で包み、「キケン」「包丁」と表示して出してください。",
+      "土鍋・セラミック包丁・ガラス蓋は金属類ではなく不燃ごみ等の扱いになります。"
+    ],
+    "officialNote": "寒川町公式ごみ分別ページでサイズ基準（30cm/50cm）と指定袋の有無をご確認ください。",
+    "lastCheckedAt": "2026-12-28"
+  },
+  {
+    "id": "samukawa__daily-goods",
+    "municipalitySlug": "samukawa",
+    "itemSlug": "daily-goods",
+    "isCollectible": true,
+    "statusLabel": "不燃・可燃・資源（基準未満）／粗大ごみ（基準以上）",
+    "officialSummary": "寒川町では、傘・衣装ケース・照明器具・鏡などは素材とサイズ（おおむね30cmまたは50cm基準）により「不燃ごみ」「可燃ごみ」「資源」または「粗大ごみ」に分かれます。",
+    "exceptions": [
+      "照明器具は電球・蛍光管・電池を外してから出してください。",
+      "鏡・姿見など割れやすいものは新聞紙等で包み「キケン」等の表示が必要です。"
+    ],
+    "officialNote": "寒川町公式サイトのごみ分別辞典で、傘の分解要否や粗大ごみサイズ基準をご確認のうえ出してください。",
+    "lastCheckedAt": "2026-12-28"
+  },
+  {
+    "id": "hayama__kitchen-metal",
+    "municipalitySlug": "hayama",
+    "itemSlug": "kitchen-metal",
+    "isCollectible": true,
+    "statusLabel": "不燃ごみ・金属類（基準未満）／粗大ごみ（基準以上）",
+    "officialSummary": "葉山町では、規定サイズ未満のフライパン・鍋・やかん・包丁は「不燃ごみ（または金属類・資源）」、規定サイズ以上の大型品は「粗大ごみ」として収集しています。",
+    "exceptions": [
+      "包丁・ハサミ等の刃物は厚紙等で包み、「キケン」「包丁」と表示して出してください。",
+      "土鍋・セラミック包丁・ガラス蓋は金属類ではなく不燃ごみ等の扱いになります。"
+    ],
+    "officialNote": "葉山町公式ごみ分別ページでサイズ基準（30cm/50cm）と指定袋の有無をご確認ください。",
+    "lastCheckedAt": "2026-12-28"
+  },
+  {
+    "id": "hayama__daily-goods",
+    "municipalitySlug": "hayama",
+    "itemSlug": "daily-goods",
+    "isCollectible": true,
+    "statusLabel": "不燃・可燃・資源（基準未満）／粗大ごみ（基準以上）",
+    "officialSummary": "葉山町では、傘・衣装ケース・照明器具・鏡などは素材とサイズ（おおむね30cmまたは50cm基準）により「不燃ごみ」「可燃ごみ」「資源」または「粗大ごみ」に分かれます。",
+    "exceptions": [
+      "照明器具は電球・蛍光管・電池を外してから出してください。",
+      "鏡・姿見など割れやすいものは新聞紙等で包み「キケン」等の表示が必要です。"
+    ],
+    "officialNote": "葉山町公式サイトのごみ分別辞典で、傘の分解要否や粗大ごみサイズ基準をご確認のうえ出してください。",
+    "lastCheckedAt": "2026-12-28"
+  },
+  {
+    "id": "aikawa__kitchen-metal",
+    "municipalitySlug": "aikawa",
+    "itemSlug": "kitchen-metal",
+    "isCollectible": true,
+    "statusLabel": "不燃ごみ・金属類（基準未満）／粗大ごみ（基準以上）",
+    "officialSummary": "愛川町では、規定サイズ未満のフライパン・鍋・やかん・包丁は「不燃ごみ（または金属類・資源）」、規定サイズ以上の大型品は「粗大ごみ」として収集しています。",
+    "exceptions": [
+      "包丁・ハサミ等の刃物は厚紙等で包み、「キケン」「包丁」と表示して出してください。",
+      "土鍋・セラミック包丁・ガラス蓋は金属類ではなく不燃ごみ等の扱いになります。"
+    ],
+    "officialNote": "愛川町公式ごみ分別ページでサイズ基準（30cm/50cm）と指定袋の有無をご確認ください。",
+    "lastCheckedAt": "2026-12-28"
+  },
+  {
+    "id": "aikawa__daily-goods",
+    "municipalitySlug": "aikawa",
+    "itemSlug": "daily-goods",
+    "isCollectible": true,
+    "statusLabel": "不燃・可燃・資源（基準未満）／粗大ごみ（基準以上）",
+    "officialSummary": "愛川町では、傘・衣装ケース・照明器具・鏡などは素材とサイズ（おおむね30cmまたは50cm基準）により「不燃ごみ」「可燃ごみ」「資源」または「粗大ごみ」に分かれます。",
+    "exceptions": [
+      "照明器具は電球・蛍光管・電池を外してから出してください。",
+      "鏡・姿見など割れやすいものは新聞紙等で包み「キケン」等の表示が必要です。"
+    ],
+    "officialNote": "愛川町公式サイトのごみ分別辞典で、傘の分解要否や粗大ごみサイズ基準をご確認のうえ出してください。",
+    "lastCheckedAt": "2026-12-28"
+  },
+  {
+    "id": "hakone__kitchen-metal",
+    "municipalitySlug": "hakone",
+    "itemSlug": "kitchen-metal",
+    "isCollectible": true,
+    "statusLabel": "不燃ごみ・金属類（基準未満）／粗大ごみ（基準以上）",
+    "officialSummary": "箱根町では、規定サイズ未満のフライパン・鍋・やかん・包丁は「不燃ごみ（または金属類・資源）」、規定サイズ以上の大型品は「粗大ごみ」として収集しています。",
+    "exceptions": [
+      "包丁・ハサミ等の刃物は厚紙等で包み、「キケン」「包丁」と表示して出してください。",
+      "土鍋・セラミック包丁・ガラス蓋は金属類ではなく不燃ごみ等の扱いになります。"
+    ],
+    "officialNote": "箱根町公式ごみ分別ページでサイズ基準（30cm/50cm）と指定袋の有無をご確認ください。",
+    "lastCheckedAt": "2026-12-28"
+  },
+  {
+    "id": "hakone__daily-goods",
+    "municipalitySlug": "hakone",
+    "itemSlug": "daily-goods",
+    "isCollectible": true,
+    "statusLabel": "不燃・可燃・資源（基準未満）／粗大ごみ（基準以上）",
+    "officialSummary": "箱根町では、傘・衣装ケース・照明器具・鏡などは素材とサイズ（おおむね30cmまたは50cm基準）により「不燃ごみ」「可燃ごみ」「資源」または「粗大ごみ」に分かれます。",
+    "exceptions": [
+      "照明器具は電球・蛍光管・電池を外してから出してください。",
+      "鏡・姿見など割れやすいものは新聞紙等で包み「キケン」等の表示が必要です。"
+    ],
+    "officialNote": "箱根町公式サイトのごみ分別辞典で、傘の分解要否や粗大ごみサイズ基準をご確認のうえ出してください。",
+    "lastCheckedAt": "2026-12-28"
+  },
+  {
+    "id": "manazuru__kitchen-metal",
+    "municipalitySlug": "manazuru",
+    "itemSlug": "kitchen-metal",
+    "isCollectible": true,
+    "statusLabel": "不燃ごみ・金属類（基準未満）／粗大ごみ（基準以上）",
+    "officialSummary": "真鶴町では、規定サイズ未満のフライパン・鍋・やかん・包丁は「不燃ごみ（または金属類・資源）」、規定サイズ以上の大型品は「粗大ごみ」として収集しています。",
+    "exceptions": [
+      "包丁・ハサミ等の刃物は厚紙等で包み、「キケン」「包丁」と表示して出してください。",
+      "土鍋・セラミック包丁・ガラス蓋は金属類ではなく不燃ごみ等の扱いになります。"
+    ],
+    "officialNote": "真鶴町公式ごみ分別ページでサイズ基準（30cm/50cm）と指定袋の有無をご確認ください。",
+    "lastCheckedAt": "2026-12-28"
+  },
+  {
+    "id": "manazuru__daily-goods",
+    "municipalitySlug": "manazuru",
+    "itemSlug": "daily-goods",
+    "isCollectible": true,
+    "statusLabel": "不燃・可燃・資源（基準未満）／粗大ごみ（基準以上）",
+    "officialSummary": "真鶴町では、傘・衣装ケース・照明器具・鏡などは素材とサイズ（おおむね30cmまたは50cm基準）により「不燃ごみ」「可燃ごみ」「資源」または「粗大ごみ」に分かれます。",
+    "exceptions": [
+      "照明器具は電球・蛍光管・電池を外してから出してください。",
+      "鏡・姿見など割れやすいものは新聞紙等で包み「キケン」等の表示が必要です。"
+    ],
+    "officialNote": "真鶴町公式サイトのごみ分別辞典で、傘の分解要否や粗大ごみサイズ基準をご確認のうえ出してください。",
+    "lastCheckedAt": "2026-12-28"
+  },
+  {
+    "id": "yugawara__kitchen-metal",
+    "municipalitySlug": "yugawara",
+    "itemSlug": "kitchen-metal",
+    "isCollectible": true,
+    "statusLabel": "不燃ごみ・金属類（基準未満）／粗大ごみ（基準以上）",
+    "officialSummary": "湯河原町では、規定サイズ未満のフライパン・鍋・やかん・包丁は「不燃ごみ（または金属類・資源）」、規定サイズ以上の大型品は「粗大ごみ」として収集しています。",
+    "exceptions": [
+      "包丁・ハサミ等の刃物は厚紙等で包み、「キケン」「包丁」と表示して出してください。",
+      "土鍋・セラミック包丁・ガラス蓋は金属類ではなく不燃ごみ等の扱いになります。"
+    ],
+    "officialNote": "湯河原町公式ごみ分別ページでサイズ基準（30cm/50cm）と指定袋の有無をご確認ください。",
+    "lastCheckedAt": "2026-12-28"
+  },
+  {
+    "id": "yugawara__daily-goods",
+    "municipalitySlug": "yugawara",
+    "itemSlug": "daily-goods",
+    "isCollectible": true,
+    "statusLabel": "不燃・可燃・資源（基準未満）／粗大ごみ（基準以上）",
+    "officialSummary": "湯河原町では、傘・衣装ケース・照明器具・鏡などは素材とサイズ（おおむね30cmまたは50cm基準）により「不燃ごみ」「可燃ごみ」「資源」または「粗大ごみ」に分かれます。",
+    "exceptions": [
+      "照明器具は電球・蛍光管・電池を外してから出してください。",
+      "鏡・姿見など割れやすいものは新聞紙等で包み「キケン」等の表示が必要です。"
+    ],
+    "officialNote": "湯河原町公式サイトのごみ分別辞典で、傘の分解要否や粗大ごみサイズ基準をご確認のうえ出してください。",
+    "lastCheckedAt": "2026-12-28"
+  },
+  {
+    "id": "kaisei__kitchen-metal",
+    "municipalitySlug": "kaisei",
+    "itemSlug": "kitchen-metal",
+    "isCollectible": true,
+    "statusLabel": "不燃ごみ・金属類（基準未満）／粗大ごみ（基準以上）",
+    "officialSummary": "開成町では、規定サイズ未満のフライパン・鍋・やかん・包丁は「不燃ごみ（または金属類・資源）」、規定サイズ以上の大型品は「粗大ごみ」として収集しています。",
+    "exceptions": [
+      "包丁・ハサミ等の刃物は厚紙等で包み、「キケン」「包丁」と表示して出してください。",
+      "土鍋・セラミック包丁・ガラス蓋は金属類ではなく不燃ごみ等の扱いになります。"
+    ],
+    "officialNote": "開成町公式ごみ分別ページでサイズ基準（30cm/50cm）と指定袋の有無をご確認ください。",
+    "lastCheckedAt": "2026-12-28"
+  },
+  {
+    "id": "kaisei__daily-goods",
+    "municipalitySlug": "kaisei",
+    "itemSlug": "daily-goods",
+    "isCollectible": true,
+    "statusLabel": "不燃・可燃・資源（基準未満）／粗大ごみ（基準以上）",
+    "officialSummary": "開成町では、傘・衣装ケース・照明器具・鏡などは素材とサイズ（おおむね30cmまたは50cm基準）により「不燃ごみ」「可燃ごみ」「資源」または「粗大ごみ」に分かれます。",
+    "exceptions": [
+      "照明器具は電球・蛍光管・電池を外してから出してください。",
+      "鏡・姿見など割れやすいものは新聞紙等で包み「キケン」等の表示が必要です。"
+    ],
+    "officialNote": "開成町公式サイトのごみ分別辞典で、傘の分解要否や粗大ごみサイズ基準をご確認のうえ出してください。",
+    "lastCheckedAt": "2026-12-28"
+  },
+  {
+    "id": "oi__kitchen-metal",
+    "municipalitySlug": "oi",
+    "itemSlug": "kitchen-metal",
+    "isCollectible": true,
+    "statusLabel": "不燃ごみ・金属類（基準未満）／粗大ごみ（基準以上）",
+    "officialSummary": "大井町では、規定サイズ未満のフライパン・鍋・やかん・包丁は「不燃ごみ（または金属類・資源）」、規定サイズ以上の大型品は「粗大ごみ」として収集しています。",
+    "exceptions": [
+      "包丁・ハサミ等の刃物は厚紙等で包み、「キケン」「包丁」と表示して出してください。",
+      "土鍋・セラミック包丁・ガラス蓋は金属類ではなく不燃ごみ等の扱いになります。"
+    ],
+    "officialNote": "大井町公式ごみ分別ページでサイズ基準（30cm/50cm）と指定袋の有無をご確認ください。",
+    "lastCheckedAt": "2026-12-28"
+  },
+  {
+    "id": "oi__daily-goods",
+    "municipalitySlug": "oi",
+    "itemSlug": "daily-goods",
+    "isCollectible": true,
+    "statusLabel": "不燃・可燃・資源（基準未満）／粗大ごみ（基準以上）",
+    "officialSummary": "大井町では、傘・衣装ケース・照明器具・鏡などは素材とサイズ（おおむね30cmまたは50cm基準）により「不燃ごみ」「可燃ごみ」「資源」または「粗大ごみ」に分かれます。",
+    "exceptions": [
+      "照明器具は電球・蛍光管・電池を外してから出してください。",
+      "鏡・姿見など割れやすいものは新聞紙等で包み「キケン」等の表示が必要です。"
+    ],
+    "officialNote": "大井町公式サイトのごみ分別辞典で、傘の分解要否や粗大ごみサイズ基準をご確認のうえ出してください。",
+    "lastCheckedAt": "2026-12-28"
+  },
+  {
+    "id": "nakai__kitchen-metal",
+    "municipalitySlug": "nakai",
+    "itemSlug": "kitchen-metal",
+    "isCollectible": true,
+    "statusLabel": "不燃ごみ・金属類（基準未満）／粗大ごみ（基準以上）",
+    "officialSummary": "中井町では、規定サイズ未満のフライパン・鍋・やかん・包丁は「不燃ごみ（または金属類・資源）」、規定サイズ以上の大型品は「粗大ごみ」として収集しています。",
+    "exceptions": [
+      "包丁・ハサミ等の刃物は厚紙等で包み、「キケン」「包丁」と表示して出してください。",
+      "土鍋・セラミック包丁・ガラス蓋は金属類ではなく不燃ごみ等の扱いになります。"
+    ],
+    "officialNote": "中井町公式ごみ分別ページでサイズ基準（30cm/50cm）と指定袋の有無をご確認ください。",
+    "lastCheckedAt": "2026-12-28"
+  },
+  {
+    "id": "nakai__daily-goods",
+    "municipalitySlug": "nakai",
+    "itemSlug": "daily-goods",
+    "isCollectible": true,
+    "statusLabel": "不燃・可燃・資源（基準未満）／粗大ごみ（基準以上）",
+    "officialSummary": "中井町では、傘・衣装ケース・照明器具・鏡などは素材とサイズ（おおむね30cmまたは50cm基準）により「不燃ごみ」「可燃ごみ」「資源」または「粗大ごみ」に分かれます。",
+    "exceptions": [
+      "照明器具は電球・蛍光管・電池を外してから出してください。",
+      "鏡・姿見など割れやすいものは新聞紙等で包み「キケン」等の表示が必要です。"
+    ],
+    "officialNote": "中井町公式サイトのごみ分別辞典で、傘の分解要否や粗大ごみサイズ基準をご確認のうえ出してください。",
+    "lastCheckedAt": "2026-12-28"
+  },
+  {
+    "id": "matsuda__kitchen-metal",
+    "municipalitySlug": "matsuda",
+    "itemSlug": "kitchen-metal",
+    "isCollectible": true,
+    "statusLabel": "不燃ごみ・金属類（基準未満）／粗大ごみ（基準以上）",
+    "officialSummary": "松田町では、規定サイズ未満のフライパン・鍋・やかん・包丁は「不燃ごみ（または金属類・資源）」、規定サイズ以上の大型品は「粗大ごみ」として収集しています。",
+    "exceptions": [
+      "包丁・ハサミ等の刃物は厚紙等で包み、「キケン」「包丁」と表示して出してください。",
+      "土鍋・セラミック包丁・ガラス蓋は金属類ではなく不燃ごみ等の扱いになります。"
+    ],
+    "officialNote": "松田町公式ごみ分別ページでサイズ基準（30cm/50cm）と指定袋の有無をご確認ください。",
+    "lastCheckedAt": "2026-12-28"
+  },
+  {
+    "id": "matsuda__daily-goods",
+    "municipalitySlug": "matsuda",
+    "itemSlug": "daily-goods",
+    "isCollectible": true,
+    "statusLabel": "不燃・可燃・資源（基準未満）／粗大ごみ（基準以上）",
+    "officialSummary": "松田町では、傘・衣装ケース・照明器具・鏡などは素材とサイズ（おおむね30cmまたは50cm基準）により「不燃ごみ」「可燃ごみ」「資源」または「粗大ごみ」に分かれます。",
+    "exceptions": [
+      "照明器具は電球・蛍光管・電池を外してから出してください。",
+      "鏡・姿見など割れやすいものは新聞紙等で包み「キケン」等の表示が必要です。"
+    ],
+    "officialNote": "松田町公式サイトのごみ分別辞典で、傘の分解要否や粗大ごみサイズ基準をご確認のうえ出してください。",
+    "lastCheckedAt": "2026-12-28"
+  },
+  {
+    "id": "yamakita__kitchen-metal",
+    "municipalitySlug": "yamakita",
+    "itemSlug": "kitchen-metal",
+    "isCollectible": true,
+    "statusLabel": "不燃ごみ・金属類（基準未満）／粗大ごみ（基準以上）",
+    "officialSummary": "山北町では、規定サイズ未満のフライパン・鍋・やかん・包丁は「不燃ごみ（または金属類・資源）」、規定サイズ以上の大型品は「粗大ごみ」として収集しています。",
+    "exceptions": [
+      "包丁・ハサミ等の刃物は厚紙等で包み、「キケン」「包丁」と表示して出してください。",
+      "土鍋・セラミック包丁・ガラス蓋は金属類ではなく不燃ごみ等の扱いになります。"
+    ],
+    "officialNote": "山北町公式ごみ分別ページでサイズ基準（30cm/50cm）と指定袋の有無をご確認ください。",
+    "lastCheckedAt": "2026-12-28"
+  },
+  {
+    "id": "yamakita__daily-goods",
+    "municipalitySlug": "yamakita",
+    "itemSlug": "daily-goods",
+    "isCollectible": true,
+    "statusLabel": "不燃・可燃・資源（基準未満）／粗大ごみ（基準以上）",
+    "officialSummary": "山北町では、傘・衣装ケース・照明器具・鏡などは素材とサイズ（おおむね30cmまたは50cm基準）により「不燃ごみ」「可燃ごみ」「資源」または「粗大ごみ」に分かれます。",
+    "exceptions": [
+      "照明器具は電球・蛍光管・電池を外してから出してください。",
+      "鏡・姿見など割れやすいものは新聞紙等で包み「キケン」等の表示が必要です。"
+    ],
+    "officialNote": "山北町公式サイトのごみ分別辞典で、傘の分解要否や粗大ごみサイズ基準をご確認のうえ出してください。",
+    "lastCheckedAt": "2026-12-28"
+  },
+  {
+    "id": "kiyokawa__kitchen-metal",
+    "municipalitySlug": "kiyokawa",
+    "itemSlug": "kitchen-metal",
+    "isCollectible": true,
+    "statusLabel": "不燃ごみ・金属類（基準未満）／粗大ごみ（基準以上）",
+    "officialSummary": "清川村では、規定サイズ未満のフライパン・鍋・やかん・包丁は「不燃ごみ（または金属類・資源）」、規定サイズ以上の大型品は「粗大ごみ」として収集しています。",
+    "exceptions": [
+      "包丁・ハサミ等の刃物は厚紙等で包み、「キケン」「包丁」と表示して出してください。",
+      "土鍋・セラミック包丁・ガラス蓋は金属類ではなく不燃ごみ等の扱いになります。"
+    ],
+    "officialNote": "清川村公式ごみ分別ページでサイズ基準（30cm/50cm）と指定袋の有無をご確認ください。",
+    "lastCheckedAt": "2026-12-28"
+  },
+  {
+    "id": "kiyokawa__daily-goods",
+    "municipalitySlug": "kiyokawa",
+    "itemSlug": "daily-goods",
+    "isCollectible": true,
+    "statusLabel": "不燃・可燃・資源（基準未満）／粗大ごみ（基準以上）",
+    "officialSummary": "清川村では、傘・衣装ケース・照明器具・鏡などは素材とサイズ（おおむね30cmまたは50cm基準）により「不燃ごみ」「可燃ごみ」「資源」または「粗大ごみ」に分かれます。",
+    "exceptions": [
+      "照明器具は電球・蛍光管・電池を外してから出してください。",
+      "鏡・姿見など割れやすいものは新聞紙等で包み「キケン」等の表示が必要です。"
+    ],
+    "officialNote": "清川村公式サイトのごみ分別辞典で、傘の分解要否や粗大ごみサイズ基準をご確認のうえ出してください。",
+    "lastCheckedAt": "2026-12-28"
+  },
+  {
+    "id": "setagaya__kitchen-metal",
+    "municipalitySlug": "setagaya",
+    "itemSlug": "kitchen-metal",
+    "isCollectible": true,
+    "statusLabel": "不燃ごみ（おおむね30cm未満）／粗大ごみ（30cm超）",
+    "officialSummary": "世田谷区では、おおむね一辺30cm未満のフライパン・鍋・やかん・包丁は「不燃ごみ」、30cmを超える大型の鍋等は「粗大ごみ（事前申込・有料）」として収集しています。",
+    "exceptions": [
+      "包丁・ナイフ等の刃物は厚紙や新聞紙でしっかり包み、「キケン」と表示して出してください（自治体により他の不燃ごみと別袋指定あり）。",
+      "土鍋やガラス製の蓋も原則「不燃ごみ」（30cm超は粗大ごみ）ですが、割れないよう包んで出します。"
+    ],
+    "officialNote": "正確なサイズ判定（取っ手を含むか等）や指定袋の要否は世田谷区公式サイトで要事前確認。",
+    "lastCheckedAt": "2026-12-28"
+  },
+  {
+    "id": "setagaya__daily-goods",
+    "municipalitySlug": "setagaya",
+    "itemSlug": "daily-goods",
+    "isCollectible": true,
+    "statusLabel": "不燃・可燃ごみ（30cm未満）／粗大ごみ（30cm超）",
+    "officialSummary": "世田谷区では、傘（ビニール傘含む）や小型の鏡・照明器具は原則「不燃ごみ」（30cm未満のプラ製収納ケースは「可燃ごみ」または資源）ですが、一辺30cmを超える衣装ケース・大型照明・姿見等は「粗大ごみ（事前申込・有料）」になります。",
+    "exceptions": [
+      "傘は多くの区で分解せずそのまま不燃ごみ（または長尺・金属分別ルール）で出せます（一部区は粗大基準あり・要確認）。",
+      "照明器具の蛍光灯・電球は割らずにケース等に入れて不燃ごみ・有害ごみ区分へ出してください。"
+    ],
+    "officialNote": "世田谷区の公式ごみ分別ガイドで「傘」「プラスチック衣装ケース」の最新区分をご確認ください。",
+    "lastCheckedAt": "2026-12-28"
+  },
+  {
+    "id": "ota__kitchen-metal",
+    "municipalitySlug": "ota",
+    "itemSlug": "kitchen-metal",
+    "isCollectible": true,
+    "statusLabel": "不燃ごみ（おおむね30cm未満）／粗大ごみ（30cm超）",
+    "officialSummary": "大田区では、おおむね一辺30cm未満のフライパン・鍋・やかん・包丁は「不燃ごみ」、30cmを超える大型の鍋等は「粗大ごみ（事前申込・有料）」として収集しています。",
+    "exceptions": [
+      "包丁・ナイフ等の刃物は厚紙や新聞紙でしっかり包み、「キケン」と表示して出してください（自治体により他の不燃ごみと別袋指定あり）。",
+      "土鍋やガラス製の蓋も原則「不燃ごみ」（30cm超は粗大ごみ）ですが、割れないよう包んで出します。"
+    ],
+    "officialNote": "正確なサイズ判定（取っ手を含むか等）や指定袋の要否は大田区公式サイトで要事前確認。",
+    "lastCheckedAt": "2026-12-28"
+  },
+  {
+    "id": "ota__daily-goods",
+    "municipalitySlug": "ota",
+    "itemSlug": "daily-goods",
+    "isCollectible": true,
+    "statusLabel": "不燃・可燃ごみ（30cm未満）／粗大ごみ（30cm超）",
+    "officialSummary": "大田区では、傘（ビニール傘含む）や小型の鏡・照明器具は原則「不燃ごみ」（30cm未満のプラ製収納ケースは「可燃ごみ」または資源）ですが、一辺30cmを超える衣装ケース・大型照明・姿見等は「粗大ごみ（事前申込・有料）」になります。",
+    "exceptions": [
+      "傘は多くの区で分解せずそのまま不燃ごみ（または長尺・金属分別ルール）で出せます（一部区は粗大基準あり・要確認）。",
+      "照明器具の蛍光灯・電球は割らずにケース等に入れて不燃ごみ・有害ごみ区分へ出してください。"
+    ],
+    "officialNote": "大田区の公式ごみ分別ガイドで「傘」「プラスチック衣装ケース」の最新区分をご確認ください。",
+    "lastCheckedAt": "2026-12-28"
+  },
+  {
+    "id": "shinagawa__kitchen-metal",
+    "municipalitySlug": "shinagawa",
+    "itemSlug": "kitchen-metal",
+    "isCollectible": true,
+    "statusLabel": "不燃ごみ（おおむね30cm未満）／粗大ごみ（30cm超）",
+    "officialSummary": "品川区では、おおむね一辺30cm未満のフライパン・鍋・やかん・包丁は「不燃ごみ」、30cmを超える大型の鍋等は「粗大ごみ（事前申込・有料）」として収集しています。",
+    "exceptions": [
+      "包丁・ナイフ等の刃物は厚紙や新聞紙でしっかり包み、「キケン」と表示して出してください（自治体により他の不燃ごみと別袋指定あり）。",
+      "土鍋やガラス製の蓋も原則「不燃ごみ」（30cm超は粗大ごみ）ですが、割れないよう包んで出します。"
+    ],
+    "officialNote": "正確なサイズ判定（取っ手を含むか等）や指定袋の要否は品川区公式サイトで要事前確認。",
+    "lastCheckedAt": "2026-12-28"
+  },
+  {
+    "id": "shinagawa__daily-goods",
+    "municipalitySlug": "shinagawa",
+    "itemSlug": "daily-goods",
+    "isCollectible": true,
+    "statusLabel": "不燃・可燃ごみ（30cm未満）／粗大ごみ（30cm超）",
+    "officialSummary": "品川区では、傘（ビニール傘含む）や小型の鏡・照明器具は原則「不燃ごみ」（30cm未満のプラ製収納ケースは「可燃ごみ」または資源）ですが、一辺30cmを超える衣装ケース・大型照明・姿見等は「粗大ごみ（事前申込・有料）」になります。",
+    "exceptions": [
+      "傘は多くの区で分解せずそのまま不燃ごみ（または長尺・金属分別ルール）で出せます（一部区は粗大基準あり・要確認）。",
+      "照明器具の蛍光灯・電球は割らずにケース等に入れて不燃ごみ・有害ごみ区分へ出してください。"
+    ],
+    "officialNote": "品川区の公式ごみ分別ガイドで「傘」「プラスチック衣装ケース」の最新区分をご確認ください。",
+    "lastCheckedAt": "2026-12-28"
+  },
+  {
+    "id": "meguro__kitchen-metal",
+    "municipalitySlug": "meguro",
+    "itemSlug": "kitchen-metal",
+    "isCollectible": true,
+    "statusLabel": "不燃ごみ（おおむね30cm未満）／粗大ごみ（30cm超）",
+    "officialSummary": "目黒区では、おおむね一辺30cm未満のフライパン・鍋・やかん・包丁は「不燃ごみ」、30cmを超える大型の鍋等は「粗大ごみ（事前申込・有料）」として収集しています。",
+    "exceptions": [
+      "包丁・ナイフ等の刃物は厚紙や新聞紙でしっかり包み、「キケン」と表示して出してください（自治体により他の不燃ごみと別袋指定あり）。",
+      "土鍋やガラス製の蓋も原則「不燃ごみ」（30cm超は粗大ごみ）ですが、割れないよう包んで出します。"
+    ],
+    "officialNote": "正確なサイズ判定（取っ手を含むか等）や指定袋の要否は目黒区公式サイトで要事前確認。",
+    "lastCheckedAt": "2026-12-28"
+  },
+  {
+    "id": "meguro__daily-goods",
+    "municipalitySlug": "meguro",
+    "itemSlug": "daily-goods",
+    "isCollectible": true,
+    "statusLabel": "不燃・可燃ごみ（30cm未満）／粗大ごみ（30cm超）",
+    "officialSummary": "目黒区では、傘（ビニール傘含む）や小型の鏡・照明器具は原則「不燃ごみ」（30cm未満のプラ製収納ケースは「可燃ごみ」または資源）ですが、一辺30cmを超える衣装ケース・大型照明・姿見等は「粗大ごみ（事前申込・有料）」になります。",
+    "exceptions": [
+      "傘は多くの区で分解せずそのまま不燃ごみ（または長尺・金属分別ルール）で出せます（一部区は粗大基準あり・要確認）。",
+      "照明器具の蛍光灯・電球は割らずにケース等に入れて不燃ごみ・有害ごみ区分へ出してください。"
+    ],
+    "officialNote": "目黒区の公式ごみ分別ガイドで「傘」「プラスチック衣装ケース」の最新区分をご確認ください。",
+    "lastCheckedAt": "2026-12-28"
+  },
+  {
+    "id": "shibuya__kitchen-metal",
+    "municipalitySlug": "shibuya",
+    "itemSlug": "kitchen-metal",
+    "isCollectible": true,
+    "statusLabel": "不燃ごみ（おおむね30cm未満）／粗大ごみ（30cm超）",
+    "officialSummary": "渋谷区では、おおむね一辺30cm未満のフライパン・鍋・やかん・包丁は「不燃ごみ」、30cmを超える大型の鍋等は「粗大ごみ（事前申込・有料）」として収集しています。",
+    "exceptions": [
+      "包丁・ナイフ等の刃物は厚紙や新聞紙でしっかり包み、「キケン」と表示して出してください（自治体により他の不燃ごみと別袋指定あり）。",
+      "土鍋やガラス製の蓋も原則「不燃ごみ」（30cm超は粗大ごみ）ですが、割れないよう包んで出します。"
+    ],
+    "officialNote": "正確なサイズ判定（取っ手を含むか等）や指定袋の要否は渋谷区公式サイトで要事前確認。",
+    "lastCheckedAt": "2026-12-28"
+  },
+  {
+    "id": "shibuya__daily-goods",
+    "municipalitySlug": "shibuya",
+    "itemSlug": "daily-goods",
+    "isCollectible": true,
+    "statusLabel": "不燃・可燃ごみ（30cm未満）／粗大ごみ（30cm超）",
+    "officialSummary": "渋谷区では、傘（ビニール傘含む）や小型の鏡・照明器具は原則「不燃ごみ」（30cm未満のプラ製収納ケースは「可燃ごみ」または資源）ですが、一辺30cmを超える衣装ケース・大型照明・姿見等は「粗大ごみ（事前申込・有料）」になります。",
+    "exceptions": [
+      "傘は多くの区で分解せずそのまま不燃ごみ（または長尺・金属分別ルール）で出せます（一部区は粗大基準あり・要確認）。",
+      "照明器具の蛍光灯・電球は割らずにケース等に入れて不燃ごみ・有害ごみ区分へ出してください。"
+    ],
+    "officialNote": "渋谷区の公式ごみ分別ガイドで「傘」「プラスチック衣装ケース」の最新区分をご確認ください。",
+    "lastCheckedAt": "2026-12-28"
+  },
+  {
+    "id": "shinjuku__kitchen-metal",
+    "municipalitySlug": "shinjuku",
+    "itemSlug": "kitchen-metal",
+    "isCollectible": true,
+    "statusLabel": "不燃ごみ（おおむね30cm未満）／粗大ごみ（30cm超）",
+    "officialSummary": "新宿区では、おおむね一辺30cm未満のフライパン・鍋・やかん・包丁は「不燃ごみ」、30cmを超える大型の鍋等は「粗大ごみ（事前申込・有料）」として収集しています。",
+    "exceptions": [
+      "包丁・ナイフ等の刃物は厚紙や新聞紙でしっかり包み、「キケン」と表示して出してください（自治体により他の不燃ごみと別袋指定あり）。",
+      "土鍋やガラス製の蓋も原則「不燃ごみ」（30cm超は粗大ごみ）ですが、割れないよう包んで出します。"
+    ],
+    "officialNote": "正確なサイズ判定（取っ手を含むか等）や指定袋の要否は新宿区公式サイトで要事前確認。",
+    "lastCheckedAt": "2026-12-28"
+  },
+  {
+    "id": "shinjuku__daily-goods",
+    "municipalitySlug": "shinjuku",
+    "itemSlug": "daily-goods",
+    "isCollectible": true,
+    "statusLabel": "不燃・可燃ごみ（30cm未満）／粗大ごみ（30cm超）",
+    "officialSummary": "新宿区では、傘（ビニール傘含む）や小型の鏡・照明器具は原則「不燃ごみ」（30cm未満のプラ製収納ケースは「可燃ごみ」または資源）ですが、一辺30cmを超える衣装ケース・大型照明・姿見等は「粗大ごみ（事前申込・有料）」になります。",
+    "exceptions": [
+      "傘は多くの区で分解せずそのまま不燃ごみ（または長尺・金属分別ルール）で出せます（一部区は粗大基準あり・要確認）。",
+      "照明器具の蛍光灯・電球は割らずにケース等に入れて不燃ごみ・有害ごみ区分へ出してください。"
+    ],
+    "officialNote": "新宿区の公式ごみ分別ガイドで「傘」「プラスチック衣装ケース」の最新区分をご確認ください。",
+    "lastCheckedAt": "2026-12-28"
+  },
+  {
+    "id": "suginami__kitchen-metal",
+    "municipalitySlug": "suginami",
+    "itemSlug": "kitchen-metal",
+    "isCollectible": true,
+    "statusLabel": "不燃ごみ（おおむね30cm未満）／粗大ごみ（30cm超）",
+    "officialSummary": "杉並区では、おおむね一辺30cm未満のフライパン・鍋・やかん・包丁は「不燃ごみ」、30cmを超える大型の鍋等は「粗大ごみ（事前申込・有料）」として収集しています。",
+    "exceptions": [
+      "包丁・ナイフ等の刃物は厚紙や新聞紙でしっかり包み、「キケン」と表示して出してください（自治体により他の不燃ごみと別袋指定あり）。",
+      "土鍋やガラス製の蓋も原則「不燃ごみ」（30cm超は粗大ごみ）ですが、割れないよう包んで出します。"
+    ],
+    "officialNote": "正確なサイズ判定（取っ手を含むか等）や指定袋の要否は杉並区公式サイトで要事前確認。",
+    "lastCheckedAt": "2026-12-28"
+  },
+  {
+    "id": "suginami__daily-goods",
+    "municipalitySlug": "suginami",
+    "itemSlug": "daily-goods",
+    "isCollectible": true,
+    "statusLabel": "不燃・可燃ごみ（30cm未満）／粗大ごみ（30cm超）",
+    "officialSummary": "杉並区では、傘（ビニール傘含む）や小型の鏡・照明器具は原則「不燃ごみ」（30cm未満のプラ製収納ケースは「可燃ごみ」または資源）ですが、一辺30cmを超える衣装ケース・大型照明・姿見等は「粗大ごみ（事前申込・有料）」になります。",
+    "exceptions": [
+      "傘は多くの区で分解せずそのまま不燃ごみ（または長尺・金属分別ルール）で出せます（一部区は粗大基準あり・要確認）。",
+      "照明器具の蛍光灯・電球は割らずにケース等に入れて不燃ごみ・有害ごみ区分へ出してください。"
+    ],
+    "officialNote": "杉並区の公式ごみ分別ガイドで「傘」「プラスチック衣装ケース」の最新区分をご確認ください。",
+    "lastCheckedAt": "2026-12-28"
+  },
+  {
+    "id": "nakano__kitchen-metal",
+    "municipalitySlug": "nakano",
+    "itemSlug": "kitchen-metal",
+    "isCollectible": true,
+    "statusLabel": "不燃ごみ（おおむね30cm未満）／粗大ごみ（30cm超）",
+    "officialSummary": "中野区では、おおむね一辺30cm未満のフライパン・鍋・やかん・包丁は「不燃ごみ」、30cmを超える大型の鍋等は「粗大ごみ（事前申込・有料）」として収集しています。",
+    "exceptions": [
+      "包丁・ナイフ等の刃物は厚紙や新聞紙でしっかり包み、「キケン」と表示して出してください（自治体により他の不燃ごみと別袋指定あり）。",
+      "土鍋やガラス製の蓋も原則「不燃ごみ」（30cm超は粗大ごみ）ですが、割れないよう包んで出します。"
+    ],
+    "officialNote": "正確なサイズ判定（取っ手を含むか等）や指定袋の要否は中野区公式サイトで要事前確認。",
+    "lastCheckedAt": "2026-12-28"
+  },
+  {
+    "id": "nakano__daily-goods",
+    "municipalitySlug": "nakano",
+    "itemSlug": "daily-goods",
+    "isCollectible": true,
+    "statusLabel": "不燃・可燃ごみ（30cm未満）／粗大ごみ（30cm超）",
+    "officialSummary": "中野区では、傘（ビニール傘含む）や小型の鏡・照明器具は原則「不燃ごみ」（30cm未満のプラ製収納ケースは「可燃ごみ」または資源）ですが、一辺30cmを超える衣装ケース・大型照明・姿見等は「粗大ごみ（事前申込・有料）」になります。",
+    "exceptions": [
+      "傘は多くの区で分解せずそのまま不燃ごみ（または長尺・金属分別ルール）で出せます（一部区は粗大基準あり・要確認）。",
+      "照明器具の蛍光灯・電球は割らずにケース等に入れて不燃ごみ・有害ごみ区分へ出してください。"
+    ],
+    "officialNote": "中野区の公式ごみ分別ガイドで「傘」「プラスチック衣装ケース」の最新区分をご確認ください。",
+    "lastCheckedAt": "2026-12-28"
+  },
+  {
+    "id": "minato__kitchen-metal",
+    "municipalitySlug": "minato",
+    "itemSlug": "kitchen-metal",
+    "isCollectible": true,
+    "statusLabel": "不燃ごみ（おおむね30cm未満）／粗大ごみ（30cm超）",
+    "officialSummary": "港区では、おおむね一辺30cm未満のフライパン・鍋・やかん・包丁は「不燃ごみ」、30cmを超える大型の鍋等は「粗大ごみ（事前申込・有料）」として収集しています。",
+    "exceptions": [
+      "包丁・ナイフ等の刃物は厚紙や新聞紙でしっかり包み、「キケン」と表示して出してください（自治体により他の不燃ごみと別袋指定あり）。",
+      "土鍋やガラス製の蓋も原則「不燃ごみ」（30cm超は粗大ごみ）ですが、割れないよう包んで出します。"
+    ],
+    "officialNote": "正確なサイズ判定（取っ手を含むか等）や指定袋の要否は港区公式サイトで要事前確認。",
+    "lastCheckedAt": "2026-12-28"
+  },
+  {
+    "id": "minato__daily-goods",
+    "municipalitySlug": "minato",
+    "itemSlug": "daily-goods",
+    "isCollectible": true,
+    "statusLabel": "不燃・可燃ごみ（30cm未満）／粗大ごみ（30cm超）",
+    "officialSummary": "港区では、傘（ビニール傘含む）や小型の鏡・照明器具は原則「不燃ごみ」（30cm未満のプラ製収納ケースは「可燃ごみ」または資源）ですが、一辺30cmを超える衣装ケース・大型照明・姿見等は「粗大ごみ（事前申込・有料）」になります。",
+    "exceptions": [
+      "傘は多くの区で分解せずそのまま不燃ごみ（または長尺・金属分別ルール）で出せます（一部区は粗大基準あり・要確認）。",
+      "照明器具の蛍光灯・電球は割らずにケース等に入れて不燃ごみ・有害ごみ区分へ出してください。"
+    ],
+    "officialNote": "港区の公式ごみ分別ガイドで「傘」「プラスチック衣装ケース」の最新区分をご確認ください。",
+    "lastCheckedAt": "2026-12-28"
+  },
+  {
+    "id": "chuo__kitchen-metal",
+    "municipalitySlug": "chuo",
+    "itemSlug": "kitchen-metal",
+    "isCollectible": true,
+    "statusLabel": "不燃ごみ（おおむね30cm未満）／粗大ごみ（30cm超）",
+    "officialSummary": "中央区では、おおむね一辺30cm未満のフライパン・鍋・やかん・包丁は「不燃ごみ」、30cmを超える大型の鍋等は「粗大ごみ（事前申込・有料）」として収集しています。",
+    "exceptions": [
+      "包丁・ナイフ等の刃物は厚紙や新聞紙でしっかり包み、「キケン」と表示して出してください（自治体により他の不燃ごみと別袋指定あり）。",
+      "土鍋やガラス製の蓋も原則「不燃ごみ」（30cm超は粗大ごみ）ですが、割れないよう包んで出します。"
+    ],
+    "officialNote": "正確なサイズ判定（取っ手を含むか等）や指定袋の要否は中央区公式サイトで要事前確認。",
+    "lastCheckedAt": "2026-12-28"
+  },
+  {
+    "id": "chuo__daily-goods",
+    "municipalitySlug": "chuo",
+    "itemSlug": "daily-goods",
+    "isCollectible": true,
+    "statusLabel": "不燃・可燃ごみ（30cm未満）／粗大ごみ（30cm超）",
+    "officialSummary": "中央区では、傘（ビニール傘含む）や小型の鏡・照明器具は原則「不燃ごみ」（30cm未満のプラ製収納ケースは「可燃ごみ」または資源）ですが、一辺30cmを超える衣装ケース・大型照明・姿見等は「粗大ごみ（事前申込・有料）」になります。",
+    "exceptions": [
+      "傘は多くの区で分解せずそのまま不燃ごみ（または長尺・金属分別ルール）で出せます（一部区は粗大基準あり・要確認）。",
+      "照明器具の蛍光灯・電球は割らずにケース等に入れて不燃ごみ・有害ごみ区分へ出してください。"
+    ],
+    "officialNote": "中央区の公式ごみ分別ガイドで「傘」「プラスチック衣装ケース」の最新区分をご確認ください。",
+    "lastCheckedAt": "2026-12-28"
+  },
+  {
+    "id": "chiyoda__kitchen-metal",
+    "municipalitySlug": "chiyoda",
+    "itemSlug": "kitchen-metal",
+    "isCollectible": true,
+    "statusLabel": "不燃ごみ（おおむね30cm未満）／粗大ごみ（30cm超）",
+    "officialSummary": "千代田区では、おおむね一辺30cm未満のフライパン・鍋・やかん・包丁は「不燃ごみ」、30cmを超える大型の鍋等は「粗大ごみ（事前申込・有料）」として収集しています。",
+    "exceptions": [
+      "包丁・ナイフ等の刃物は厚紙や新聞紙でしっかり包み、「キケン」と表示して出してください（自治体により他の不燃ごみと別袋指定あり）。",
+      "土鍋やガラス製の蓋も原則「不燃ごみ」（30cm超は粗大ごみ）ですが、割れないよう包んで出します。"
+    ],
+    "officialNote": "正確なサイズ判定（取っ手を含むか等）や指定袋の要否は千代田区公式サイトで要事前確認。",
+    "lastCheckedAt": "2026-12-28"
+  },
+  {
+    "id": "chiyoda__daily-goods",
+    "municipalitySlug": "chiyoda",
+    "itemSlug": "daily-goods",
+    "isCollectible": true,
+    "statusLabel": "不燃・可燃ごみ（30cm未満）／粗大ごみ（30cm超）",
+    "officialSummary": "千代田区では、傘（ビニール傘含む）や小型の鏡・照明器具は原則「不燃ごみ」（30cm未満のプラ製収納ケースは「可燃ごみ」または資源）ですが、一辺30cmを超える衣装ケース・大型照明・姿見等は「粗大ごみ（事前申込・有料）」になります。",
+    "exceptions": [
+      "傘は多くの区で分解せずそのまま不燃ごみ（または長尺・金属分別ルール）で出せます（一部区は粗大基準あり・要確認）。",
+      "照明器具の蛍光灯・電球は割らずにケース等に入れて不燃ごみ・有害ごみ区分へ出してください。"
+    ],
+    "officialNote": "千代田区の公式ごみ分別ガイドで「傘」「プラスチック衣装ケース」の最新区分をご確認ください。",
+    "lastCheckedAt": "2026-12-28"
+  },
+  {
+    "id": "bunkyo__kitchen-metal",
+    "municipalitySlug": "bunkyo",
+    "itemSlug": "kitchen-metal",
+    "isCollectible": true,
+    "statusLabel": "不燃ごみ（おおむね30cm未満）／粗大ごみ（30cm超）",
+    "officialSummary": "文京区では、おおむね一辺30cm未満のフライパン・鍋・やかん・包丁は「不燃ごみ」、30cmを超える大型の鍋等は「粗大ごみ（事前申込・有料）」として収集しています。",
+    "exceptions": [
+      "包丁・ナイフ等の刃物は厚紙や新聞紙でしっかり包み、「キケン」と表示して出してください（自治体により他の不燃ごみと別袋指定あり）。",
+      "土鍋やガラス製の蓋も原則「不燃ごみ」（30cm超は粗大ごみ）ですが、割れないよう包んで出します。"
+    ],
+    "officialNote": "正確なサイズ判定（取っ手を含むか等）や指定袋の要否は文京区公式サイトで要事前確認。",
+    "lastCheckedAt": "2026-12-28"
+  },
+  {
+    "id": "bunkyo__daily-goods",
+    "municipalitySlug": "bunkyo",
+    "itemSlug": "daily-goods",
+    "isCollectible": true,
+    "statusLabel": "不燃・可燃ごみ（30cm未満）／粗大ごみ（30cm超）",
+    "officialSummary": "文京区では、傘（ビニール傘含む）や小型の鏡・照明器具は原則「不燃ごみ」（30cm未満のプラ製収納ケースは「可燃ごみ」または資源）ですが、一辺30cmを超える衣装ケース・大型照明・姿見等は「粗大ごみ（事前申込・有料）」になります。",
+    "exceptions": [
+      "傘は多くの区で分解せずそのまま不燃ごみ（または長尺・金属分別ルール）で出せます（一部区は粗大基準あり・要確認）。",
+      "照明器具の蛍光灯・電球は割らずにケース等に入れて不燃ごみ・有害ごみ区分へ出してください。"
+    ],
+    "officialNote": "文京区の公式ごみ分別ガイドで「傘」「プラスチック衣装ケース」の最新区分をご確認ください。",
+    "lastCheckedAt": "2026-12-28"
+  },
+  {
+    "id": "nerima__kitchen-metal",
+    "municipalitySlug": "nerima",
+    "itemSlug": "kitchen-metal",
+    "isCollectible": true,
+    "statusLabel": "不燃ごみ（おおむね30cm未満）／粗大ごみ（30cm超）",
+    "officialSummary": "練馬区では、おおむね一辺30cm未満のフライパン・鍋・やかん・包丁は「不燃ごみ」、30cmを超える大型の鍋等は「粗大ごみ（事前申込・有料）」として収集しています。",
+    "exceptions": [
+      "包丁・ナイフ等の刃物は厚紙や新聞紙でしっかり包み、「キケン」と表示して出してください（自治体により他の不燃ごみと別袋指定あり）。",
+      "土鍋やガラス製の蓋も原則「不燃ごみ」（30cm超は粗大ごみ）ですが、割れないよう包んで出します。"
+    ],
+    "officialNote": "正確なサイズ判定（取っ手を含むか等）や指定袋の要否は練馬区公式サイトで要事前確認。",
+    "lastCheckedAt": "2026-12-28"
+  },
+  {
+    "id": "nerima__daily-goods",
+    "municipalitySlug": "nerima",
+    "itemSlug": "daily-goods",
+    "isCollectible": true,
+    "statusLabel": "不燃・可燃ごみ（30cm未満）／粗大ごみ（30cm超）",
+    "officialSummary": "練馬区では、傘（ビニール傘含む）や小型の鏡・照明器具は原則「不燃ごみ」（30cm未満のプラ製収納ケースは「可燃ごみ」または資源）ですが、一辺30cmを超える衣装ケース・大型照明・姿見等は「粗大ごみ（事前申込・有料）」になります。",
+    "exceptions": [
+      "傘は多くの区で分解せずそのまま不燃ごみ（または長尺・金属分別ルール）で出せます（一部区は粗大基準あり・要確認）。",
+      "照明器具の蛍光灯・電球は割らずにケース等に入れて不燃ごみ・有害ごみ区分へ出してください。"
+    ],
+    "officialNote": "練馬区の公式ごみ分別ガイドで「傘」「プラスチック衣装ケース」の最新区分をご確認ください。",
+    "lastCheckedAt": "2026-12-28"
+  },
+  {
+    "id": "toshima__kitchen-metal",
+    "municipalitySlug": "toshima",
+    "itemSlug": "kitchen-metal",
+    "isCollectible": true,
+    "statusLabel": "不燃ごみ（おおむね30cm未満）／粗大ごみ（30cm超）",
+    "officialSummary": "豊島区では、おおむね一辺30cm未満のフライパン・鍋・やかん・包丁は「不燃ごみ」、30cmを超える大型の鍋等は「粗大ごみ（事前申込・有料）」として収集しています。",
+    "exceptions": [
+      "包丁・ナイフ等の刃物は厚紙や新聞紙でしっかり包み、「キケン」と表示して出してください（自治体により他の不燃ごみと別袋指定あり）。",
+      "土鍋やガラス製の蓋も原則「不燃ごみ」（30cm超は粗大ごみ）ですが、割れないよう包んで出します。"
+    ],
+    "officialNote": "正確なサイズ判定（取っ手を含むか等）や指定袋の要否は豊島区公式サイトで要事前確認。",
+    "lastCheckedAt": "2026-12-28"
+  },
+  {
+    "id": "toshima__daily-goods",
+    "municipalitySlug": "toshima",
+    "itemSlug": "daily-goods",
+    "isCollectible": true,
+    "statusLabel": "不燃・可燃ごみ（30cm未満）／粗大ごみ（30cm超）",
+    "officialSummary": "豊島区では、傘（ビニール傘含む）や小型の鏡・照明器具は原則「不燃ごみ」（30cm未満のプラ製収納ケースは「可燃ごみ」または資源）ですが、一辺30cmを超える衣装ケース・大型照明・姿見等は「粗大ごみ（事前申込・有料）」になります。",
+    "exceptions": [
+      "傘は多くの区で分解せずそのまま不燃ごみ（または長尺・金属分別ルール）で出せます（一部区は粗大基準あり・要確認）。",
+      "照明器具の蛍光灯・電球は割らずにケース等に入れて不燃ごみ・有害ごみ区分へ出してください。"
+    ],
+    "officialNote": "豊島区の公式ごみ分別ガイドで「傘」「プラスチック衣装ケース」の最新区分をご確認ください。",
+    "lastCheckedAt": "2026-12-28"
+  },
+  {
+    "id": "itabashi__kitchen-metal",
+    "municipalitySlug": "itabashi",
+    "itemSlug": "kitchen-metal",
+    "isCollectible": true,
+    "statusLabel": "不燃ごみ（おおむね30cm未満）／粗大ごみ（30cm超）",
+    "officialSummary": "板橋区では、おおむね一辺30cm未満のフライパン・鍋・やかん・包丁は「不燃ごみ」、30cmを超える大型の鍋等は「粗大ごみ（事前申込・有料）」として収集しています。",
+    "exceptions": [
+      "包丁・ナイフ等の刃物は厚紙や新聞紙でしっかり包み、「キケン」と表示して出してください（自治体により他の不燃ごみと別袋指定あり）。",
+      "土鍋やガラス製の蓋も原則「不燃ごみ」（30cm超は粗大ごみ）ですが、割れないよう包んで出します。"
+    ],
+    "officialNote": "正確なサイズ判定（取っ手を含むか等）や指定袋の要否は板橋区公式サイトで要事前確認。",
+    "lastCheckedAt": "2026-12-28"
+  },
+  {
+    "id": "itabashi__daily-goods",
+    "municipalitySlug": "itabashi",
+    "itemSlug": "daily-goods",
+    "isCollectible": true,
+    "statusLabel": "不燃・可燃ごみ（30cm未満）／粗大ごみ（30cm超）",
+    "officialSummary": "板橋区では、傘（ビニール傘含む）や小型の鏡・照明器具は原則「不燃ごみ」（30cm未満のプラ製収納ケースは「可燃ごみ」または資源）ですが、一辺30cmを超える衣装ケース・大型照明・姿見等は「粗大ごみ（事前申込・有料）」になります。",
+    "exceptions": [
+      "傘は多くの区で分解せずそのまま不燃ごみ（または長尺・金属分別ルール）で出せます（一部区は粗大基準あり・要確認）。",
+      "照明器具の蛍光灯・電球は割らずにケース等に入れて不燃ごみ・有害ごみ区分へ出してください。"
+    ],
+    "officialNote": "板橋区の公式ごみ分別ガイドで「傘」「プラスチック衣装ケース」の最新区分をご確認ください。",
+    "lastCheckedAt": "2026-12-28"
+  },
+  {
+    "id": "kita__kitchen-metal",
+    "municipalitySlug": "kita",
+    "itemSlug": "kitchen-metal",
+    "isCollectible": true,
+    "statusLabel": "不燃ごみ（おおむね30cm未満）／粗大ごみ（30cm超）",
+    "officialSummary": "北区では、おおむね一辺30cm未満のフライパン・鍋・やかん・包丁は「不燃ごみ」、30cmを超える大型の鍋等は「粗大ごみ（事前申込・有料）」として収集しています。",
+    "exceptions": [
+      "包丁・ナイフ等の刃物は厚紙や新聞紙でしっかり包み、「キケン」と表示して出してください（自治体により他の不燃ごみと別袋指定あり）。",
+      "土鍋やガラス製の蓋も原則「不燃ごみ」（30cm超は粗大ごみ）ですが、割れないよう包んで出します。"
+    ],
+    "officialNote": "正確なサイズ判定（取っ手を含むか等）や指定袋の要否は北区公式サイトで要事前確認。",
+    "lastCheckedAt": "2026-12-28"
+  },
+  {
+    "id": "kita__daily-goods",
+    "municipalitySlug": "kita",
+    "itemSlug": "daily-goods",
+    "isCollectible": true,
+    "statusLabel": "不燃・可燃ごみ（30cm未満）／粗大ごみ（30cm超）",
+    "officialSummary": "北区では、傘（ビニール傘含む）や小型の鏡・照明器具は原則「不燃ごみ」（30cm未満のプラ製収納ケースは「可燃ごみ」または資源）ですが、一辺30cmを超える衣装ケース・大型照明・姿見等は「粗大ごみ（事前申込・有料）」になります。",
+    "exceptions": [
+      "傘は多くの区で分解せずそのまま不燃ごみ（または長尺・金属分別ルール）で出せます（一部区は粗大基準あり・要確認）。",
+      "照明器具の蛍光灯・電球は割らずにケース等に入れて不燃ごみ・有害ごみ区分へ出してください。"
+    ],
+    "officialNote": "北区の公式ごみ分別ガイドで「傘」「プラスチック衣装ケース」の最新区分をご確認ください。",
+    "lastCheckedAt": "2026-12-28"
+  },
+  {
+    "id": "arakawa__kitchen-metal",
+    "municipalitySlug": "arakawa",
+    "itemSlug": "kitchen-metal",
+    "isCollectible": true,
+    "statusLabel": "不燃ごみ（おおむね30cm未満）／粗大ごみ（30cm超）",
+    "officialSummary": "荒川区では、おおむね一辺30cm未満のフライパン・鍋・やかん・包丁は「不燃ごみ」、30cmを超える大型の鍋等は「粗大ごみ（事前申込・有料）」として収集しています。",
+    "exceptions": [
+      "包丁・ナイフ等の刃物は厚紙や新聞紙でしっかり包み、「キケン」と表示して出してください（自治体により他の不燃ごみと別袋指定あり）。",
+      "土鍋やガラス製の蓋も原則「不燃ごみ」（30cm超は粗大ごみ）ですが、割れないよう包んで出します。"
+    ],
+    "officialNote": "正確なサイズ判定（取っ手を含むか等）や指定袋の要否は荒川区公式サイトで要事前確認。",
+    "lastCheckedAt": "2026-12-28"
+  },
+  {
+    "id": "arakawa__daily-goods",
+    "municipalitySlug": "arakawa",
+    "itemSlug": "daily-goods",
+    "isCollectible": true,
+    "statusLabel": "不燃・可燃ごみ（30cm未満）／粗大ごみ（30cm超）",
+    "officialSummary": "荒川区では、傘（ビニール傘含む）や小型の鏡・照明器具は原則「不燃ごみ」（30cm未満のプラ製収納ケースは「可燃ごみ」または資源）ですが、一辺30cmを超える衣装ケース・大型照明・姿見等は「粗大ごみ（事前申込・有料）」になります。",
+    "exceptions": [
+      "傘は多くの区で分解せずそのまま不燃ごみ（または長尺・金属分別ルール）で出せます（一部区は粗大基準あり・要確認）。",
+      "照明器具の蛍光灯・電球は割らずにケース等に入れて不燃ごみ・有害ごみ区分へ出してください。"
+    ],
+    "officialNote": "荒川区の公式ごみ分別ガイドで「傘」「プラスチック衣装ケース」の最新区分をご確認ください。",
+    "lastCheckedAt": "2026-12-28"
+  },
+  {
+    "id": "taito__kitchen-metal",
+    "municipalitySlug": "taito",
+    "itemSlug": "kitchen-metal",
+    "isCollectible": true,
+    "statusLabel": "不燃ごみ（おおむね30cm未満）／粗大ごみ（30cm超）",
+    "officialSummary": "台東区では、おおむね一辺30cm未満のフライパン・鍋・やかん・包丁は「不燃ごみ」、30cmを超える大型の鍋等は「粗大ごみ（事前申込・有料）」として収集しています。",
+    "exceptions": [
+      "包丁・ナイフ等の刃物は厚紙や新聞紙でしっかり包み、「キケン」と表示して出してください（自治体により他の不燃ごみと別袋指定あり）。",
+      "土鍋やガラス製の蓋も原則「不燃ごみ」（30cm超は粗大ごみ）ですが、割れないよう包んで出します。"
+    ],
+    "officialNote": "正確なサイズ判定（取っ手を含むか等）や指定袋の要否は台東区公式サイトで要事前確認。",
+    "lastCheckedAt": "2026-12-28"
+  },
+  {
+    "id": "taito__daily-goods",
+    "municipalitySlug": "taito",
+    "itemSlug": "daily-goods",
+    "isCollectible": true,
+    "statusLabel": "不燃・可燃ごみ（30cm未満）／粗大ごみ（30cm超）",
+    "officialSummary": "台東区では、傘（ビニール傘含む）や小型の鏡・照明器具は原則「不燃ごみ」（30cm未満のプラ製収納ケースは「可燃ごみ」または資源）ですが、一辺30cmを超える衣装ケース・大型照明・姿見等は「粗大ごみ（事前申込・有料）」になります。",
+    "exceptions": [
+      "傘は多くの区で分解せずそのまま不燃ごみ（または長尺・金属分別ルール）で出せます（一部区は粗大基準あり・要確認）。",
+      "照明器具の蛍光灯・電球は割らずにケース等に入れて不燃ごみ・有害ごみ区分へ出してください。"
+    ],
+    "officialNote": "台東区の公式ごみ分別ガイドで「傘」「プラスチック衣装ケース」の最新区分をご確認ください。",
+    "lastCheckedAt": "2026-12-28"
+  },
+  {
+    "id": "sumida__kitchen-metal",
+    "municipalitySlug": "sumida",
+    "itemSlug": "kitchen-metal",
+    "isCollectible": true,
+    "statusLabel": "不燃ごみ（おおむね30cm未満）／粗大ごみ（30cm超）",
+    "officialSummary": "墨田区では、おおむね一辺30cm未満のフライパン・鍋・やかん・包丁は「不燃ごみ」、30cmを超える大型の鍋等は「粗大ごみ（事前申込・有料）」として収集しています。",
+    "exceptions": [
+      "包丁・ナイフ等の刃物は厚紙や新聞紙でしっかり包み、「キケン」と表示して出してください（自治体により他の不燃ごみと別袋指定あり）。",
+      "土鍋やガラス製の蓋も原則「不燃ごみ」（30cm超は粗大ごみ）ですが、割れないよう包んで出します。"
+    ],
+    "officialNote": "正確なサイズ判定（取っ手を含むか等）や指定袋の要否は墨田区公式サイトで要事前確認。",
+    "lastCheckedAt": "2026-12-28"
+  },
+  {
+    "id": "sumida__daily-goods",
+    "municipalitySlug": "sumida",
+    "itemSlug": "daily-goods",
+    "isCollectible": true,
+    "statusLabel": "不燃・可燃ごみ（30cm未満）／粗大ごみ（30cm超）",
+    "officialSummary": "墨田区では、傘（ビニール傘含む）や小型の鏡・照明器具は原則「不燃ごみ」（30cm未満のプラ製収納ケースは「可燃ごみ」または資源）ですが、一辺30cmを超える衣装ケース・大型照明・姿見等は「粗大ごみ（事前申込・有料）」になります。",
+    "exceptions": [
+      "傘は多くの区で分解せずそのまま不燃ごみ（または長尺・金属分別ルール）で出せます（一部区は粗大基準あり・要確認）。",
+      "照明器具の蛍光灯・電球は割らずにケース等に入れて不燃ごみ・有害ごみ区分へ出してください。"
+    ],
+    "officialNote": "墨田区の公式ごみ分別ガイドで「傘」「プラスチック衣装ケース」の最新区分をご確認ください。",
+    "lastCheckedAt": "2026-12-28"
+  },
+  {
+    "id": "koto__kitchen-metal",
+    "municipalitySlug": "koto",
+    "itemSlug": "kitchen-metal",
+    "isCollectible": true,
+    "statusLabel": "不燃ごみ（おおむね30cm未満）／粗大ごみ（30cm超）",
+    "officialSummary": "江東区では、おおむね一辺30cm未満のフライパン・鍋・やかん・包丁は「不燃ごみ」、30cmを超える大型の鍋等は「粗大ごみ（事前申込・有料）」として収集しています。",
+    "exceptions": [
+      "包丁・ナイフ等の刃物は厚紙や新聞紙でしっかり包み、「キケン」と表示して出してください（自治体により他の不燃ごみと別袋指定あり）。",
+      "土鍋やガラス製の蓋も原則「不燃ごみ」（30cm超は粗大ごみ）ですが、割れないよう包んで出します。"
+    ],
+    "officialNote": "正確なサイズ判定（取っ手を含むか等）や指定袋の要否は江東区公式サイトで要事前確認。",
+    "lastCheckedAt": "2026-12-28"
+  },
+  {
+    "id": "koto__daily-goods",
+    "municipalitySlug": "koto",
+    "itemSlug": "daily-goods",
+    "isCollectible": true,
+    "statusLabel": "不燃・可燃ごみ（30cm未満）／粗大ごみ（30cm超）",
+    "officialSummary": "江東区では、傘（ビニール傘含む）や小型の鏡・照明器具は原則「不燃ごみ」（30cm未満のプラ製収納ケースは「可燃ごみ」または資源）ですが、一辺30cmを超える衣装ケース・大型照明・姿見等は「粗大ごみ（事前申込・有料）」になります。",
+    "exceptions": [
+      "傘は多くの区で分解せずそのまま不燃ごみ（または長尺・金属分別ルール）で出せます（一部区は粗大基準あり・要確認）。",
+      "照明器具の蛍光灯・電球は割らずにケース等に入れて不燃ごみ・有害ごみ区分へ出してください。"
+    ],
+    "officialNote": "江東区の公式ごみ分別ガイドで「傘」「プラスチック衣装ケース」の最新区分をご確認ください。",
+    "lastCheckedAt": "2026-12-28"
+  },
+  {
+    "id": "adachi__kitchen-metal",
+    "municipalitySlug": "adachi",
+    "itemSlug": "kitchen-metal",
+    "isCollectible": true,
+    "statusLabel": "不燃ごみ（おおむね30cm未満）／粗大ごみ（30cm超）",
+    "officialSummary": "足立区では、おおむね一辺30cm未満のフライパン・鍋・やかん・包丁は「不燃ごみ」、30cmを超える大型の鍋等は「粗大ごみ（事前申込・有料）」として収集しています。",
+    "exceptions": [
+      "包丁・ナイフ等の刃物は厚紙や新聞紙でしっかり包み、「キケン」と表示して出してください（自治体により他の不燃ごみと別袋指定あり）。",
+      "土鍋やガラス製の蓋も原則「不燃ごみ」（30cm超は粗大ごみ）ですが、割れないよう包んで出します。"
+    ],
+    "officialNote": "正確なサイズ判定（取っ手を含むか等）や指定袋の要否は足立区公式サイトで要事前確認。",
+    "lastCheckedAt": "2026-12-28"
+  },
+  {
+    "id": "adachi__daily-goods",
+    "municipalitySlug": "adachi",
+    "itemSlug": "daily-goods",
+    "isCollectible": true,
+    "statusLabel": "不燃・可燃ごみ（30cm未満）／粗大ごみ（30cm超）",
+    "officialSummary": "足立区では、傘（ビニール傘含む）や小型の鏡・照明器具は原則「不燃ごみ」（30cm未満のプラ製収納ケースは「可燃ごみ」または資源）ですが、一辺30cmを超える衣装ケース・大型照明・姿見等は「粗大ごみ（事前申込・有料）」になります。",
+    "exceptions": [
+      "傘は多くの区で分解せずそのまま不燃ごみ（または長尺・金属分別ルール）で出せます（一部区は粗大基準あり・要確認）。",
+      "照明器具の蛍光灯・電球は割らずにケース等に入れて不燃ごみ・有害ごみ区分へ出してください。"
+    ],
+    "officialNote": "足立区の公式ごみ分別ガイドで「傘」「プラスチック衣装ケース」の最新区分をご確認ください。",
+    "lastCheckedAt": "2026-12-28"
+  },
+  {
+    "id": "katsushika__kitchen-metal",
+    "municipalitySlug": "katsushika",
+    "itemSlug": "kitchen-metal",
+    "isCollectible": true,
+    "statusLabel": "不燃ごみ（おおむね30cm未満）／粗大ごみ（30cm超）",
+    "officialSummary": "葛飾区では、おおむね一辺30cm未満のフライパン・鍋・やかん・包丁は「不燃ごみ」、30cmを超える大型の鍋等は「粗大ごみ（事前申込・有料）」として収集しています。",
+    "exceptions": [
+      "包丁・ナイフ等の刃物は厚紙や新聞紙でしっかり包み、「キケン」と表示して出してください（自治体により他の不燃ごみと別袋指定あり）。",
+      "土鍋やガラス製の蓋も原則「不燃ごみ」（30cm超は粗大ごみ）ですが、割れないよう包んで出します。"
+    ],
+    "officialNote": "正確なサイズ判定（取っ手を含むか等）や指定袋の要否は葛飾区公式サイトで要事前確認。",
+    "lastCheckedAt": "2026-12-28"
+  },
+  {
+    "id": "katsushika__daily-goods",
+    "municipalitySlug": "katsushika",
+    "itemSlug": "daily-goods",
+    "isCollectible": true,
+    "statusLabel": "不燃・可燃ごみ（30cm未満）／粗大ごみ（30cm超）",
+    "officialSummary": "葛飾区では、傘（ビニール傘含む）や小型の鏡・照明器具は原則「不燃ごみ」（30cm未満のプラ製収納ケースは「可燃ごみ」または資源）ですが、一辺30cmを超える衣装ケース・大型照明・姿見等は「粗大ごみ（事前申込・有料）」になります。",
+    "exceptions": [
+      "傘は多くの区で分解せずそのまま不燃ごみ（または長尺・金属分別ルール）で出せます（一部区は粗大基準あり・要確認）。",
+      "照明器具の蛍光灯・電球は割らずにケース等に入れて不燃ごみ・有害ごみ区分へ出してください。"
+    ],
+    "officialNote": "葛飾区の公式ごみ分別ガイドで「傘」「プラスチック衣装ケース」の最新区分をご確認ください。",
+    "lastCheckedAt": "2026-12-28"
+  },
+  {
+    "id": "edogawa__kitchen-metal",
+    "municipalitySlug": "edogawa",
+    "itemSlug": "kitchen-metal",
+    "isCollectible": true,
+    "statusLabel": "不燃ごみ（おおむね30cm未満）／粗大ごみ（30cm超）",
+    "officialSummary": "江戸川区では、おおむね一辺30cm未満のフライパン・鍋・やかん・包丁は「不燃ごみ」、30cmを超える大型の鍋等は「粗大ごみ（事前申込・有料）」として収集しています。",
+    "exceptions": [
+      "包丁・ナイフ等の刃物は厚紙や新聞紙でしっかり包み、「キケン」と表示して出してください（自治体により他の不燃ごみと別袋指定あり）。",
+      "土鍋やガラス製の蓋も原則「不燃ごみ」（30cm超は粗大ごみ）ですが、割れないよう包んで出します。"
+    ],
+    "officialNote": "正確なサイズ判定（取っ手を含むか等）や指定袋の要否は江戸川区公式サイトで要事前確認。",
+    "lastCheckedAt": "2026-12-28"
+  },
+  {
+    "id": "edogawa__daily-goods",
+    "municipalitySlug": "edogawa",
+    "itemSlug": "daily-goods",
+    "isCollectible": true,
+    "statusLabel": "不燃・可燃ごみ（30cm未満）／粗大ごみ（30cm超）",
+    "officialSummary": "江戸川区では、傘（ビニール傘含む）や小型の鏡・照明器具は原則「不燃ごみ」（30cm未満のプラ製収納ケースは「可燃ごみ」または資源）ですが、一辺30cmを超える衣装ケース・大型照明・姿見等は「粗大ごみ（事前申込・有料）」になります。",
+    "exceptions": [
+      "傘は多くの区で分解せずそのまま不燃ごみ（または長尺・金属分別ルール）で出せます（一部区は粗大基準あり・要確認）。",
+      "照明器具の蛍光灯・電球は割らずにケース等に入れて不燃ごみ・有害ごみ区分へ出してください。"
+    ],
+    "officialNote": "江戸川区の公式ごみ分別ガイドで「傘」「プラスチック衣装ケース」の最新区分をご確認ください。",
+    "lastCheckedAt": "2026-12-28"
+  },
+  {
+    "id": "hachioji__kitchen-metal",
+    "municipalitySlug": "hachioji",
+    "itemSlug": "kitchen-metal",
+    "isCollectible": true,
+    "statusLabel": "不燃ごみ・金属類（基準未満）／粗大ごみ（基準以上）",
+    "officialSummary": "八王子市では、規定サイズ未満のフライパン・鍋・やかん・包丁は「不燃ごみ（または金属類・資源）」、規定サイズ以上の大型品は「粗大ごみ」として収集しています。",
+    "exceptions": [
+      "包丁・ハサミ等の刃物は厚紙等で包み、「キケン」「包丁」と表示して出してください。",
+      "土鍋・セラミック包丁・ガラス蓋は金属類ではなく不燃ごみ等の扱いになります。"
+    ],
+    "officialNote": "八王子市公式ごみ分別ページでサイズ基準（30cm/50cm）と指定袋の有無をご確認ください。",
+    "lastCheckedAt": "2026-12-28"
+  },
+  {
+    "id": "hachioji__daily-goods",
+    "municipalitySlug": "hachioji",
+    "itemSlug": "daily-goods",
+    "isCollectible": true,
+    "statusLabel": "不燃・可燃・資源（基準未満）／粗大ごみ（基準以上）",
+    "officialSummary": "八王子市では、傘・衣装ケース・照明器具・鏡などは素材とサイズ（おおむね30cmまたは50cm基準）により「不燃ごみ」「可燃ごみ」「資源」または「粗大ごみ」に分かれます。",
+    "exceptions": [
+      "照明器具は電球・蛍光管・電池を外してから出してください。",
+      "鏡・姿見など割れやすいものは新聞紙等で包み「キケン」等の表示が必要です。"
+    ],
+    "officialNote": "八王子市公式サイトのごみ分別辞典で、傘の分解要否や粗大ごみサイズ基準をご確認のうえ出してください。",
+    "lastCheckedAt": "2026-12-28"
+  },
+  {
+    "id": "tachikawa__kitchen-metal",
+    "municipalitySlug": "tachikawa",
+    "itemSlug": "kitchen-metal",
+    "isCollectible": true,
+    "statusLabel": "不燃ごみ・金属類（基準未満）／粗大ごみ（基準以上）",
+    "officialSummary": "立川市では、規定サイズ未満のフライパン・鍋・やかん・包丁は「不燃ごみ（または金属類・資源）」、規定サイズ以上の大型品は「粗大ごみ」として収集しています。",
+    "exceptions": [
+      "包丁・ハサミ等の刃物は厚紙等で包み、「キケン」「包丁」と表示して出してください。",
+      "土鍋・セラミック包丁・ガラス蓋は金属類ではなく不燃ごみ等の扱いになります。"
+    ],
+    "officialNote": "立川市公式ごみ分別ページでサイズ基準（30cm/50cm）と指定袋の有無をご確認ください。",
+    "lastCheckedAt": "2026-12-28"
+  },
+  {
+    "id": "tachikawa__daily-goods",
+    "municipalitySlug": "tachikawa",
+    "itemSlug": "daily-goods",
+    "isCollectible": true,
+    "statusLabel": "不燃・可燃・資源（基準未満）／粗大ごみ（基準以上）",
+    "officialSummary": "立川市では、傘・衣装ケース・照明器具・鏡などは素材とサイズ（おおむね30cmまたは50cm基準）により「不燃ごみ」「可燃ごみ」「資源」または「粗大ごみ」に分かれます。",
+    "exceptions": [
+      "照明器具は電球・蛍光管・電池を外してから出してください。",
+      "鏡・姿見など割れやすいものは新聞紙等で包み「キケン」等の表示が必要です。"
+    ],
+    "officialNote": "立川市公式サイトのごみ分別辞典で、傘の分解要否や粗大ごみサイズ基準をご確認のうえ出してください。",
+    "lastCheckedAt": "2026-12-28"
+  },
+  {
+    "id": "musashino__kitchen-metal",
+    "municipalitySlug": "musashino",
+    "itemSlug": "kitchen-metal",
+    "isCollectible": true,
+    "statusLabel": "不燃ごみ・金属類（基準未満）／粗大ごみ（基準以上）",
+    "officialSummary": "武蔵野市では、規定サイズ未満のフライパン・鍋・やかん・包丁は「不燃ごみ（または金属類・資源）」、規定サイズ以上の大型品は「粗大ごみ」として収集しています。",
+    "exceptions": [
+      "包丁・ハサミ等の刃物は厚紙等で包み、「キケン」「包丁」と表示して出してください。",
+      "土鍋・セラミック包丁・ガラス蓋は金属類ではなく不燃ごみ等の扱いになります。"
+    ],
+    "officialNote": "武蔵野市公式ごみ分別ページでサイズ基準（30cm/50cm）と指定袋の有無をご確認ください。",
+    "lastCheckedAt": "2026-12-28"
+  },
+  {
+    "id": "musashino__daily-goods",
+    "municipalitySlug": "musashino",
+    "itemSlug": "daily-goods",
+    "isCollectible": true,
+    "statusLabel": "不燃・可燃・資源（基準未満）／粗大ごみ（基準以上）",
+    "officialSummary": "武蔵野市では、傘・衣装ケース・照明器具・鏡などは素材とサイズ（おおむね30cmまたは50cm基準）により「不燃ごみ」「可燃ごみ」「資源」または「粗大ごみ」に分かれます。",
+    "exceptions": [
+      "照明器具は電球・蛍光管・電池を外してから出してください。",
+      "鏡・姿見など割れやすいものは新聞紙等で包み「キケン」等の表示が必要です。"
+    ],
+    "officialNote": "武蔵野市公式サイトのごみ分別辞典で、傘の分解要否や粗大ごみサイズ基準をご確認のうえ出してください。",
+    "lastCheckedAt": "2026-12-28"
+  },
+  {
+    "id": "mitaka__kitchen-metal",
+    "municipalitySlug": "mitaka",
+    "itemSlug": "kitchen-metal",
+    "isCollectible": true,
+    "statusLabel": "不燃ごみ・金属類（基準未満）／粗大ごみ（基準以上）",
+    "officialSummary": "三鷹市では、規定サイズ未満のフライパン・鍋・やかん・包丁は「不燃ごみ（または金属類・資源）」、規定サイズ以上の大型品は「粗大ごみ」として収集しています。",
+    "exceptions": [
+      "包丁・ハサミ等の刃物は厚紙等で包み、「キケン」「包丁」と表示して出してください。",
+      "土鍋・セラミック包丁・ガラス蓋は金属類ではなく不燃ごみ等の扱いになります。"
+    ],
+    "officialNote": "三鷹市公式ごみ分別ページでサイズ基準（30cm/50cm）と指定袋の有無をご確認ください。",
+    "lastCheckedAt": "2026-12-28"
+  },
+  {
+    "id": "mitaka__daily-goods",
+    "municipalitySlug": "mitaka",
+    "itemSlug": "daily-goods",
+    "isCollectible": true,
+    "statusLabel": "不燃・可燃・資源（基準未満）／粗大ごみ（基準以上）",
+    "officialSummary": "三鷹市では、傘・衣装ケース・照明器具・鏡などは素材とサイズ（おおむね30cmまたは50cm基準）により「不燃ごみ」「可燃ごみ」「資源」または「粗大ごみ」に分かれます。",
+    "exceptions": [
+      "照明器具は電球・蛍光管・電池を外してから出してください。",
+      "鏡・姿見など割れやすいものは新聞紙等で包み「キケン」等の表示が必要です。"
+    ],
+    "officialNote": "三鷹市公式サイトのごみ分別辞典で、傘の分解要否や粗大ごみサイズ基準をご確認のうえ出してください。",
+    "lastCheckedAt": "2026-12-28"
+  },
+  {
+    "id": "ome__kitchen-metal",
+    "municipalitySlug": "ome",
+    "itemSlug": "kitchen-metal",
+    "isCollectible": true,
+    "statusLabel": "不燃ごみ・金属類（基準未満）／粗大ごみ（基準以上）",
+    "officialSummary": "青梅市では、規定サイズ未満のフライパン・鍋・やかん・包丁は「不燃ごみ（または金属類・資源）」、規定サイズ以上の大型品は「粗大ごみ」として収集しています。",
+    "exceptions": [
+      "包丁・ハサミ等の刃物は厚紙等で包み、「キケン」「包丁」と表示して出してください。",
+      "土鍋・セラミック包丁・ガラス蓋は金属類ではなく不燃ごみ等の扱いになります。"
+    ],
+    "officialNote": "青梅市公式ごみ分別ページでサイズ基準（30cm/50cm）と指定袋の有無をご確認ください。",
+    "lastCheckedAt": "2026-12-28"
+  },
+  {
+    "id": "ome__daily-goods",
+    "municipalitySlug": "ome",
+    "itemSlug": "daily-goods",
+    "isCollectible": true,
+    "statusLabel": "不燃・可燃・資源（基準未満）／粗大ごみ（基準以上）",
+    "officialSummary": "青梅市では、傘・衣装ケース・照明器具・鏡などは素材とサイズ（おおむね30cmまたは50cm基準）により「不燃ごみ」「可燃ごみ」「資源」または「粗大ごみ」に分かれます。",
+    "exceptions": [
+      "照明器具は電球・蛍光管・電池を外してから出してください。",
+      "鏡・姿見など割れやすいものは新聞紙等で包み「キケン」等の表示が必要です。"
+    ],
+    "officialNote": "青梅市公式サイトのごみ分別辞典で、傘の分解要否や粗大ごみサイズ基準をご確認のうえ出してください。",
+    "lastCheckedAt": "2026-12-28"
+  },
+  {
+    "id": "fuchu__kitchen-metal",
+    "municipalitySlug": "fuchu",
+    "itemSlug": "kitchen-metal",
+    "isCollectible": true,
+    "statusLabel": "不燃ごみ・金属類（基準未満）／粗大ごみ（基準以上）",
+    "officialSummary": "府中市では、規定サイズ未満のフライパン・鍋・やかん・包丁は「不燃ごみ（または金属類・資源）」、規定サイズ以上の大型品は「粗大ごみ」として収集しています。",
+    "exceptions": [
+      "包丁・ハサミ等の刃物は厚紙等で包み、「キケン」「包丁」と表示して出してください。",
+      "土鍋・セラミック包丁・ガラス蓋は金属類ではなく不燃ごみ等の扱いになります。"
+    ],
+    "officialNote": "府中市公式ごみ分別ページでサイズ基準（30cm/50cm）と指定袋の有無をご確認ください。",
+    "lastCheckedAt": "2026-12-28"
+  },
+  {
+    "id": "fuchu__daily-goods",
+    "municipalitySlug": "fuchu",
+    "itemSlug": "daily-goods",
+    "isCollectible": true,
+    "statusLabel": "不燃・可燃・資源（基準未満）／粗大ごみ（基準以上）",
+    "officialSummary": "府中市では、傘・衣装ケース・照明器具・鏡などは素材とサイズ（おおむね30cmまたは50cm基準）により「不燃ごみ」「可燃ごみ」「資源」または「粗大ごみ」に分かれます。",
+    "exceptions": [
+      "照明器具は電球・蛍光管・電池を外してから出してください。",
+      "鏡・姿見など割れやすいものは新聞紙等で包み「キケン」等の表示が必要です。"
+    ],
+    "officialNote": "府中市公式サイトのごみ分別辞典で、傘の分解要否や粗大ごみサイズ基準をご確認のうえ出してください。",
+    "lastCheckedAt": "2026-12-28"
+  },
+  {
+    "id": "akishima__kitchen-metal",
+    "municipalitySlug": "akishima",
+    "itemSlug": "kitchen-metal",
+    "isCollectible": true,
+    "statusLabel": "不燃ごみ・金属類（基準未満）／粗大ごみ（基準以上）",
+    "officialSummary": "昭島市では、規定サイズ未満のフライパン・鍋・やかん・包丁は「不燃ごみ（または金属類・資源）」、規定サイズ以上の大型品は「粗大ごみ」として収集しています。",
+    "exceptions": [
+      "包丁・ハサミ等の刃物は厚紙等で包み、「キケン」「包丁」と表示して出してください。",
+      "土鍋・セラミック包丁・ガラス蓋は金属類ではなく不燃ごみ等の扱いになります。"
+    ],
+    "officialNote": "昭島市公式ごみ分別ページでサイズ基準（30cm/50cm）と指定袋の有無をご確認ください。",
+    "lastCheckedAt": "2026-12-28"
+  },
+  {
+    "id": "akishima__daily-goods",
+    "municipalitySlug": "akishima",
+    "itemSlug": "daily-goods",
+    "isCollectible": true,
+    "statusLabel": "不燃・可燃・資源（基準未満）／粗大ごみ（基準以上）",
+    "officialSummary": "昭島市では、傘・衣装ケース・照明器具・鏡などは素材とサイズ（おおむね30cmまたは50cm基準）により「不燃ごみ」「可燃ごみ」「資源」または「粗大ごみ」に分かれます。",
+    "exceptions": [
+      "照明器具は電球・蛍光管・電池を外してから出してください。",
+      "鏡・姿見など割れやすいものは新聞紙等で包み「キケン」等の表示が必要です。"
+    ],
+    "officialNote": "昭島市公式サイトのごみ分別辞典で、傘の分解要否や粗大ごみサイズ基準をご確認のうえ出してください。",
+    "lastCheckedAt": "2026-12-28"
+  },
+  {
+    "id": "chofu__kitchen-metal",
+    "municipalitySlug": "chofu",
+    "itemSlug": "kitchen-metal",
+    "isCollectible": true,
+    "statusLabel": "不燃ごみ・金属類（基準未満）／粗大ごみ（基準以上）",
+    "officialSummary": "調布市では、規定サイズ未満のフライパン・鍋・やかん・包丁は「不燃ごみ（または金属類・資源）」、規定サイズ以上の大型品は「粗大ごみ」として収集しています。",
+    "exceptions": [
+      "包丁・ハサミ等の刃物は厚紙等で包み、「キケン」「包丁」と表示して出してください。",
+      "土鍋・セラミック包丁・ガラス蓋は金属類ではなく不燃ごみ等の扱いになります。"
+    ],
+    "officialNote": "調布市公式ごみ分別ページでサイズ基準（30cm/50cm）と指定袋の有無をご確認ください。",
+    "lastCheckedAt": "2026-12-28"
+  },
+  {
+    "id": "chofu__daily-goods",
+    "municipalitySlug": "chofu",
+    "itemSlug": "daily-goods",
+    "isCollectible": true,
+    "statusLabel": "不燃・可燃・資源（基準未満）／粗大ごみ（基準以上）",
+    "officialSummary": "調布市では、傘・衣装ケース・照明器具・鏡などは素材とサイズ（おおむね30cmまたは50cm基準）により「不燃ごみ」「可燃ごみ」「資源」または「粗大ごみ」に分かれます。",
+    "exceptions": [
+      "照明器具は電球・蛍光管・電池を外してから出してください。",
+      "鏡・姿見など割れやすいものは新聞紙等で包み「キケン」等の表示が必要です。"
+    ],
+    "officialNote": "調布市公式サイトのごみ分別辞典で、傘の分解要否や粗大ごみサイズ基準をご確認のうえ出してください。",
+    "lastCheckedAt": "2026-12-28"
+  },
+  {
+    "id": "machida__kitchen-metal",
+    "municipalitySlug": "machida",
+    "itemSlug": "kitchen-metal",
+    "isCollectible": true,
+    "statusLabel": "不燃ごみ・金属類（基準未満）／粗大ごみ（基準以上）",
+    "officialSummary": "町田市では、規定サイズ未満のフライパン・鍋・やかん・包丁は「不燃ごみ（または金属類・資源）」、規定サイズ以上の大型品は「粗大ごみ」として収集しています。",
+    "exceptions": [
+      "包丁・ハサミ等の刃物は厚紙等で包み、「キケン」「包丁」と表示して出してください。",
+      "土鍋・セラミック包丁・ガラス蓋は金属類ではなく不燃ごみ等の扱いになります。"
+    ],
+    "officialNote": "町田市公式ごみ分別ページでサイズ基準（30cm/50cm）と指定袋の有無をご確認ください。",
+    "lastCheckedAt": "2026-12-28"
+  },
+  {
+    "id": "machida__daily-goods",
+    "municipalitySlug": "machida",
+    "itemSlug": "daily-goods",
+    "isCollectible": true,
+    "statusLabel": "不燃・可燃・資源（基準未満）／粗大ごみ（基準以上）",
+    "officialSummary": "町田市では、傘・衣装ケース・照明器具・鏡などは素材とサイズ（おおむね30cmまたは50cm基準）により「不燃ごみ」「可燃ごみ」「資源」または「粗大ごみ」に分かれます。",
+    "exceptions": [
+      "照明器具は電球・蛍光管・電池を外してから出してください。",
+      "鏡・姿見など割れやすいものは新聞紙等で包み「キケン」等の表示が必要です。"
+    ],
+    "officialNote": "町田市公式サイトのごみ分別辞典で、傘の分解要否や粗大ごみサイズ基準をご確認のうえ出してください。",
+    "lastCheckedAt": "2026-12-28"
+  },
+  {
+    "id": "koganei__kitchen-metal",
+    "municipalitySlug": "koganei",
+    "itemSlug": "kitchen-metal",
+    "isCollectible": true,
+    "statusLabel": "不燃ごみ・金属類（基準未満）／粗大ごみ（基準以上）",
+    "officialSummary": "小金井市では、規定サイズ未満のフライパン・鍋・やかん・包丁は「不燃ごみ（または金属類・資源）」、規定サイズ以上の大型品は「粗大ごみ」として収集しています。",
+    "exceptions": [
+      "包丁・ハサミ等の刃物は厚紙等で包み、「キケン」「包丁」と表示して出してください。",
+      "土鍋・セラミック包丁・ガラス蓋は金属類ではなく不燃ごみ等の扱いになります。"
+    ],
+    "officialNote": "小金井市公式ごみ分別ページでサイズ基準（30cm/50cm）と指定袋の有無をご確認ください。",
+    "lastCheckedAt": "2026-12-28"
+  },
+  {
+    "id": "koganei__daily-goods",
+    "municipalitySlug": "koganei",
+    "itemSlug": "daily-goods",
+    "isCollectible": true,
+    "statusLabel": "不燃・可燃・資源（基準未満）／粗大ごみ（基準以上）",
+    "officialSummary": "小金井市では、傘・衣装ケース・照明器具・鏡などは素材とサイズ（おおむね30cmまたは50cm基準）により「不燃ごみ」「可燃ごみ」「資源」または「粗大ごみ」に分かれます。",
+    "exceptions": [
+      "照明器具は電球・蛍光管・電池を外してから出してください。",
+      "鏡・姿見など割れやすいものは新聞紙等で包み「キケン」等の表示が必要です。"
+    ],
+    "officialNote": "小金井市公式サイトのごみ分別辞典で、傘の分解要否や粗大ごみサイズ基準をご確認のうえ出してください。",
+    "lastCheckedAt": "2026-12-28"
+  },
+  {
+    "id": "kodaira__kitchen-metal",
+    "municipalitySlug": "kodaira",
+    "itemSlug": "kitchen-metal",
+    "isCollectible": true,
+    "statusLabel": "不燃ごみ・金属類（基準未満）／粗大ごみ（基準以上）",
+    "officialSummary": "小平市では、規定サイズ未満のフライパン・鍋・やかん・包丁は「不燃ごみ（または金属類・資源）」、規定サイズ以上の大型品は「粗大ごみ」として収集しています。",
+    "exceptions": [
+      "包丁・ハサミ等の刃物は厚紙等で包み、「キケン」「包丁」と表示して出してください。",
+      "土鍋・セラミック包丁・ガラス蓋は金属類ではなく不燃ごみ等の扱いになります。"
+    ],
+    "officialNote": "小平市公式ごみ分別ページでサイズ基準（30cm/50cm）と指定袋の有無をご確認ください。",
+    "lastCheckedAt": "2026-12-28"
+  },
+  {
+    "id": "kodaira__daily-goods",
+    "municipalitySlug": "kodaira",
+    "itemSlug": "daily-goods",
+    "isCollectible": true,
+    "statusLabel": "不燃・可燃・資源（基準未満）／粗大ごみ（基準以上）",
+    "officialSummary": "小平市では、傘・衣装ケース・照明器具・鏡などは素材とサイズ（おおむね30cmまたは50cm基準）により「不燃ごみ」「可燃ごみ」「資源」または「粗大ごみ」に分かれます。",
+    "exceptions": [
+      "照明器具は電球・蛍光管・電池を外してから出してください。",
+      "鏡・姿見など割れやすいものは新聞紙等で包み「キケン」等の表示が必要です。"
+    ],
+    "officialNote": "小平市公式サイトのごみ分別辞典で、傘の分解要否や粗大ごみサイズ基準をご確認のうえ出してください。",
+    "lastCheckedAt": "2026-12-28"
+  },
+  {
+    "id": "hino__kitchen-metal",
+    "municipalitySlug": "hino",
+    "itemSlug": "kitchen-metal",
+    "isCollectible": true,
+    "statusLabel": "不燃ごみ・金属類（基準未満）／粗大ごみ（基準以上）",
+    "officialSummary": "日野市では、規定サイズ未満のフライパン・鍋・やかん・包丁は「不燃ごみ（または金属類・資源）」、規定サイズ以上の大型品は「粗大ごみ」として収集しています。",
+    "exceptions": [
+      "包丁・ハサミ等の刃物は厚紙等で包み、「キケン」「包丁」と表示して出してください。",
+      "土鍋・セラミック包丁・ガラス蓋は金属類ではなく不燃ごみ等の扱いになります。"
+    ],
+    "officialNote": "日野市公式ごみ分別ページでサイズ基準（30cm/50cm）と指定袋の有無をご確認ください。",
+    "lastCheckedAt": "2026-12-28"
+  },
+  {
+    "id": "hino__daily-goods",
+    "municipalitySlug": "hino",
+    "itemSlug": "daily-goods",
+    "isCollectible": true,
+    "statusLabel": "不燃・可燃・資源（基準未満）／粗大ごみ（基準以上）",
+    "officialSummary": "日野市では、傘・衣装ケース・照明器具・鏡などは素材とサイズ（おおむね30cmまたは50cm基準）により「不燃ごみ」「可燃ごみ」「資源」または「粗大ごみ」に分かれます。",
+    "exceptions": [
+      "照明器具は電球・蛍光管・電池を外してから出してください。",
+      "鏡・姿見など割れやすいものは新聞紙等で包み「キケン」等の表示が必要です。"
+    ],
+    "officialNote": "日野市公式サイトのごみ分別辞典で、傘の分解要否や粗大ごみサイズ基準をご確認のうえ出してください。",
+    "lastCheckedAt": "2026-12-28"
+  },
+  {
+    "id": "higashimurayama__kitchen-metal",
+    "municipalitySlug": "higashimurayama",
+    "itemSlug": "kitchen-metal",
+    "isCollectible": true,
+    "statusLabel": "不燃ごみ・金属類（基準未満）／粗大ごみ（基準以上）",
+    "officialSummary": "東村山市では、規定サイズ未満のフライパン・鍋・やかん・包丁は「不燃ごみ（または金属類・資源）」、規定サイズ以上の大型品は「粗大ごみ」として収集しています。",
+    "exceptions": [
+      "包丁・ハサミ等の刃物は厚紙等で包み、「キケン」「包丁」と表示して出してください。",
+      "土鍋・セラミック包丁・ガラス蓋は金属類ではなく不燃ごみ等の扱いになります。"
+    ],
+    "officialNote": "東村山市公式ごみ分別ページでサイズ基準（30cm/50cm）と指定袋の有無をご確認ください。",
+    "lastCheckedAt": "2026-12-28"
+  },
+  {
+    "id": "higashimurayama__daily-goods",
+    "municipalitySlug": "higashimurayama",
+    "itemSlug": "daily-goods",
+    "isCollectible": true,
+    "statusLabel": "不燃・可燃・資源（基準未満）／粗大ごみ（基準以上）",
+    "officialSummary": "東村山市では、傘・衣装ケース・照明器具・鏡などは素材とサイズ（おおむね30cmまたは50cm基準）により「不燃ごみ」「可燃ごみ」「資源」または「粗大ごみ」に分かれます。",
+    "exceptions": [
+      "照明器具は電球・蛍光管・電池を外してから出してください。",
+      "鏡・姿見など割れやすいものは新聞紙等で包み「キケン」等の表示が必要です。"
+    ],
+    "officialNote": "東村山市公式サイトのごみ分別辞典で、傘の分解要否や粗大ごみサイズ基準をご確認のうえ出してください。",
+    "lastCheckedAt": "2026-12-28"
+  },
+  {
+    "id": "kokubunji__kitchen-metal",
+    "municipalitySlug": "kokubunji",
+    "itemSlug": "kitchen-metal",
+    "isCollectible": true,
+    "statusLabel": "不燃ごみ・金属類（基準未満）／粗大ごみ（基準以上）",
+    "officialSummary": "国分寺市では、規定サイズ未満のフライパン・鍋・やかん・包丁は「不燃ごみ（または金属類・資源）」、規定サイズ以上の大型品は「粗大ごみ」として収集しています。",
+    "exceptions": [
+      "包丁・ハサミ等の刃物は厚紙等で包み、「キケン」「包丁」と表示して出してください。",
+      "土鍋・セラミック包丁・ガラス蓋は金属類ではなく不燃ごみ等の扱いになります。"
+    ],
+    "officialNote": "国分寺市公式ごみ分別ページでサイズ基準（30cm/50cm）と指定袋の有無をご確認ください。",
+    "lastCheckedAt": "2026-12-28"
+  },
+  {
+    "id": "kokubunji__daily-goods",
+    "municipalitySlug": "kokubunji",
+    "itemSlug": "daily-goods",
+    "isCollectible": true,
+    "statusLabel": "不燃・可燃・資源（基準未満）／粗大ごみ（基準以上）",
+    "officialSummary": "国分寺市では、傘・衣装ケース・照明器具・鏡などは素材とサイズ（おおむね30cmまたは50cm基準）により「不燃ごみ」「可燃ごみ」「資源」または「粗大ごみ」に分かれます。",
+    "exceptions": [
+      "照明器具は電球・蛍光管・電池を外してから出してください。",
+      "鏡・姿見など割れやすいものは新聞紙等で包み「キケン」等の表示が必要です。"
+    ],
+    "officialNote": "国分寺市公式サイトのごみ分別辞典で、傘の分解要否や粗大ごみサイズ基準をご確認のうえ出してください。",
+    "lastCheckedAt": "2026-12-28"
+  },
+  {
+    "id": "kunitachi__kitchen-metal",
+    "municipalitySlug": "kunitachi",
+    "itemSlug": "kitchen-metal",
+    "isCollectible": true,
+    "statusLabel": "不燃ごみ・金属類（基準未満）／粗大ごみ（基準以上）",
+    "officialSummary": "国立市では、規定サイズ未満のフライパン・鍋・やかん・包丁は「不燃ごみ（または金属類・資源）」、規定サイズ以上の大型品は「粗大ごみ」として収集しています。",
+    "exceptions": [
+      "包丁・ハサミ等の刃物は厚紙等で包み、「キケン」「包丁」と表示して出してください。",
+      "土鍋・セラミック包丁・ガラス蓋は金属類ではなく不燃ごみ等の扱いになります。"
+    ],
+    "officialNote": "国立市公式ごみ分別ページでサイズ基準（30cm/50cm）と指定袋の有無をご確認ください。",
+    "lastCheckedAt": "2026-12-28"
+  },
+  {
+    "id": "kunitachi__daily-goods",
+    "municipalitySlug": "kunitachi",
+    "itemSlug": "daily-goods",
+    "isCollectible": true,
+    "statusLabel": "不燃・可燃・資源（基準未満）／粗大ごみ（基準以上）",
+    "officialSummary": "国立市では、傘・衣装ケース・照明器具・鏡などは素材とサイズ（おおむね30cmまたは50cm基準）により「不燃ごみ」「可燃ごみ」「資源」または「粗大ごみ」に分かれます。",
+    "exceptions": [
+      "照明器具は電球・蛍光管・電池を外してから出してください。",
+      "鏡・姿見など割れやすいものは新聞紙等で包み「キケン」等の表示が必要です。"
+    ],
+    "officialNote": "国立市公式サイトのごみ分別辞典で、傘の分解要否や粗大ごみサイズ基準をご確認のうえ出してください。",
+    "lastCheckedAt": "2026-12-28"
+  },
+  {
+    "id": "fussa__kitchen-metal",
+    "municipalitySlug": "fussa",
+    "itemSlug": "kitchen-metal",
+    "isCollectible": true,
+    "statusLabel": "不燃ごみ・金属類（基準未満）／粗大ごみ（基準以上）",
+    "officialSummary": "福生市では、規定サイズ未満のフライパン・鍋・やかん・包丁は「不燃ごみ（または金属類・資源）」、規定サイズ以上の大型品は「粗大ごみ」として収集しています。",
+    "exceptions": [
+      "包丁・ハサミ等の刃物は厚紙等で包み、「キケン」「包丁」と表示して出してください。",
+      "土鍋・セラミック包丁・ガラス蓋は金属類ではなく不燃ごみ等の扱いになります。"
+    ],
+    "officialNote": "福生市公式ごみ分別ページでサイズ基準（30cm/50cm）と指定袋の有無をご確認ください。",
+    "lastCheckedAt": "2026-12-28"
+  },
+  {
+    "id": "fussa__daily-goods",
+    "municipalitySlug": "fussa",
+    "itemSlug": "daily-goods",
+    "isCollectible": true,
+    "statusLabel": "不燃・可燃・資源（基準未満）／粗大ごみ（基準以上）",
+    "officialSummary": "福生市では、傘・衣装ケース・照明器具・鏡などは素材とサイズ（おおむね30cmまたは50cm基準）により「不燃ごみ」「可燃ごみ」「資源」または「粗大ごみ」に分かれます。",
+    "exceptions": [
+      "照明器具は電球・蛍光管・電池を外してから出してください。",
+      "鏡・姿見など割れやすいものは新聞紙等で包み「キケン」等の表示が必要です。"
+    ],
+    "officialNote": "福生市公式サイトのごみ分別辞典で、傘の分解要否や粗大ごみサイズ基準をご確認のうえ出してください。",
+    "lastCheckedAt": "2026-12-28"
+  },
+  {
+    "id": "komae__kitchen-metal",
+    "municipalitySlug": "komae",
+    "itemSlug": "kitchen-metal",
+    "isCollectible": true,
+    "statusLabel": "不燃ごみ・金属類（基準未満）／粗大ごみ（基準以上）",
+    "officialSummary": "狛江市では、規定サイズ未満のフライパン・鍋・やかん・包丁は「不燃ごみ（または金属類・資源）」、規定サイズ以上の大型品は「粗大ごみ」として収集しています。",
+    "exceptions": [
+      "包丁・ハサミ等の刃物は厚紙等で包み、「キケン」「包丁」と表示して出してください。",
+      "土鍋・セラミック包丁・ガラス蓋は金属類ではなく不燃ごみ等の扱いになります。"
+    ],
+    "officialNote": "狛江市公式ごみ分別ページでサイズ基準（30cm/50cm）と指定袋の有無をご確認ください。",
+    "lastCheckedAt": "2026-12-28"
+  },
+  {
+    "id": "komae__daily-goods",
+    "municipalitySlug": "komae",
+    "itemSlug": "daily-goods",
+    "isCollectible": true,
+    "statusLabel": "不燃・可燃・資源（基準未満）／粗大ごみ（基準以上）",
+    "officialSummary": "狛江市では、傘・衣装ケース・照明器具・鏡などは素材とサイズ（おおむね30cmまたは50cm基準）により「不燃ごみ」「可燃ごみ」「資源」または「粗大ごみ」に分かれます。",
+    "exceptions": [
+      "照明器具は電球・蛍光管・電池を外してから出してください。",
+      "鏡・姿見など割れやすいものは新聞紙等で包み「キケン」等の表示が必要です。"
+    ],
+    "officialNote": "狛江市公式サイトのごみ分別辞典で、傘の分解要否や粗大ごみサイズ基準をご確認のうえ出してください。",
+    "lastCheckedAt": "2026-12-28"
+  },
+  {
+    "id": "higashiyamato__kitchen-metal",
+    "municipalitySlug": "higashiyamato",
+    "itemSlug": "kitchen-metal",
+    "isCollectible": true,
+    "statusLabel": "不燃ごみ・金属類（基準未満）／粗大ごみ（基準以上）",
+    "officialSummary": "東大和市では、規定サイズ未満のフライパン・鍋・やかん・包丁は「不燃ごみ（または金属類・資源）」、規定サイズ以上の大型品は「粗大ごみ」として収集しています。",
+    "exceptions": [
+      "包丁・ハサミ等の刃物は厚紙等で包み、「キケン」「包丁」と表示して出してください。",
+      "土鍋・セラミック包丁・ガラス蓋は金属類ではなく不燃ごみ等の扱いになります。"
+    ],
+    "officialNote": "東大和市公式ごみ分別ページでサイズ基準（30cm/50cm）と指定袋の有無をご確認ください。",
+    "lastCheckedAt": "2026-12-28"
+  },
+  {
+    "id": "higashiyamato__daily-goods",
+    "municipalitySlug": "higashiyamato",
+    "itemSlug": "daily-goods",
+    "isCollectible": true,
+    "statusLabel": "不燃・可燃・資源（基準未満）／粗大ごみ（基準以上）",
+    "officialSummary": "東大和市では、傘・衣装ケース・照明器具・鏡などは素材とサイズ（おおむね30cmまたは50cm基準）により「不燃ごみ」「可燃ごみ」「資源」または「粗大ごみ」に分かれます。",
+    "exceptions": [
+      "照明器具は電球・蛍光管・電池を外してから出してください。",
+      "鏡・姿見など割れやすいものは新聞紙等で包み「キケン」等の表示が必要です。"
+    ],
+    "officialNote": "東大和市公式サイトのごみ分別辞典で、傘の分解要否や粗大ごみサイズ基準をご確認のうえ出してください。",
+    "lastCheckedAt": "2026-12-28"
+  },
+  {
+    "id": "kiyose__kitchen-metal",
+    "municipalitySlug": "kiyose",
+    "itemSlug": "kitchen-metal",
+    "isCollectible": true,
+    "statusLabel": "不燃ごみ・金属類（基準未満）／粗大ごみ（基準以上）",
+    "officialSummary": "清瀬市では、規定サイズ未満のフライパン・鍋・やかん・包丁は「不燃ごみ（または金属類・資源）」、規定サイズ以上の大型品は「粗大ごみ」として収集しています。",
+    "exceptions": [
+      "包丁・ハサミ等の刃物は厚紙等で包み、「キケン」「包丁」と表示して出してください。",
+      "土鍋・セラミック包丁・ガラス蓋は金属類ではなく不燃ごみ等の扱いになります。"
+    ],
+    "officialNote": "清瀬市公式ごみ分別ページでサイズ基準（30cm/50cm）と指定袋の有無をご確認ください。",
+    "lastCheckedAt": "2026-12-28"
+  },
+  {
+    "id": "kiyose__daily-goods",
+    "municipalitySlug": "kiyose",
+    "itemSlug": "daily-goods",
+    "isCollectible": true,
+    "statusLabel": "不燃・可燃・資源（基準未満）／粗大ごみ（基準以上）",
+    "officialSummary": "清瀬市では、傘・衣装ケース・照明器具・鏡などは素材とサイズ（おおむね30cmまたは50cm基準）により「不燃ごみ」「可燃ごみ」「資源」または「粗大ごみ」に分かれます。",
+    "exceptions": [
+      "照明器具は電球・蛍光管・電池を外してから出してください。",
+      "鏡・姿見など割れやすいものは新聞紙等で包み「キケン」等の表示が必要です。"
+    ],
+    "officialNote": "清瀬市公式サイトのごみ分別辞典で、傘の分解要否や粗大ごみサイズ基準をご確認のうえ出してください。",
+    "lastCheckedAt": "2026-12-28"
+  },
+  {
+    "id": "higashikurume__kitchen-metal",
+    "municipalitySlug": "higashikurume",
+    "itemSlug": "kitchen-metal",
+    "isCollectible": true,
+    "statusLabel": "不燃ごみ・金属類（基準未満）／粗大ごみ（基準以上）",
+    "officialSummary": "東久留米市では、規定サイズ未満のフライパン・鍋・やかん・包丁は「不燃ごみ（または金属類・資源）」、規定サイズ以上の大型品は「粗大ごみ」として収集しています。",
+    "exceptions": [
+      "包丁・ハサミ等の刃物は厚紙等で包み、「キケン」「包丁」と表示して出してください。",
+      "土鍋・セラミック包丁・ガラス蓋は金属類ではなく不燃ごみ等の扱いになります。"
+    ],
+    "officialNote": "東久留米市公式ごみ分別ページでサイズ基準（30cm/50cm）と指定袋の有無をご確認ください。",
+    "lastCheckedAt": "2026-12-28"
+  },
+  {
+    "id": "higashikurume__daily-goods",
+    "municipalitySlug": "higashikurume",
+    "itemSlug": "daily-goods",
+    "isCollectible": true,
+    "statusLabel": "不燃・可燃・資源（基準未満）／粗大ごみ（基準以上）",
+    "officialSummary": "東久留米市では、傘・衣装ケース・照明器具・鏡などは素材とサイズ（おおむね30cmまたは50cm基準）により「不燃ごみ」「可燃ごみ」「資源」または「粗大ごみ」に分かれます。",
+    "exceptions": [
+      "照明器具は電球・蛍光管・電池を外してから出してください。",
+      "鏡・姿見など割れやすいものは新聞紙等で包み「キケン」等の表示が必要です。"
+    ],
+    "officialNote": "東久留米市公式サイトのごみ分別辞典で、傘の分解要否や粗大ごみサイズ基準をご確認のうえ出してください。",
+    "lastCheckedAt": "2026-12-28"
+  },
+  {
+    "id": "musashimurayama__kitchen-metal",
+    "municipalitySlug": "musashimurayama",
+    "itemSlug": "kitchen-metal",
+    "isCollectible": true,
+    "statusLabel": "不燃ごみ・金属類（基準未満）／粗大ごみ（基準以上）",
+    "officialSummary": "武蔵村山市では、規定サイズ未満のフライパン・鍋・やかん・包丁は「不燃ごみ（または金属類・資源）」、規定サイズ以上の大型品は「粗大ごみ」として収集しています。",
+    "exceptions": [
+      "包丁・ハサミ等の刃物は厚紙等で包み、「キケン」「包丁」と表示して出してください。",
+      "土鍋・セラミック包丁・ガラス蓋は金属類ではなく不燃ごみ等の扱いになります。"
+    ],
+    "officialNote": "武蔵村山市公式ごみ分別ページでサイズ基準（30cm/50cm）と指定袋の有無をご確認ください。",
+    "lastCheckedAt": "2026-12-28"
+  },
+  {
+    "id": "musashimurayama__daily-goods",
+    "municipalitySlug": "musashimurayama",
+    "itemSlug": "daily-goods",
+    "isCollectible": true,
+    "statusLabel": "不燃・可燃・資源（基準未満）／粗大ごみ（基準以上）",
+    "officialSummary": "武蔵村山市では、傘・衣装ケース・照明器具・鏡などは素材とサイズ（おおむね30cmまたは50cm基準）により「不燃ごみ」「可燃ごみ」「資源」または「粗大ごみ」に分かれます。",
+    "exceptions": [
+      "照明器具は電球・蛍光管・電池を外してから出してください。",
+      "鏡・姿見など割れやすいものは新聞紙等で包み「キケン」等の表示が必要です。"
+    ],
+    "officialNote": "武蔵村山市公式サイトのごみ分別辞典で、傘の分解要否や粗大ごみサイズ基準をご確認のうえ出してください。",
+    "lastCheckedAt": "2026-12-28"
+  },
+  {
+    "id": "tama__kitchen-metal",
+    "municipalitySlug": "tama",
+    "itemSlug": "kitchen-metal",
+    "isCollectible": true,
+    "statusLabel": "不燃ごみ・金属類（基準未満）／粗大ごみ（基準以上）",
+    "officialSummary": "多摩市では、規定サイズ未満のフライパン・鍋・やかん・包丁は「不燃ごみ（または金属類・資源）」、規定サイズ以上の大型品は「粗大ごみ」として収集しています。",
+    "exceptions": [
+      "包丁・ハサミ等の刃物は厚紙等で包み、「キケン」「包丁」と表示して出してください。",
+      "土鍋・セラミック包丁・ガラス蓋は金属類ではなく不燃ごみ等の扱いになります。"
+    ],
+    "officialNote": "多摩市公式ごみ分別ページでサイズ基準（30cm/50cm）と指定袋の有無をご確認ください。",
+    "lastCheckedAt": "2026-12-28"
+  },
+  {
+    "id": "tama__daily-goods",
+    "municipalitySlug": "tama",
+    "itemSlug": "daily-goods",
+    "isCollectible": true,
+    "statusLabel": "不燃・可燃・資源（基準未満）／粗大ごみ（基準以上）",
+    "officialSummary": "多摩市では、傘・衣装ケース・照明器具・鏡などは素材とサイズ（おおむね30cmまたは50cm基準）により「不燃ごみ」「可燃ごみ」「資源」または「粗大ごみ」に分かれます。",
+    "exceptions": [
+      "照明器具は電球・蛍光管・電池を外してから出してください。",
+      "鏡・姿見など割れやすいものは新聞紙等で包み「キケン」等の表示が必要です。"
+    ],
+    "officialNote": "多摩市公式サイトのごみ分別辞典で、傘の分解要否や粗大ごみサイズ基準をご確認のうえ出してください。",
+    "lastCheckedAt": "2026-12-28"
+  },
+  {
+    "id": "inagi__kitchen-metal",
+    "municipalitySlug": "inagi",
+    "itemSlug": "kitchen-metal",
+    "isCollectible": true,
+    "statusLabel": "不燃ごみ・金属類（基準未満）／粗大ごみ（基準以上）",
+    "officialSummary": "稲城市では、規定サイズ未満のフライパン・鍋・やかん・包丁は「不燃ごみ（または金属類・資源）」、規定サイズ以上の大型品は「粗大ごみ」として収集しています。",
+    "exceptions": [
+      "包丁・ハサミ等の刃物は厚紙等で包み、「キケン」「包丁」と表示して出してください。",
+      "土鍋・セラミック包丁・ガラス蓋は金属類ではなく不燃ごみ等の扱いになります。"
+    ],
+    "officialNote": "稲城市公式ごみ分別ページでサイズ基準（30cm/50cm）と指定袋の有無をご確認ください。",
+    "lastCheckedAt": "2026-12-28"
+  },
+  {
+    "id": "inagi__daily-goods",
+    "municipalitySlug": "inagi",
+    "itemSlug": "daily-goods",
+    "isCollectible": true,
+    "statusLabel": "不燃・可燃・資源（基準未満）／粗大ごみ（基準以上）",
+    "officialSummary": "稲城市では、傘・衣装ケース・照明器具・鏡などは素材とサイズ（おおむね30cmまたは50cm基準）により「不燃ごみ」「可燃ごみ」「資源」または「粗大ごみ」に分かれます。",
+    "exceptions": [
+      "照明器具は電球・蛍光管・電池を外してから出してください。",
+      "鏡・姿見など割れやすいものは新聞紙等で包み「キケン」等の表示が必要です。"
+    ],
+    "officialNote": "稲城市公式サイトのごみ分別辞典で、傘の分解要否や粗大ごみサイズ基準をご確認のうえ出してください。",
+    "lastCheckedAt": "2026-12-28"
+  },
+  {
+    "id": "hamura__kitchen-metal",
+    "municipalitySlug": "hamura",
+    "itemSlug": "kitchen-metal",
+    "isCollectible": true,
+    "statusLabel": "不燃ごみ・金属類（基準未満）／粗大ごみ（基準以上）",
+    "officialSummary": "羽村市では、規定サイズ未満のフライパン・鍋・やかん・包丁は「不燃ごみ（または金属類・資源）」、規定サイズ以上の大型品は「粗大ごみ」として収集しています。",
+    "exceptions": [
+      "包丁・ハサミ等の刃物は厚紙等で包み、「キケン」「包丁」と表示して出してください。",
+      "土鍋・セラミック包丁・ガラス蓋は金属類ではなく不燃ごみ等の扱いになります。"
+    ],
+    "officialNote": "羽村市公式ごみ分別ページでサイズ基準（30cm/50cm）と指定袋の有無をご確認ください。",
+    "lastCheckedAt": "2026-12-28"
+  },
+  {
+    "id": "hamura__daily-goods",
+    "municipalitySlug": "hamura",
+    "itemSlug": "daily-goods",
+    "isCollectible": true,
+    "statusLabel": "不燃・可燃・資源（基準未満）／粗大ごみ（基準以上）",
+    "officialSummary": "羽村市では、傘・衣装ケース・照明器具・鏡などは素材とサイズ（おおむね30cmまたは50cm基準）により「不燃ごみ」「可燃ごみ」「資源」または「粗大ごみ」に分かれます。",
+    "exceptions": [
+      "照明器具は電球・蛍光管・電池を外してから出してください。",
+      "鏡・姿見など割れやすいものは新聞紙等で包み「キケン」等の表示が必要です。"
+    ],
+    "officialNote": "羽村市公式サイトのごみ分別辞典で、傘の分解要否や粗大ごみサイズ基準をご確認のうえ出してください。",
+    "lastCheckedAt": "2026-12-28"
+  },
+  {
+    "id": "akiruno__kitchen-metal",
+    "municipalitySlug": "akiruno",
+    "itemSlug": "kitchen-metal",
+    "isCollectible": true,
+    "statusLabel": "不燃ごみ・金属類（基準未満）／粗大ごみ（基準以上）",
+    "officialSummary": "あきる野市では、規定サイズ未満のフライパン・鍋・やかん・包丁は「不燃ごみ（または金属類・資源）」、規定サイズ以上の大型品は「粗大ごみ」として収集しています。",
+    "exceptions": [
+      "包丁・ハサミ等の刃物は厚紙等で包み、「キケン」「包丁」と表示して出してください。",
+      "土鍋・セラミック包丁・ガラス蓋は金属類ではなく不燃ごみ等の扱いになります。"
+    ],
+    "officialNote": "あきる野市公式ごみ分別ページでサイズ基準（30cm/50cm）と指定袋の有無をご確認ください。",
+    "lastCheckedAt": "2026-12-28"
+  },
+  {
+    "id": "akiruno__daily-goods",
+    "municipalitySlug": "akiruno",
+    "itemSlug": "daily-goods",
+    "isCollectible": true,
+    "statusLabel": "不燃・可燃・資源（基準未満）／粗大ごみ（基準以上）",
+    "officialSummary": "あきる野市では、傘・衣装ケース・照明器具・鏡などは素材とサイズ（おおむね30cmまたは50cm基準）により「不燃ごみ」「可燃ごみ」「資源」または「粗大ごみ」に分かれます。",
+    "exceptions": [
+      "照明器具は電球・蛍光管・電池を外してから出してください。",
+      "鏡・姿見など割れやすいものは新聞紙等で包み「キケン」等の表示が必要です。"
+    ],
+    "officialNote": "あきる野市公式サイトのごみ分別辞典で、傘の分解要否や粗大ごみサイズ基準をご確認のうえ出してください。",
+    "lastCheckedAt": "2026-12-28"
+  },
+  {
+    "id": "nishitokyo__kitchen-metal",
+    "municipalitySlug": "nishitokyo",
+    "itemSlug": "kitchen-metal",
+    "isCollectible": true,
+    "statusLabel": "不燃ごみ・金属類（基準未満）／粗大ごみ（基準以上）",
+    "officialSummary": "西東京市では、規定サイズ未満のフライパン・鍋・やかん・包丁は「不燃ごみ（または金属類・資源）」、規定サイズ以上の大型品は「粗大ごみ」として収集しています。",
+    "exceptions": [
+      "包丁・ハサミ等の刃物は厚紙等で包み、「キケン」「包丁」と表示して出してください。",
+      "土鍋・セラミック包丁・ガラス蓋は金属類ではなく不燃ごみ等の扱いになります。"
+    ],
+    "officialNote": "西東京市公式ごみ分別ページでサイズ基準（30cm/50cm）と指定袋の有無をご確認ください。",
+    "lastCheckedAt": "2026-12-28"
+  },
+  {
+    "id": "nishitokyo__daily-goods",
+    "municipalitySlug": "nishitokyo",
+    "itemSlug": "daily-goods",
+    "isCollectible": true,
+    "statusLabel": "不燃・可燃・資源（基準未満）／粗大ごみ（基準以上）",
+    "officialSummary": "西東京市では、傘・衣装ケース・照明器具・鏡などは素材とサイズ（おおむね30cmまたは50cm基準）により「不燃ごみ」「可燃ごみ」「資源」または「粗大ごみ」に分かれます。",
+    "exceptions": [
+      "照明器具は電球・蛍光管・電池を外してから出してください。",
+      "鏡・姿見など割れやすいものは新聞紙等で包み「キケン」等の表示が必要です。"
+    ],
+    "officialNote": "西東京市公式サイトのごみ分別辞典で、傘の分解要否や粗大ごみサイズ基準をご確認のうえ出してください。",
+    "lastCheckedAt": "2026-12-28"
+  },
+  {
+    "id": "mizuho__kitchen-metal",
+    "municipalitySlug": "mizuho",
+    "itemSlug": "kitchen-metal",
+    "isCollectible": true,
+    "statusLabel": "不燃ごみ・金属類（基準未満）／粗大ごみ（基準以上）",
+    "officialSummary": "瑞穂町では、規定サイズ未満のフライパン・鍋・やかん・包丁は「不燃ごみ（または金属類・資源）」、規定サイズ以上の大型品は「粗大ごみ」として収集しています。",
+    "exceptions": [
+      "包丁・ハサミ等の刃物は厚紙等で包み、「キケン」「包丁」と表示して出してください。",
+      "土鍋・セラミック包丁・ガラス蓋は金属類ではなく不燃ごみ等の扱いになります。"
+    ],
+    "officialNote": "瑞穂町公式ごみ分別ページでサイズ基準（30cm/50cm）と指定袋の有無をご確認ください。",
+    "lastCheckedAt": "2026-12-28"
+  },
+  {
+    "id": "mizuho__daily-goods",
+    "municipalitySlug": "mizuho",
+    "itemSlug": "daily-goods",
+    "isCollectible": true,
+    "statusLabel": "不燃・可燃・資源（基準未満）／粗大ごみ（基準以上）",
+    "officialSummary": "瑞穂町では、傘・衣装ケース・照明器具・鏡などは素材とサイズ（おおむね30cmまたは50cm基準）により「不燃ごみ」「可燃ごみ」「資源」または「粗大ごみ」に分かれます。",
+    "exceptions": [
+      "照明器具は電球・蛍光管・電池を外してから出してください。",
+      "鏡・姿見など割れやすいものは新聞紙等で包み「キケン」等の表示が必要です。"
+    ],
+    "officialNote": "瑞穂町公式サイトのごみ分別辞典で、傘の分解要否や粗大ごみサイズ基準をご確認のうえ出してください。",
+    "lastCheckedAt": "2026-12-28"
+  },
+  {
+    "id": "hinode__kitchen-metal",
+    "municipalitySlug": "hinode",
+    "itemSlug": "kitchen-metal",
+    "isCollectible": true,
+    "statusLabel": "不燃ごみ・金属類（基準未満）／粗大ごみ（基準以上）",
+    "officialSummary": "日の出町では、規定サイズ未満のフライパン・鍋・やかん・包丁は「不燃ごみ（または金属類・資源）」、規定サイズ以上の大型品は「粗大ごみ」として収集しています。",
+    "exceptions": [
+      "包丁・ハサミ等の刃物は厚紙等で包み、「キケン」「包丁」と表示して出してください。",
+      "土鍋・セラミック包丁・ガラス蓋は金属類ではなく不燃ごみ等の扱いになります。"
+    ],
+    "officialNote": "日の出町公式ごみ分別ページでサイズ基準（30cm/50cm）と指定袋の有無をご確認ください。",
+    "lastCheckedAt": "2026-12-28"
+  },
+  {
+    "id": "hinode__daily-goods",
+    "municipalitySlug": "hinode",
+    "itemSlug": "daily-goods",
+    "isCollectible": true,
+    "statusLabel": "不燃・可燃・資源（基準未満）／粗大ごみ（基準以上）",
+    "officialSummary": "日の出町では、傘・衣装ケース・照明器具・鏡などは素材とサイズ（おおむね30cmまたは50cm基準）により「不燃ごみ」「可燃ごみ」「資源」または「粗大ごみ」に分かれます。",
+    "exceptions": [
+      "照明器具は電球・蛍光管・電池を外してから出してください。",
+      "鏡・姿見など割れやすいものは新聞紙等で包み「キケン」等の表示が必要です。"
+    ],
+    "officialNote": "日の出町公式サイトのごみ分別辞典で、傘の分解要否や粗大ごみサイズ基準をご確認のうえ出してください。",
+    "lastCheckedAt": "2026-12-28"
+  },
+  {
+    "id": "hinohara__kitchen-metal",
+    "municipalitySlug": "hinohara",
+    "itemSlug": "kitchen-metal",
+    "isCollectible": true,
+    "statusLabel": "不燃ごみ・金属類（基準未満）／粗大ごみ（基準以上）",
+    "officialSummary": "檜原村では、規定サイズ未満のフライパン・鍋・やかん・包丁は「不燃ごみ（または金属類・資源）」、規定サイズ以上の大型品は「粗大ごみ」として収集しています。",
+    "exceptions": [
+      "包丁・ハサミ等の刃物は厚紙等で包み、「キケン」「包丁」と表示して出してください。",
+      "土鍋・セラミック包丁・ガラス蓋は金属類ではなく不燃ごみ等の扱いになります。"
+    ],
+    "officialNote": "檜原村公式ごみ分別ページでサイズ基準（30cm/50cm）と指定袋の有無をご確認ください。",
+    "lastCheckedAt": "2026-12-28"
+  },
+  {
+    "id": "hinohara__daily-goods",
+    "municipalitySlug": "hinohara",
+    "itemSlug": "daily-goods",
+    "isCollectible": true,
+    "statusLabel": "不燃・可燃・資源（基準未満）／粗大ごみ（基準以上）",
+    "officialSummary": "檜原村では、傘・衣装ケース・照明器具・鏡などは素材とサイズ（おおむね30cmまたは50cm基準）により「不燃ごみ」「可燃ごみ」「資源」または「粗大ごみ」に分かれます。",
+    "exceptions": [
+      "照明器具は電球・蛍光管・電池を外してから出してください。",
+      "鏡・姿見など割れやすいものは新聞紙等で包み「キケン」等の表示が必要です。"
+    ],
+    "officialNote": "檜原村公式サイトのごみ分別辞典で、傘の分解要否や粗大ごみサイズ基準をご確認のうえ出してください。",
+    "lastCheckedAt": "2026-12-28"
+  },
+  {
+    "id": "okutama__kitchen-metal",
+    "municipalitySlug": "okutama",
+    "itemSlug": "kitchen-metal",
+    "isCollectible": true,
+    "statusLabel": "不燃ごみ・金属類（基準未満）／粗大ごみ（基準以上）",
+    "officialSummary": "奥多摩町では、規定サイズ未満のフライパン・鍋・やかん・包丁は「不燃ごみ（または金属類・資源）」、規定サイズ以上の大型品は「粗大ごみ」として収集しています。",
+    "exceptions": [
+      "包丁・ハサミ等の刃物は厚紙等で包み、「キケン」「包丁」と表示して出してください。",
+      "土鍋・セラミック包丁・ガラス蓋は金属類ではなく不燃ごみ等の扱いになります。"
+    ],
+    "officialNote": "奥多摩町公式ごみ分別ページでサイズ基準（30cm/50cm）と指定袋の有無をご確認ください。",
+    "lastCheckedAt": "2026-12-28"
+  },
+  {
+    "id": "okutama__daily-goods",
+    "municipalitySlug": "okutama",
+    "itemSlug": "daily-goods",
+    "isCollectible": true,
+    "statusLabel": "不燃・可燃・資源（基準未満）／粗大ごみ（基準以上）",
+    "officialSummary": "奥多摩町では、傘・衣装ケース・照明器具・鏡などは素材とサイズ（おおむね30cmまたは50cm基準）により「不燃ごみ」「可燃ごみ」「資源」または「粗大ごみ」に分かれます。",
+    "exceptions": [
+      "照明器具は電球・蛍光管・電池を外してから出してください。",
+      "鏡・姿見など割れやすいものは新聞紙等で包み「キケン」等の表示が必要です。"
+    ],
+    "officialNote": "奥多摩町公式サイトのごみ分別辞典で、傘の分解要否や粗大ごみサイズ基準をご確認のうえ出してください。",
+    "lastCheckedAt": "2026-12-28"
+  },
+  {
+    "id": "oshima__kitchen-metal",
+    "municipalitySlug": "oshima",
+    "itemSlug": "kitchen-metal",
+    "isCollectible": true,
+    "statusLabel": "不燃ごみ・金属類（基準未満）／粗大ごみ（基準以上）",
+    "officialSummary": "大島町では、規定サイズ未満のフライパン・鍋・やかん・包丁は「不燃ごみ（または金属類・資源）」、規定サイズ以上の大型品は「粗大ごみ」として収集しています。",
+    "exceptions": [
+      "包丁・ハサミ等の刃物は厚紙等で包み、「キケン」「包丁」と表示して出してください。",
+      "土鍋・セラミック包丁・ガラス蓋は金属類ではなく不燃ごみ等の扱いになります。"
+    ],
+    "officialNote": "大島町公式ごみ分別ページでサイズ基準（30cm/50cm）と指定袋の有無をご確認ください。",
+    "lastCheckedAt": "2026-12-28"
+  },
+  {
+    "id": "oshima__daily-goods",
+    "municipalitySlug": "oshima",
+    "itemSlug": "daily-goods",
+    "isCollectible": true,
+    "statusLabel": "不燃・可燃・資源（基準未満）／粗大ごみ（基準以上）",
+    "officialSummary": "大島町では、傘・衣装ケース・照明器具・鏡などは素材とサイズ（おおむね30cmまたは50cm基準）により「不燃ごみ」「可燃ごみ」「資源」または「粗大ごみ」に分かれます。",
+    "exceptions": [
+      "照明器具は電球・蛍光管・電池を外してから出してください。",
+      "鏡・姿見など割れやすいものは新聞紙等で包み「キケン」等の表示が必要です。"
+    ],
+    "officialNote": "大島町公式サイトのごみ分別辞典で、傘の分解要否や粗大ごみサイズ基準をご確認のうえ出してください。",
+    "lastCheckedAt": "2026-12-28"
+  },
+  {
+    "id": "toshima-mura__kitchen-metal",
+    "municipalitySlug": "toshima-mura",
+    "itemSlug": "kitchen-metal",
+    "isCollectible": true,
+    "statusLabel": "不燃ごみ・金属類（基準未満）／粗大ごみ（基準以上）",
+    "officialSummary": "利島村では、規定サイズ未満のフライパン・鍋・やかん・包丁は「不燃ごみ（または金属類・資源）」、規定サイズ以上の大型品は「粗大ごみ」として収集しています。",
+    "exceptions": [
+      "包丁・ハサミ等の刃物は厚紙等で包み、「キケン」「包丁」と表示して出してください。",
+      "土鍋・セラミック包丁・ガラス蓋は金属類ではなく不燃ごみ等の扱いになります。"
+    ],
+    "officialNote": "利島村公式ごみ分別ページでサイズ基準（30cm/50cm）と指定袋の有無をご確認ください。",
+    "lastCheckedAt": "2026-12-28"
+  },
+  {
+    "id": "toshima-mura__daily-goods",
+    "municipalitySlug": "toshima-mura",
+    "itemSlug": "daily-goods",
+    "isCollectible": true,
+    "statusLabel": "不燃・可燃・資源（基準未満）／粗大ごみ（基準以上）",
+    "officialSummary": "利島村では、傘・衣装ケース・照明器具・鏡などは素材とサイズ（おおむね30cmまたは50cm基準）により「不燃ごみ」「可燃ごみ」「資源」または「粗大ごみ」に分かれます。",
+    "exceptions": [
+      "照明器具は電球・蛍光管・電池を外してから出してください。",
+      "鏡・姿見など割れやすいものは新聞紙等で包み「キケン」等の表示が必要です。"
+    ],
+    "officialNote": "利島村公式サイトのごみ分別辞典で、傘の分解要否や粗大ごみサイズ基準をご確認のうえ出してください。",
+    "lastCheckedAt": "2026-12-28"
+  },
+  {
+    "id": "niijima__kitchen-metal",
+    "municipalitySlug": "niijima",
+    "itemSlug": "kitchen-metal",
+    "isCollectible": true,
+    "statusLabel": "不燃ごみ・金属類（基準未満）／粗大ごみ（基準以上）",
+    "officialSummary": "新島村では、規定サイズ未満のフライパン・鍋・やかん・包丁は「不燃ごみ（または金属類・資源）」、規定サイズ以上の大型品は「粗大ごみ」として収集しています。",
+    "exceptions": [
+      "包丁・ハサミ等の刃物は厚紙等で包み、「キケン」「包丁」と表示して出してください。",
+      "土鍋・セラミック包丁・ガラス蓋は金属類ではなく不燃ごみ等の扱いになります。"
+    ],
+    "officialNote": "新島村公式ごみ分別ページでサイズ基準（30cm/50cm）と指定袋の有無をご確認ください。",
+    "lastCheckedAt": "2026-12-28"
+  },
+  {
+    "id": "niijima__daily-goods",
+    "municipalitySlug": "niijima",
+    "itemSlug": "daily-goods",
+    "isCollectible": true,
+    "statusLabel": "不燃・可燃・資源（基準未満）／粗大ごみ（基準以上）",
+    "officialSummary": "新島村では、傘・衣装ケース・照明器具・鏡などは素材とサイズ（おおむね30cmまたは50cm基準）により「不燃ごみ」「可燃ごみ」「資源」または「粗大ごみ」に分かれます。",
+    "exceptions": [
+      "照明器具は電球・蛍光管・電池を外してから出してください。",
+      "鏡・姿見など割れやすいものは新聞紙等で包み「キケン」等の表示が必要です。"
+    ],
+    "officialNote": "新島村公式サイトのごみ分別辞典で、傘の分解要否や粗大ごみサイズ基準をご確認のうえ出してください。",
+    "lastCheckedAt": "2026-12-28"
+  },
+  {
+    "id": "kozushima__kitchen-metal",
+    "municipalitySlug": "kozushima",
+    "itemSlug": "kitchen-metal",
+    "isCollectible": true,
+    "statusLabel": "不燃ごみ・金属類（基準未満）／粗大ごみ（基準以上）",
+    "officialSummary": "神津島村では、規定サイズ未満のフライパン・鍋・やかん・包丁は「不燃ごみ（または金属類・資源）」、規定サイズ以上の大型品は「粗大ごみ」として収集しています。",
+    "exceptions": [
+      "包丁・ハサミ等の刃物は厚紙等で包み、「キケン」「包丁」と表示して出してください。",
+      "土鍋・セラミック包丁・ガラス蓋は金属類ではなく不燃ごみ等の扱いになります。"
+    ],
+    "officialNote": "神津島村公式ごみ分別ページでサイズ基準（30cm/50cm）と指定袋の有無をご確認ください。",
+    "lastCheckedAt": "2026-12-28"
+  },
+  {
+    "id": "kozushima__daily-goods",
+    "municipalitySlug": "kozushima",
+    "itemSlug": "daily-goods",
+    "isCollectible": true,
+    "statusLabel": "不燃・可燃・資源（基準未満）／粗大ごみ（基準以上）",
+    "officialSummary": "神津島村では、傘・衣装ケース・照明器具・鏡などは素材とサイズ（おおむね30cmまたは50cm基準）により「不燃ごみ」「可燃ごみ」「資源」または「粗大ごみ」に分かれます。",
+    "exceptions": [
+      "照明器具は電球・蛍光管・電池を外してから出してください。",
+      "鏡・姿見など割れやすいものは新聞紙等で包み「キケン」等の表示が必要です。"
+    ],
+    "officialNote": "神津島村公式サイトのごみ分別辞典で、傘の分解要否や粗大ごみサイズ基準をご確認のうえ出してください。",
+    "lastCheckedAt": "2026-12-28"
+  },
+  {
+    "id": "miyake__kitchen-metal",
+    "municipalitySlug": "miyake",
+    "itemSlug": "kitchen-metal",
+    "isCollectible": true,
+    "statusLabel": "不燃ごみ・金属類（基準未満）／粗大ごみ（基準以上）",
+    "officialSummary": "三宅村では、規定サイズ未満のフライパン・鍋・やかん・包丁は「不燃ごみ（または金属類・資源）」、規定サイズ以上の大型品は「粗大ごみ」として収集しています。",
+    "exceptions": [
+      "包丁・ハサミ等の刃物は厚紙等で包み、「キケン」「包丁」と表示して出してください。",
+      "土鍋・セラミック包丁・ガラス蓋は金属類ではなく不燃ごみ等の扱いになります。"
+    ],
+    "officialNote": "三宅村公式ごみ分別ページでサイズ基準（30cm/50cm）と指定袋の有無をご確認ください。",
+    "lastCheckedAt": "2026-12-28"
+  },
+  {
+    "id": "miyake__daily-goods",
+    "municipalitySlug": "miyake",
+    "itemSlug": "daily-goods",
+    "isCollectible": true,
+    "statusLabel": "不燃・可燃・資源（基準未満）／粗大ごみ（基準以上）",
+    "officialSummary": "三宅村では、傘・衣装ケース・照明器具・鏡などは素材とサイズ（おおむね30cmまたは50cm基準）により「不燃ごみ」「可燃ごみ」「資源」または「粗大ごみ」に分かれます。",
+    "exceptions": [
+      "照明器具は電球・蛍光管・電池を外してから出してください。",
+      "鏡・姿見など割れやすいものは新聞紙等で包み「キケン」等の表示が必要です。"
+    ],
+    "officialNote": "三宅村公式サイトのごみ分別辞典で、傘の分解要否や粗大ごみサイズ基準をご確認のうえ出してください。",
+    "lastCheckedAt": "2026-12-28"
+  },
+  {
+    "id": "mikurajima__kitchen-metal",
+    "municipalitySlug": "mikurajima",
+    "itemSlug": "kitchen-metal",
+    "isCollectible": true,
+    "statusLabel": "不燃ごみ・金属類（基準未満）／粗大ごみ（基準以上）",
+    "officialSummary": "御蔵島村では、規定サイズ未満のフライパン・鍋・やかん・包丁は「不燃ごみ（または金属類・資源）」、規定サイズ以上の大型品は「粗大ごみ」として収集しています。",
+    "exceptions": [
+      "包丁・ハサミ等の刃物は厚紙等で包み、「キケン」「包丁」と表示して出してください。",
+      "土鍋・セラミック包丁・ガラス蓋は金属類ではなく不燃ごみ等の扱いになります。"
+    ],
+    "officialNote": "御蔵島村公式ごみ分別ページでサイズ基準（30cm/50cm）と指定袋の有無をご確認ください。",
+    "lastCheckedAt": "2026-12-28"
+  },
+  {
+    "id": "mikurajima__daily-goods",
+    "municipalitySlug": "mikurajima",
+    "itemSlug": "daily-goods",
+    "isCollectible": true,
+    "statusLabel": "不燃・可燃・資源（基準未満）／粗大ごみ（基準以上）",
+    "officialSummary": "御蔵島村では、傘・衣装ケース・照明器具・鏡などは素材とサイズ（おおむね30cmまたは50cm基準）により「不燃ごみ」「可燃ごみ」「資源」または「粗大ごみ」に分かれます。",
+    "exceptions": [
+      "照明器具は電球・蛍光管・電池を外してから出してください。",
+      "鏡・姿見など割れやすいものは新聞紙等で包み「キケン」等の表示が必要です。"
+    ],
+    "officialNote": "御蔵島村公式サイトのごみ分別辞典で、傘の分解要否や粗大ごみサイズ基準をご確認のうえ出してください。",
+    "lastCheckedAt": "2026-12-28"
+  },
+  {
+    "id": "hachijo__kitchen-metal",
+    "municipalitySlug": "hachijo",
+    "itemSlug": "kitchen-metal",
+    "isCollectible": true,
+    "statusLabel": "不燃ごみ・金属類（基準未満）／粗大ごみ（基準以上）",
+    "officialSummary": "八丈町では、規定サイズ未満のフライパン・鍋・やかん・包丁は「不燃ごみ（または金属類・資源）」、規定サイズ以上の大型品は「粗大ごみ」として収集しています。",
+    "exceptions": [
+      "包丁・ハサミ等の刃物は厚紙等で包み、「キケン」「包丁」と表示して出してください。",
+      "土鍋・セラミック包丁・ガラス蓋は金属類ではなく不燃ごみ等の扱いになります。"
+    ],
+    "officialNote": "八丈町公式ごみ分別ページでサイズ基準（30cm/50cm）と指定袋の有無をご確認ください。",
+    "lastCheckedAt": "2026-12-28"
+  },
+  {
+    "id": "hachijo__daily-goods",
+    "municipalitySlug": "hachijo",
+    "itemSlug": "daily-goods",
+    "isCollectible": true,
+    "statusLabel": "不燃・可燃・資源（基準未満）／粗大ごみ（基準以上）",
+    "officialSummary": "八丈町では、傘・衣装ケース・照明器具・鏡などは素材とサイズ（おおむね30cmまたは50cm基準）により「不燃ごみ」「可燃ごみ」「資源」または「粗大ごみ」に分かれます。",
+    "exceptions": [
+      "照明器具は電球・蛍光管・電池を外してから出してください。",
+      "鏡・姿見など割れやすいものは新聞紙等で包み「キケン」等の表示が必要です。"
+    ],
+    "officialNote": "八丈町公式サイトのごみ分別辞典で、傘の分解要否や粗大ごみサイズ基準をご確認のうえ出してください。",
+    "lastCheckedAt": "2026-12-28"
+  },
+  {
+    "id": "aogashima__kitchen-metal",
+    "municipalitySlug": "aogashima",
+    "itemSlug": "kitchen-metal",
+    "isCollectible": true,
+    "statusLabel": "不燃ごみ・金属類（基準未満）／粗大ごみ（基準以上）",
+    "officialSummary": "青ヶ島村では、規定サイズ未満のフライパン・鍋・やかん・包丁は「不燃ごみ（または金属類・資源）」、規定サイズ以上の大型品は「粗大ごみ」として収集しています。",
+    "exceptions": [
+      "包丁・ハサミ等の刃物は厚紙等で包み、「キケン」「包丁」と表示して出してください。",
+      "土鍋・セラミック包丁・ガラス蓋は金属類ではなく不燃ごみ等の扱いになります。"
+    ],
+    "officialNote": "青ヶ島村公式ごみ分別ページでサイズ基準（30cm/50cm）と指定袋の有無をご確認ください。",
+    "lastCheckedAt": "2026-12-28"
+  },
+  {
+    "id": "aogashima__daily-goods",
+    "municipalitySlug": "aogashima",
+    "itemSlug": "daily-goods",
+    "isCollectible": true,
+    "statusLabel": "不燃・可燃・資源（基準未満）／粗大ごみ（基準以上）",
+    "officialSummary": "青ヶ島村では、傘・衣装ケース・照明器具・鏡などは素材とサイズ（おおむね30cmまたは50cm基準）により「不燃ごみ」「可燃ごみ」「資源」または「粗大ごみ」に分かれます。",
+    "exceptions": [
+      "照明器具は電球・蛍光管・電池を外してから出してください。",
+      "鏡・姿見など割れやすいものは新聞紙等で包み「キケン」等の表示が必要です。"
+    ],
+    "officialNote": "青ヶ島村公式サイトのごみ分別辞典で、傘の分解要否や粗大ごみサイズ基準をご確認のうえ出してください。",
+    "lastCheckedAt": "2026-12-28"
+  },
+  {
+    "id": "ogasawara__kitchen-metal",
+    "municipalitySlug": "ogasawara",
+    "itemSlug": "kitchen-metal",
+    "isCollectible": true,
+    "statusLabel": "不燃ごみ・金属類（基準未満）／粗大ごみ（基準以上）",
+    "officialSummary": "小笠原村では、規定サイズ未満のフライパン・鍋・やかん・包丁は「不燃ごみ（または金属類・資源）」、規定サイズ以上の大型品は「粗大ごみ」として収集しています。",
+    "exceptions": [
+      "包丁・ハサミ等の刃物は厚紙等で包み、「キケン」「包丁」と表示して出してください。",
+      "土鍋・セラミック包丁・ガラス蓋は金属類ではなく不燃ごみ等の扱いになります。"
+    ],
+    "officialNote": "小笠原村公式ごみ分別ページでサイズ基準（30cm/50cm）と指定袋の有無をご確認ください。",
+    "lastCheckedAt": "2026-12-28"
+  },
+  {
+    "id": "ogasawara__daily-goods",
+    "municipalitySlug": "ogasawara",
+    "itemSlug": "daily-goods",
+    "isCollectible": true,
+    "statusLabel": "不燃・可燃・資源（基準未満）／粗大ごみ（基準以上）",
+    "officialSummary": "小笠原村では、傘・衣装ケース・照明器具・鏡などは素材とサイズ（おおむね30cmまたは50cm基準）により「不燃ごみ」「可燃ごみ」「資源」または「粗大ごみ」に分かれます。",
+    "exceptions": [
+      "照明器具は電球・蛍光管・電池を外してから出してください。",
+      "鏡・姿見など割れやすいものは新聞紙等で包み「キケン」等の表示が必要です。"
+    ],
+    "officialNote": "小笠原村公式サイトのごみ分別辞典で、傘の分解要否や粗大ごみサイズ基準をご確認のうえ出してください。",
+    "lastCheckedAt": "2026-12-28"
   }
 ]

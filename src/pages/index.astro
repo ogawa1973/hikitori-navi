@@ -67,13 +67,15 @@ const itemIcons: Record<string, string> = {
   suitcase: '🧳',
   'kerosene-paint-oil': '🛢️',
   'childseat-stroller': '👶',
+  'kitchen-metal': '🍳',
+  'daily-goods': '☂️',
 };
 
 const hiraganaReadings: Record<string, string[]> = {
   'gardening-soil': ['つち', 'すな', 'じゃり', 'うえきばち', 'ばいようど', 'ざんど'],
   'home-appliances-4': ['てれび', 'れいぞうこ', 'れいとうこ', 'せんたくき', 'かんそうき', 'えあこん', 'くーらー'],
   'batteries-spray-fluorescent': ['かんでんち', 'でんち', 'すぷれーかん', 'けいこうとう', 'でんきゅう'],
-  'small-appliances': ['でんしれんじ', 'すいはんき', 'そうじき', 'せんぷうき', 'どらいやー', 'あいろん', 'かしつき'],
+  'small-appliances': ['でんしれんじ', 'すいはんき', 'そうじき', 'せんぷうき', 'どらいやー', 'あいろん', 'かしつき', 'とーすたー', 'でんきけとる', 'ほっとぷれーと'],
   bicycle: ['じてんしゃ', 'ままちゃり', 'でんどうじてんしゃ'],
   'car-battery': ['ばってりー', 'くるまばってりー'],
   'fire-extinguisher': ['しょうかき'],
@@ -87,10 +89,12 @@ const hiraganaReadings: Record<string, string[]> = {
   'blocks-bricks': ['ぶろっく', 'れんが', 'いし', 'にわいし'],
   'mobile-battery': ['もばいるばってりー', 'じゅうでんち', 'はんでぃふぁん', 'でんしたばこ'],
   'stove-heater-konro': ['すとーぶ', 'せきゆすとーぶ', 'ふぁんひーたー', 'がすこんろ', 'こんろ', 'だんぼう'],
-  'large-furniture': ['そふぁ', 'そふぁー', 'たんす', 'べっどふれーむ', 'つくえ', 'てーぶる', 'かぐ'],
+  'large-furniture': ['そふぁ', 'そふぁー', 'たんす', 'べっどふれーむ', 'つくえ', 'てーぶる', 'かぐ', 'ほんだな', 'しょっきだな'],
   suitcase: ['すーつけーす', 'きゃりーばっぐ', 'きゃりーけーす', 'とらんく'],
-  'kerosene-paint-oil': ['とうゆ', 'ぺんき', 'とりょう', 'はいゆ', 'えんじんおいる', 'がそりん'],
+  'kerosene-paint-oil': ['とうゆ', 'ぺんき', 'とりょう', 'はいゆ', 'えんじんおいる', 'がそりん', 'てんぷらあぶら'],
   'childseat-stroller': ['ちゃいるどしーと', 'じゅにあしーと', 'べびーかー', 'ばぎー'],
+  'kitchen-metal': ['ふらいぱん', 'なべ', 'どなべ', 'やかん', 'けとる', 'ほうちょう', 'ないふ', 'はさみ', 'ぴーらー', 'ざる', 'ぼうる', 'おたま', 'あつりょくなべ', 'ちょうりきぐ', 'かなもの'],
+  'daily-goods': ['かさ', 'びにーるがさ', 'ひがさ', 'いしょうけーす', 'しゅうのうけーす', 'しゅうのうぼっくす', 'からーぼっくす', 'しょうめいきぐ', 'しーりんぐらいと', 'すたんどらいと', 'かがみ', 'すがたみ', 'おもちゃ', 'ぬいぐるみ', 'うえきばち', 'ぷらんたー', 'はんがー'],
 };
 
 const toHiragana = (str: string) =>
@@ -200,7 +204,7 @@ const searchIndex = rules.map((rule) => {
             autocomplete="off"
           />
           <p class="meta-note" style="margin: 6px 0 0; font-size: 0.78rem;">
-            ※「テレビ」「ドライヤー」「布団」「ハンディファン」など具体的な品名でも探せます
+            ※「フライパン」「テレビ」「ドライヤー」「傘」「布団」など具体的な品名でも探せます
           </p>
           <div id="search-results" class="search-results" aria-live="polite"></div>
         </div>
@@ -249,13 +253,28 @@ const searchIndex = rules.map((rule) => {
     </div>
   </section>
 
-  <script define:vars={{ searchIndex, municipalities }}>
+  <script define:vars={{ searchIndex, municipalities, itemIcons }}>
     const input = document.getElementById('guide-search');
     const resultsEl = document.getElementById('search-results');
     const quickForm = document.getElementById('quick-jump-form');
     const quickCity = document.getElementById('quick-city');
 
     let selectedKeywordSlug = '';
+
+    function escapeHtml(str) {
+      return String(str)
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;')
+        .replace(/'/g, '&#39;');
+    }
+
+    function buildTargetUrl(citySlug, itemSlug) {
+      const rawQuery = input?.value.trim() || '';
+      const base = `/${citySlug}/${itemSlug}/`;
+      return rawQuery ? `${base}?item_q=${encodeURIComponent(rawQuery)}` : base;
+    }
 
     function switchPrefecture(pref) {
       document.querySelectorAll('[data-pref-switch]').forEach((btn) => {
@@ -320,9 +339,13 @@ const searchIndex = rules.map((rule) => {
 
       if (matches.length === 0) {
         selectedKeywordSlug = '';
-        const cityName = quickCity?.options[quickCity.selectedIndex]?.textContent || '選択中の自治体';
+        const selectedCity = municipalities.find((c) => c.slug === selectedCitySlug);
+        const cityName = selectedCity?.name || '選択中の自治体';
+        const portalLink = selectedCity?.officialWastePortal
+          ? `<a href="${escapeHtml(selectedCity.officialWastePortal)}" target="_blank" rel="noopener noreferrer" style="font-weight:700; display:inline-block; margin-top:4px;">${escapeHtml(cityName)}の公式ごみ分別ページで「${escapeHtml(query.trim())}」を調べる ↗</a>`
+          : '';
         resultsEl.innerHTML =
-          `<div class="search-result-item"><span class="meta-note">${cityName}で該当する品目が見つかりませんでした（例：「テレビ」「消火器」「布団」など）</span></div>`;
+          `<div class="search-result-item" style="display:block;"><div class="meta-note">${escapeHtml(cityName)}の23品目ガイドに該当が見つかりませんでした。</div>${portalLink}</div>`;
         resultsEl.classList.add('is-open');
         return;
       }
@@ -340,7 +363,10 @@ const searchIndex = rules.map((rule) => {
               class="search-result-item search-candidate-btn ${isSelected ? 'is-selected' : ''}"
               data-candidate-slug="${m.itemSlug}"
             >
-              <span>${itemIcons[m.itemSlug] ?? '📦'} <strong>${m.itemName}</strong></span>
+              <span class="search-candidate-main">
+                <span>${itemIcons[m.itemSlug] ?? '📦'} <strong>${escapeHtml(m.itemName)}</strong></span>
+                <span class="search-candidate-status">${escapeHtml(m.status)}</span>
+              </span>
               <span class="candidate-check">${isSelected ? '選択中 ✓' : '選ぶ'}</span>
             </button>`;
         })
@@ -391,7 +417,7 @@ const searchIndex = rules.map((rule) => {
       if (e.key === 'Enter') {
         e.preventDefault();
         if (quickCity?.value && selectedKeywordSlug) {
-          window.location.href = `/${quickCity.value}/${selectedKeywordSlug}/`;
+          window.location.href = buildTargetUrl(quickCity.value, selectedKeywordSlug);
         }
       }
     });
@@ -399,7 +425,7 @@ const searchIndex = rules.map((rule) => {
     quickForm?.addEventListener('submit', (e) => {
       e.preventDefault();
       if (quickCity?.value && selectedKeywordSlug) {
-        window.location.href = `/${quickCity.value}/${selectedKeywordSlug}/`;
+        window.location.href = buildTargetUrl(quickCity.value, selectedKeywordSlug);
         return;
       }
       input?.focus();

@@ -111,12 +111,25 @@ const jsonLd = [
 
     <h1>{city.name}で「{item.name}」を処分・捨てる方法</h1>
 
+    <div id="search-query-banner" class="search-query-banner" hidden></div>
+
     <div class={`conclusion-box ${rule.isCollectible ? 'is-collectible' : 'is-uncollectible'}`}>
       <div class="conclusion-title">
         結論：{rule.statusLabel}
       </div>
       <p style="margin: 0;">{rule.officialSummary}</p>
     </div>
+
+    {item.keywords.length > 0 && (
+      <div class="keyword-chips-wrap" aria-label="このページの対象製品例">
+        <span class="keyword-chips-label">対象製品の例：</span>
+        <div class="keyword-chips">
+          {item.keywords.map((kw) => (
+            <span class="keyword-chip" data-keyword-chip={kw}>{kw}</span>
+          ))}
+        </div>
+      </div>
+    )}
 
     <DisposalFlowSvg
       cityName={city.name}
@@ -376,3 +389,35 @@ const jsonLd = [
     </section>
   </article>
 </BaseLayout>
+
+<script define:vars={{ itemShortName: item.shortName }}>
+  (function () {
+    const params = new URLSearchParams(window.location.search);
+    const q = (params.get('item_q') || '').trim();
+    if (!q) return;
+
+    const banner = document.getElementById('search-query-banner');
+    if (banner) {
+      banner.textContent = '';
+      const strong = document.createElement('strong');
+      strong.textContent = `🔍 検索された「${q}」について：`;
+      const span = document.createElement('span');
+      span.textContent = `「${itemShortName}」区分に該当します。下の結論・公式ルールをご確認ください。`;
+      banner.appendChild(strong);
+      banner.appendChild(span);
+      banner.hidden = false;
+    }
+
+    const norm = (s) =>
+      s
+        .toLowerCase()
+        .replace(/[\u30a1-\u30f6]/g, (ch) => String.fromCharCode(ch.charCodeAt(0) - 0x60));
+    const nq = norm(q);
+    document.querySelectorAll('[data-keyword-chip]').forEach((el) => {
+      const kw = norm(el.getAttribute('data-keyword-chip') || '');
+      if (kw && (kw.includes(nq) || nq.includes(kw))) {
+        el.classList.add('is-matched');
+      }
+    });
+  })();
+</script>
