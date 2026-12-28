@@ -634,7 +634,7 @@
     "categoryLabel": "キッチン金物・調理器具",
     "description": "フライパン・鍋・やかん・包丁・ハサミ・土鍋などの捨て方。自治体ごとのサイズ基準（30cm未満/以上）や不燃ごみ・小さな金属類・粗大ごみの違い、刃物の安全な包み方を案内します。",
     "typicalAction": "30cm未満は不燃ごみ／小さな金属類、30cm以上は粗大ごみ（自治体規定による）",
-    "monetizationType": "fuyohin_general",
+    "monetizationType": "fuyohin",
     "keywords": [
       "フライパン",
       "鍋",
@@ -661,7 +661,7 @@
     "categoryLabel": "日用品・収納・粗大基準品",
     "description": "ビニール傘・折りたたみ傘、プラスチック衣装ケース、シーリングライト・照明器具、鏡・姿見、おもちゃ等の分別ルール。自治体ごとの粗大ごみサイズ基準（30cm/50cm）や分解の要否を確認できます。",
     "typicalAction": "不燃・可燃・プラスチック資源・粗大ごみ（サイズと素材により分かれる）",
-    "monetizationType": "fuyohin_general",
+    "monetizationType": "fuyohin",
     "keywords": [
       "傘",
       "かさ",
