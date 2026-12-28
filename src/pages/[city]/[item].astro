@@ -33,8 +33,8 @@ const rotatedPrefCities =
   cityPos >= 0
     ? [...samePrefCities.slice(cityPos + 1), ...samePrefCities.slice(0, cityPos)]
     : samePrefCities.filter((m) => m.slug !== city.slug);
-const otherCities = rotatedPrefCities.slice(0, 6);
-const otherItems = items.filter((i) => i.slug !== item.slug).slice(0, 4);
+const otherCities = rotatedPrefCities.slice(0, 3);
+const otherItems = items.filter((i) => i.slug !== item.slug).slice(0, 3);
 const ctaConfig = affiliateLinks[item.monetizationType];
 const subCtaMap: Record<string, { title: string; key: string }> = {
   'fireproof-safe': {
