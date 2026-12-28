@@ -7,6 +7,9 @@
 
 let cachedWorkingModel = null;
 
+const sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
+const RETRYABLE_STATUSES = new Set([429, 500, 502, 503, 504]);
+
 function parseVersionScore(name) {
   const m = name.match(/gemini-(\d+)(?:\.(\d+))?/i);
   if (!m) return 0;
@@ -86,29 +89,64 @@ export async function callGemini(
     if (tried.has(candidate)) continue;
     tried.add(candidate);
 
-    const res = await requestGenerateContent(apiKey, candidate, prompt, { temperature, jsonMode });
-    if (res.ok) {
-      if (cachedWorkingModel !== candidate) {
-        cachedWorkingModel = candidate;
-        console.log(`[Gemini] Using model: ${candidate}`);
+    const maxAttempts = 3;
+    let shouldTryNextModel = false;
+
+    for (let attempt = 1; attempt <= maxAttempts; attempt++) {
+      let res;
+      try {
+        res = await requestGenerateContent(apiKey, candidate, prompt, { temperature, jsonMode });
+      } catch (err) {
+        lastError = err instanceof Error ? err : new Error(String(err));
+        if (attempt < maxAttempts) {
+          const waitMs = attempt * 3000;
+          console.warn(`[Gemini] Network error on ${candidate} (attempt ${attempt}/${maxAttempts}). Retrying in ${waitMs}ms...`);
+          await sleep(waitMs);
+          continue;
+        }
+        shouldTryNextModel = true;
+        break;
       }
-      const data = await res.json();
-      const raw = data.candidates?.[0]?.content?.parts?.[0]?.text ?? '';
-      if (!jsonMode) return raw;
-      const cleaned = raw.replace(/^```json\s*/i, '').replace(/```$/i, '').trim();
-      return JSON.parse(cleaned);
-    }
 
-    const errText = await res.text();
-    lastError = new Error(`Gemini API error ${res.status} (${candidate}): ${errText}`);
+      if (res.ok) {
+        if (cachedWorkingModel !== candidate) {
+          cachedWorkingModel = candidate;
+          console.log(`[Gemini] Using model: ${candidate}`);
+        }
+        const data = await res.json();
+        const raw = data.candidates?.[0]?.content?.parts?.[0]?.text ?? '';
+        if (!jsonMode) return raw;
+        const cleaned = raw.replace(/^```json\s*/i, '').replace(/```$/i, '').trim();
+        return JSON.parse(cleaned);
+      }
 
-    // 404（モデル廃止・未提供）のときだけ次候補や動的探索へ進む
-    if (res.status !== 404) {
+      const errText = await res.text();
+      lastError = new Error(`Gemini API error ${res.status} (${candidate}): ${errText}`);
+
+      if (RETRYABLE_STATUSES.has(res.status)) {
+        if (attempt < maxAttempts) {
+          const waitMs = attempt * 4000;
+          console.warn(`[Gemini] ${candidate} returned ${res.status} (attempt ${attempt}/${maxAttempts}). Retrying in ${waitMs}ms...`);
+          await sleep(waitMs);
+          continue;
+        }
+        console.warn(`[Gemini] ${candidate} still returned ${res.status} after ${maxAttempts} attempts. Trying fallback model...`);
+        shouldTryNextModel = true;
+        break;
+      }
+
+      // 404（モデル廃止・未提供）のときは次候補や動的探索へ進む
+      if (res.status === 404) {
+        console.warn(`[Gemini] Model ${candidate} returned 404. Trying fallback...`);
+        shouldTryNextModel = true;
+        break;
+      }
+
+      // その他の4xxエラー（400/401/403等）は即時終了
       throw lastError;
     }
 
-    console.warn(`[Gemini] Model ${candidate} returned 404. Trying fallback...`);
-    if (i === candidates.length - 1) {
+    if (shouldTryNextModel && i === candidates.length - 1) {
       const discovered = await discoverFlashModels(apiKey);
       for (const d of discovered) {
         if (!tried.has(d)) candidates.push(d);
