@@ -5,6 +5,7 @@ import { items, municipalities, rules, columns } from '../lib/data';
 const kanagawaList = municipalities.filter((m) => m.prefecture === '神奈川県');
 const tokyoList = municipalities.filter((m) => m.prefecture === '東京都');
 const saitamaList = municipalities.filter((m) => m.prefecture === '埼玉県');
+const chibaList = municipalities.filter((m) => m.prefecture === '千葉県');
 
 const columnGroups = [
   {
@@ -130,16 +131,16 @@ const searchIndex = rules.map((rule) => {
 
 <BaseLayout
   title="手放すナビ（引取りガイド）"
-  description="東京都 全62区市町村＋神奈川県 全33市町村＋埼玉県 全63市町村（計158自治体）の公式ごみルールと特殊ゴミ持ち込み先を比較。"
+  description="東京都 全62区市町村＋神奈川県 全33市町村＋埼玉県 全63市町村＋千葉県 全54市町村（計212自治体）の公式ごみルールと特殊ゴミ持ち込み先を比較。"
   canonicalPath="/"
 >
   <section class="card hero-card">
     <div class="hero-grid">
       <div>
-        <span class="badge badge-neutral">東京都 全62 ＋ 神奈川県 全33 ＋ 埼玉県 全63（全158自治体）</span>
+        <span class="badge badge-neutral">東京62 ＋ 神奈川33 ＋ 埼玉63 ＋ 千葉54（全212自治体）</span>
         <h1 style="margin-top: 8px;">「自治体で捨てられる？」手放すナビ</h1>
         <p style="margin-bottom: 0; color: var(--text-muted);">
-          東京・神奈川・埼玉の公式ごみルールと、特殊ゴミの持ち込み先・回収ルートをすぐ確認できます。
+          東京・神奈川・埼玉・千葉の公式ごみルールと、特殊ゴミの持ち込み先・回収ルートをすぐ確認できます。
         </p>
       </div>
       <div class="hero-visual">
@@ -189,6 +190,9 @@ const searchIndex = rules.map((rule) => {
         </button>
         <button type="button" class="pref-tab" data-pref-switch="埼玉県" aria-selected="false">
           埼玉県
+        </button>
+        <button type="button" class="pref-tab" data-pref-switch="千葉県" aria-selected="false">
+          千葉県
         </button>
       </div>
 
@@ -247,7 +251,7 @@ const searchIndex = rules.map((rule) => {
     <h2 style="margin-bottom: 12px;">🗂️ 一覧ページから探す</h2>
     <div class="column-list">
       <a href="/cities/" class="column-list-item">
-        <span class="column-list-title">🏙️ 自治体一覧から探す（東京{tokyoList.length}・神奈川{kanagawaList.length}・埼玉{saitamaList.length}自治体）</span>
+        <span class="column-list-title">🏙️ 自治体一覧から探す（東京{tokyoList.length}・神奈川{kanagawaList.length}・埼玉{saitamaList.length}・千葉{chibaList.length}自治体）</span>
         <span class="column-list-arrow" aria-hidden="true">→</span>
       </a>
       <a href="/items/" class="column-list-item">

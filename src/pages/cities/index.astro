@@ -6,6 +6,7 @@ import { municipalities } from '../../lib/data';
 const tokyoList = municipalities.filter((m) => m.prefecture === '東京都');
 const kanagawaList = municipalities.filter((m) => m.prefecture === '神奈川県');
 const saitamaList = municipalities.filter((m) => m.prefecture === '埼玉県');
+const chibaList = municipalities.filter((m) => m.prefecture === '千葉県');
 
 const siteOrigin = Astro.site?.toString().replace(/\/$/, '') ?? '';
 const jsonLd = {
@@ -19,8 +20,8 @@ const jsonLd = {
 ---
 
 <BaseLayout
-  title={`対応自治体一覧（東京${tokyoList.length}・神奈川${kanagawaList.length}・埼玉${saitamaList.length}自治体）`}
-  description={`東京都 全${tokyoList.length}区市町村・神奈川県 全${kanagawaList.length}市町村・埼玉県 主要${saitamaList.length}市の公式ごみルールと特殊ゴミ持ち込み先・回収案内の一覧ページです。`}
+  title={`対応自治体一覧（東京${tokyoList.length}・神奈川${kanagawaList.length}・埼玉${saitamaList.length}・千葉${chibaList.length}自治体）`}
+  description={`東京都 全${tokyoList.length}区市町村・神奈川県 全${kanagawaList.length}市町村・埼玉県 全${saitamaList.length}市町村・千葉県 全${chibaList.length}市町村の公式ごみルールと特殊ゴミ持ち込み先・回収案内の一覧ページです。`}
   canonicalPath="/cities/"
   jsonLd={jsonLd}
 >
@@ -33,7 +34,7 @@ const jsonLd = {
   <section class="card">
     <h1 style="margin-top: 0;">対応自治体一覧（全{municipalities.length}区市町村）</h1>
     <p style="margin-bottom: 0; color: var(--text-muted);">
-      東京都 全{tokyoList.length}区市町村・神奈川県 全{kanagawaList.length}市町村・埼玉県 全{saitamaList.length}市町村の自治体公式ごみルールと特殊ゴミ持ち込み先を確認できます。
+      東京都 全{tokyoList.length}区市町村・神奈川県 全{kanagawaList.length}市町村・埼玉県 全{saitamaList.length}市町村・千葉県 全{chibaList.length}市町村の自治体公式ごみルールと特殊ゴミ持ち込み先を確認できます。
     </p>
   </section>
 
@@ -41,6 +42,24 @@ const jsonLd = {
     <h2>東京都（全{tokyoList.length}区市町村）</h2>
     <div class="grid-3">
       {tokyoList.map((city) => (
+        <a href={`/${city.slug}/`} class="link-tile">
+          <div class="city-tile-head">
+            <CityIconSvg slug={city.slug} />
+            <div>
+              <span class="badge badge-neutral" style="margin-bottom: 3px;">{city.prefecture}</span>
+              <span class="link-tile-title" style="margin-bottom: 0;">{city.name}</span>
+            </div>
+          </div>
+          <span class="link-tile-meta">{city.populationNote}</span>
+        </a>
+      ))}
+    </div>
+  </section>
+
+  <section class="card">
+    <h2>千葉県（全{chibaList.length}市町村）</h2>
+    <div class="grid-3">
+      {chibaList.map((city) => (
         <a href={`/${city.slug}/`} class="link-tile">
           <div class="city-tile-head">
             <CityIconSvg slug={city.slug} />

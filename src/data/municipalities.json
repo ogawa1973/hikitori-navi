@@ -1917,5 +1917,869 @@
       "reservationNote": "要事前電話予約（048-992-0531・月〜木/第1土/最終日 9:00〜12:00/13:00〜16:00・金曜不可・1回10点まで）",
       "feeNote": "10kgにつき150円（本人確認書類必須）"
     }
+  },
+  {
+    "slug": "chiba",
+    "name": "千葉市",
+    "prefecture": "千葉県",
+    "populationNote": "政令指定都市・県庁所在地（約98万人・6区）",
+    "officialWastePortal": "https://www.city.chiba.jp/kankyo/junkan/shushugyomu/gomi-katei.html",
+    "department": "千葉市環境局資源循環部（粗大ごみ受付センター）",
+    "phone": "043-302-5374（粗大ごみ受付センター）",
+    "selfDropoff": {
+      "available": true,
+      "facilityName": "各環境事業所（花見川・稲毛・中央・美浜・若葉・緑）および新浜リサイクルセンター",
+      "addressNote": "千葉市内各区環境事業所・中央区新浜町",
+      "reservationNote": "予約不要（月〜金・土曜午前等、施設により受付時間が異なります）",
+      "feeNote": "10kgあたり270円＋税（重量制）"
+    }
+  },
+  {
+    "slug": "funabashi",
+    "name": "船橋市",
+    "prefecture": "千葉県",
+    "populationNote": "中核市・東葛/湾岸エリア（約64万人）",
+    "officialWastePortal": "https://www.city.funabashi.lg.jp/kurashi/gomi/",
+    "department": "船橋市環境部資源循環課（粗大ごみ受付センター）",
+    "phone": "047-457-4153（粗大ごみ受付センター）",
+    "selfDropoff": {
+      "available": true,
+      "facilityName": "北部清掃工場・西浦資源リサイクル施設",
+      "addressNote": "船橋市大神保町 / 船橋市西浦",
+      "reservationNote": "予約不要（平日 9:00〜16:00等）",
+      "feeNote": "15kg未満150円＋税、以降10kgごとに150円加算"
+    }
+  },
+  {
+    "slug": "matsudo",
+    "name": "松戸市",
+    "prefecture": "千葉県",
+    "populationNote": "東葛エリア中心都市（約50万人）",
+    "officialWastePortal": "https://www.city.matsudo.chiba.jp/kurashi/gomi_shinyou/",
+    "department": "松戸市環境部資源リサイクル課",
+    "phone": "047-391-0007（粗大ごみ）／047-707-2746（持込専用）",
+    "selfDropoff": {
+      "available": true,
+      "facilityName": "松戸市リサイクルセンター",
+      "addressNote": "松戸市七右衛門新田316-4",
+      "reservationNote": "要事前予約（ネットまたは持ち込み専用ダイヤル 047-707-2746）",
+      "feeNote": "1kgあたり17.6円（20kg未満は一律352円・税込）"
+    }
+  },
+  {
+    "slug": "ichikawa",
+    "name": "市川市",
+    "prefecture": "千葉県",
+    "populationNote": "東葛・湾岸エリア（約50万人）",
+    "officialWastePortal": "https://www.city.ichikawa.lg.jp/env04/",
+    "department": "市川市清掃事業課（大型ごみ専用受付）",
+    "phone": "047-712-6300（大型ごみ）／047-316-0023（持込予約）",
+    "selfDropoff": {
+      "available": true,
+      "facilityName": "市川市クリーンセンター",
+      "addressNote": "市川市田尻1003",
+      "reservationNote": "要事前予約（Webまたは電話 047-316-0023）",
+      "feeNote": "10kgにつき220円（10kg未満も220円・税込）"
+    }
+  },
+  {
+    "slug": "kashiwa",
+    "name": "柏市",
+    "prefecture": "千葉県",
+    "populationNote": "中核市・東葛エリア（約43万人）",
+    "officialWastePortal": "https://www.city.kashiwa.lg.jp/kurashi/gomi/",
+    "department": "柏市環境サービス課・クリーンセンターしらさぎ（沼南）",
+    "phone": "04-7167-1139（環境サービス課）／04-7193-5389（しらさぎ）",
+    "selfDropoff": {
+      "available": true,
+      "facilityName": "北部クリーンセンター・南部クリーンセンター（柏）／クリーンセンターしらさぎ（沼南）",
+      "addressNote": "柏市船戸山高野538 / 柏市藤ヶ谷新田21-3",
+      "reservationNote": "柏地域は要事前電話連絡（04-7131-7900）",
+      "feeNote": "10kgごとに198円（柏地域）／1点420円等（沼南地域）"
+    }
+  },
+  {
+    "slug": "ichihara",
+    "name": "市原市",
+    "prefecture": "千葉県",
+    "populationNote": "内房エリア中心都市（約26万人）",
+    "officialWastePortal": "https://www.city.ichihara.chiba.jp/kurashi/gomi/",
+    "department": "市原市クリーン推進課・福増クリーンセンター",
+    "phone": "0436-36-1191（福増クリーンセンター）",
+    "selfDropoff": {
+      "available": true,
+      "facilityName": "福増クリーンセンター",
+      "addressNote": "市原市福増124-2",
+      "reservationNote": "原則予約不要（1日200kg超のみ要事前届出）",
+      "feeNote": "10kgあたり200円（税込・現金精算）"
+    }
+  },
+  {
+    "slug": "nagareyama",
+    "name": "流山市",
+    "prefecture": "千葉県",
+    "populationNote": "東葛エリア（約21万人）",
+    "officialWastePortal": "https://www.city.nagareyama.chiba.jp/life/1000083/",
+    "department": "流山市クリーンセンター",
+    "phone": "04-7157-7411",
+    "selfDropoff": {
+      "available": true,
+      "facilityName": "流山市クリーンセンター",
+      "addressNote": "流山市下花輪191",
+      "reservationNote": "事前予約不要（住所確認書類持参）",
+      "feeNote": "10kgにつき300円（現金）"
+    }
+  },
+  {
+    "slug": "yachiyo",
+    "name": "八千代市",
+    "prefecture": "千葉県",
+    "populationNote": "東葉・印旛エリア（約20万人）",
+    "officialWastePortal": "https://www.city.yachiyo.lg.jp/soshiki/28/",
+    "department": "八千代市清掃センター（粗大ごみ受付）",
+    "phone": "047-483-4506（戸別収集）／047-483-4521（清掃センター）",
+    "selfDropoff": {
+      "available": true,
+      "facilityName": "八千代市清掃センター",
+      "addressNote": "八千代市上高野1384-7",
+      "reservationNote": "予約不要（平日および第3土曜・身分証明書＋廃棄物処分申請書提出）",
+      "feeNote": "10kgにつき150円（現金）"
+    }
+  },
+  {
+    "slug": "narashino",
+    "name": "習志野市",
+    "prefecture": "千葉県",
+    "populationNote": "湾岸エリア（約17万人）",
+    "officialWastePortal": "https://www.city.narashino.lg.jp/kurashi/gomi/",
+    "department": "習志野市クリーンセンター（粗大ごみ受付センター）",
+    "phone": "047-453-7979",
+    "selfDropoff": {
+      "available": true,
+      "facilityName": "習志野市クリーンセンター（芝園清掃工場）",
+      "addressNote": "習志野市芝園3-2-1",
+      "reservationNote": "事前Web予約必須（当日予約不可）",
+      "feeNote": "10kgにつき290円（現金・キャッシュレス対応）"
+    }
+  },
+  {
+    "slug": "urayasu",
+    "name": "浦安市",
+    "prefecture": "千葉県",
+    "populationNote": "湾岸エリア（約17万人）",
+    "officialWastePortal": "https://www.city.urayasu.lg.jp/todokede/gomi/",
+    "department": "浦安市クリーンセンター",
+    "phone": "047-305-4000（粗大ごみ受付センター）",
+    "selfDropoff": {
+      "available": true,
+      "facilityName": "浦安市クリーンセンター",
+      "addressNote": "浦安市千鳥15-2",
+      "reservationNote": "予約不要（月〜土・祝日含む・身分証明書＋家庭ごみ搬入申請書）",
+      "feeNote": "10kgごとに220円"
+    }
+  },
+  {
+    "slug": "noda",
+    "name": "野田市",
+    "prefecture": "千葉県",
+    "populationNote": "東葛北部エリア（約15万人）",
+    "officialWastePortal": "https://www.city.noda.chiba.jp/kurashi/gomi/",
+    "department": "野田市清掃管理課",
+    "phone": "04-7138-1001",
+    "selfDropoff": {
+      "available": true,
+      "facilityName": "野田市清掃工場（可燃）／リサイクルセンター（不燃）",
+      "addressNote": "野田市三ツ堀356-1 / 目吹331",
+      "reservationNote": "月〜金（祝日含む・土日休）",
+      "feeNote": "10kgまでごとに135円＋税（現金のみ）"
+    }
+  },
+  {
+    "slug": "abiko",
+    "name": "我孫子市",
+    "prefecture": "千葉県",
+    "populationNote": "東葛北部エリア（約13万人）",
+    "officialWastePortal": "https://www.city.abiko.chiba.jp/kurashi/gomi_kankyou/",
+    "department": "我孫子市クリーンセンター",
+    "phone": "04-7181-5374（粗大ごみ専用）",
+    "selfDropoff": {
+      "available": true,
+      "facilityName": "我孫子市クリーンセンター",
+      "addressNote": "我孫子市中峠2264",
+      "reservationNote": "予約不要（月〜金・市内発生確認書類持参）",
+      "feeNote": "10kgあたり165円（税込）"
+    }
+  },
+  {
+    "slug": "kamagaya",
+    "name": "鎌ケ谷市",
+    "prefecture": "千葉県",
+    "populationNote": "東葛エリア（約11万人）",
+    "officialWastePortal": "https://www.city.kamagaya.chiba.jp/kurashi-tetsuzuki/gomi-recycle/",
+    "department": "柏・白井・鎌ケ谷環境衛生組合（クリーンセンターしらさぎ）",
+    "phone": "047-443-5300",
+    "selfDropoff": {
+      "available": true,
+      "facilityName": "クリーンセンターしらさぎ",
+      "addressNote": "柏市藤ヶ谷1582",
+      "reservationNote": "平日 8:30〜12:00/13:00〜16:00、土 8:30〜12:00",
+      "feeNote": "1点につき440円（収集は880円・持込時は処理券不要）"
+    }
+  },
+  {
+    "slug": "sakura",
+    "name": "佐倉市",
+    "prefecture": "千葉県",
+    "populationNote": "印旛エリア（約16.5万人）",
+    "officialWastePortal": "https://www.city.sakura.lg.jp/soshiki/haikibutsutaisakuka/",
+    "department": "佐倉市廃棄物対策課／酒々井リサイクル文化センター",
+    "phone": "043-484-6149（廃棄物対策課）／043-496-7511（清掃組合）",
+    "selfDropoff": {
+      "available": true,
+      "facilityName": "佐倉市、酒々井町清掃組合（酒々井リサイクル文化センター）",
+      "addressNote": "印旛郡酒々井町墨1506",
+      "reservationNote": "平日 8:30〜11:30 / 13:00〜16:30・毎月第2土曜と翌日曜も受付",
+      "feeNote": "10kgあたり350円"
+    }
+  },
+  {
+    "slug": "narita",
+    "name": "成田市",
+    "prefecture": "千葉県",
+    "populationNote": "印旛エリア中心都市（約13万人）",
+    "officialWastePortal": "https://www.city.narita.chiba.jp/kurashi/page132700.html",
+    "department": "成田市環境衛生課・成田富里いずみ清掃工場",
+    "phone": "0476-20-1532",
+    "selfDropoff": {
+      "available": true,
+      "facilityName": "成田富里いずみ清掃工場",
+      "addressNote": "成田市龍台1112",
+      "reservationNote": "月〜土（祝日可）・土日祝は前日までに要連絡・本人のみ（要免許証）",
+      "feeNote": "公式案内で要事前確認"
+    }
+  },
+  {
+    "slug": "yotsukaido",
+    "name": "四街道市",
+    "prefecture": "千葉県",
+    "populationNote": "印旛エリア（約9.5万人）",
+    "officialWastePortal": "https://www.city.yotsukaido.chiba.jp/kurashi/gomi/",
+    "department": "四街道市クリーンセンター",
+    "phone": "043-421-6134",
+    "selfDropoff": {
+      "available": true,
+      "facilityName": "四街道市クリーンセンター",
+      "addressNote": "四街道市山梨2002",
+      "reservationNote": "月〜金 9:00〜11:30/13:00〜16:00、土 9:00〜11:30（粗大ごみのみ・住所確認書類必須）",
+      "feeNote": "10kgまでごとに200円（マットレス等処理困難物は別途料金）"
+    }
+  },
+  {
+    "slug": "yachimata",
+    "name": "八街市",
+    "prefecture": "千葉県",
+    "populationNote": "印旛エリア（約6.6万人）",
+    "officialWastePortal": "https://www.city.yachimata.lg.jp/site/gomi/",
+    "department": "八街市クリーンセンター",
+    "phone": "043-443-6937",
+    "selfDropoff": {
+      "available": true,
+      "facilityName": "八街市クリーンセンター",
+      "addressNote": "八街市用草500",
+      "reservationNote": "月〜金 9:00〜11:45/13:00〜16:15、土 9:00〜11:45",
+      "feeNote": "10kgあたり200円（10kg未満一律200円・自動精算機対応）"
+    }
+  },
+  {
+    "slug": "inzai",
+    "name": "印西市",
+    "prefecture": "千葉県",
+    "populationNote": "印旛・北総エリア（約11万人）",
+    "officialWastePortal": "https://www.city.inzai.lg.jp/0000000604.html",
+    "department": "印西市クリーン推進課・粗大ごみ収集事務所",
+    "phone": "0476-80-8686（粗大ごみ）／0476-33-4504（クリーン推進課）",
+    "selfDropoff": {
+      "available": false,
+      "facilityName": "粗大ごみ・不燃ごみの自己搬入は停止中（火災影響）",
+      "addressNote": "燃やすごみ（引越し等の多量ごみ）のみ印西クリーンセンターで再開",
+      "reservationNote": "粗大ごみは戸別収集（0476-80-8686）を利用",
+      "feeNote": "戸別収集手数料は公式案内で要確認"
+    }
+  },
+  {
+    "slug": "shiroi",
+    "name": "白井市",
+    "prefecture": "千葉県",
+    "populationNote": "印旛・北総エリア（約6.2万人）",
+    "officialWastePortal": "https://www.city.shiroi.chiba.jp/soshiki/kankyo/",
+    "department": "白井市環境課・粗大ごみ受付センター",
+    "phone": "047-491-4753（粗大ごみ受付）／047-492-1111（市代表）",
+    "selfDropoff": {
+      "available": false,
+      "facilityName": "粗大ごみの直接持ち込みは中止中（火災影響等）",
+      "addressNote": "戸別収集を利用",
+      "reservationNote": "電話申込（047-491-4753）",
+      "feeNote": "粗大ごみ処理券（1枚520円・品目により520円〜2,600円）"
+    }
+  },
+  {
+    "slug": "tomisato",
+    "name": "富里市",
+    "prefecture": "千葉県",
+    "populationNote": "印旛エリア（約4.9万人）",
+    "officialWastePortal": "https://www.city.tomisato.lg.jp/category/3-3-0-0-0.html",
+    "department": "富里市環境課・富里市クリーンセンター",
+    "phone": "0476-93-4949",
+    "selfDropoff": {
+      "available": true,
+      "facilityName": "富里市クリーンセンター",
+      "addressNote": "富里市御料994",
+      "reservationNote": "市内発生ごみのみ（運転免許証等の住所確認書類必須）",
+      "feeNote": "公式案内で要事前確認"
+    }
+  },
+  {
+    "slug": "kisarazu",
+    "name": "木更津市",
+    "prefecture": "千葉県",
+    "populationNote": "君津・かずさエリア中心都市（約13.6万人）",
+    "officialWastePortal": "https://www.city.kisarazu.lg.jp/kurashi/gomi/",
+    "department": "木更津市クリーンセンター",
+    "phone": "0438-36-1133",
+    "selfDropoff": {
+      "available": true,
+      "facilityName": "木更津市クリーンセンター",
+      "addressNote": "木更津市潮浜3-1",
+      "reservationNote": "月〜金 9:00〜16:00、土曜午前は要事前予約（アプリ「らづナビ」または電話）",
+      "feeNote": "20kgまで200円、以降10kg超えるごとに65円加算"
+    }
+  },
+  {
+    "slug": "kimitsu",
+    "name": "君津市",
+    "prefecture": "千葉県",
+    "populationNote": "君津・かずさエリア（約8万人）",
+    "officialWastePortal": "https://www.city.kimitsu.lg.jp/site/gomi/",
+    "department": "君津市清掃工場",
+    "phone": "0439-52-5353",
+    "selfDropoff": {
+      "available": true,
+      "facilityName": "君津市清掃工場",
+      "addressNote": "君津市三直1501",
+      "reservationNote": "予約不要（月・水・金・土 9:00〜11:30 / 13:00〜16:00・火日祝休）",
+      "feeNote": "重量に応じた手数料（戸別収集は処理券860円/枚等）"
+    }
+  },
+  {
+    "slug": "futtsu",
+    "name": "富津市",
+    "prefecture": "千葉県",
+    "populationNote": "君津・内房エリア（約4.1万人）",
+    "officialWastePortal": "https://www.city.futtsu.lg.jp/category/2-1-0-0-0.html",
+    "department": "富津市環境センター",
+    "phone": "0439-37-2020",
+    "selfDropoff": {
+      "available": true,
+      "facilityName": "富津市環境センター",
+      "addressNote": "富津市新富79-3",
+      "reservationNote": "予約不要（月〜土 9:00〜12:00 / 13:00〜16:00・本人確認書類持参）",
+      "feeNote": "10kgあたり90円（現金精算）"
+    }
+  },
+  {
+    "slug": "sodegaura",
+    "name": "袖ケ浦市",
+    "prefecture": "千葉県",
+    "populationNote": "君津・かずさエリア（約6.5万人）",
+    "officialWastePortal": "https://www.city.sodegaura.lg.jp/site/gomi/",
+    "department": "袖ケ浦クリーンセンター（廃棄物対策課）",
+    "phone": "0438-63-1881",
+    "selfDropoff": {
+      "available": true,
+      "facilityName": "袖ケ浦クリーンセンター",
+      "addressNote": "袖ケ浦市長浦580-156",
+      "reservationNote": "要事前予約（Webまたは電話・月〜土 9:00〜11:30 / 13:00〜16:00・祝休）",
+      "feeNote": "粗大ごみは10kgあたり100円（指定袋ごみ等は無料の場合あり）"
+    }
+  },
+  {
+    "slug": "mobara",
+    "name": "茂原市",
+    "prefecture": "千葉県",
+    "populationNote": "長生エリア中心都市（約8.5万人）",
+    "officialWastePortal": "https://www.city.mobara.chiba.jp/category/2-2-0-0-0.html",
+    "department": "長生郡市広域市町村圏組合 環境衛生課",
+    "phone": "0475-23-4944",
+    "selfDropoff": {
+      "available": true,
+      "facilityName": "長生郡市広域市町村圏組合 環境衛生センター",
+      "addressNote": "茂原市下永吉2101",
+      "reservationNote": "原則予約不要（平日 8:30〜11:45 / 13:00〜16:00、土曜・祝日 8:30〜11:45）",
+      "feeNote": "20kgにつき478円（税込）"
+    }
+  },
+  {
+    "slug": "togane",
+    "name": "東金市",
+    "prefecture": "千葉県",
+    "populationNote": "山武エリア中心都市（約5.7万人）",
+    "officialWastePortal": "https://www.city.togane.chiba.jp/category/1-5-0-0-0.html",
+    "department": "東金市外三市町環境クリーンセンター",
+    "phone": "0475-55-9141（廃棄物受付係）",
+    "selfDropoff": {
+      "available": true,
+      "facilityName": "東金市外三市町環境クリーンセンター",
+      "addressNote": "東金市三ヶ尻340",
+      "reservationNote": "事前電話受付（0475-55-9141・月〜金 8:30〜16:40、土午前・本人確認書類必須）",
+      "feeNote": "10kgあたり130円（税別）"
+    }
+  },
+  {
+    "slug": "sammu",
+    "name": "山武市",
+    "prefecture": "千葉県",
+    "populationNote": "山武・九十九里エリア（約4.7万人）",
+    "officialWastePortal": "https://www.city.sammu.lg.jp/kurashi/gomi/",
+    "department": "山武郡市環境衛生組合／東金市外三市町環境クリーンセンター（旧成東）",
+    "phone": "0479-86-3516（山武郡市）／0475-55-9141（旧成東地域）",
+    "selfDropoff": {
+      "available": true,
+      "facilityName": "山武郡市環境衛生組合（山武・松尾・蓮沼）／東金市外三市町クリーンセンター（旧成東）",
+      "addressNote": "山武市松尾町金尾1149-1 / 東金市三ヶ尻340",
+      "reservationNote": "前日までに電話またはネット予約必須（第2日曜午前も可）",
+      "feeNote": "10kgあたり100円（山武郡市）／130円税別（旧成東）"
+    }
+  },
+  {
+    "slug": "oamishirasato",
+    "name": "大網白里市",
+    "prefecture": "千葉県",
+    "populationNote": "山武・九十九里エリア（約4.7万人）",
+    "officialWastePortal": "https://www.city.oamishirasato.lg.jp/category/2-2-0-0-0.html",
+    "department": "東金市外三市町環境クリーンセンター",
+    "phone": "0475-55-9141（廃棄物受付係）",
+    "selfDropoff": {
+      "available": true,
+      "facilityName": "東金市外三市町環境クリーンセンター",
+      "addressNote": "東金市三ヶ尻340",
+      "reservationNote": "事前電話受付（0475-55-9141・本人確認書類必須）",
+      "feeNote": "10kgあたり130円（税別）"
+    }
+  },
+  {
+    "slug": "choshi",
+    "name": "銚子市",
+    "prefecture": "千葉県",
+    "populationNote": "海匝エリア中心都市（約5.6万人）",
+    "officialWastePortal": "https://www.city.choshi.chiba.jp/kurashi/gomi/",
+    "department": "銚子市生活環境課・東総地区クリーンセンター",
+    "phone": "0479-24-8764（市生活環境課）／0479-30-2311（クリーンセンター）",
+    "selfDropoff": {
+      "available": true,
+      "facilityName": "東総地区クリーンセンター",
+      "addressNote": "銚子市野尻町1678-1",
+      "reservationNote": "月〜土（祝日含む）8:30〜12:00 / 13:00〜16:00（本人確認書類＋発生場所確認書類）",
+      "feeNote": "10kgにつき100円（10kg未満も100円・税込）"
+    }
+  },
+  {
+    "slug": "asahi",
+    "name": "旭市",
+    "prefecture": "千葉県",
+    "populationNote": "海匝エリア（約6.2万人）",
+    "officialWastePortal": "https://www.city.asahi.lg.jp/soshiki/14/",
+    "department": "旭市環境課・旭中継施設",
+    "phone": "0479-62-5329（環境課）／0479-75-4702（旭中継施設）",
+    "selfDropoff": {
+      "available": true,
+      "facilityName": "旭中継施設／東総地区クリーンセンター",
+      "addressNote": "旭市ニ5938-1 / 銚子市野尻町1678-1",
+      "reservationNote": "月〜土（祝日含む）8:30〜12:00 / 13:00〜16:00（住所確認書類持参）",
+      "feeNote": "10kgにつき100円（税込）"
+    }
+  },
+  {
+    "slug": "sosa",
+    "name": "匝瑳市",
+    "prefecture": "千葉県",
+    "populationNote": "海匝エリア（約3.4万人）",
+    "officialWastePortal": "https://www.city.sosa.lg.jp/page/dir000018.html",
+    "department": "匝瑳市環境生活課・匝瑳中継施設",
+    "phone": "0479-73-0088（市代表）／0479-85-7110（匝瑳中継施設）",
+    "selfDropoff": {
+      "available": true,
+      "facilityName": "匝瑳中継施設／東総地区クリーンセンター",
+      "addressNote": "匝瑳市松山107 / 銚子市野尻町1678-1",
+      "reservationNote": "月〜土（祝日含む）8:30〜12:00 / 13:00〜16:00（住所確認書類持参）",
+      "feeNote": "10kgにつき100円（税込）"
+    }
+  },
+  {
+    "slug": "katori",
+    "name": "香取市",
+    "prefecture": "千葉県",
+    "populationNote": "香取エリア中心都市（約7万人）",
+    "officialWastePortal": "https://www.city.katori.lg.jp/living/gomi/",
+    "department": "香取市環境安全課・香取広域市町村圏事務組合",
+    "phone": "0478-50-1248（市）／0478-59-2148（伊地山クリーンセンター）",
+    "selfDropoff": {
+      "available": true,
+      "facilityName": "伊地山クリーンセンター（可燃）／長岡不燃物処理場（不燃）",
+      "addressNote": "香取市伊地山665-2 / 香取市長岡1539",
+      "reservationNote": "月〜土 8:45〜12:00 / 13:00〜16:30（搬入申請書提出必須）",
+      "feeNote": "10kgにつき200円"
+    }
+  },
+  {
+    "slug": "tateyama",
+    "name": "館山市",
+    "prefecture": "千葉県",
+    "populationNote": "安房エリア中心都市（約4.4万人）",
+    "officialWastePortal": "https://www.city.tateyama.chiba.jp/life/category115.html",
+    "department": "館山市清掃センター",
+    "phone": "0470-23-3033",
+    "selfDropoff": {
+      "available": true,
+      "facilityName": "館山市清掃センター",
+      "addressNote": "館山市出野尾538",
+      "reservationNote": "原則予約不要（平日 9:00〜12:00/13:00〜16:00、土 9:00〜11:00）",
+      "feeNote": "重量に応じた手数料（現金清算・処理券不要）"
+    }
+  },
+  {
+    "slug": "kamogawa",
+    "name": "鴨川市",
+    "prefecture": "千葉県",
+    "populationNote": "安房エリア（約3.1万人）",
+    "officialWastePortal": "https://www.city.kamogawa.lg.jp/life/1/8/",
+    "department": "鴨川市環境課（鴨川清掃センター）",
+    "phone": "04-7093-5300",
+    "selfDropoff": {
+      "available": true,
+      "facilityName": "クリーンステーション鴨川（一般廃棄物中継施設）",
+      "addressNote": "鴨川市上小原482-1",
+      "reservationNote": "月〜金・祝 8:30〜11:45/13:00〜16:00、日 8:30〜11:45（土曜休・身分証明書必須）",
+      "feeNote": "指定袋外は重量手数料"
+    }
+  },
+  {
+    "slug": "minamiboso",
+    "name": "南房総市",
+    "prefecture": "千葉県",
+    "populationNote": "安房エリア（約3.4万人）",
+    "officialWastePortal": "https://www.city.minamiboso.chiba.jp/category/2-1-0-0-0.html",
+    "department": "南房総市環境保全課",
+    "phone": "0470-33-1053",
+    "selfDropoff": {
+      "available": true,
+      "facilityName": "大谷クリーンセンター／白浜清掃センター／千倉清掃センター（地区別）",
+      "addressNote": "南房総市検儀谷260 / 白浜町滝口3190 / 千倉町南朝夷789",
+      "reservationNote": "居住地区ごとに搬入施設が指定されています（平日等）",
+      "feeNote": "重量に応じた手数料"
+    }
+  },
+  {
+    "slug": "katsuura",
+    "name": "勝浦市",
+    "prefecture": "千葉県",
+    "populationNote": "夷隅エリア（約1.6万人）",
+    "officialWastePortal": "https://www.city.katsuura.lg.jp/site/gomi/",
+    "department": "勝浦市清掃センター",
+    "phone": "0470-73-2370",
+    "selfDropoff": {
+      "available": true,
+      "facilityName": "勝浦市清掃センター",
+      "addressNote": "勝浦市串浜1936-18",
+      "reservationNote": "平日 8:30〜17:00、土 8:30〜12:00（日祝休）",
+      "feeNote": "品目・区分により料金設定（無料区分あり）"
+    }
+  },
+  {
+    "slug": "isumi",
+    "name": "いすみ市",
+    "prefecture": "千葉県",
+    "populationNote": "夷隅エリア（約3.4万人）",
+    "officialWastePortal": "https://www.city.isumi.lg.jp/kurashi_tetsuzuki/gomi_kankyo/",
+    "department": "いすみクリーンセンター・環境保全課",
+    "phone": "0470-86-3721（クリーンセンター）／0470-62-1385（環境保全課）",
+    "selfDropoff": {
+      "available": true,
+      "facilityName": "いすみクリーンセンター（※大原クリーンセンターは直接搬入不可）",
+      "addressNote": "いすみ市小又井170",
+      "reservationNote": "原則予約不要（月〜金 8:30〜12:00 / 13:00〜16:30）",
+      "feeNote": "1kgあたり20円"
+    }
+  },
+  {
+    "slug": "shisui",
+    "name": "酒々井町",
+    "prefecture": "千葉県",
+    "populationNote": "印旛郡・印旛エリア（約2万人）",
+    "officialWastePortal": "https://www.town.shisui.chiba.jp/category/bunya/kurashi/gomi/",
+    "department": "酒々井町環境商工課／酒々井リサイクル文化センター",
+    "phone": "043-382-2337（町）／043-496-7511（清掃組合）",
+    "selfDropoff": {
+      "available": true,
+      "facilityName": "佐倉市、酒々井町清掃組合（酒々井リサイクル文化センター）",
+      "addressNote": "印旛郡酒々井町墨1506",
+      "reservationNote": "予約不要（平日・毎月第2土曜と翌日曜 8:30〜11:30 / 13:00〜16:30）",
+      "feeNote": "10kgあたり350円（現金）"
+    }
+  },
+  {
+    "slug": "sakae",
+    "name": "栄町",
+    "prefecture": "千葉県",
+    "populationNote": "印旛郡・北総エリア（約2万人）",
+    "officialWastePortal": "https://www.town.sakae.chiba.jp/page/dir000018.html",
+    "department": "栄町経済環境課／粗大ごみ申込窓口",
+    "phone": "0476-80-1153（粗大ごみ申込）／0476-33-7713（経済環境課）",
+    "selfDropoff": {
+      "available": false,
+      "facilityName": "粗大ごみ・不燃ごみの自己搬入は停止中（施設火災影響等）",
+      "addressNote": "戸別収集（0476-80-1153）を利用",
+      "reservationNote": "平日9:00〜17:00に電話予約",
+      "feeNote": "戸別収集手数料は公式案内で要確認"
+    }
+  },
+  {
+    "slug": "kozaki",
+    "name": "神崎町",
+    "prefecture": "千葉県",
+    "populationNote": "香取郡・香取エリア（約5,600人）",
+    "officialWastePortal": "https://www.town.kozaki.chiba.jp/kurashi/gomi/",
+    "department": "神崎町町民課／香取広域市町村圏事務組合",
+    "phone": "0478-72-2113（町）／0478-59-2148（伊地山クリーンセンター）",
+    "selfDropoff": {
+      "available": true,
+      "facilityName": "伊地山クリーンセンター（香取広域）",
+      "addressNote": "香取市伊地山665-2",
+      "reservationNote": "月〜土 8:45〜12:00 / 13:00〜16:30（町民課等で搬入申請書取得＋身分証必須）",
+      "feeNote": "10kgにつき200円"
+    }
+  },
+  {
+    "slug": "tako",
+    "name": "多古町",
+    "prefecture": "千葉県",
+    "populationNote": "香取郡・香取エリア（約1.3万人）",
+    "officialWastePortal": "https://www.town.tako.chiba.jp/category/2-1-0-0-0.html",
+    "department": "多古町生活環境課／香取広域市町村圏事務組合",
+    "phone": "0476-76-5406（町）／0478-59-2148（伊地山クリーンセンター）",
+    "selfDropoff": {
+      "available": true,
+      "facilityName": "伊地山クリーンセンター／長岡不燃物処理場（香取広域）",
+      "addressNote": "香取市伊地山665-2 / 香取市長岡1539",
+      "reservationNote": "月〜土 8:45〜16:30（家庭ごみ搬入申請書＋身分証必須）",
+      "feeNote": "10kgにつき200円"
+    }
+  },
+  {
+    "slug": "tonosho",
+    "name": "東庄町",
+    "prefecture": "千葉県",
+    "populationNote": "香取郡・香取エリア（約1.3万人）",
+    "officialWastePortal": "https://www.town.tohnosho.chiba.jp/kurashi/gomi/",
+    "department": "東庄町町民課／香取広域市町村圏事務組合",
+    "phone": "0478-86-6072（町）／0478-59-2148（伊地山クリーンセンター）",
+    "selfDropoff": {
+      "available": true,
+      "facilityName": "伊地山クリーンセンター／長岡不燃物処理場（香取広域）",
+      "addressNote": "香取市伊地山665-2 / 香取市長岡1539",
+      "reservationNote": "月〜土 8:45〜16:30（ごみ搬入申請書＋身分証必須）",
+      "feeNote": "10kgにつき200円"
+    }
+  },
+  {
+    "slug": "kujukuri",
+    "name": "九十九里町",
+    "prefecture": "千葉県",
+    "populationNote": "山武郡・九十九里エリア（約1.4万人）",
+    "officialWastePortal": "https://www.town.kujukuri.chiba.jp/category/2-1-0-0-0.html",
+    "department": "東金市外三市町清掃組合 環境クリーンセンター",
+    "phone": "0475-55-9141（廃棄物受付係）",
+    "selfDropoff": {
+      "available": true,
+      "facilityName": "東金市外三市町清掃組合 環境クリーンセンター",
+      "addressNote": "東金市三ヶ尻340",
+      "reservationNote": "事前電話予約（0475-55-9141・月〜金 8:30〜16:40、土午前・本人確認書類必須）",
+      "feeNote": "10kgあたり130円（税別）"
+    }
+  },
+  {
+    "slug": "shibayama",
+    "name": "芝山町",
+    "prefecture": "千葉県",
+    "populationNote": "山武郡・北総エリア（約6,700人）",
+    "officialWastePortal": "https://www.town.shibayama.lg.jp/category/2-2-0-0-0.html",
+    "department": "山武郡市環境衛生組合",
+    "phone": "0479-86-3516",
+    "selfDropoff": {
+      "available": true,
+      "facilityName": "山武郡市環境衛生組合 ごみ処理施設",
+      "addressNote": "山武市松尾町金尾1149-1",
+      "reservationNote": "前日までに電話またはネット予約必須（第2日曜午前も可）",
+      "feeNote": "10kgあたり100円（10kg未満も100円）"
+    }
+  },
+  {
+    "slug": "yokoshibahikari",
+    "name": "横芝光町",
+    "prefecture": "千葉県",
+    "populationNote": "山武郡・九十九里エリア（約2.2万人）",
+    "officialWastePortal": "https://www.town.yokoshibahikari.chiba.jp/soshiki/7/",
+    "department": "山武郡市環境衛生組合",
+    "phone": "0479-86-3516",
+    "selfDropoff": {
+      "available": true,
+      "facilityName": "山武郡市環境衛生組合 ごみ処理施設",
+      "addressNote": "山武市松尾町金尾1149-1",
+      "reservationNote": "前日までに電話またはネット予約必須（第2日曜午前も可）",
+      "feeNote": "10kgあたり100円（10kg未満も100円）"
+    }
+  },
+  {
+    "slug": "ichinomiya",
+    "name": "一宮町",
+    "prefecture": "千葉県",
+    "populationNote": "長生郡・九十九里エリア（約1.1万人）",
+    "officialWastePortal": "https://www.town.ichinomiya.chiba.jp/kurashi/gomi/",
+    "department": "長生郡市広域市町村圏組合 環境衛生課",
+    "phone": "0475-23-4944",
+    "selfDropoff": {
+      "available": true,
+      "facilityName": "長生郡市広域市町村圏組合 環境衛生センター",
+      "addressNote": "茂原市下永吉2101",
+      "reservationNote": "平日 8:30〜11:45/13:00〜16:00、土曜・祝日 8:30〜11:45",
+      "feeNote": "20kgあたり478円（税込）"
+    }
+  },
+  {
+    "slug": "mutsuzawa",
+    "name": "睦沢町",
+    "prefecture": "千葉県",
+    "populationNote": "長生郡・長生エリア（約6,500人）",
+    "officialWastePortal": "https://www.town.mutsuzawa.chiba.jp/kurashi/gomi/",
+    "department": "長生郡市広域市町村圏組合 環境衛生課",
+    "phone": "0475-23-4944",
+    "selfDropoff": {
+      "available": true,
+      "facilityName": "長生郡市広域市町村圏組合 環境衛生センター",
+      "addressNote": "茂原市下永吉2101",
+      "reservationNote": "平日 8:30〜11:45/13:00〜16:00、土曜・祝日 8:30〜11:45",
+      "feeNote": "20kgあたり478円（税込）"
+    }
+  },
+  {
+    "slug": "chosei",
+    "name": "長生村",
+    "prefecture": "千葉県",
+    "populationNote": "長生郡・千葉県唯一の村（約1.3万人）",
+    "officialWastePortal": "https://www.vill.chosei.chiba.jp/kurashi/gomi/",
+    "department": "長生村下水環境課／長生郡市広域市町村圏組合",
+    "phone": "0475-32-2494（村）／0475-23-4944（組合）",
+    "selfDropoff": {
+      "available": true,
+      "facilityName": "長生郡市広域市町村圏組合 環境衛生センター",
+      "addressNote": "茂原市下永吉2101",
+      "reservationNote": "平日 8:30〜11:45/13:00〜16:00、土曜・祝日 8:30〜11:45",
+      "feeNote": "20kgあたり478円（税込）"
+    }
+  },
+  {
+    "slug": "shirako",
+    "name": "白子町",
+    "prefecture": "千葉県",
+    "populationNote": "長生郡・九十九里エリア（約1万人）",
+    "officialWastePortal": "https://www.town.shirako.lg.jp/category/2-1-0-0-0.html",
+    "department": "長生郡市広域市町村圏組合 環境衛生課",
+    "phone": "0475-23-4944",
+    "selfDropoff": {
+      "available": true,
+      "facilityName": "長生郡市広域市町村圏組合 環境衛生センター",
+      "addressNote": "茂原市下永吉2101",
+      "reservationNote": "平日 8:30〜11:45/13:00〜16:00、土曜・祝日 8:30〜11:45",
+      "feeNote": "20kgあたり478円（税込）"
+    }
+  },
+  {
+    "slug": "nagara",
+    "name": "長柄町",
+    "prefecture": "千葉県",
+    "populationNote": "長生郡・長生エリア（約6,500人）",
+    "officialWastePortal": "https://www.town.nagara.chiba.jp/soshiki/2/",
+    "department": "長生郡市広域市町村圏組合 環境衛生課",
+    "phone": "0475-23-4944",
+    "selfDropoff": {
+      "available": true,
+      "facilityName": "長生郡市広域市町村圏組合 環境衛生センター",
+      "addressNote": "茂原市下永吉2101",
+      "reservationNote": "平日 8:30〜11:45/13:00〜16:00、土曜・祝日 8:30〜11:45",
+      "feeNote": "20kgあたり478円（税込）"
+    }
+  },
+  {
+    "slug": "chonan",
+    "name": "長南町",
+    "prefecture": "千葉県",
+    "populationNote": "長生郡・長生エリア（約6,900人）",
+    "officialWastePortal": "https://www.town.chonan.chiba.jp/kurashi/gomi/",
+    "department": "長生郡市広域市町村圏組合 環境衛生課",
+    "phone": "0475-23-4944",
+    "selfDropoff": {
+      "available": true,
+      "facilityName": "長生郡市広域市町村圏組合 環境衛生センター",
+      "addressNote": "茂原市下永吉2101",
+      "reservationNote": "平日 8:30〜11:45/13:00〜16:00、土曜・祝日 8:30〜11:45",
+      "feeNote": "20kgあたり478円（税込）"
+    }
+  },
+  {
+    "slug": "otaki",
+    "name": "大多喜町",
+    "prefecture": "千葉県",
+    "populationNote": "夷隅郡・夷隅エリア（約8,500人）",
+    "officialWastePortal": "https://www.town.otaki.chiba.jp/kurashi/gomi/",
+    "department": "大多喜町生活環境課・環境センター",
+    "phone": "0470-83-0331",
+    "selfDropoff": {
+      "available": true,
+      "facilityName": "大多喜町環境センター",
+      "addressNote": "夷隅郡大多喜町弥喜用562",
+      "reservationNote": "平日 9:00〜16:30・毎月第2日曜",
+      "feeNote": "指定袋外は1kgあたり20円（大型家具は木・金属等の分別解体が必要）"
+    }
+  },
+  {
+    "slug": "onjuku",
+    "name": "御宿町",
+    "prefecture": "千葉県",
+    "populationNote": "夷隅郡・外房エリア（約6,500人）",
+    "officialWastePortal": "https://www.town.onjuku.chiba.jp/sub2/2/4/",
+    "department": "御宿町清掃センター・建設環境課",
+    "phone": "0470-68-4613（清掃センター）／0470-68-6694（建設環境課）",
+    "selfDropoff": {
+      "available": true,
+      "facilityName": "御宿町清掃センター",
+      "addressNote": "夷隅郡御宿町久保1041",
+      "reservationNote": "平日 8:30〜12:00/13:00〜16:00、第3日曜（7・8月除く）8:30〜11:00",
+      "feeNote": "1kgあたり90円（施設計量）"
+    }
+  },
+  {
+    "slug": "kyonan",
+    "name": "鋸南町",
+    "prefecture": "千葉県",
+    "populationNote": "安房郡・内房エリア（約6,800人）",
+    "officialWastePortal": "https://www.town.kyonan.chiba.jp/soshiki/3/",
+    "department": "鋸南地区環境衛生組合（大谷クリーンセンター）",
+    "phone": "0470-57-2646",
+    "selfDropoff": {
+      "available": true,
+      "facilityName": "大谷クリーンセンター（鋸南地区環境衛生組合）",
+      "addressNote": "南房総市検儀谷260",
+      "reservationNote": "平日 8:30〜12:00/13:00〜16:00、第2日曜 8:30〜11:30",
+      "feeNote": "100kgまで10kgにつき52円、100kg超は10kgにつき157円（戸別収集は1点576円）"
+    }
   }
 ]
