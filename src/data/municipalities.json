@@ -1101,5 +1101,101 @@
       "reservationNote": "予約不要（月〜金 8:30〜11:30 / 13:00〜16:00・土日祝休・公式LINEで混雑状況確認可）",
       "feeNote": "一般家庭ごみ50kg以下無料・超過10kgにつき50円（粗大ごみは個別料金・戸別の半額程度になる場合あり）"
     }
+  },
+  {
+    "slug": "asaka",
+    "name": "朝霞市",
+    "prefecture": "埼玉県",
+    "populationNote": "県南西エリア（約14万人）",
+    "officialWastePortal": "https://www.city.asaka.lg.jp/soshiki/21/",
+    "department": "朝霞市クリーンセンター",
+    "phone": "048-456-1593（クリーンセンター）／048-458-1322（粗大ごみ戸別）",
+    "selfDropoff": {
+      "available": true,
+      "facilityName": "朝霞市クリーンセンター",
+      "addressNote": "朝霞市大字浜崎390-45",
+      "reservationNote": "平日（9:00〜15:45）は予約不要、土曜は要電話予約（048-456-1593・先着順・要本人確認書類）",
+      "feeNote": "20kgまで無料、超過は10kgあたり60円"
+    }
+  },
+  {
+    "slug": "toda",
+    "name": "戸田市",
+    "prefecture": "埼玉県",
+    "populationNote": "県南エリア（約14万人）",
+    "officialWastePortal": "https://www.city.toda.saitama.jp/soshiki/221/",
+    "department": "戸田市環境課",
+    "phone": "048-441-1800（代表・環境課）",
+    "selfDropoff": {
+      "available": false,
+      "facilityName": "蕨戸田衛生センターへの直接持ち込みは原則不可",
+      "addressNote": "粗大ごみはLINEまたは専用電話での戸別収集のみ",
+      "reservationNote": "戸田市LINE公式アカウントまたは粗大ごみ専用電話で事前予約",
+      "feeNote": "戸別収集（粗大ごみ処理券制・要事前確認）"
+    }
+  },
+  {
+    "slug": "fukaya",
+    "name": "深谷市",
+    "prefecture": "埼玉県",
+    "populationNote": "県北エリア（約14万人）",
+    "officialWastePortal": "https://www.city.fukaya.saitama.jp/soshiki/shiminseikatsu/kankyo/tanto/gomi/",
+    "department": "深谷市環境衛生課・深谷清掃センター",
+    "phone": "048-578-7332（環境衛生課）／048-571-0799（深谷清掃センター）",
+    "selfDropoff": {
+      "available": true,
+      "facilityName": "深谷清掃センター（可燃系は熊谷衛生センター・江南清掃センターも可）",
+      "addressNote": "深谷市樫合750番地",
+      "reservationNote": "月〜金・祝日 8:30〜16:00（土日・年末年始休）",
+      "feeNote": "家庭ごみ50kgまで無料、50kg超過は10kgにつき10円"
+    }
+  },
+  {
+    "slug": "sayama",
+    "name": "狭山市",
+    "prefecture": "埼玉県",
+    "populationNote": "県西エリア（約15万人）",
+    "officialWastePortal": "https://www.city.sayama.saitama.jp/kurashi/gomi/",
+    "department": "狭山市奥富環境センター",
+    "phone": "04-2953-2831",
+    "selfDropoff": {
+      "available": true,
+      "facilityName": "奥富環境センター",
+      "addressNote": "狭山市大字上奥富897-1",
+      "reservationNote": "予約不要（月〜金 8:30〜11:30 / 13:00〜15:30、土 8:30〜11:30・日祝休）",
+      "feeNote": "家庭ごみ50kg未満無料、50kg以上は10kgにつき90円"
+    }
+  },
+  {
+    "slug": "fujimi",
+    "name": "富士見市",
+    "prefecture": "埼玉県",
+    "populationNote": "県南西エリア（約11万人）",
+    "officialWastePortal": "https://www.city.fujimi.saitama.jp/kurashi/gomi/",
+    "department": "富士見市粗大ごみ受付センター・富士見環境センター",
+    "phone": "0570-001-530（粗大ごみ受付センター）",
+    "selfDropoff": {
+      "available": true,
+      "facilityName": "富士見環境センター",
+      "addressNote": "富士見市大字勝瀬480",
+      "reservationNote": "要事前予約（0570-001-530・搬入日の1週間前から予約可・土曜は先着20件まで）",
+      "feeNote": "粗大ごみ20kgあたり250円（可燃・不燃ごみ等は無料の場合あり）"
+    }
+  },
+  {
+    "slug": "misato",
+    "name": "三郷市",
+    "prefecture": "埼玉県",
+    "populationNote": "県東エリア（約14万人）",
+    "officialWastePortal": "https://www.city.misato.lg.jp/soshiki/shiminseikatsu/cleanlife/",
+    "department": "三郷市役所クリーンライフ課",
+    "phone": "048-930-7718（クリーンライフ課）／0120-80-5383（戸別収集予約）",
+    "selfDropoff": {
+      "available": true,
+      "facilityName": "三郷市不燃物処理場（粗大ごみ受付センター）",
+      "addressNote": "三郷市幸房1314",
+      "reservationNote": "平日（9:00〜12:00 / 13:00〜15:00）原則予約不要、土日開場日は要予約（0120-53-7489・本人確認書類必須）",
+      "feeNote": "総重量10kgにつき200円（現金払い）"
+    }
   }
 ]

@@ -29657,5 +29657,1565 @@
     "officialSummary": "入間市では「傘・衣装ケース・照明器具・鏡」を自治体の粗大ごみ（戸別収集または処理施設への自己搬入）や該当分別区分で処分できます。",
     "exceptions": [],
     "officialNote": "詳細な手数料・搬入条件は入間市公式ページ（04-2934-5546）で要事前確認。"
+  },
+  {
+    "id": "asaka__gardening-soil",
+    "municipalitySlug": "asaka",
+    "itemSlug": "gardening-soil",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": false,
+    "statusLabel": "市では収集・持込不可（処理困難物）",
+    "officialSummary": "朝霞市では「園芸用の土・砂」は処理困難物に指定されており、集積所や処理施設への持ち込みでは処分できません。購入店（ホームセンター等）の引き取りや専門業者へご相談ください。",
+    "exceptions": [],
+    "officialNote": "朝霞市公式サイトのごみ分別案内をご確認ください。"
+  },
+  {
+    "id": "asaka__home-appliances-4",
+    "municipalitySlug": "asaka",
+    "itemSlug": "home-appliances-4",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": false,
+    "statusLabel": "市では収集不可（家電リサイクル法対象）",
+    "officialSummary": "朝霞市では「大型家電（テレビ・冷蔵庫・洗濯機・エアコン／家電4品目）」は原則として通常の集積所や粗大ごみ収集の対象外（または法制度・専用回収ルート対象）です。購入・買替店舗への引き取り依頼、または郵便局でリサイクル券購入し指定引取場所へ持ち込みをご利用ください。",
+    "exceptions": [],
+    "officialNote": "朝霞市公式案内（朝霞市クリーンセンター）で最新条件をご確認ください。"
+  },
+  {
+    "id": "asaka__batteries-spray-fluorescent",
+    "municipalitySlug": "asaka",
+    "itemSlug": "batteries-spray-fluorescent",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": true,
+    "statusLabel": "朝霞市の粗大ごみ・分別ルールで収集可",
+    "officialSummary": "朝霞市では「乾電池・スプレー缶・蛍光灯」を自治体の粗大ごみ（戸別収集や処理施設への自己搬入）等の公式ルールに従って処分できます。",
+    "exceptions": [],
+    "officialNote": "詳細な手数料・収集日は朝霞市公式ページ（048-456-1593（クリーンセンター）／048-458-1322（粗大ごみ戸別））で要事前確認。"
+  },
+  {
+    "id": "asaka__small-appliances",
+    "municipalitySlug": "asaka",
+    "itemSlug": "small-appliances",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": true,
+    "statusLabel": "朝霞市の粗大ごみ・分別ルールで収集可",
+    "officialSummary": "朝霞市では「小型・中型家電（電子レンジ・炊飯器・掃除機など）」を自治体の粗大ごみ（戸別収集や処理施設への自己搬入）等の公式ルールに従って処分できます。",
+    "exceptions": [],
+    "officialNote": "詳細な手数料・収集日は朝霞市公式ページ（048-456-1593（クリーンセンター）／048-458-1322（粗大ごみ戸別））で要事前確認。"
+  },
+  {
+    "id": "asaka__bicycle",
+    "municipalitySlug": "asaka",
+    "itemSlug": "bicycle",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": true,
+    "statusLabel": "朝霞市の粗大ごみ・分別ルールで収集可",
+    "officialSummary": "朝霞市では「自転車（電動アシスト含む）」を自治体の粗大ごみ（戸別収集や処理施設への自己搬入）等の公式ルールに従って処分できます。",
+    "exceptions": [],
+    "officialNote": "詳細な手数料・収集日は朝霞市公式ページ（048-456-1593（クリーンセンター）／048-458-1322（粗大ごみ戸別））で要事前確認。"
+  },
+  {
+    "id": "asaka__car-battery",
+    "municipalitySlug": "asaka",
+    "itemSlug": "car-battery",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": false,
+    "statusLabel": "市では収集・持込不可（販売店・カー用品店へ）",
+    "officialSummary": "朝霞市では自動車用・バイク用バッテリーは処理困難物のため収集・施設受入を行っていません。購入店・カー用品店・ガソリンスタンド等へ引き取りを依頼してください。",
+    "exceptions": [],
+    "officialNote": "一般ごみ・粗大ごみには出せません。"
+  },
+  {
+    "id": "asaka__fire-extinguisher",
+    "municipalitySlug": "asaka",
+    "itemSlug": "fire-extinguisher",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": false,
+    "statusLabel": "市では収集・持込不可（消火器リサイクル窓口へ）",
+    "officialSummary": "朝霞市では消火器は処理困難物のため収集・環境センター受入を行っていません。消火器リサイクル推進センター（03-5829-6773）や特定窓口・指定引取場所をご利用ください。",
+    "exceptions": [],
+    "officialNote": "リサイクルシール購入・貼付が必要になる場合があります。"
+  },
+  {
+    "id": "asaka__spring-mattress",
+    "municipalitySlug": "asaka",
+    "itemSlug": "spring-mattress",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": true,
+    "statusLabel": "朝霞市の粗大ごみ・分別ルールで収集可",
+    "officialSummary": "朝霞市では「スプリング入りマットレス」を自治体の粗大ごみ（戸別収集や処理施設への自己搬入）等の公式ルールに従って処分できます。",
+    "exceptions": [],
+    "officialNote": "詳細な手数料・収集日は朝霞市公式ページ（048-456-1593（クリーンセンター）／048-458-1322（粗大ごみ戸別））で要事前確認。"
+  },
+  {
+    "id": "asaka__fireproof-safe",
+    "municipalitySlug": "asaka",
+    "itemSlug": "fireproof-safe",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": false,
+    "statusLabel": "市では収集・持込不可（販売店・専門回収業者へ）",
+    "officialSummary": "朝霞市では「耐火金庫」は原則として通常の集積所や粗大ごみ収集の対象外（または法制度・専用回収ルート対象）です。金庫専門業者または重量物対応の不用品回収業者をご利用ください。",
+    "exceptions": [],
+    "officialNote": "朝霞市公式案内（朝霞市クリーンセンター）で最新条件をご確認ください。"
+  },
+  {
+    "id": "asaka__tires",
+    "municipalitySlug": "asaka",
+    "itemSlug": "tires",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": false,
+    "statusLabel": "市では収集・持込不可（販売店・専門業者へ）",
+    "officialSummary": "朝霞市では「タイヤ（ホイール付き含む）」は原則として通常の集積所や粗大ごみ収集の対象外（または法制度・専用回収ルート対象）です。カー用品店・ガソリンスタンド（有料処分）またはタイヤ買取をご利用ください。",
+    "exceptions": [],
+    "officialNote": "朝霞市公式案内（朝霞市クリーンセンター）で最新条件をご確認ください。"
+  },
+  {
+    "id": "asaka__motorcycle",
+    "municipalitySlug": "asaka",
+    "itemSlug": "motorcycle",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": false,
+    "statusLabel": "市では収集・持込不可（廃棄二輪車取扱店へ）",
+    "officialSummary": "朝霞市では「バイク・原付」は原則として通常の集積所や粗大ごみ収集の対象外（または法制度・専用回収ルート対象）です。二輪車リサイクル指定引取場所への持ち込み、またはバイク出張買取・無料回収をご利用ください。",
+    "exceptions": [],
+    "officialNote": "朝霞市公式案内（朝霞市クリーンセンター）で最新条件をご確認ください。"
+  },
+  {
+    "id": "asaka__pc-small-appliances",
+    "municipalitySlug": "asaka",
+    "itemSlug": "pc-small-appliances",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": false,
+    "statusLabel": "小型家電回収／メーカー・宅配回収（リネット等）",
+    "officialSummary": "朝霞市では「パソコン・小型家電」は原則として通常の集積所や粗大ごみ収集の対象外（または法制度・専用回収ルート対象）です。認定事業者（リネットジャパン等）の宅配無料回収または自治体回収ボックスをご利用ください。",
+    "exceptions": [],
+    "officialNote": "朝霞市公式案内（朝霞市クリーンセンター）で最新条件をご確認ください。"
+  },
+  {
+    "id": "asaka__piano",
+    "municipalitySlug": "asaka",
+    "itemSlug": "piano",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": false,
+    "statusLabel": "市では収集・持込不可（専門買取・引取業者へ）",
+    "officialSummary": "朝霞市では「ピアノ・電子ピアノ」は原則として通常の集積所や粗大ごみ収集の対象外（または法制度・専用回収ルート対象）です。ピアノ専門買取業者への査定依頼（電子ピアノは一部自治体で粗大ごみ可）をご利用ください。",
+    "exceptions": [],
+    "officialNote": "朝霞市公式案内（朝霞市クリーンセンター）で最新条件をご確認ください。"
+  },
+  {
+    "id": "asaka__futon-carpet",
+    "municipalitySlug": "asaka",
+    "itemSlug": "futon-carpet",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": true,
+    "statusLabel": "朝霞市の粗大ごみ・分別ルールで収集可",
+    "officialSummary": "朝霞市では「布団・毛布・カーペット」を自治体の粗大ごみ（戸別収集や処理施設への自己搬入）等の公式ルールに従って処分できます。",
+    "exceptions": [],
+    "officialNote": "詳細な手数料・収集日は朝霞市公式ページ（048-456-1593（クリーンセンター）／048-458-1322（粗大ごみ戸別））で要事前確認。"
+  },
+  {
+    "id": "asaka__blocks-bricks",
+    "municipalitySlug": "asaka",
+    "itemSlug": "blocks-bricks",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": false,
+    "statusLabel": "市では収集・持込不可（処理困難物）",
+    "officialSummary": "朝霞市では「ブロック・レンガ・石」は処理困難物に指定されており、集積所や処理施設への持ち込みでは処分できません。購入店（ホームセンター等）の引き取りや専門業者へご相談ください。",
+    "exceptions": [],
+    "officialNote": "朝霞市公式サイトのごみ分別案内をご確認ください。"
+  },
+  {
+    "id": "asaka__mobile-battery",
+    "municipalitySlug": "asaka",
+    "itemSlug": "mobile-battery",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": false,
+    "statusLabel": "協力店回収ボックス・市指定拠点等（要事前確認）",
+    "officialSummary": "朝霞市ではモバイルバッテリー・リチウムイオン電池等は火災原因となるため通常の集積所ごみには混ぜられません。家電量販店等のJBRC回収協力店や市の拠点回収案内をご利用ください。",
+    "exceptions": [
+      "膨張・変形したものは回収ボックスに入れず、市の担当窓口へご相談ください。"
+    ],
+    "officialNote": "朝霞市公式案内で最新の回収場所をご確認ください。"
+  },
+  {
+    "id": "asaka__stove-heater-konro",
+    "municipalitySlug": "asaka",
+    "itemSlug": "stove-heater-konro",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": true,
+    "statusLabel": "朝霞市の粗大ごみ・分別ルールで収集可",
+    "officialSummary": "朝霞市では「石油ストーブ・ファンヒーター・ガスコンロ」を自治体の粗大ごみ（戸別収集や処理施設への自己搬入）等の公式ルールに従って処分できます。",
+    "exceptions": [
+      "石油ストーブ・ファンヒーターは必ず灯油と乾電池を完全に抜いて出してください。"
+    ],
+    "officialNote": "詳細な手数料・収集日は朝霞市公式ページ（048-456-1593（クリーンセンター）／048-458-1322（粗大ごみ戸別））で要事前確認。"
+  },
+  {
+    "id": "asaka__large-furniture",
+    "municipalitySlug": "asaka",
+    "itemSlug": "large-furniture",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": true,
+    "statusLabel": "朝霞市の粗大ごみ・分別ルールで収集可",
+    "officialSummary": "朝霞市では「ソファ・タンス・ベッドフレーム（大型家具）」を自治体の粗大ごみ（戸別収集や処理施設への自己搬入）等の公式ルールに従って処分できます。",
+    "exceptions": [],
+    "officialNote": "詳細な手数料・収集日は朝霞市公式ページ（048-456-1593（クリーンセンター）／048-458-1322（粗大ごみ戸別））で要事前確認。"
+  },
+  {
+    "id": "asaka__suitcase",
+    "municipalitySlug": "asaka",
+    "itemSlug": "suitcase",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": true,
+    "statusLabel": "朝霞市の粗大ごみ・分別ルールで収集可",
+    "officialSummary": "朝霞市では「スーツケース・キャリーバッグ」を自治体の粗大ごみ（戸別収集や処理施設への自己搬入）等の公式ルールに従って処分できます。",
+    "exceptions": [],
+    "officialNote": "詳細な手数料・収集日は朝霞市公式ページ（048-456-1593（クリーンセンター）／048-458-1322（粗大ごみ戸別））で要事前確認。"
+  },
+  {
+    "id": "asaka__kerosene-paint-oil",
+    "municipalitySlug": "asaka",
+    "itemSlug": "kerosene-paint-oil",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": false,
+    "statusLabel": "灯油・塗料は市で収集不可（廃食用油は要確認）",
+    "officialSummary": "朝霞市では「灯油・ペンキ（塗料）・廃油」は原則として通常の集積所や粗大ごみ収集の対象外（または法制度・専用回収ルート対象）です。灯油・エンジンオイルはガソリンスタンドや販売店へ相談（塗料は固化・乾燥の自治体ルール要確認）をご利用ください。",
+    "exceptions": [],
+    "officialNote": "朝霞市公式案内（朝霞市クリーンセンター）で最新条件をご確認ください。"
+  },
+  {
+    "id": "asaka__childseat-stroller",
+    "municipalitySlug": "asaka",
+    "itemSlug": "childseat-stroller",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": true,
+    "statusLabel": "朝霞市の粗大ごみ・分別ルールで収集可",
+    "officialSummary": "朝霞市では「チャイルドシート・ベビーカー」を自治体の粗大ごみ（戸別収集や処理施設への自己搬入）等の公式ルールに従って処分できます。",
+    "exceptions": [],
+    "officialNote": "詳細な手数料・収集日は朝霞市公式ページ（048-456-1593（クリーンセンター）／048-458-1322（粗大ごみ戸別））で要事前確認。"
+  },
+  {
+    "id": "asaka__kitchen-metal",
+    "municipalitySlug": "asaka",
+    "itemSlug": "kitchen-metal",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": true,
+    "statusLabel": "不燃ごみ（50cm未満）／粗大ごみ（50cm以上）",
+    "officialSummary": "朝霞市では一辺50cm未満のフライパン・鍋等は「不燃ごみ」、50cm以上の大型品は「粗大ごみ」となります。",
+    "exceptions": [
+      "包丁等の刃物は刃先を厚紙や新聞紙で包み、「包丁」「キケン」等と表示して安全に出してください。"
+    ],
+    "officialNote": "朝霞市公式ごみ分別ガイドで収集曜日・指定袋をご確認ください。"
+  },
+  {
+    "id": "asaka__daily-goods",
+    "municipalitySlug": "asaka",
+    "itemSlug": "daily-goods",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": true,
+    "statusLabel": "傘は50cm以上でも燃やせないごみ／その他は50cm基準",
+    "officialSummary": "朝霞市では一辺50cm以上の衣装ケース・鏡・照明器具等は粗大ごみ（戸別またはクリーンセンター自己搬入）ですが、傘は50cm以上であっても「燃やせないごみ」として集積所に出せる特例があります。",
+    "exceptions": [
+      "照明器具の蛍光管・電球は外してそれぞれの分別区分で出してください。"
+    ],
+    "officialNote": "朝霞市クリーンセンターへの平日持込は予約不要です。"
+  },
+  {
+    "id": "toda__gardening-soil",
+    "municipalitySlug": "toda",
+    "itemSlug": "gardening-soil",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": false,
+    "statusLabel": "市では収集・持込不可（処理困難物）",
+    "officialSummary": "戸田市では「園芸用の土・砂」は処理困難物に指定されており、集積所や処理施設への持ち込みでは処分できません。購入店（ホームセンター等）の引き取りや専門業者へご相談ください。",
+    "exceptions": [],
+    "officialNote": "戸田市公式サイトのごみ分別案内をご確認ください。"
+  },
+  {
+    "id": "toda__home-appliances-4",
+    "municipalitySlug": "toda",
+    "itemSlug": "home-appliances-4",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": false,
+    "statusLabel": "市では収集不可（家電リサイクル法対象）",
+    "officialSummary": "戸田市では「大型家電（テレビ・冷蔵庫・洗濯機・エアコン／家電4品目）」は原則として通常の集積所や粗大ごみ収集の対象外（または法制度・専用回収ルート対象）です。購入・買替店舗への引き取り依頼、または郵便局でリサイクル券購入し指定引取場所へ持ち込みをご利用ください。",
+    "exceptions": [],
+    "officialNote": "戸田市公式案内（戸田市環境課）で最新条件をご確認ください。"
+  },
+  {
+    "id": "toda__batteries-spray-fluorescent",
+    "municipalitySlug": "toda",
+    "itemSlug": "batteries-spray-fluorescent",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": true,
+    "statusLabel": "戸田市の粗大ごみ・分別ルールで収集可",
+    "officialSummary": "戸田市では「乾電池・スプレー缶・蛍光灯」を自治体の粗大ごみ（戸別収集や処理施設への自己搬入）等の公式ルールに従って処分できます。",
+    "exceptions": [],
+    "officialNote": "詳細な手数料・収集日は戸田市公式ページ（048-441-1800（代表・環境課））で要事前確認。"
+  },
+  {
+    "id": "toda__small-appliances",
+    "municipalitySlug": "toda",
+    "itemSlug": "small-appliances",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": true,
+    "statusLabel": "戸田市の粗大ごみ・分別ルールで収集可",
+    "officialSummary": "戸田市では「小型・中型家電（電子レンジ・炊飯器・掃除機など）」を自治体の粗大ごみ（戸別収集や処理施設への自己搬入）等の公式ルールに従って処分できます。",
+    "exceptions": [],
+    "officialNote": "詳細な手数料・収集日は戸田市公式ページ（048-441-1800（代表・環境課））で要事前確認。"
+  },
+  {
+    "id": "toda__bicycle",
+    "municipalitySlug": "toda",
+    "itemSlug": "bicycle",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": true,
+    "statusLabel": "戸田市の粗大ごみ・分別ルールで収集可",
+    "officialSummary": "戸田市では「自転車（電動アシスト含む）」を自治体の粗大ごみ（戸別収集や処理施設への自己搬入）等の公式ルールに従って処分できます。",
+    "exceptions": [],
+    "officialNote": "詳細な手数料・収集日は戸田市公式ページ（048-441-1800（代表・環境課））で要事前確認。"
+  },
+  {
+    "id": "toda__car-battery",
+    "municipalitySlug": "toda",
+    "itemSlug": "car-battery",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": true,
+    "statusLabel": "戸田市：家庭用に限り「赤色のカゴ」で収集可",
+    "officialSummary": "戸田市では家庭用の鉛蓄電池（バッテリー）について、もやさないごみの日に集積所の「赤色のカゴ」へ袋に入れずそのまま出すことができます。",
+    "exceptions": [
+      "事業用や不明な場合は戸田市環境課（048-441-1800）または販売店へご確認ください。"
+    ],
+    "officialNote": "端子ショートや液漏れに注意して運搬・排出してください。"
+  },
+  {
+    "id": "toda__fire-extinguisher",
+    "municipalitySlug": "toda",
+    "itemSlug": "fire-extinguisher",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": true,
+    "statusLabel": "戸田市：家庭用に限り「赤色のカゴ」で収集可",
+    "officialSummary": "戸田市では家庭用の消火器に限り、もやさないごみの日にごみ集積所にある「赤色のカゴ」へ袋に入れずそのまま出すことができます（中身が残っていても可・業務用等は不可）。",
+    "exceptions": [
+      "事業所・店舗等の業務用消火器は市では収集できないため、消火器リサイクル窓口へご依頼ください。"
+    ],
+    "officialNote": "戸田市公式サイトでも「家庭用の消火器・危険物」の最新ルールをご確認ください。"
+  },
+  {
+    "id": "toda__spring-mattress",
+    "municipalitySlug": "toda",
+    "itemSlug": "spring-mattress",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": true,
+    "statusLabel": "戸田市の粗大ごみ・分別ルールで収集可",
+    "officialSummary": "戸田市では「スプリング入りマットレス」を自治体の粗大ごみ（戸別収集や処理施設への自己搬入）等の公式ルールに従って処分できます。",
+    "exceptions": [],
+    "officialNote": "詳細な手数料・収集日は戸田市公式ページ（048-441-1800（代表・環境課））で要事前確認。"
+  },
+  {
+    "id": "toda__fireproof-safe",
+    "municipalitySlug": "toda",
+    "itemSlug": "fireproof-safe",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": false,
+    "statusLabel": "市では収集・持込不可（販売店・専門回収業者へ）",
+    "officialSummary": "戸田市では「耐火金庫」は原則として通常の集積所や粗大ごみ収集の対象外（または法制度・専用回収ルート対象）です。金庫専門業者または重量物対応の不用品回収業者をご利用ください。",
+    "exceptions": [],
+    "officialNote": "戸田市公式案内（戸田市環境課）で最新条件をご確認ください。"
+  },
+  {
+    "id": "toda__tires",
+    "municipalitySlug": "toda",
+    "itemSlug": "tires",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": false,
+    "statusLabel": "市では収集・持込不可（販売店・専門業者へ）",
+    "officialSummary": "戸田市では「タイヤ（ホイール付き含む）」は原則として通常の集積所や粗大ごみ収集の対象外（または法制度・専用回収ルート対象）です。カー用品店・ガソリンスタンド（有料処分）またはタイヤ買取をご利用ください。",
+    "exceptions": [],
+    "officialNote": "戸田市公式案内（戸田市環境課）で最新条件をご確認ください。"
+  },
+  {
+    "id": "toda__motorcycle",
+    "municipalitySlug": "toda",
+    "itemSlug": "motorcycle",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": false,
+    "statusLabel": "市では収集・持込不可（廃棄二輪車取扱店へ）",
+    "officialSummary": "戸田市では「バイク・原付」は原則として通常の集積所や粗大ごみ収集の対象外（または法制度・専用回収ルート対象）です。二輪車リサイクル指定引取場所への持ち込み、またはバイク出張買取・無料回収をご利用ください。",
+    "exceptions": [],
+    "officialNote": "戸田市公式案内（戸田市環境課）で最新条件をご確認ください。"
+  },
+  {
+    "id": "toda__pc-small-appliances",
+    "municipalitySlug": "toda",
+    "itemSlug": "pc-small-appliances",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": false,
+    "statusLabel": "小型家電回収／メーカー・宅配回収（リネット等）",
+    "officialSummary": "戸田市では「パソコン・小型家電」は原則として通常の集積所や粗大ごみ収集の対象外（または法制度・専用回収ルート対象）です。認定事業者（リネットジャパン等）の宅配無料回収または自治体回収ボックスをご利用ください。",
+    "exceptions": [],
+    "officialNote": "戸田市公式案内（戸田市環境課）で最新条件をご確認ください。"
+  },
+  {
+    "id": "toda__piano",
+    "municipalitySlug": "toda",
+    "itemSlug": "piano",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": false,
+    "statusLabel": "市では収集・持込不可（専門買取・引取業者へ）",
+    "officialSummary": "戸田市では「ピアノ・電子ピアノ」は原則として通常の集積所や粗大ごみ収集の対象外（または法制度・専用回収ルート対象）です。ピアノ専門買取業者への査定依頼（電子ピアノは一部自治体で粗大ごみ可）をご利用ください。",
+    "exceptions": [],
+    "officialNote": "戸田市公式案内（戸田市環境課）で最新条件をご確認ください。"
+  },
+  {
+    "id": "toda__futon-carpet",
+    "municipalitySlug": "toda",
+    "itemSlug": "futon-carpet",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": true,
+    "statusLabel": "戸田市の粗大ごみ・分別ルールで収集可",
+    "officialSummary": "戸田市では「布団・毛布・カーペット」を自治体の粗大ごみ（戸別収集や処理施設への自己搬入）等の公式ルールに従って処分できます。",
+    "exceptions": [],
+    "officialNote": "詳細な手数料・収集日は戸田市公式ページ（048-441-1800（代表・環境課））で要事前確認。"
+  },
+  {
+    "id": "toda__blocks-bricks",
+    "municipalitySlug": "toda",
+    "itemSlug": "blocks-bricks",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": false,
+    "statusLabel": "市では収集・持込不可（処理困難物）",
+    "officialSummary": "戸田市では「ブロック・レンガ・石」は処理困難物に指定されており、集積所や処理施設への持ち込みでは処分できません。購入店（ホームセンター等）の引き取りや専門業者へご相談ください。",
+    "exceptions": [],
+    "officialNote": "戸田市公式サイトのごみ分別案内をご確認ください。"
+  },
+  {
+    "id": "toda__mobile-battery",
+    "municipalitySlug": "toda",
+    "itemSlug": "mobile-battery",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": false,
+    "statusLabel": "協力店回収ボックス・市指定拠点等（要事前確認）",
+    "officialSummary": "戸田市ではモバイルバッテリー・リチウムイオン電池等は火災原因となるため通常の集積所ごみには混ぜられません。家電量販店等のJBRC回収協力店や市の拠点回収案内をご利用ください。",
+    "exceptions": [
+      "膨張・変形したものは回収ボックスに入れず、市の担当窓口へご相談ください。"
+    ],
+    "officialNote": "戸田市公式案内で最新の回収場所をご確認ください。"
+  },
+  {
+    "id": "toda__stove-heater-konro",
+    "municipalitySlug": "toda",
+    "itemSlug": "stove-heater-konro",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": true,
+    "statusLabel": "戸田市の粗大ごみ・分別ルールで収集可",
+    "officialSummary": "戸田市では「石油ストーブ・ファンヒーター・ガスコンロ」を自治体の粗大ごみ（戸別収集や処理施設への自己搬入）等の公式ルールに従って処分できます。",
+    "exceptions": [
+      "石油ストーブ・ファンヒーターは必ず灯油と乾電池を完全に抜いて出してください。"
+    ],
+    "officialNote": "詳細な手数料・収集日は戸田市公式ページ（048-441-1800（代表・環境課））で要事前確認。"
+  },
+  {
+    "id": "toda__large-furniture",
+    "municipalitySlug": "toda",
+    "itemSlug": "large-furniture",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": true,
+    "statusLabel": "戸田市の粗大ごみ・分別ルールで収集可",
+    "officialSummary": "戸田市では「ソファ・タンス・ベッドフレーム（大型家具）」を自治体の粗大ごみ（戸別収集や処理施設への自己搬入）等の公式ルールに従って処分できます。",
+    "exceptions": [],
+    "officialNote": "詳細な手数料・収集日は戸田市公式ページ（048-441-1800（代表・環境課））で要事前確認。"
+  },
+  {
+    "id": "toda__suitcase",
+    "municipalitySlug": "toda",
+    "itemSlug": "suitcase",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": true,
+    "statusLabel": "戸田市の粗大ごみ・分別ルールで収集可",
+    "officialSummary": "戸田市では「スーツケース・キャリーバッグ」を自治体の粗大ごみ（戸別収集や処理施設への自己搬入）等の公式ルールに従って処分できます。",
+    "exceptions": [],
+    "officialNote": "詳細な手数料・収集日は戸田市公式ページ（048-441-1800（代表・環境課））で要事前確認。"
+  },
+  {
+    "id": "toda__kerosene-paint-oil",
+    "municipalitySlug": "toda",
+    "itemSlug": "kerosene-paint-oil",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": false,
+    "statusLabel": "灯油・塗料は市で収集不可（廃食用油は要確認）",
+    "officialSummary": "戸田市では「灯油・ペンキ（塗料）・廃油」は原則として通常の集積所や粗大ごみ収集の対象外（または法制度・専用回収ルート対象）です。灯油・エンジンオイルはガソリンスタンドや販売店へ相談（塗料は固化・乾燥の自治体ルール要確認）をご利用ください。",
+    "exceptions": [],
+    "officialNote": "戸田市公式案内（戸田市環境課）で最新条件をご確認ください。"
+  },
+  {
+    "id": "toda__childseat-stroller",
+    "municipalitySlug": "toda",
+    "itemSlug": "childseat-stroller",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": true,
+    "statusLabel": "戸田市の粗大ごみ・分別ルールで収集可",
+    "officialSummary": "戸田市では「チャイルドシート・ベビーカー」を自治体の粗大ごみ（戸別収集や処理施設への自己搬入）等の公式ルールに従って処分できます。",
+    "exceptions": [],
+    "officialNote": "詳細な手数料・収集日は戸田市公式ページ（048-441-1800（代表・環境課））で要事前確認。"
+  },
+  {
+    "id": "toda__kitchen-metal",
+    "municipalitySlug": "toda",
+    "itemSlug": "kitchen-metal",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": true,
+    "statusLabel": "資源物「カン・金属類」青い大きいカゴ（40cm未満）",
+    "officialSummary": "戸田市では一辺40cm未満のフライパン・鍋等は軽く洗い、袋に入れず集積所の「青い大きいカゴ」へ出します（40cm以上は粗大ごみ、金属以外が過度に混ざるものはもやさないごみ）。",
+    "exceptions": [
+      "包丁等の刃物は刃先を厚紙や新聞紙で包み、「包丁」「キケン」等と表示して安全に出してください。"
+    ],
+    "officialNote": "戸田市公式ごみ分別ガイドで収集曜日・指定袋をご確認ください。"
+  },
+  {
+    "id": "toda__daily-goods",
+    "municipalitySlug": "toda",
+    "itemSlug": "daily-goods",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": true,
+    "statusLabel": "戸田市の粗大ごみ・分別ルールで収集可",
+    "officialSummary": "戸田市では「傘・衣装ケース・照明器具・鏡」を自治体の粗大ごみ（戸別収集や処理施設への自己搬入）等の公式ルールに従って処分できます。",
+    "exceptions": [],
+    "officialNote": "詳細な手数料・収集日は戸田市公式ページ（048-441-1800（代表・環境課））で要事前確認。"
+  },
+  {
+    "id": "fukaya__gardening-soil",
+    "municipalitySlug": "fukaya",
+    "itemSlug": "gardening-soil",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": false,
+    "statusLabel": "市では収集・持込不可（処理困難物）",
+    "officialSummary": "深谷市では「園芸用の土・砂」は処理困難物に指定されており、集積所や処理施設への持ち込みでは処分できません。購入店（ホームセンター等）の引き取りや専門業者へご相談ください。",
+    "exceptions": [],
+    "officialNote": "深谷市公式サイトのごみ分別案内をご確認ください。"
+  },
+  {
+    "id": "fukaya__home-appliances-4",
+    "municipalitySlug": "fukaya",
+    "itemSlug": "home-appliances-4",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": false,
+    "statusLabel": "市では収集不可（家電リサイクル法対象）",
+    "officialSummary": "深谷市では「大型家電（テレビ・冷蔵庫・洗濯機・エアコン／家電4品目）」は原則として通常の集積所や粗大ごみ収集の対象外（または法制度・専用回収ルート対象）です。購入・買替店舗への引き取り依頼、または郵便局でリサイクル券購入し指定引取場所へ持ち込みをご利用ください。",
+    "exceptions": [],
+    "officialNote": "深谷市公式案内（深谷市環境衛生課・深谷清掃センター）で最新条件をご確認ください。"
+  },
+  {
+    "id": "fukaya__batteries-spray-fluorescent",
+    "municipalitySlug": "fukaya",
+    "itemSlug": "batteries-spray-fluorescent",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": true,
+    "statusLabel": "深谷市の粗大ごみ・分別ルールで収集可",
+    "officialSummary": "深谷市では「乾電池・スプレー缶・蛍光灯」を自治体の粗大ごみ（戸別収集や処理施設への自己搬入）等の公式ルールに従って処分できます。",
+    "exceptions": [],
+    "officialNote": "詳細な手数料・収集日は深谷市公式ページ（048-578-7332（環境衛生課）／048-571-0799（深谷清掃センター））で要事前確認。"
+  },
+  {
+    "id": "fukaya__small-appliances",
+    "municipalitySlug": "fukaya",
+    "itemSlug": "small-appliances",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": true,
+    "statusLabel": "深谷市の粗大ごみ・分別ルールで収集可",
+    "officialSummary": "深谷市では「小型・中型家電（電子レンジ・炊飯器・掃除機など）」を自治体の粗大ごみ（戸別収集や処理施設への自己搬入）等の公式ルールに従って処分できます。",
+    "exceptions": [],
+    "officialNote": "詳細な手数料・収集日は深谷市公式ページ（048-578-7332（環境衛生課）／048-571-0799（深谷清掃センター））で要事前確認。"
+  },
+  {
+    "id": "fukaya__bicycle",
+    "municipalitySlug": "fukaya",
+    "itemSlug": "bicycle",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": true,
+    "statusLabel": "深谷市の粗大ごみ・分別ルールで収集可",
+    "officialSummary": "深谷市では「自転車（電動アシスト含む）」を自治体の粗大ごみ（戸別収集や処理施設への自己搬入）等の公式ルールに従って処分できます。",
+    "exceptions": [],
+    "officialNote": "詳細な手数料・収集日は深谷市公式ページ（048-578-7332（環境衛生課）／048-571-0799（深谷清掃センター））で要事前確認。"
+  },
+  {
+    "id": "fukaya__car-battery",
+    "municipalitySlug": "fukaya",
+    "itemSlug": "car-battery",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": false,
+    "statusLabel": "市では収集・持込不可（販売店・カー用品店へ）",
+    "officialSummary": "深谷市では自動車用・バイク用バッテリーは処理困難物のため収集・施設受入を行っていません。購入店・カー用品店・ガソリンスタンド等へ引き取りを依頼してください。",
+    "exceptions": [],
+    "officialNote": "一般ごみ・粗大ごみには出せません。"
+  },
+  {
+    "id": "fukaya__fire-extinguisher",
+    "municipalitySlug": "fukaya",
+    "itemSlug": "fire-extinguisher",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": false,
+    "statusLabel": "市では収集・持込不可（消火器リサイクル窓口へ）",
+    "officialSummary": "深谷市では消火器は処理困難物のため収集・環境センター受入を行っていません。消火器リサイクル推進センター（03-5829-6773）や特定窓口・指定引取場所をご利用ください。",
+    "exceptions": [],
+    "officialNote": "リサイクルシール購入・貼付が必要になる場合があります。"
+  },
+  {
+    "id": "fukaya__spring-mattress",
+    "municipalitySlug": "fukaya",
+    "itemSlug": "spring-mattress",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": true,
+    "statusLabel": "深谷市の粗大ごみ・分別ルールで収集可",
+    "officialSummary": "深谷市では「スプリング入りマットレス」を自治体の粗大ごみ（戸別収集や処理施設への自己搬入）等の公式ルールに従って処分できます。",
+    "exceptions": [],
+    "officialNote": "詳細な手数料・収集日は深谷市公式ページ（048-578-7332（環境衛生課）／048-571-0799（深谷清掃センター））で要事前確認。"
+  },
+  {
+    "id": "fukaya__fireproof-safe",
+    "municipalitySlug": "fukaya",
+    "itemSlug": "fireproof-safe",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": false,
+    "statusLabel": "市では収集・持込不可（販売店・専門回収業者へ）",
+    "officialSummary": "深谷市では「耐火金庫」は原則として通常の集積所や粗大ごみ収集の対象外（または法制度・専用回収ルート対象）です。金庫専門業者または重量物対応の不用品回収業者をご利用ください。",
+    "exceptions": [],
+    "officialNote": "深谷市公式案内（深谷市環境衛生課・深谷清掃センター）で最新条件をご確認ください。"
+  },
+  {
+    "id": "fukaya__tires",
+    "municipalitySlug": "fukaya",
+    "itemSlug": "tires",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": false,
+    "statusLabel": "市では収集・持込不可（販売店・専門業者へ）",
+    "officialSummary": "深谷市では「タイヤ（ホイール付き含む）」は原則として通常の集積所や粗大ごみ収集の対象外（または法制度・専用回収ルート対象）です。カー用品店・ガソリンスタンド（有料処分）またはタイヤ買取をご利用ください。",
+    "exceptions": [],
+    "officialNote": "深谷市公式案内（深谷市環境衛生課・深谷清掃センター）で最新条件をご確認ください。"
+  },
+  {
+    "id": "fukaya__motorcycle",
+    "municipalitySlug": "fukaya",
+    "itemSlug": "motorcycle",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": false,
+    "statusLabel": "市では収集・持込不可（廃棄二輪車取扱店へ）",
+    "officialSummary": "深谷市では「バイク・原付」は原則として通常の集積所や粗大ごみ収集の対象外（または法制度・専用回収ルート対象）です。二輪車リサイクル指定引取場所への持ち込み、またはバイク出張買取・無料回収をご利用ください。",
+    "exceptions": [],
+    "officialNote": "深谷市公式案内（深谷市環境衛生課・深谷清掃センター）で最新条件をご確認ください。"
+  },
+  {
+    "id": "fukaya__pc-small-appliances",
+    "municipalitySlug": "fukaya",
+    "itemSlug": "pc-small-appliances",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": false,
+    "statusLabel": "小型家電回収／メーカー・宅配回収（リネット等）",
+    "officialSummary": "深谷市では「パソコン・小型家電」は原則として通常の集積所や粗大ごみ収集の対象外（または法制度・専用回収ルート対象）です。認定事業者（リネットジャパン等）の宅配無料回収または自治体回収ボックスをご利用ください。",
+    "exceptions": [],
+    "officialNote": "深谷市公式案内（深谷市環境衛生課・深谷清掃センター）で最新条件をご確認ください。"
+  },
+  {
+    "id": "fukaya__piano",
+    "municipalitySlug": "fukaya",
+    "itemSlug": "piano",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": false,
+    "statusLabel": "市では収集・持込不可（専門買取・引取業者へ）",
+    "officialSummary": "深谷市では「ピアノ・電子ピアノ」は原則として通常の集積所や粗大ごみ収集の対象外（または法制度・専用回収ルート対象）です。ピアノ専門買取業者への査定依頼（電子ピアノは一部自治体で粗大ごみ可）をご利用ください。",
+    "exceptions": [],
+    "officialNote": "深谷市公式案内（深谷市環境衛生課・深谷清掃センター）で最新条件をご確認ください。"
+  },
+  {
+    "id": "fukaya__futon-carpet",
+    "municipalitySlug": "fukaya",
+    "itemSlug": "futon-carpet",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": true,
+    "statusLabel": "深谷市の粗大ごみ・分別ルールで収集可",
+    "officialSummary": "深谷市では「布団・毛布・カーペット」を自治体の粗大ごみ（戸別収集や処理施設への自己搬入）等の公式ルールに従って処分できます。",
+    "exceptions": [],
+    "officialNote": "詳細な手数料・収集日は深谷市公式ページ（048-578-7332（環境衛生課）／048-571-0799（深谷清掃センター））で要事前確認。"
+  },
+  {
+    "id": "fukaya__blocks-bricks",
+    "municipalitySlug": "fukaya",
+    "itemSlug": "blocks-bricks",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": false,
+    "statusLabel": "市では収集・持込不可（処理困難物）",
+    "officialSummary": "深谷市では「ブロック・レンガ・石」は処理困難物に指定されており、集積所や処理施設への持ち込みでは処分できません。購入店（ホームセンター等）の引き取りや専門業者へご相談ください。",
+    "exceptions": [],
+    "officialNote": "深谷市公式サイトのごみ分別案内をご確認ください。"
+  },
+  {
+    "id": "fukaya__mobile-battery",
+    "municipalitySlug": "fukaya",
+    "itemSlug": "mobile-battery",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": false,
+    "statusLabel": "協力店回収ボックス・市指定拠点等（要事前確認）",
+    "officialSummary": "深谷市ではモバイルバッテリー・リチウムイオン電池等は火災原因となるため通常の集積所ごみには混ぜられません。家電量販店等のJBRC回収協力店や市の拠点回収案内をご利用ください。",
+    "exceptions": [
+      "膨張・変形したものは回収ボックスに入れず、市の担当窓口へご相談ください。"
+    ],
+    "officialNote": "深谷市公式案内で最新の回収場所をご確認ください。"
+  },
+  {
+    "id": "fukaya__stove-heater-konro",
+    "municipalitySlug": "fukaya",
+    "itemSlug": "stove-heater-konro",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": true,
+    "statusLabel": "深谷市の粗大ごみ・分別ルールで収集可",
+    "officialSummary": "深谷市では「石油ストーブ・ファンヒーター・ガスコンロ」を自治体の粗大ごみ（戸別収集や処理施設への自己搬入）等の公式ルールに従って処分できます。",
+    "exceptions": [
+      "石油ストーブ・ファンヒーターは必ず灯油と乾電池を完全に抜いて出してください。"
+    ],
+    "officialNote": "詳細な手数料・収集日は深谷市公式ページ（048-578-7332（環境衛生課）／048-571-0799（深谷清掃センター））で要事前確認。"
+  },
+  {
+    "id": "fukaya__large-furniture",
+    "municipalitySlug": "fukaya",
+    "itemSlug": "large-furniture",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": true,
+    "statusLabel": "深谷市の粗大ごみ・分別ルールで収集可",
+    "officialSummary": "深谷市では「ソファ・タンス・ベッドフレーム（大型家具）」を自治体の粗大ごみ（戸別収集や処理施設への自己搬入）等の公式ルールに従って処分できます。",
+    "exceptions": [],
+    "officialNote": "詳細な手数料・収集日は深谷市公式ページ（048-578-7332（環境衛生課）／048-571-0799（深谷清掃センター））で要事前確認。"
+  },
+  {
+    "id": "fukaya__suitcase",
+    "municipalitySlug": "fukaya",
+    "itemSlug": "suitcase",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": true,
+    "statusLabel": "深谷市の粗大ごみ・分別ルールで収集可",
+    "officialSummary": "深谷市では「スーツケース・キャリーバッグ」を自治体の粗大ごみ（戸別収集や処理施設への自己搬入）等の公式ルールに従って処分できます。",
+    "exceptions": [],
+    "officialNote": "詳細な手数料・収集日は深谷市公式ページ（048-578-7332（環境衛生課）／048-571-0799（深谷清掃センター））で要事前確認。"
+  },
+  {
+    "id": "fukaya__kerosene-paint-oil",
+    "municipalitySlug": "fukaya",
+    "itemSlug": "kerosene-paint-oil",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": false,
+    "statusLabel": "灯油・塗料は市で収集不可（廃食用油は要確認）",
+    "officialSummary": "深谷市では「灯油・ペンキ（塗料）・廃油」は原則として通常の集積所や粗大ごみ収集の対象外（または法制度・専用回収ルート対象）です。灯油・エンジンオイルはガソリンスタンドや販売店へ相談（塗料は固化・乾燥の自治体ルール要確認）をご利用ください。",
+    "exceptions": [],
+    "officialNote": "深谷市公式案内（深谷市環境衛生課・深谷清掃センター）で最新条件をご確認ください。"
+  },
+  {
+    "id": "fukaya__childseat-stroller",
+    "municipalitySlug": "fukaya",
+    "itemSlug": "childseat-stroller",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": true,
+    "statusLabel": "深谷市の粗大ごみ・分別ルールで収集可",
+    "officialSummary": "深谷市では「チャイルドシート・ベビーカー」を自治体の粗大ごみ（戸別収集や処理施設への自己搬入）等の公式ルールに従って処分できます。",
+    "exceptions": [],
+    "officialNote": "詳細な手数料・収集日は深谷市公式ページ（048-578-7332（環境衛生課）／048-571-0799（深谷清掃センター））で要事前確認。"
+  },
+  {
+    "id": "fukaya__kitchen-metal",
+    "municipalitySlug": "fukaya",
+    "itemSlug": "kitchen-metal",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": true,
+    "statusLabel": "不燃ごみ・金属類（市分別一覧表を要確認）",
+    "officialSummary": "深谷市では金属製のフライパン・鍋等は不燃ごみ・小物金属等の区分で収集しています。",
+    "exceptions": [
+      "包丁等の刃物は刃先を厚紙や新聞紙で包み、「包丁」「キケン」等と表示して安全に出してください。"
+    ],
+    "officialNote": "深谷市公式ごみ分別ガイドで収集曜日・指定袋をご確認ください。"
+  },
+  {
+    "id": "fukaya__daily-goods",
+    "municipalitySlug": "fukaya",
+    "itemSlug": "daily-goods",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": true,
+    "statusLabel": "深谷市の粗大ごみ・分別ルールで収集可",
+    "officialSummary": "深谷市では「傘・衣装ケース・照明器具・鏡」を自治体の粗大ごみ（戸別収集や処理施設への自己搬入）等の公式ルールに従って処分できます。",
+    "exceptions": [],
+    "officialNote": "詳細な手数料・収集日は深谷市公式ページ（048-578-7332（環境衛生課）／048-571-0799（深谷清掃センター））で要事前確認。"
+  },
+  {
+    "id": "sayama__gardening-soil",
+    "municipalitySlug": "sayama",
+    "itemSlug": "gardening-soil",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": false,
+    "statusLabel": "市では収集・持込不可（処理困難物）",
+    "officialSummary": "狭山市では「園芸用の土・砂」は処理困難物に指定されており、集積所や処理施設への持ち込みでは処分できません。購入店（ホームセンター等）の引き取りや専門業者へご相談ください。",
+    "exceptions": [],
+    "officialNote": "狭山市公式サイトのごみ分別案内をご確認ください。"
+  },
+  {
+    "id": "sayama__home-appliances-4",
+    "municipalitySlug": "sayama",
+    "itemSlug": "home-appliances-4",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": false,
+    "statusLabel": "市では収集不可（家電リサイクル法対象）",
+    "officialSummary": "狭山市では「大型家電（テレビ・冷蔵庫・洗濯機・エアコン／家電4品目）」は原則として通常の集積所や粗大ごみ収集の対象外（または法制度・専用回収ルート対象）です。購入・買替店舗への引き取り依頼、または郵便局でリサイクル券購入し指定引取場所へ持ち込みをご利用ください。",
+    "exceptions": [],
+    "officialNote": "狭山市公式案内（狭山市奥富環境センター）で最新条件をご確認ください。"
+  },
+  {
+    "id": "sayama__batteries-spray-fluorescent",
+    "municipalitySlug": "sayama",
+    "itemSlug": "batteries-spray-fluorescent",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": true,
+    "statusLabel": "狭山市の粗大ごみ・分別ルールで収集可",
+    "officialSummary": "狭山市では「乾電池・スプレー缶・蛍光灯」を自治体の粗大ごみ（戸別収集や処理施設への自己搬入）等の公式ルールに従って処分できます。",
+    "exceptions": [],
+    "officialNote": "詳細な手数料・収集日は狭山市公式ページ（04-2953-2831）で要事前確認。"
+  },
+  {
+    "id": "sayama__small-appliances",
+    "municipalitySlug": "sayama",
+    "itemSlug": "small-appliances",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": true,
+    "statusLabel": "狭山市の粗大ごみ・分別ルールで収集可",
+    "officialSummary": "狭山市では「小型・中型家電（電子レンジ・炊飯器・掃除機など）」を自治体の粗大ごみ（戸別収集や処理施設への自己搬入）等の公式ルールに従って処分できます。",
+    "exceptions": [],
+    "officialNote": "詳細な手数料・収集日は狭山市公式ページ（04-2953-2831）で要事前確認。"
+  },
+  {
+    "id": "sayama__bicycle",
+    "municipalitySlug": "sayama",
+    "itemSlug": "bicycle",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": true,
+    "statusLabel": "狭山市の粗大ごみ・分別ルールで収集可",
+    "officialSummary": "狭山市では「自転車（電動アシスト含む）」を自治体の粗大ごみ（戸別収集や処理施設への自己搬入）等の公式ルールに従って処分できます。",
+    "exceptions": [],
+    "officialNote": "詳細な手数料・収集日は狭山市公式ページ（04-2953-2831）で要事前確認。"
+  },
+  {
+    "id": "sayama__car-battery",
+    "municipalitySlug": "sayama",
+    "itemSlug": "car-battery",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": false,
+    "statusLabel": "市では収集・持込不可（販売店・カー用品店へ）",
+    "officialSummary": "狭山市では自動車用・バイク用バッテリーは処理困難物のため収集・施設受入を行っていません。購入店・カー用品店・ガソリンスタンド等へ引き取りを依頼してください。",
+    "exceptions": [],
+    "officialNote": "一般ごみ・粗大ごみには出せません。"
+  },
+  {
+    "id": "sayama__fire-extinguisher",
+    "municipalitySlug": "sayama",
+    "itemSlug": "fire-extinguisher",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": false,
+    "statusLabel": "市では収集・持込不可（消火器リサイクル窓口へ）",
+    "officialSummary": "狭山市では消火器は処理困難物のため収集・環境センター受入を行っていません。消火器リサイクル推進センター（03-5829-6773）や特定窓口・指定引取場所をご利用ください。",
+    "exceptions": [],
+    "officialNote": "リサイクルシール購入・貼付が必要になる場合があります。"
+  },
+  {
+    "id": "sayama__spring-mattress",
+    "municipalitySlug": "sayama",
+    "itemSlug": "spring-mattress",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": true,
+    "statusLabel": "狭山市の粗大ごみ・分別ルールで収集可",
+    "officialSummary": "狭山市では「スプリング入りマットレス」を自治体の粗大ごみ（戸別収集や処理施設への自己搬入）等の公式ルールに従って処分できます。",
+    "exceptions": [],
+    "officialNote": "詳細な手数料・収集日は狭山市公式ページ（04-2953-2831）で要事前確認。"
+  },
+  {
+    "id": "sayama__fireproof-safe",
+    "municipalitySlug": "sayama",
+    "itemSlug": "fireproof-safe",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": false,
+    "statusLabel": "市では収集・持込不可（販売店・専門回収業者へ）",
+    "officialSummary": "狭山市では「耐火金庫」は原則として通常の集積所や粗大ごみ収集の対象外（または法制度・専用回収ルート対象）です。金庫専門業者または重量物対応の不用品回収業者をご利用ください。",
+    "exceptions": [],
+    "officialNote": "狭山市公式案内（狭山市奥富環境センター）で最新条件をご確認ください。"
+  },
+  {
+    "id": "sayama__tires",
+    "municipalitySlug": "sayama",
+    "itemSlug": "tires",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": false,
+    "statusLabel": "市では収集・持込不可（販売店・専門業者へ）",
+    "officialSummary": "狭山市では「タイヤ（ホイール付き含む）」は原則として通常の集積所や粗大ごみ収集の対象外（または法制度・専用回収ルート対象）です。カー用品店・ガソリンスタンド（有料処分）またはタイヤ買取をご利用ください。",
+    "exceptions": [],
+    "officialNote": "狭山市公式案内（狭山市奥富環境センター）で最新条件をご確認ください。"
+  },
+  {
+    "id": "sayama__motorcycle",
+    "municipalitySlug": "sayama",
+    "itemSlug": "motorcycle",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": false,
+    "statusLabel": "市では収集・持込不可（廃棄二輪車取扱店へ）",
+    "officialSummary": "狭山市では「バイク・原付」は原則として通常の集積所や粗大ごみ収集の対象外（または法制度・専用回収ルート対象）です。二輪車リサイクル指定引取場所への持ち込み、またはバイク出張買取・無料回収をご利用ください。",
+    "exceptions": [],
+    "officialNote": "狭山市公式案内（狭山市奥富環境センター）で最新条件をご確認ください。"
+  },
+  {
+    "id": "sayama__pc-small-appliances",
+    "municipalitySlug": "sayama",
+    "itemSlug": "pc-small-appliances",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": false,
+    "statusLabel": "小型家電回収／メーカー・宅配回収（リネット等）",
+    "officialSummary": "狭山市では「パソコン・小型家電」は原則として通常の集積所や粗大ごみ収集の対象外（または法制度・専用回収ルート対象）です。認定事業者（リネットジャパン等）の宅配無料回収または自治体回収ボックスをご利用ください。",
+    "exceptions": [],
+    "officialNote": "狭山市公式案内（狭山市奥富環境センター）で最新条件をご確認ください。"
+  },
+  {
+    "id": "sayama__piano",
+    "municipalitySlug": "sayama",
+    "itemSlug": "piano",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": false,
+    "statusLabel": "市では収集・持込不可（専門買取・引取業者へ）",
+    "officialSummary": "狭山市では「ピアノ・電子ピアノ」は原則として通常の集積所や粗大ごみ収集の対象外（または法制度・専用回収ルート対象）です。ピアノ専門買取業者への査定依頼（電子ピアノは一部自治体で粗大ごみ可）をご利用ください。",
+    "exceptions": [],
+    "officialNote": "狭山市公式案内（狭山市奥富環境センター）で最新条件をご確認ください。"
+  },
+  {
+    "id": "sayama__futon-carpet",
+    "municipalitySlug": "sayama",
+    "itemSlug": "futon-carpet",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": true,
+    "statusLabel": "狭山市の粗大ごみ・分別ルールで収集可",
+    "officialSummary": "狭山市では「布団・毛布・カーペット」を自治体の粗大ごみ（戸別収集や処理施設への自己搬入）等の公式ルールに従って処分できます。",
+    "exceptions": [],
+    "officialNote": "詳細な手数料・収集日は狭山市公式ページ（04-2953-2831）で要事前確認。"
+  },
+  {
+    "id": "sayama__blocks-bricks",
+    "municipalitySlug": "sayama",
+    "itemSlug": "blocks-bricks",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": false,
+    "statusLabel": "市では収集・持込不可（処理困難物）",
+    "officialSummary": "狭山市では「ブロック・レンガ・石」は処理困難物に指定されており、集積所や処理施設への持ち込みでは処分できません。購入店（ホームセンター等）の引き取りや専門業者へご相談ください。",
+    "exceptions": [],
+    "officialNote": "狭山市公式サイトのごみ分別案内をご確認ください。"
+  },
+  {
+    "id": "sayama__mobile-battery",
+    "municipalitySlug": "sayama",
+    "itemSlug": "mobile-battery",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": false,
+    "statusLabel": "協力店回収ボックス・市指定拠点等（要事前確認）",
+    "officialSummary": "狭山市ではモバイルバッテリー・リチウムイオン電池等は火災原因となるため通常の集積所ごみには混ぜられません。家電量販店等のJBRC回収協力店や市の拠点回収案内をご利用ください。",
+    "exceptions": [
+      "膨張・変形したものは回収ボックスに入れず、市の担当窓口へご相談ください。"
+    ],
+    "officialNote": "狭山市公式案内で最新の回収場所をご確認ください。"
+  },
+  {
+    "id": "sayama__stove-heater-konro",
+    "municipalitySlug": "sayama",
+    "itemSlug": "stove-heater-konro",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": true,
+    "statusLabel": "狭山市の粗大ごみ・分別ルールで収集可",
+    "officialSummary": "狭山市では「石油ストーブ・ファンヒーター・ガスコンロ」を自治体の粗大ごみ（戸別収集や処理施設への自己搬入）等の公式ルールに従って処分できます。",
+    "exceptions": [
+      "石油ストーブ・ファンヒーターは必ず灯油と乾電池を完全に抜いて出してください。"
+    ],
+    "officialNote": "詳細な手数料・収集日は狭山市公式ページ（04-2953-2831）で要事前確認。"
+  },
+  {
+    "id": "sayama__large-furniture",
+    "municipalitySlug": "sayama",
+    "itemSlug": "large-furniture",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": true,
+    "statusLabel": "狭山市の粗大ごみ・分別ルールで収集可",
+    "officialSummary": "狭山市では「ソファ・タンス・ベッドフレーム（大型家具）」を自治体の粗大ごみ（戸別収集や処理施設への自己搬入）等の公式ルールに従って処分できます。",
+    "exceptions": [],
+    "officialNote": "詳細な手数料・収集日は狭山市公式ページ（04-2953-2831）で要事前確認。"
+  },
+  {
+    "id": "sayama__suitcase",
+    "municipalitySlug": "sayama",
+    "itemSlug": "suitcase",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": true,
+    "statusLabel": "狭山市の粗大ごみ・分別ルールで収集可",
+    "officialSummary": "狭山市では「スーツケース・キャリーバッグ」を自治体の粗大ごみ（戸別収集や処理施設への自己搬入）等の公式ルールに従って処分できます。",
+    "exceptions": [],
+    "officialNote": "詳細な手数料・収集日は狭山市公式ページ（04-2953-2831）で要事前確認。"
+  },
+  {
+    "id": "sayama__kerosene-paint-oil",
+    "municipalitySlug": "sayama",
+    "itemSlug": "kerosene-paint-oil",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": false,
+    "statusLabel": "灯油・塗料は市で収集不可（廃食用油は要確認）",
+    "officialSummary": "狭山市では「灯油・ペンキ（塗料）・廃油」は原則として通常の集積所や粗大ごみ収集の対象外（または法制度・専用回収ルート対象）です。灯油・エンジンオイルはガソリンスタンドや販売店へ相談（塗料は固化・乾燥の自治体ルール要確認）をご利用ください。",
+    "exceptions": [],
+    "officialNote": "狭山市公式案内（狭山市奥富環境センター）で最新条件をご確認ください。"
+  },
+  {
+    "id": "sayama__childseat-stroller",
+    "municipalitySlug": "sayama",
+    "itemSlug": "childseat-stroller",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": true,
+    "statusLabel": "狭山市の粗大ごみ・分別ルールで収集可",
+    "officialSummary": "狭山市では「チャイルドシート・ベビーカー」を自治体の粗大ごみ（戸別収集や処理施設への自己搬入）等の公式ルールに従って処分できます。",
+    "exceptions": [],
+    "officialNote": "詳細な手数料・収集日は狭山市公式ページ（04-2953-2831）で要事前確認。"
+  },
+  {
+    "id": "sayama__kitchen-metal",
+    "municipalitySlug": "sayama",
+    "itemSlug": "kitchen-metal",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": true,
+    "statusLabel": "もやさないごみ／奥富環境センター持込可",
+    "officialSummary": "狭山市では金属製フライパン・鍋等は「もやさないごみ」として出すか、奥富環境センターへ自己搬入できます（30cm超の大型品は粗大ごみ扱いになる場合あり）。",
+    "exceptions": [
+      "包丁等の刃物は刃先を厚紙や新聞紙で包み、「包丁」「キケン」等と表示して安全に出してください。"
+    ],
+    "officialNote": "狭山市公式ごみ分別ガイドで収集曜日・指定袋をご確認ください。"
+  },
+  {
+    "id": "sayama__daily-goods",
+    "municipalitySlug": "sayama",
+    "itemSlug": "daily-goods",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": true,
+    "statusLabel": "狭山市の粗大ごみ・分別ルールで収集可",
+    "officialSummary": "狭山市では「傘・衣装ケース・照明器具・鏡」を自治体の粗大ごみ（戸別収集や処理施設への自己搬入）等の公式ルールに従って処分できます。",
+    "exceptions": [],
+    "officialNote": "詳細な手数料・収集日は狭山市公式ページ（04-2953-2831）で要事前確認。"
+  },
+  {
+    "id": "fujimi__gardening-soil",
+    "municipalitySlug": "fujimi",
+    "itemSlug": "gardening-soil",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": false,
+    "statusLabel": "市では収集・持込不可（処理困難物）",
+    "officialSummary": "富士見市では「園芸用の土・砂」は処理困難物に指定されており、集積所や処理施設への持ち込みでは処分できません。購入店（ホームセンター等）の引き取りや専門業者へご相談ください。",
+    "exceptions": [],
+    "officialNote": "富士見市公式サイトのごみ分別案内をご確認ください。"
+  },
+  {
+    "id": "fujimi__home-appliances-4",
+    "municipalitySlug": "fujimi",
+    "itemSlug": "home-appliances-4",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": false,
+    "statusLabel": "市では収集不可（家電リサイクル法対象）",
+    "officialSummary": "富士見市では「大型家電（テレビ・冷蔵庫・洗濯機・エアコン／家電4品目）」は原則として通常の集積所や粗大ごみ収集の対象外（または法制度・専用回収ルート対象）です。購入・買替店舗への引き取り依頼、または郵便局でリサイクル券購入し指定引取場所へ持ち込みをご利用ください。",
+    "exceptions": [],
+    "officialNote": "富士見市公式案内（富士見市粗大ごみ受付センター・富士見環境センター）で最新条件をご確認ください。"
+  },
+  {
+    "id": "fujimi__batteries-spray-fluorescent",
+    "municipalitySlug": "fujimi",
+    "itemSlug": "batteries-spray-fluorescent",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": true,
+    "statusLabel": "富士見市の粗大ごみ・分別ルールで収集可",
+    "officialSummary": "富士見市では「乾電池・スプレー缶・蛍光灯」を自治体の粗大ごみ（戸別収集や処理施設への自己搬入）等の公式ルールに従って処分できます。",
+    "exceptions": [],
+    "officialNote": "詳細な手数料・収集日は富士見市公式ページ（0570-001-530（粗大ごみ受付センター））で要事前確認。"
+  },
+  {
+    "id": "fujimi__small-appliances",
+    "municipalitySlug": "fujimi",
+    "itemSlug": "small-appliances",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": true,
+    "statusLabel": "富士見市の粗大ごみ・分別ルールで収集可",
+    "officialSummary": "富士見市では「小型・中型家電（電子レンジ・炊飯器・掃除機など）」を自治体の粗大ごみ（戸別収集や処理施設への自己搬入）等の公式ルールに従って処分できます。",
+    "exceptions": [],
+    "officialNote": "詳細な手数料・収集日は富士見市公式ページ（0570-001-530（粗大ごみ受付センター））で要事前確認。"
+  },
+  {
+    "id": "fujimi__bicycle",
+    "municipalitySlug": "fujimi",
+    "itemSlug": "bicycle",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": true,
+    "statusLabel": "富士見市の粗大ごみ・分別ルールで収集可",
+    "officialSummary": "富士見市では「自転車（電動アシスト含む）」を自治体の粗大ごみ（戸別収集や処理施設への自己搬入）等の公式ルールに従って処分できます。",
+    "exceptions": [],
+    "officialNote": "詳細な手数料・収集日は富士見市公式ページ（0570-001-530（粗大ごみ受付センター））で要事前確認。"
+  },
+  {
+    "id": "fujimi__car-battery",
+    "municipalitySlug": "fujimi",
+    "itemSlug": "car-battery",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": false,
+    "statusLabel": "市では収集・持込不可（販売店・カー用品店へ）",
+    "officialSummary": "富士見市では自動車用・バイク用バッテリーは処理困難物のため収集・施設受入を行っていません。購入店・カー用品店・ガソリンスタンド等へ引き取りを依頼してください。",
+    "exceptions": [],
+    "officialNote": "一般ごみ・粗大ごみには出せません。"
+  },
+  {
+    "id": "fujimi__fire-extinguisher",
+    "municipalitySlug": "fujimi",
+    "itemSlug": "fire-extinguisher",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": false,
+    "statusLabel": "市では収集・持込不可（消火器リサイクル窓口へ）",
+    "officialSummary": "富士見市では消火器は処理困難物のため収集・環境センター受入を行っていません。消火器リサイクル推進センター（03-5829-6773）や特定窓口・指定引取場所をご利用ください。",
+    "exceptions": [],
+    "officialNote": "リサイクルシール購入・貼付が必要になる場合があります。"
+  },
+  {
+    "id": "fujimi__spring-mattress",
+    "municipalitySlug": "fujimi",
+    "itemSlug": "spring-mattress",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": true,
+    "statusLabel": "富士見市の粗大ごみ・分別ルールで収集可",
+    "officialSummary": "富士見市では「スプリング入りマットレス」を自治体の粗大ごみ（戸別収集や処理施設への自己搬入）等の公式ルールに従って処分できます。",
+    "exceptions": [],
+    "officialNote": "詳細な手数料・収集日は富士見市公式ページ（0570-001-530（粗大ごみ受付センター））で要事前確認。"
+  },
+  {
+    "id": "fujimi__fireproof-safe",
+    "municipalitySlug": "fujimi",
+    "itemSlug": "fireproof-safe",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": false,
+    "statusLabel": "市では収集・持込不可（販売店・専門回収業者へ）",
+    "officialSummary": "富士見市では「耐火金庫」は原則として通常の集積所や粗大ごみ収集の対象外（または法制度・専用回収ルート対象）です。金庫専門業者または重量物対応の不用品回収業者をご利用ください。",
+    "exceptions": [],
+    "officialNote": "富士見市公式案内（富士見市粗大ごみ受付センター・富士見環境センター）で最新条件をご確認ください。"
+  },
+  {
+    "id": "fujimi__tires",
+    "municipalitySlug": "fujimi",
+    "itemSlug": "tires",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": false,
+    "statusLabel": "市では収集・持込不可（販売店・専門業者へ）",
+    "officialSummary": "富士見市では「タイヤ（ホイール付き含む）」は原則として通常の集積所や粗大ごみ収集の対象外（または法制度・専用回収ルート対象）です。カー用品店・ガソリンスタンド（有料処分）またはタイヤ買取をご利用ください。",
+    "exceptions": [],
+    "officialNote": "富士見市公式案内（富士見市粗大ごみ受付センター・富士見環境センター）で最新条件をご確認ください。"
+  },
+  {
+    "id": "fujimi__motorcycle",
+    "municipalitySlug": "fujimi",
+    "itemSlug": "motorcycle",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": false,
+    "statusLabel": "市では収集・持込不可（廃棄二輪車取扱店へ）",
+    "officialSummary": "富士見市では「バイク・原付」は原則として通常の集積所や粗大ごみ収集の対象外（または法制度・専用回収ルート対象）です。二輪車リサイクル指定引取場所への持ち込み、またはバイク出張買取・無料回収をご利用ください。",
+    "exceptions": [],
+    "officialNote": "富士見市公式案内（富士見市粗大ごみ受付センター・富士見環境センター）で最新条件をご確認ください。"
+  },
+  {
+    "id": "fujimi__pc-small-appliances",
+    "municipalitySlug": "fujimi",
+    "itemSlug": "pc-small-appliances",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": false,
+    "statusLabel": "小型家電回収／メーカー・宅配回収（リネット等）",
+    "officialSummary": "富士見市では「パソコン・小型家電」は原則として通常の集積所や粗大ごみ収集の対象外（または法制度・専用回収ルート対象）です。認定事業者（リネットジャパン等）の宅配無料回収または自治体回収ボックスをご利用ください。",
+    "exceptions": [],
+    "officialNote": "富士見市公式案内（富士見市粗大ごみ受付センター・富士見環境センター）で最新条件をご確認ください。"
+  },
+  {
+    "id": "fujimi__piano",
+    "municipalitySlug": "fujimi",
+    "itemSlug": "piano",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": false,
+    "statusLabel": "市では収集・持込不可（専門買取・引取業者へ）",
+    "officialSummary": "富士見市では「ピアノ・電子ピアノ」は原則として通常の集積所や粗大ごみ収集の対象外（または法制度・専用回収ルート対象）です。ピアノ専門買取業者への査定依頼（電子ピアノは一部自治体で粗大ごみ可）をご利用ください。",
+    "exceptions": [],
+    "officialNote": "富士見市公式案内（富士見市粗大ごみ受付センター・富士見環境センター）で最新条件をご確認ください。"
+  },
+  {
+    "id": "fujimi__futon-carpet",
+    "municipalitySlug": "fujimi",
+    "itemSlug": "futon-carpet",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": true,
+    "statusLabel": "富士見市の粗大ごみ・分別ルールで収集可",
+    "officialSummary": "富士見市では「布団・毛布・カーペット」を自治体の粗大ごみ（戸別収集や処理施設への自己搬入）等の公式ルールに従って処分できます。",
+    "exceptions": [],
+    "officialNote": "詳細な手数料・収集日は富士見市公式ページ（0570-001-530（粗大ごみ受付センター））で要事前確認。"
+  },
+  {
+    "id": "fujimi__blocks-bricks",
+    "municipalitySlug": "fujimi",
+    "itemSlug": "blocks-bricks",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": false,
+    "statusLabel": "市では収集・持込不可（処理困難物）",
+    "officialSummary": "富士見市では「ブロック・レンガ・石」は処理困難物に指定されており、集積所や処理施設への持ち込みでは処分できません。購入店（ホームセンター等）の引き取りや専門業者へご相談ください。",
+    "exceptions": [],
+    "officialNote": "富士見市公式サイトのごみ分別案内をご確認ください。"
+  },
+  {
+    "id": "fujimi__mobile-battery",
+    "municipalitySlug": "fujimi",
+    "itemSlug": "mobile-battery",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": true,
+    "statusLabel": "市役所環境課窓口等での回収／環境センター持込（要予約）",
+    "officialSummary": "富士見市ではモバイルバッテリー・小型充電式電池は本体から外し、市役所環境課窓口等での回収、または粗大ごみ受付センターへの予約による「富士見環境センターへの持ち込み」で処分できます。",
+    "exceptions": [
+      "家電量販店等のJBRC協力店回収ボックスも利用可能です。"
+    ],
+    "officialNote": "燃やすごみ・燃やさないごみには絶対に混ぜないでください。"
+  },
+  {
+    "id": "fujimi__stove-heater-konro",
+    "municipalitySlug": "fujimi",
+    "itemSlug": "stove-heater-konro",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": true,
+    "statusLabel": "富士見市の粗大ごみ・分別ルールで収集可",
+    "officialSummary": "富士見市では「石油ストーブ・ファンヒーター・ガスコンロ」を自治体の粗大ごみ（戸別収集や処理施設への自己搬入）等の公式ルールに従って処分できます。",
+    "exceptions": [
+      "石油ストーブ・ファンヒーターは必ず灯油と乾電池を完全に抜いて出してください。"
+    ],
+    "officialNote": "詳細な手数料・収集日は富士見市公式ページ（0570-001-530（粗大ごみ受付センター））で要事前確認。"
+  },
+  {
+    "id": "fujimi__large-furniture",
+    "municipalitySlug": "fujimi",
+    "itemSlug": "large-furniture",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": true,
+    "statusLabel": "富士見市の粗大ごみ・分別ルールで収集可",
+    "officialSummary": "富士見市では「ソファ・タンス・ベッドフレーム（大型家具）」を自治体の粗大ごみ（戸別収集や処理施設への自己搬入）等の公式ルールに従って処分できます。",
+    "exceptions": [],
+    "officialNote": "詳細な手数料・収集日は富士見市公式ページ（0570-001-530（粗大ごみ受付センター））で要事前確認。"
+  },
+  {
+    "id": "fujimi__suitcase",
+    "municipalitySlug": "fujimi",
+    "itemSlug": "suitcase",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": true,
+    "statusLabel": "富士見市の粗大ごみ・分別ルールで収集可",
+    "officialSummary": "富士見市では「スーツケース・キャリーバッグ」を自治体の粗大ごみ（戸別収集や処理施設への自己搬入）等の公式ルールに従って処分できます。",
+    "exceptions": [],
+    "officialNote": "詳細な手数料・収集日は富士見市公式ページ（0570-001-530（粗大ごみ受付センター））で要事前確認。"
+  },
+  {
+    "id": "fujimi__kerosene-paint-oil",
+    "municipalitySlug": "fujimi",
+    "itemSlug": "kerosene-paint-oil",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": false,
+    "statusLabel": "灯油・塗料は市で収集不可（廃食用油は要確認）",
+    "officialSummary": "富士見市では「灯油・ペンキ（塗料）・廃油」は原則として通常の集積所や粗大ごみ収集の対象外（または法制度・専用回収ルート対象）です。灯油・エンジンオイルはガソリンスタンドや販売店へ相談（塗料は固化・乾燥の自治体ルール要確認）をご利用ください。",
+    "exceptions": [],
+    "officialNote": "富士見市公式案内（富士見市粗大ごみ受付センター・富士見環境センター）で最新条件をご確認ください。"
+  },
+  {
+    "id": "fujimi__childseat-stroller",
+    "municipalitySlug": "fujimi",
+    "itemSlug": "childseat-stroller",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": true,
+    "statusLabel": "富士見市の粗大ごみ・分別ルールで収集可",
+    "officialSummary": "富士見市では「チャイルドシート・ベビーカー」を自治体の粗大ごみ（戸別収集や処理施設への自己搬入）等の公式ルールに従って処分できます。",
+    "exceptions": [],
+    "officialNote": "詳細な手数料・収集日は富士見市公式ページ（0570-001-530（粗大ごみ受付センター））で要事前確認。"
+  },
+  {
+    "id": "fujimi__kitchen-metal",
+    "municipalitySlug": "fujimi",
+    "itemSlug": "kitchen-metal",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": true,
+    "statusLabel": "不燃ごみ（一斗缶サイズ以下）／粗大ごみ（一斗缶超）",
+    "officialSummary": "富士見市では一斗缶（約24×24×35cm）以下のフライパン・鍋等は「不燃ごみ」、それを超える大型品は「粗大ごみ」となります。",
+    "exceptions": [
+      "包丁等の刃物は刃先を厚紙や新聞紙で包み、「包丁」「キケン」等と表示して安全に出してください。"
+    ],
+    "officialNote": "富士見市公式ごみ分別ガイドで収集曜日・指定袋をご確認ください。"
+  },
+  {
+    "id": "fujimi__daily-goods",
+    "municipalitySlug": "fujimi",
+    "itemSlug": "daily-goods",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": true,
+    "statusLabel": "富士見市の粗大ごみ・分別ルールで収集可",
+    "officialSummary": "富士見市では「傘・衣装ケース・照明器具・鏡」を自治体の粗大ごみ（戸別収集や処理施設への自己搬入）等の公式ルールに従って処分できます。",
+    "exceptions": [],
+    "officialNote": "詳細な手数料・収集日は富士見市公式ページ（0570-001-530（粗大ごみ受付センター））で要事前確認。"
+  },
+  {
+    "id": "misato__gardening-soil",
+    "municipalitySlug": "misato",
+    "itemSlug": "gardening-soil",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": false,
+    "statusLabel": "市では収集・持込不可（処理困難物）",
+    "officialSummary": "三郷市では「園芸用の土・砂」は処理困難物に指定されており、集積所や処理施設への持ち込みでは処分できません。購入店（ホームセンター等）の引き取りや専門業者へご相談ください。",
+    "exceptions": [],
+    "officialNote": "三郷市公式サイトのごみ分別案内をご確認ください。"
+  },
+  {
+    "id": "misato__home-appliances-4",
+    "municipalitySlug": "misato",
+    "itemSlug": "home-appliances-4",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": false,
+    "statusLabel": "市では収集不可（家電リサイクル法対象）",
+    "officialSummary": "三郷市では「大型家電（テレビ・冷蔵庫・洗濯機・エアコン／家電4品目）」は原則として通常の集積所や粗大ごみ収集の対象外（または法制度・専用回収ルート対象）です。購入・買替店舗への引き取り依頼、または郵便局でリサイクル券購入し指定引取場所へ持ち込みをご利用ください。",
+    "exceptions": [],
+    "officialNote": "三郷市公式案内（三郷市役所クリーンライフ課）で最新条件をご確認ください。"
+  },
+  {
+    "id": "misato__batteries-spray-fluorescent",
+    "municipalitySlug": "misato",
+    "itemSlug": "batteries-spray-fluorescent",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": true,
+    "statusLabel": "三郷市の粗大ごみ・分別ルールで収集可",
+    "officialSummary": "三郷市では「乾電池・スプレー缶・蛍光灯」を自治体の粗大ごみ（戸別収集や処理施設への自己搬入）等の公式ルールに従って処分できます。",
+    "exceptions": [],
+    "officialNote": "詳細な手数料・収集日は三郷市公式ページ（048-930-7718（クリーンライフ課）／0120-80-5383（戸別収集予約））で要事前確認。"
+  },
+  {
+    "id": "misato__small-appliances",
+    "municipalitySlug": "misato",
+    "itemSlug": "small-appliances",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": true,
+    "statusLabel": "三郷市の粗大ごみ・分別ルールで収集可",
+    "officialSummary": "三郷市では「小型・中型家電（電子レンジ・炊飯器・掃除機など）」を自治体の粗大ごみ（戸別収集や処理施設への自己搬入）等の公式ルールに従って処分できます。",
+    "exceptions": [],
+    "officialNote": "詳細な手数料・収集日は三郷市公式ページ（048-930-7718（クリーンライフ課）／0120-80-5383（戸別収集予約））で要事前確認。"
+  },
+  {
+    "id": "misato__bicycle",
+    "municipalitySlug": "misato",
+    "itemSlug": "bicycle",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": true,
+    "statusLabel": "三郷市の粗大ごみ・分別ルールで収集可",
+    "officialSummary": "三郷市では「自転車（電動アシスト含む）」を自治体の粗大ごみ（戸別収集や処理施設への自己搬入）等の公式ルールに従って処分できます。",
+    "exceptions": [],
+    "officialNote": "詳細な手数料・収集日は三郷市公式ページ（048-930-7718（クリーンライフ課）／0120-80-5383（戸別収集予約））で要事前確認。"
+  },
+  {
+    "id": "misato__car-battery",
+    "municipalitySlug": "misato",
+    "itemSlug": "car-battery",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": false,
+    "statusLabel": "市では収集・持込不可（販売店・カー用品店へ）",
+    "officialSummary": "三郷市では自動車用・バイク用バッテリーは処理困難物のため収集・施設受入を行っていません。購入店・カー用品店・ガソリンスタンド等へ引き取りを依頼してください。",
+    "exceptions": [],
+    "officialNote": "一般ごみ・粗大ごみには出せません。"
+  },
+  {
+    "id": "misato__fire-extinguisher",
+    "municipalitySlug": "misato",
+    "itemSlug": "fire-extinguisher",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": false,
+    "statusLabel": "市では収集・持込不可（消火器リサイクル窓口へ）",
+    "officialSummary": "三郷市では消火器は処理困難物のため収集・環境センター受入を行っていません。消火器リサイクル推進センター（03-5829-6773）や特定窓口・指定引取場所をご利用ください。",
+    "exceptions": [],
+    "officialNote": "リサイクルシール購入・貼付が必要になる場合があります。"
+  },
+  {
+    "id": "misato__spring-mattress",
+    "municipalitySlug": "misato",
+    "itemSlug": "spring-mattress",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": true,
+    "statusLabel": "三郷市の粗大ごみ・分別ルールで収集可",
+    "officialSummary": "三郷市では「スプリング入りマットレス」を自治体の粗大ごみ（戸別収集や処理施設への自己搬入）等の公式ルールに従って処分できます。",
+    "exceptions": [],
+    "officialNote": "詳細な手数料・収集日は三郷市公式ページ（048-930-7718（クリーンライフ課）／0120-80-5383（戸別収集予約））で要事前確認。"
+  },
+  {
+    "id": "misato__fireproof-safe",
+    "municipalitySlug": "misato",
+    "itemSlug": "fireproof-safe",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": false,
+    "statusLabel": "市では収集・持込不可（販売店・専門回収業者へ）",
+    "officialSummary": "三郷市では「耐火金庫」は原則として通常の集積所や粗大ごみ収集の対象外（または法制度・専用回収ルート対象）です。金庫専門業者または重量物対応の不用品回収業者をご利用ください。",
+    "exceptions": [],
+    "officialNote": "三郷市公式案内（三郷市役所クリーンライフ課）で最新条件をご確認ください。"
+  },
+  {
+    "id": "misato__tires",
+    "municipalitySlug": "misato",
+    "itemSlug": "tires",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": false,
+    "statusLabel": "市では収集・持込不可（販売店・専門業者へ）",
+    "officialSummary": "三郷市では「タイヤ（ホイール付き含む）」は原則として通常の集積所や粗大ごみ収集の対象外（または法制度・専用回収ルート対象）です。カー用品店・ガソリンスタンド（有料処分）またはタイヤ買取をご利用ください。",
+    "exceptions": [],
+    "officialNote": "三郷市公式案内（三郷市役所クリーンライフ課）で最新条件をご確認ください。"
+  },
+  {
+    "id": "misato__motorcycle",
+    "municipalitySlug": "misato",
+    "itemSlug": "motorcycle",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": false,
+    "statusLabel": "市では収集・持込不可（廃棄二輪車取扱店へ）",
+    "officialSummary": "三郷市では「バイク・原付」は原則として通常の集積所や粗大ごみ収集の対象外（または法制度・専用回収ルート対象）です。二輪車リサイクル指定引取場所への持ち込み、またはバイク出張買取・無料回収をご利用ください。",
+    "exceptions": [],
+    "officialNote": "三郷市公式案内（三郷市役所クリーンライフ課）で最新条件をご確認ください。"
+  },
+  {
+    "id": "misato__pc-small-appliances",
+    "municipalitySlug": "misato",
+    "itemSlug": "pc-small-appliances",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": false,
+    "statusLabel": "小型家電回収／メーカー・宅配回収（リネット等）",
+    "officialSummary": "三郷市では「パソコン・小型家電」は原則として通常の集積所や粗大ごみ収集の対象外（または法制度・専用回収ルート対象）です。認定事業者（リネットジャパン等）の宅配無料回収または自治体回収ボックスをご利用ください。",
+    "exceptions": [],
+    "officialNote": "三郷市公式案内（三郷市役所クリーンライフ課）で最新条件をご確認ください。"
+  },
+  {
+    "id": "misato__piano",
+    "municipalitySlug": "misato",
+    "itemSlug": "piano",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": false,
+    "statusLabel": "市では収集・持込不可（専門買取・引取業者へ）",
+    "officialSummary": "三郷市では「ピアノ・電子ピアノ」は原則として通常の集積所や粗大ごみ収集の対象外（または法制度・専用回収ルート対象）です。ピアノ専門買取業者への査定依頼（電子ピアノは一部自治体で粗大ごみ可）をご利用ください。",
+    "exceptions": [],
+    "officialNote": "三郷市公式案内（三郷市役所クリーンライフ課）で最新条件をご確認ください。"
+  },
+  {
+    "id": "misato__futon-carpet",
+    "municipalitySlug": "misato",
+    "itemSlug": "futon-carpet",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": true,
+    "statusLabel": "三郷市の粗大ごみ・分別ルールで収集可",
+    "officialSummary": "三郷市では「布団・毛布・カーペット」を自治体の粗大ごみ（戸別収集や処理施設への自己搬入）等の公式ルールに従って処分できます。",
+    "exceptions": [],
+    "officialNote": "詳細な手数料・収集日は三郷市公式ページ（048-930-7718（クリーンライフ課）／0120-80-5383（戸別収集予約））で要事前確認。"
+  },
+  {
+    "id": "misato__blocks-bricks",
+    "municipalitySlug": "misato",
+    "itemSlug": "blocks-bricks",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": false,
+    "statusLabel": "市では収集・持込不可（処理困難物）",
+    "officialSummary": "三郷市では「ブロック・レンガ・石」は処理困難物に指定されており、集積所や処理施設への持ち込みでは処分できません。購入店（ホームセンター等）の引き取りや専門業者へご相談ください。",
+    "exceptions": [],
+    "officialNote": "三郷市公式サイトのごみ分別案内をご確認ください。"
+  },
+  {
+    "id": "misato__mobile-battery",
+    "municipalitySlug": "misato",
+    "itemSlug": "mobile-battery",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": false,
+    "statusLabel": "協力店回収ボックス・市指定拠点等（要事前確認）",
+    "officialSummary": "三郷市ではモバイルバッテリー・リチウムイオン電池等は火災原因となるため通常の集積所ごみには混ぜられません。家電量販店等のJBRC回収協力店や市の拠点回収案内をご利用ください。",
+    "exceptions": [
+      "膨張・変形したものは回収ボックスに入れず、市の担当窓口へご相談ください。"
+    ],
+    "officialNote": "三郷市公式案内で最新の回収場所をご確認ください。"
+  },
+  {
+    "id": "misato__stove-heater-konro",
+    "municipalitySlug": "misato",
+    "itemSlug": "stove-heater-konro",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": true,
+    "statusLabel": "三郷市の粗大ごみ・分別ルールで収集可",
+    "officialSummary": "三郷市では「石油ストーブ・ファンヒーター・ガスコンロ」を自治体の粗大ごみ（戸別収集や処理施設への自己搬入）等の公式ルールに従って処分できます。",
+    "exceptions": [
+      "石油ストーブ・ファンヒーターは必ず灯油と乾電池を完全に抜いて出してください。"
+    ],
+    "officialNote": "詳細な手数料・収集日は三郷市公式ページ（048-930-7718（クリーンライフ課）／0120-80-5383（戸別収集予約））で要事前確認。"
+  },
+  {
+    "id": "misato__large-furniture",
+    "municipalitySlug": "misato",
+    "itemSlug": "large-furniture",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": true,
+    "statusLabel": "三郷市の粗大ごみ・分別ルールで収集可",
+    "officialSummary": "三郷市では「ソファ・タンス・ベッドフレーム（大型家具）」を自治体の粗大ごみ（戸別収集や処理施設への自己搬入）等の公式ルールに従って処分できます。",
+    "exceptions": [],
+    "officialNote": "詳細な手数料・収集日は三郷市公式ページ（048-930-7718（クリーンライフ課）／0120-80-5383（戸別収集予約））で要事前確認。"
+  },
+  {
+    "id": "misato__suitcase",
+    "municipalitySlug": "misato",
+    "itemSlug": "suitcase",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": true,
+    "statusLabel": "三郷市の粗大ごみ・分別ルールで収集可",
+    "officialSummary": "三郷市では「スーツケース・キャリーバッグ」を自治体の粗大ごみ（戸別収集や処理施設への自己搬入）等の公式ルールに従って処分できます。",
+    "exceptions": [],
+    "officialNote": "詳細な手数料・収集日は三郷市公式ページ（048-930-7718（クリーンライフ課）／0120-80-5383（戸別収集予約））で要事前確認。"
+  },
+  {
+    "id": "misato__kerosene-paint-oil",
+    "municipalitySlug": "misato",
+    "itemSlug": "kerosene-paint-oil",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": false,
+    "statusLabel": "灯油・塗料は市で収集不可（廃食用油は要確認）",
+    "officialSummary": "三郷市では「灯油・ペンキ（塗料）・廃油」は原則として通常の集積所や粗大ごみ収集の対象外（または法制度・専用回収ルート対象）です。灯油・エンジンオイルはガソリンスタンドや販売店へ相談（塗料は固化・乾燥の自治体ルール要確認）をご利用ください。",
+    "exceptions": [],
+    "officialNote": "三郷市公式案内（三郷市役所クリーンライフ課）で最新条件をご確認ください。"
+  },
+  {
+    "id": "misato__childseat-stroller",
+    "municipalitySlug": "misato",
+    "itemSlug": "childseat-stroller",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": true,
+    "statusLabel": "三郷市の粗大ごみ・分別ルールで収集可",
+    "officialSummary": "三郷市では「チャイルドシート・ベビーカー」を自治体の粗大ごみ（戸別収集や処理施設への自己搬入）等の公式ルールに従って処分できます。",
+    "exceptions": [],
+    "officialNote": "詳細な手数料・収集日は三郷市公式ページ（048-930-7718（クリーンライフ課）／0120-80-5383（戸別収集予約））で要事前確認。"
+  },
+  {
+    "id": "misato__kitchen-metal",
+    "municipalitySlug": "misato",
+    "itemSlug": "kitchen-metal",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": true,
+    "statusLabel": "もえないごみ（60cm以下）／粗大ごみ（60cm超）",
+    "officialSummary": "三郷市では一番長いところが60cm以下のフライパン・鍋等は「もえないごみ」、60cmを超える大型品は「粗大ごみ」となります。",
+    "exceptions": [
+      "包丁等の刃物は刃先を厚紙や新聞紙で包み、「包丁」「キケン」等と表示して安全に出してください。"
+    ],
+    "officialNote": "三郷市公式ごみ分別ガイドで収集曜日・指定袋をご確認ください。"
+  },
+  {
+    "id": "misato__daily-goods",
+    "municipalitySlug": "misato",
+    "itemSlug": "daily-goods",
+    "lastCheckedAt": "2026-12-28",
+    "isCollectible": true,
+    "statusLabel": "三郷市の粗大ごみ・分別ルールで収集可",
+    "officialSummary": "三郷市では「傘・衣装ケース・照明器具・鏡」を自治体の粗大ごみ（戸別収集や処理施設への自己搬入）等の公式ルールに従って処分できます。",
+    "exceptions": [],
+    "officialNote": "詳細な手数料・収集日は三郷市公式ページ（048-930-7718（クリーンライフ課）／0120-80-5383（戸別収集予約））で要事前確認。"
   }
 ]
