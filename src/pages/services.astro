@@ -1,0 +1,167 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+
+const formspreeEndpoint = 'https://formspree.io/f/moewyjqa';
+---
+
+<BaseLayout
+  title="ホームページ制作・システム開発のご依頼"
+  description="Webサイト・情報ポータル制作、業務システム・自動化ツール開発、AI活用や既存サイトの高速化・SEO改善などのご依頼窓口。"
+  canonicalPath="/services/"
+>
+  <nav class="breadcrumbs" aria-label="パンくずリスト">
+    <a href="/">トップ</a>
+    <span>›</span>
+    <span>ホームページ制作・システム開発のご依頼</span>
+  </nav>
+
+  <article class="card">
+    <h1>ホームページ制作・システム開発のご依頼</h1>
+    <p>
+      当サイト（手放すナビ）のような地域・専門特化型の情報ポータルサイトをはじめ、企業・店舗のホームページ制作、業務効率化システムや自動化ツールの開発を承っております。
+    </p>
+
+    <section style="margin-bottom: 24px;">
+      <h2>対応できること</h2>
+      <div class="grid-2">
+        <div class="card" style="margin-bottom: 0; background: #f8fafc;">
+          <h3 style="margin-top: 0;">ホームページ・Webメディア制作</h3>
+          <ul class="exception-list" style="margin-bottom: 0;">
+            <li>企業・店舗・個人事業主向けの公式サイト制作</li>
+            <li>検索意図を捉えたSEO特化型ポータル・データベースサイト構築</li>
+            <li>スマホファーストのUI改善・表示速度（Core Web Vitals）の高速化</li>
+            <li>既存サイトの静的化・サーバーコスト削減（Cloudflare Pages等）</li>
+          </ul>
+        </div>
+        <div class="card" style="margin-bottom: 0; background: #f8fafc;">
+          <h3 style="margin-top: 0;">システム開発・業務自動化</h3>
+          <ul class="exception-list" style="margin-bottom: 0;">
+            <li>Webアプリケーション・管理画面・予約/問い合わせ仕組みの構築</li>
+            <li>データ収集・整理・定期更新バッチやAPI連携ツールの開発</li>
+            <li>生成AI（Gemini / ChatGPT等）を組み込んだ業務支援・コンテンツ生成</li>
+            <li>スプレッドシートや既存業務の自動化・スクリプト作成</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section style="margin-bottom: 24px;">
+      <h2>ご相談〜納品までの流れ</h2>
+      <ol class="steps-list">
+        <li>
+          <strong>お問い合わせ・ヒアリング</strong>
+          <span>ページ下部のフォームより、作りたいサイトや解決したい課題の概要をお送りください（ざっくりとしたご相談でも構いません）。</span>
+        </li>
+        <li>
+          <strong>構成案・お見積りのご提示</strong>
+          <span>目的やご予算・納期に合わせて、最適な構成と概算お見積りをご提案します。</span>
+        </li>
+        <li>
+          <strong>設計・制作・開発</strong>
+          <span>実際の画面やテスト環境をご確認いただきながら、仕様に沿って制作・開発を進めます。</span>
+        </li>
+        <li>
+          <strong>公開・運用サポート</strong>
+          <span>公開設定（ドメイン・SSL・計測タグ等）および公開後の微調整・保守まで対応可能です。</span>
+        </li>
+      </ol>
+    </section>
+
+    <section>
+      <h2>制作・開発のご相談フォーム</h2>
+      <p style="margin-bottom: 14px;">
+        お見積りや実現可否のご相談は無料です。以下のフォームよりお気軽にご連絡ください。
+      </p>
+
+      <form
+        id="services-form"
+        class="contact-form"
+        action={formspreeEndpoint}
+        method="POST"
+      >
+        <input type="text" name="_gotcha" style="display: none;" tabindex="-1" autocomplete="off" />
+        <input type="hidden" name="type" value="ホームページ制作・システム開発のご依頼" />
+
+        <div class="form-group">
+          <label for="srv-name">お名前 / 貴社名</label>
+          <input id="srv-name" name="name" type="text" required placeholder="例：株式会社○○ 山田" />
+        </div>
+
+        <div class="form-group">
+          <label for="srv-email">メールアドレス</label>
+          <input id="srv-email" name="email" type="email" required placeholder="example@domain.com" />
+        </div>
+
+        <div class="form-group">
+          <label for="srv-category">ご相談種別</label>
+          <select id="srv-category" name="category">
+            <option value="ホームページ制作">ホームページ・Webサイト制作</option>
+            <option value="ポータル・メディア構築">ポータルサイト・SEOメディア構築</option>
+            <option value="システム・ツール開発">業務システム・自動化ツール開発</option>
+            <option value="既存サイト改修・高速化">既存サイトの改修・高速化・AI導入</option>
+            <option value="その他・まずは相談">その他・まずは相談したい</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="srv-budget">ご予算感・希望納期（任意）</label>
+          <input id="srv-budget" name="budget" type="text" placeholder="例：10〜30万円程度 / 来月末ごろ公開希望" />
+        </div>
+
+        <div class="form-group">
+          <label for="srv-message">ご相談内容</label>
+          <textarea
+            id="srv-message"
+            name="message"
+            rows="5"
+            required
+            placeholder="参考サイトURL、実現したい機能、お困りの点などをお書きください。"
+          ></textarea>
+        </div>
+
+        <div>
+          <button id="services-submit" type="submit" class="quick-btn">相談内容を送信する</button>
+        </div>
+        <p id="services-feedback" class="meta-note" style="margin: 0;" aria-live="polite"></p>
+      </form>
+    </section>
+  </article>
+
+  <script define:vars={{ formspreeEndpoint }}>
+    const form = document.getElementById('services-form');
+    const submitBtn = document.getElementById('services-submit');
+    const feedback = document.getElementById('services-feedback');
+
+    form?.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      if (!form || !submitBtn || !feedback) return;
+
+      submitBtn.disabled = true;
+      submitBtn.textContent = '送信中...';
+      feedback.textContent = '';
+
+      try {
+        const res = await fetch(formspreeEndpoint, {
+          method: 'POST',
+          headers: { Accept: 'application/json' },
+          body: new FormData(form),
+        });
+
+        if (res.ok) {
+          form.reset();
+          feedback.style.color = '#15803d';
+          feedback.textContent = 'ご相談内容を送信しました。折り返しご連絡いたします。';
+        } else {
+          feedback.style.color = '#b91c1c';
+          feedback.textContent = '送信に失敗しました。時間をおいて再度お試しください。';
+        }
+      } catch {
+        feedback.style.color = '#b91c1c';
+        feedback.textContent = '通信エラーが発生しました。インターネット接続をご確認のうえ再度お試しください。';
+      } finally {
+        submitBtn.disabled = false;
+        submitBtn.textContent = '相談内容を送信する';
+      }
+    });
+  </script>
+</BaseLayout>
