@@ -27,7 +27,13 @@ const { rule } = Astro.props;
 const city = getMunicipalityBySlug(rule.municipalitySlug)!;
 const item = getItemBySlug(rule.itemSlug)!;
 const localProviders = getProvidersFor(city.slug, item.slug);
-const otherCities = municipalities.filter((m) => m.slug !== city.slug);
+const samePrefCities = municipalities.filter((m) => m.prefecture === city.prefecture);
+const cityPos = samePrefCities.findIndex((m) => m.slug === city.slug);
+const rotatedPrefCities =
+  cityPos >= 0
+    ? [...samePrefCities.slice(cityPos + 1), ...samePrefCities.slice(0, cityPos)]
+    : samePrefCities.filter((m) => m.slug !== city.slug);
+const otherCities = rotatedPrefCities.slice(0, 6);
 const otherItems = items.filter((i) => i.slug !== item.slug).slice(0, 4);
 const ctaConfig = affiliateLinks[item.monetizationType];
 const subCtaMap: Record<string, { title: string; key: string }> = {
@@ -389,7 +395,7 @@ const jsonLd = [
       <h2>他の自治体・関連品目を見る</h2>
       <div class="grid-2">
         <div>
-          <h3>近隣自治体の「{item.shortName}」ルール</h3>
+          <h3>{city.prefecture}の他自治体の「{item.shortName}」ルール</h3>
           <ul class="exception-list">
             {otherCities.map((c) => (
               <li>
@@ -397,6 +403,9 @@ const jsonLd = [
               </li>
             ))}
           </ul>
+          <p style="margin: 10px 0 0; font-size: 0.9rem;">
+            <a href={`/items/${item.slug}/`}>→ 1都3県の「{item.shortName}」自治体一覧を見る</a>
+          </p>
         </div>
         <div>
           <h3>{city.name}の他の特殊ゴミ</h3>
@@ -407,6 +416,9 @@ const jsonLd = [
               </li>
             ))}
           </ul>
+          <p style="margin: 10px 0 0; font-size: 0.9rem;">
+            <a href={`/${city.slug}/`}>→ {city.name}の全品目一覧を見る</a>
+          </p>
         </div>
       </div>
     </section>
