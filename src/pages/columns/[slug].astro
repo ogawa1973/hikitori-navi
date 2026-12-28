@@ -41,7 +41,9 @@ const otherColumns = columns.filter((c) => c.slug !== col.slug);
 const ctaItem = relatedItemObjs.find((it) => it && affiliateLinks[it.monetizationType]?.url);
 const ctaConfig = ctaItem ? affiliateLinks[ctaItem.monetizationType] : undefined;
 const subCtaConfig =
-  col.slug === 'piano-bike-appraisal-before-disposal' || col.slug === 'fireproof-safe-disposal-cost-guide'
+  col.slug === 'piano-bike-appraisal-before-disposal' ||
+  col.slug === 'fireproof-safe-disposal-cost-guide' ||
+  col.slug === 'sell-before-disposal-guide'
     ? affiliateLinks.jewelry_kaitori
     : undefined;
 ---
