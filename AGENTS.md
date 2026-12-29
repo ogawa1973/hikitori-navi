@@ -1,0 +1,65 @@
+# AGENTS.md — 手放すナビ（hikitori-navi）開発・運用ガイド
+
+このリポジトリは、1都3県（東京62・神奈川33・埼玉63・千葉54＝計212自治体）を対象に、自治体で捨てにくい「適正処理困難物・特殊ゴミ」の公式収集ルールと持ち込み先・処分ルートを比較できる静的ガイドサイト **「手放すナビ（https://hikitori-navi.com/）」** のソースコードです。
+
+**作業前に必ず [SEO_GUIDELINES.md](./SEO_GUIDELINES.md) も確認してください。**
+
+---
+
+## 1. 技術スタック・ディレクトリ構成
+
+- **フレームワーク**: Astro v5（静的サイト生成 / `output: "static"`）＋ `@astrojs/sitemap`
+- **ホスティング**: Cloudflare Pages（`main` ブランチへのプッシュで自動デプロイ）
+- **主要ディレクトリ・ファイル**:
+  - `src/layouts/BaseLayout.astro`: 共通レイアウト（GA4 `G-ZJWL75ER3D`、AdSense `ca-pub-2408759559870561`、CTAクリック計測、ヘッダー・フッター）
+  - `src/pages/index.astro`: トップページ（自治体×品目検索、お役立ちコラムグループ表示）
+  - `src/pages/[city]/index.astro` / `src/pages/[city]/[item].astro`: 自治体別・自治体×品目別ページ
+  - `src/pages/items/[item].astro`: 品目別の1都3県一覧ページ
+  - `src/pages/columns/index.astro` / `src/pages/columns/[slug].astro`: お役立ちコラム
+  - `src/pages/services.astro` / `src/pages/contact.astro`: 制作・開発依頼ページ / お問い合わせ（Formspree）
+  - `src/data/`:
+    - `municipalities.json`: 自治体マスタ（`officialWastePortal`, `department`, `phone`, `selfDropoff` 等）
+    - `items.json`: 品目マスタ（キーワード・カテゴリ・`monetizationType` 等）
+    - `municipality_item_rules.json`: 自治体×品目ごとの公式収集可否・特例・最終確認日
+    - `dropoff_providers.json`: ホームセンター・家電量販店・リサイクル拠点等の持ち込み先データ
+    - `item_guides.json`: 品目別の費用比較・手順ガイド
+    - `columns.json`: お役立ちコラム記事データ
+    - `affiliate_links.json`: アフィリエイトCTA設定（必ず `rel="nofollow sponsored"`・PR表記を維持）
+  - `public/`: `ads.txt`, `robots.txt`, `favicon.svg`, `images/`
+
+---
+
+## 2. コマンド・ビルド手順
+
+Windows 環境ではテレメトリを無効化してビルドを実行してください。
+
+```powershell
+# 開発サーバー
+$env:ASTRO_TELEMETRY_DISABLED="1"; npm run dev
+
+# 本番ビルド（5,100ページ超を生成するため数十秒かかります）
+$env:ASTRO_TELEMETRY_DISABLED="1"; npm run build
+```
+
+- 変更を加えたら、コミット前に必ず `npm run build` がエラーなく完了することを確認してください。
+
+---
+
+## 3. 厳守すべきプロジェクトルール
+
+1. **既存 URL（`slug`）を変更しない**
+   - `municipalities.json`、`items.json`、`columns.json` の既存 `slug` は検索エンジンにインデックス済みのため、タイトルや本文を更新する場合でも `slug` は変更しないでください。
+2. **一次情報ベース・推測禁止（SEO / YMYL / 法令対策）**
+   - 自治体のゴミ分別ルール、手数料、持ち込み条件、電話番号・公式URLを推測や記憶だけで書かないでください。確認できない細部は「要事前確認」と明記してください。
+   - 他サイト・自治体PDFからのコピー＆ペースト（著作権侵害）は禁止です。必ずオリジナル文で要約し、出典リンク（`officialWastePortal`）を案内してください。
+3. **アフィリエイト・広告表記**
+   - `src/data/affiliate_links.json` を利用するCTA枠では、必ず PR・広告表記と `rel="nofollow sponsored noopener noreferrer"` を維持し、誇大表現（「絶対無料」「確実に高額」など）を避けてください。
+4. **モバイルファースト・UI方針**
+   - スマホでの閲覧性・スクロール量・表示速度を重視します。ページ下部に大量のリンク一覧を増やさないでください（全自治体一覧は `/items/[item]/` へ誘導）。
+
+---
+
+## 4. マルチエージェント併用時の運用ルール（Muse Code / Antigravity）
+
+- 同じファイルを同時に編集しないでください。1タスクごとに作業担当ツールを分け、区切りごとに `git status` と `git commit` で状態を同期してください。
+- 大量のJSON（`municipality_item_rules.json` 等）を更新する際は、変更前後の件数・JSON構文エラーがないかをスクリプトおよび `npm run build` で検証してください。
