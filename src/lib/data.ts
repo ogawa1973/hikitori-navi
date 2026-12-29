@@ -28,6 +28,12 @@ export interface SelfDropoffInfo {
   feeNote: string;
 }
 
+export interface SodaigomiSupportInfo {
+  applicationMethods: string;
+  directPhoneNote?: string;
+  carryOutSupport: string;
+}
+
 export interface Municipality {
   slug: string;
   name: string;
@@ -37,6 +43,7 @@ export interface Municipality {
   department: string;
   phone: string;
   selfDropoff?: SelfDropoffInfo;
+  sodaigomiSupport?: SodaigomiSupportInfo;
 }
 
 export interface ProviderCondition {

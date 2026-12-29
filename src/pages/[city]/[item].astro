@@ -46,6 +46,19 @@ const subCtaMap: Record<string, { title: string; key: string }> = {
 const subCtaMeta = subCtaMap[item.slug];
 const subCtaConfig = subCtaMeta ? affiliateLinks[subCtaMeta.key] : undefined;
 const guide = getItemGuide(item.slug);
+const showReuseTip = [
+  'large-furniture',
+  'bicycle',
+  'small-appliances',
+  'pc-small-appliances',
+  'spring-mattress',
+  'suitcase',
+  'childseat-stroller',
+  'stove-heater-konro',
+  'piano',
+  'motorcycle',
+  'tires',
+].includes(item.slug);
 
 const siteOrigin = Astro.site?.toString().replace(/\/$/, '') ?? '';
 const titleItemName = item.name.length > 18 ? item.shortName : item.name;
@@ -188,6 +201,29 @@ const jsonLd = [
               でご確認ください。
             </div>
           )}
+          {city.sodaigomiSupport && (
+            <div style="margin-top: 8px; padding-top: 8px; border-top: 1px dashed #86efac;">
+              <div><strong>Web・LINE申込：</strong>{city.sodaigomiSupport.applicationMethods}</div>
+              {city.sodaigomiSupport.directPhoneNote && (
+                <div><strong>通話料割引向け：</strong>{city.sodaigomiSupport.directPhoneNote}</div>
+              )}
+              <div><strong>運び出し支援：</strong>{city.sodaigomiSupport.carryOutSupport}</div>
+            </div>
+          )}
+        </div>
+      )}
+
+      {showReuseTip && (
+        <div style="background: #fffbeb; border: 1px solid #fde68a; padding: 12px 14px; border-radius: 8px; font-size: 0.88rem; margin-top: 12px;">
+          <div style="font-weight: 700; margin-bottom: 4px; color: #92400e;">
+            ♻️ 捨てる前にリユース・売却できるか確認
+          </div>
+          <p style="margin: 0 0 6px; color: #78350f;">
+            まだ使える品やパーツ需要がある品は、自治体の処分手数料や回収費を払う前に、買取・リユースで無料引取や現金化できる場合があります。
+          </p>
+          <a href="/columns/sell-before-disposal-guide/">
+            → 「捨てる前に売れる？」対象品目と判断基準を見る
+          </a>
         </div>
       )}
     </section>
