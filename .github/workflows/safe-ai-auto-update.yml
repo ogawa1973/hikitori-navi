@@ -34,9 +34,11 @@ jobs:
           GITHUB_REPOSITORY: ${{ github.repository }}
         run: node scripts/safe-ai-auto-update.mjs
 
-      - name: Verify Astro build
+      - name: Verify data and Astro build
         if: steps.pipeline.outputs.changed == 'true'
-        run: npm run build
+        run: |
+          npm run validate
+          npm run build
 
       - name: Commit and push updates
         if: steps.pipeline.outputs.changed == 'true'

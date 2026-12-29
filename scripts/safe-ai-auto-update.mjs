@@ -80,26 +80,79 @@ async function main() {
     : {};
 
   let changed = false;
+  const changedCities = [];
+  const newCities = [];
+  const failedCities = [];
   const officialTexts = [];
+  const today = new Date().toISOString().slice(0, 10);
 
-  // 1. 公式ページ取得 & スナップショット差分チェック
-  for (const city of municipalities) {
-    const fetched = await fetchTextSafe(city.officialWastePortal);
-    if (!fetched.ok) {
-      console.warn(`Fetch failed for ${city.name}: ${fetched.status} ${fetched.error || ''}`);
-      continue;
-    }
-    officialTexts.push({ city: city.name, slug: city.slug, url: city.officialWastePortal, text: fetched.text });
+  // 1. 1都6県（全316自治体）の公式ページを並列取得 & スナップショット差分チェック
+  const CONCURRENCY = 10;
+  let cursor = 0;
 
-    const prevHash = snapshots[city.slug]?.hash;
-    if (prevHash !== fetched.hash) {
-      snapshots[city.slug] = {
-        hash: fetched.hash,
-        checkedAt: new Date().toISOString().slice(0, 10),
-      };
-      changed = true;
+  async function worker() {
+    while (cursor < municipalities.length) {
+      const idx = cursor++;
+      const city = municipalities[idx];
+      const fetched = await fetchTextSafe(city.officialWastePortal);
+      if (!fetched.ok) {
+        failedCities.push(`${city.prefecture} ${city.name} (${fetched.status || 'timeout'})`);
+        console.warn(`Fetch failed for ${city.name}: ${fetched.status} ${fetched.error || ''}`);
+        continue;
+      }
+
+      officialTexts.push({
+        city: city.name,
+        prefecture: city.prefecture,
+        slug: city.slug,
+        url: city.officialWastePortal,
+        text: fetched.text,
+      });
+
+      const prevEntry = snapshots[city.slug];
+      if (!prevEntry?.hash) {
+        newCities.push(`${city.prefecture} ${city.name}`);
+        snapshots[city.slug] = { hash: fetched.hash, checkedAt: today };
+        changed = true;
+      } else if (prevEntry.hash !== fetched.hash) {
+        changedCities.push({
+          slug: city.slug,
+          prefecture: city.prefecture,
+          name: city.name,
+          url: city.officialWastePortal,
+          prevCheckedAt: prevEntry.checkedAt || '不明',
+        });
+        snapshots[city.slug] = { hash: fetched.hash, checkedAt: today };
+        changed = true;
+      }
     }
   }
+
+  await Promise.all(Array.from({ length: CONCURRENCY }, () => worker()));
+  console.log(
+    `Snapshot check complete: total=${municipalities.length}, ok=${officialTexts.length}, changed=${changedCities.length}, new=${newCities.length}, failed=${failedCities.length}`
+  );
+
+  if (changedCities.length > 0) {
+    const listLines = changedCities
+      .slice(0, 50)
+      .map((c) => `- ${c.prefecture} ${c.name}（前回: ${c.prevCheckedAt}）: ${c.url}`)
+      .join('\n');
+    const suffix = changedCities.length > 50 ? `\n...ほか ${changedCities.length - 50} 件` : '';
+    await createGitHubIssue(
+      `[Safe AI Auto Update] 公式ごみ案内ページの変更を検知 (${changedCities.length}自治体)`,
+      `1都6県（全${municipalities.length}自治体）の定期監視で、以下の公式ページに差分を検知しました。\nルールや手数料の改定がないか確認し、必要に応じて \`src/data/municipality_item_rules.json\` を更新してください。\n\n${listLines}${suffix}`
+    );
+  }
+
+  // Gemini への根拠テキストは変更検知自治体＋1都6県からローテーション抽出した最大20件に絞る
+  const changedSlugSet = new Set(changedCities.map((c) => c.slug));
+  const prioritized = officialTexts.filter((o) => changedSlugSet.has(o.slug));
+  const dayOffset = Math.floor(Date.now() / 86400000) % Math.max(1, officialTexts.length);
+  const rotated = [...officialTexts.slice(dayOffset), ...officialTexts.slice(0, dayOffset)].filter(
+    (o) => !changedSlugSet.has(o.slug)
+  );
+  const promptOfficialTexts = [...prioritized, ...rotated].slice(0, 20);
 
   // 2. 重複しない高需要コラムを1本生成（既存テーマと重複しない場合のみ）
   const existingTitles = columns.map((c) => `- ${c.slug}: ${c.title}`).join('\n');
@@ -121,8 +174,8 @@ ${itemList}
 【サイト内の対象自治体】
 ${cityList}
 
-【公式ページ取得テキスト（根拠資料）】
-${officialTexts.map((o) => `## ${o.city} (${o.url})\n${o.text.slice(0, 1500)}`).join('\n\n')}
+【公式ページ取得テキスト（根拠資料・抜粋）】
+${promptOfficialTexts.map((o) => `## ${o.prefecture} ${o.city} (${o.url})\n${o.text.slice(0, 1500)}`).join('\n\n')}
 
 【出力JSONスキーマ】
 {
@@ -167,8 +220,8 @@ ${seoGuidelines}
 【既存コラム一覧】
 ${existingTitles}
 
-【公式根拠テキスト】
-${officialTexts.map((o) => `## ${o.city}\n${o.text.slice(0, 1200)}`).join('\n\n')}
+【公式根拠テキスト（抜粋）】
+${promptOfficialTexts.map((o) => `## ${o.prefecture} ${o.city}\n${o.text.slice(0, 1200)}`).join('\n\n')}
 
 【検品対象の記事JSON】
 ${JSON.stringify(draft.article, null, 2)}
