@@ -4106,5 +4106,373 @@
       "reservationNote": "平日 9:00〜12:00, 13:00〜16:00（土日祝休／祝日・年末年始は施設へ要確認）",
       "feeNote": "処理手数料・持込条件の詳細は環境課廃棄物係（内線3073）へ要確認"
     }
+  },
+  {
+    "slug": "shinto",
+    "name": "榛東村",
+    "prefecture": "群馬県",
+    "populationNote": "渋川地区広域圏清掃センターへ自己搬入10kgあたり220円（税込）",
+    "officialWastePortal": "https://www.vill.shinto.gunma.jp/kurashi/gomi/",
+    "department": "榛東村 住民生活課 住民係",
+    "phone": "0279-26-2494",
+    "selfDropoff": {
+      "available": true,
+      "facilityName": "渋川地区広域圏清掃センター",
+      "addressNote": "群馬県渋川市行幸田3153-2（電話：0279-23-0460）",
+      "reservationNote": "平日 8:30〜12:00, 13:00〜16:30（土日・年末年始休／運転免許証等の提示要）",
+      "feeNote": "10kgあたり220円（税込）"
+    }
+  },
+  {
+    "slug": "yoshioka",
+    "name": "吉岡町",
+    "prefecture": "群馬県",
+    "populationNote": "渋川地区広域圏清掃センターへ自己搬入10kgあたり220円（税込）",
+    "officialWastePortal": "https://www.town.yoshioka.gunma.jp/kurashi/gomi/",
+    "department": "吉岡町 住民課 環境係",
+    "phone": "0279-26-2245",
+    "selfDropoff": {
+      "available": true,
+      "facilityName": "渋川地区広域圏清掃センター",
+      "addressNote": "群馬県渋川市行幸田3153-2（電話：0279-23-0460）",
+      "reservationNote": "平日 8:30〜12:00, 13:00〜16:30（土日・年末年始休／運転免許証等の提示要）",
+      "feeNote": "10kgあたり220円（税込）"
+    }
+  },
+  {
+    "slug": "tamamura",
+    "name": "玉村町",
+    "prefecture": "群馬県",
+    "populationNote": "玉村町クリーンセンター事前予約制で自己搬入100kg以下無料（粗大ごみ戸別収集なし）",
+    "officialWastePortal": "https://www.tamamura.lg.jp/docs/2017012700018/",
+    "department": "玉村町 環境安全課（玉村町クリーンセンター）",
+    "phone": "0270-65-4343",
+    "selfDropoff": {
+      "available": true,
+      "facilityName": "玉村町クリーンセンター",
+      "addressNote": "群馬県佐波郡玉村町大字上福島158-1",
+      "reservationNote": "事前電話予約制（平日 8:30〜17:15受付／搬入は平日9:00〜11:45, 13:00〜15:45・一部休日受入日あり）",
+      "feeNote": "1日1世帯100kg以下無料（100kg超過分は10kgあたり120円＋税）"
+    }
+  },
+  {
+    "slug": "ueno",
+    "name": "上野村",
+    "prefecture": "群馬県",
+    "populationNote": "村の特別収集日・指定場所収集が基本（社協の出張サポート制度あり）",
+    "officialWastePortal": "https://www.uenomura.jp/",
+    "department": "上野村役場（代表・総務課／振興課）",
+    "phone": "0274-59-2111",
+    "selfDropoff": {
+      "available": false,
+      "facilityName": "村の特別収集日・地区指定場所（要事前確認）",
+      "addressNote": "群馬県多野郡上野村大字川和11番地（役場）",
+      "reservationNote": "粗大ごみは村の特別収集日に地区指定場所へ排出（自力搬出困難時は社協 0274-59-2592 へ相談可）",
+      "feeNote": "品目・収集区分により異なるため役場窓口へ要確認"
+    }
+  },
+  {
+    "slug": "kanna",
+    "name": "神流町",
+    "prefecture": "群馬県",
+    "populationNote": "神流町クリーンセンターへ事前連絡の上自己搬入1kg 10円（指定袋は無料）",
+    "officialWastePortal": "https://www.town.kanna.gunma.jp/",
+    "department": "神流町クリーンセンター（または町役場代表 0274-57-2111）",
+    "phone": "0274-20-6116",
+    "selfDropoff": {
+      "available": true,
+      "facilityName": "神流町クリーンセンター",
+      "addressNote": "群馬県多野郡神流町内（搬入前に0274-20-6116へ事前連絡・相談要）",
+      "reservationNote": "平日 9:00〜16:00（事前連絡要）",
+      "feeNote": "1kgあたり10円（町指定収集袋に入っている場合は無料）"
+    }
+  },
+  {
+    "slug": "shimonita",
+    "name": "下仁田町",
+    "prefecture": "群馬県",
+    "populationNote": "年2回の地区別収集のほか富岡市清掃センターへ自己搬入（月190kg以下無料）",
+    "officialWastePortal": "https://www.town.shimonita.lg.jp/kurashi/c03-01.html",
+    "department": "下仁田町 住民課 生活環境係",
+    "phone": "0274-82-2111",
+    "selfDropoff": {
+      "available": true,
+      "facilityName": "富岡市清掃センター",
+      "addressNote": "群馬県富岡市上高尾187-1（電話：0274-62-2823）",
+      "reservationNote": "平日 8:30〜11:30, 13:00〜16:30／第3日曜等（運転免許証等の本人確認要）",
+      "feeNote": "月190kg以下無料（200kg以上は当月全量10kgあたり200円）"
+    }
+  },
+  {
+    "slug": "nanmoku",
+    "name": "南牧村",
+    "prefecture": "群馬県",
+    "populationNote": "地区別収集のほか富岡市清掃センターへ自己搬入（月190kg以下無料）",
+    "officialWastePortal": "http://www.vill.nanmoku.gunma.jp/life/seikatsu/gomidasikata.htm",
+    "department": "南牧村 産業建設課 環境衛生係",
+    "phone": "0274-87-2011",
+    "selfDropoff": {
+      "available": true,
+      "facilityName": "富岡市清掃センター",
+      "addressNote": "群馬県富岡市上高尾187-1（電話：0274-62-2823）",
+      "reservationNote": "平日 8:30〜11:30, 13:00〜16:30／第3日曜等（運転免許証等の本人確認要）",
+      "feeNote": "月190kg以下無料（200kg以上は当月全量10kgあたり200円）"
+    }
+  },
+  {
+    "slug": "kanra",
+    "name": "甘楽町",
+    "prefecture": "群馬県",
+    "populationNote": "富岡市清掃センター自己搬入 月190kg以下無料（指定業者への一部補助制度あり）",
+    "officialWastePortal": "https://www.town.kanra.lg.jp/jyuumin/kankyo/",
+    "department": "甘楽町 住民課 環境係",
+    "phone": "0274-74-3131",
+    "selfDropoff": {
+      "available": true,
+      "facilityName": "富岡市清掃センター",
+      "addressNote": "群馬県富岡市上高尾187-1（電話：0274-62-2823）",
+      "reservationNote": "平日 8:30〜11:30, 13:00〜16:30／第3日曜等（運転免許証等の本人確認要）",
+      "feeNote": "月190kg以下無料（200kg以上は当月全量10kgあたり200円）"
+    }
+  },
+  {
+    "slug": "nakanojo",
+    "name": "中之条町",
+    "prefecture": "群馬県",
+    "populationNote": "吾妻東部衛生センター（六合地区は西吾妻環境衛生センター）へ自己搬入可",
+    "officialWastePortal": "https://www.town.nakanojo.gunma.jp/soshiki/7/57.html",
+    "department": "中之条町 住民課 環境衛生係",
+    "phone": "0279-75-8834",
+    "selfDropoff": {
+      "available": true,
+      "facilityName": "吾妻東部衛生センター（六合地区は西吾妻環境衛生センター）",
+      "addressNote": "中之条町大字中之条町316-1（0279-75-2099）／六合地区は長野原町大字与喜屋1610-1（0279-82-2736）",
+      "reservationNote": "吾妻東部：平日 9:00〜16:30、第1・第3日曜 9:00〜12:00（西吾妻は平日13:00〜15:00）",
+      "feeNote": "吾妻東部：指定袋無料・袋外10kg 100円（西吾妻：指定袋・シール貼付無料、一般搬入10kg 150円）"
+    }
+  },
+  {
+    "slug": "naganohara",
+    "name": "長野原町",
+    "prefecture": "群馬県",
+    "populationNote": "西吾妻環境衛生センターへ自己搬入10kgあたり150円（指定袋・シール貼付無料）",
+    "officialWastePortal": "https://www.town.naganohara.gunma.jp/soshiki/gyousei/kurashi/4/index.html",
+    "department": "長野原町 町民生活課",
+    "phone": "0279-82-2244",
+    "selfDropoff": {
+      "available": true,
+      "facilityName": "西吾妻環境衛生センター",
+      "addressNote": "群馬県吾妻郡長野原町大字与喜屋1610-1（電話：0279-82-2736）",
+      "reservationNote": "平日 13:00〜15:00（土日祝・年末年始休）",
+      "feeNote": "10kgあたり150円（町指定袋・粗大ごみ専用シール貼付の搬入は無料）"
+    }
+  },
+  {
+    "slug": "tsumagoi",
+    "name": "嬬恋村",
+    "prefecture": "群馬県",
+    "populationNote": "西吾妻環境衛生センターへ自己搬入10kgあたり150円（指定袋・シール貼付無料）",
+    "officialWastePortal": "https://www.vill.tsumagoi.gunma.jp/www/contents/1000000000175/index.html",
+    "department": "嬬恋村 住民課",
+    "phone": "0279-96-0515",
+    "selfDropoff": {
+      "available": true,
+      "facilityName": "西吾妻環境衛生センター",
+      "addressNote": "群馬県吾妻郡長野原町大字与喜屋1610-1（電話：0279-82-2736）",
+      "reservationNote": "平日 13:00〜15:00（土日祝・年末年始休）",
+      "feeNote": "10kgあたり150円（村指定袋・粗大ごみ専用シール貼付の搬入は無料）"
+    }
+  },
+  {
+    "slug": "kusatsu",
+    "name": "草津町",
+    "prefecture": "群馬県",
+    "populationNote": "草津町クリーンセンター・生活環境課（0279-88-2407）で分別・搬入案内",
+    "officialWastePortal": "https://www.town.kusatsu.gunma.jp/www/contents/1495166418738/index.html",
+    "department": "草津町 愛町部 生活環境課（クリーンセンター）",
+    "phone": "0279-88-2407",
+    "selfDropoff": {
+      "available": true,
+      "facilityName": "草津町クリーンセンター（西吾妻環境衛生センター等）",
+      "addressNote": "草津町生活環境課（電話：0279-88-2407）へ事前確認要",
+      "reservationNote": "搬入日時・対象品目の詳細は生活環境課へ要事前確認",
+      "feeNote": "品目・搬入方法により異なるため事前確認要"
+    }
+  },
+  {
+    "slug": "takayama",
+    "name": "高山村",
+    "prefecture": "群馬県",
+    "populationNote": "吾妻東部衛生センターへ自己搬入10kgあたり100円（指定袋は無料・第1/3日曜午前も可）",
+    "officialWastePortal": "https://www.vill.takayama.gunma.jp/soshiki/jumin/1100078.html",
+    "department": "高山村 住民課 住民係",
+    "phone": "0279-63-2111",
+    "selfDropoff": {
+      "available": true,
+      "facilityName": "吾妻東部衛生センター",
+      "addressNote": "群馬県吾妻郡中之条町大字中之条町316-1（電話：0279-75-2099）",
+      "reservationNote": "平日 9:00〜16:30／第1・第3日曜 9:00〜12:00（一般家庭のみ・祝休）",
+      "feeNote": "指定袋は無料／袋外・粗大ごみは10kgあたり100円"
+    }
+  },
+  {
+    "slug": "higashiagatsuma",
+    "name": "東吾妻町",
+    "prefecture": "群馬県",
+    "populationNote": "吾妻東部衛生センターへ自己搬入10kgあたり100円（指定袋は無料・第1/3日曜午前も可）",
+    "officialWastePortal": "https://www.town.higashiagatsuma.gunma.jp/www/contents/1460341775791/index.html",
+    "department": "東吾妻町 町民課",
+    "phone": "0279-68-2111",
+    "selfDropoff": {
+      "available": true,
+      "facilityName": "吾妻東部衛生センター",
+      "addressNote": "群馬県吾妻郡中之条町大字中之条町316-1（電話：0279-75-2099）",
+      "reservationNote": "平日 9:00〜16:30／第1・第3日曜 9:00〜12:00（一般家庭のみ・祝休）",
+      "feeNote": "指定袋は無料／袋外・粗大ごみは10kgあたり100円"
+    }
+  },
+  {
+    "slug": "katashina",
+    "name": "片品村",
+    "prefecture": "群馬県",
+    "populationNote": "尾瀬クリーンセンターへ自己搬入可（平日・土曜午前も受付）",
+    "officialWastePortal": "https://oze-cleancenter.or.jp/",
+    "department": "片品村役場／尾瀬クリーンセンター（利根東部衛生施設組合）",
+    "phone": "0278-58-2016",
+    "selfDropoff": {
+      "available": true,
+      "facilityName": "尾瀬クリーンセンター",
+      "addressNote": "群馬県利根郡片品村大字菅沼251-10",
+      "reservationNote": "平日 8:45〜12:00, 13:00〜16:30／土曜 8:45〜12:00（日祝休）",
+      "feeNote": "品目・重量により異なるため事前確認要"
+    }
+  },
+  {
+    "slug": "kawaba",
+    "name": "川場村",
+    "prefecture": "群馬県",
+    "populationNote": "年2回の臨時粗大ごみ収集＋可燃性粗大ごみは清掃工場へ自己搬入可（10kg 200円目安）",
+    "officialWastePortal": "https://www.vill.kawaba.gunma.jp/",
+    "department": "川場村 住民課",
+    "phone": "0278-25-5073",
+    "selfDropoff": {
+      "available": true,
+      "facilityName": "沼田市清掃工場等（木製家具等の可燃性粗大ごみ）",
+      "addressNote": "群馬県沼田市白岩町226番地（搬入条件は住民課 0278-25-5073 へ事前確認要）",
+      "reservationNote": "年2回の臨時粗大ごみ収集（第一体育館前駐車場等）のほか、可燃性粗大ごみは清掃工場へ搬入可",
+      "feeNote": "清掃工場への搬入目安：10kgあたり200円"
+    }
+  },
+  {
+    "slug": "showa",
+    "name": "昭和村",
+    "prefecture": "群馬県",
+    "populationNote": "年3回（4・8・12月）の資源物保管場搬入＋可燃性粗大ごみは清掃工場へ搬入可",
+    "officialWastePortal": "https://www.vill.showa.gunma.jp/",
+    "department": "昭和村 企画課（代表）",
+    "phone": "0278-24-5111",
+    "selfDropoff": {
+      "available": true,
+      "facilityName": "村内資源物保管場（年3回）／沼田市清掃工場（可燃性）",
+      "addressNote": "利用方法・時期により搬入先が異なるため昭和村役場へ要確認",
+      "reservationNote": "資源物保管場は年3回（4月・8月・12月）の指定日に受付",
+      "feeNote": "保管場：小500円・中1,000円・大1,500円／清掃工場目安：10kgあたり200円"
+    }
+  },
+  {
+    "slug": "minakami",
+    "name": "みなかみ町",
+    "prefecture": "群馬県",
+    "populationNote": "奥利根アメニティパークへ自己搬入10kg 100円（第3日曜も終日受付）",
+    "officialWastePortal": "https://www.town.minakami.gunma.jp/",
+    "department": "奥利根アメニティパーク（みなかみ町）",
+    "phone": "0278-64-1167",
+    "selfDropoff": {
+      "available": true,
+      "facilityName": "奥利根アメニティパーク",
+      "addressNote": "群馬県利根郡みなかみ町布施2806-1",
+      "reservationNote": "平日 9:00〜16:00／毎月第3日曜 9:00〜16:00（土曜・第3以外の日祝休）",
+      "feeNote": "家庭ごみ 10kgにつき100円"
+    }
+  },
+  {
+    "slug": "itakura",
+    "name": "板倉町",
+    "prefecture": "群馬県",
+    "populationNote": "館林衛生施設組合（いたくらリサイクルセンター等）へ自己搬入10kg 220円（減免あり）",
+    "officialWastePortal": "https://www.town.itakura.gunma.jp/kurashi/kankyo/gomirichikuru/index.html",
+    "department": "板倉町 住民環境課 環境係",
+    "phone": "0276-82-6132",
+    "selfDropoff": {
+      "available": true,
+      "facilityName": "いたくらリサイクルセンター／たてばやしクリーンセンター",
+      "addressNote": "板倉町大字板倉3427-7／館林市苗木町2447-19（館林衛生施設組合 0276-56-4453）",
+      "reservationNote": "受付日時・分別区分は館林衛生施設組合または町窓口へ確認要",
+      "feeNote": "原則10kgにつき220円（1世帯月合計一定量未満は減免・無料規定あり）"
+    }
+  },
+  {
+    "slug": "meiwa",
+    "name": "明和町",
+    "prefecture": "群馬県",
+    "populationNote": "館林衛生施設組合（たてばやしクリーンセンター等）へ自己搬入10kg 220円（減免あり）",
+    "officialWastePortal": "https://www.town.meiwa.gunma.jp/soshiki/juminkankyo/kankyohozen/3/1/index.html",
+    "department": "明和町 住民環境課 環境保全係（代表）",
+    "phone": "0276-84-3111",
+    "selfDropoff": {
+      "available": true,
+      "facilityName": "たてばやしクリーンセンター／いたくらリサイクルセンター",
+      "addressNote": "館林市苗木町2447-19／板倉町大字板倉3427-7（館林衛生施設組合 0276-56-4453）",
+      "reservationNote": "受付日時・分別区分は館林衛生施設組合または町窓口へ確認要",
+      "feeNote": "原則10kgにつき220円（1世帯月合計一定量未満は減免・無料規定あり）"
+    }
+  },
+  {
+    "slug": "chiyoda-gunma",
+    "name": "千代田町",
+    "prefecture": "群馬県",
+    "populationNote": "館林衛生施設組合（たてばやしクリーンセンター等）へ自己搬入10kg 220円（減免あり）",
+    "officialWastePortal": "https://www.town.chiyoda.gunma.jp/oshirase/gomitobunrui.html",
+    "department": "千代田町 住民生活課 エコ推進係",
+    "phone": "0276-49-5200",
+    "selfDropoff": {
+      "available": true,
+      "facilityName": "たてばやしクリーンセンター／いたくらリサイクルセンター",
+      "addressNote": "館林市苗木町2447-19／板倉町大字板倉3427-7（館林衛生施設組合 0276-56-4453）",
+      "reservationNote": "受付日時・対象施設は館林衛生施設組合または町窓口へ確認要",
+      "feeNote": "原則10kgにつき220円（1世帯月合計一定量未満は減免・無料規定あり）"
+    }
+  },
+  {
+    "slug": "oizumi",
+    "name": "大泉町",
+    "prefecture": "群馬県",
+    "populationNote": "大泉町外二町清掃センターへ予約不要で粗大ごみ自己搬入無料（軽トラ1台程度まで）",
+    "officialWastePortal": "https://www.town.oizumi.gunma.jp/kurashi/gomi/shubetsu/index.html",
+    "department": "大泉町 都市建設部 環境整備課（代表）",
+    "phone": "0276-63-3111",
+    "selfDropoff": {
+      "available": true,
+      "facilityName": "大泉町外二町清掃センター",
+      "addressNote": "群馬県邑楽郡大泉町大字上小泉330-1（電話：0276-63-1266）",
+      "reservationNote": "事前予約不要（運転免許証・マイナンバーカード等住所確認書類提示要）",
+      "feeNote": "無料（当面の間・家庭系粗大ごみ等、軽トラック1台分程度まで）"
+    }
+  },
+  {
+    "slug": "ora",
+    "name": "邑楽町",
+    "prefecture": "群馬県",
+    "populationNote": "大泉町外二町清掃センターへ自己搬入無料（※事前連絡必須）",
+    "officialWastePortal": "https://www.town.ora.gunma.jp/kurashi/gomi/gomi/index.html",
+    "department": "邑楽町 建設環境課 生活環境係",
+    "phone": "0276-47-5036",
+    "selfDropoff": {
+      "available": true,
+      "facilityName": "大泉町外二町清掃センター",
+      "addressNote": "群馬県邑楽郡大泉町大字上小泉330-1（施設電話：0276-63-1266）",
+      "reservationNote": "持ち込み前に邑楽町 建設環境課（0276-47-5036）へ事前連絡必須",
+      "feeNote": "無料（当面の間・家庭系粗大ごみ等、軽トラック1台分程度まで）"
+    }
   }
 ]
