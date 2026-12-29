@@ -14,8 +14,8 @@ const jsonLd = {
 ---
 
 <BaseLayout
-  title="品目別処分ガイド一覧（全16品目）"
-  description="園芸用の土・ブロック・消火器・タイヤ・モバイルバッテリー・耐火金庫・ピアノなど、自治体で捨てにくい16品目の処分ガイド一覧です。"
+  title={`品目別処分ガイド一覧（全${items.length}品目）`}
+  description={`園芸用の土・ブロック・消火器・タイヤ・モバイルバッテリー・耐火金庫・ピアノなど、自治体で捨てにくい${items.length}品目の処分ガイド一覧です。`}
   canonicalPath="/items/"
   jsonLd={jsonLd}
 >
@@ -28,7 +28,7 @@ const jsonLd = {
   <section class="card">
     <h1 style="margin-top: 0;">品目別処分ガイド一覧（全{items.length}品目）</h1>
     <p style="margin-bottom: 0; color: var(--text-muted);">
-      自治体で収集できない特殊ゴミや、出し方に迷いやすい16品目の処分ルール・持ち込み先を確認できます。
+      自治体で収集できない特殊ゴミや、出し方に迷いやすい{items.length}品目の処分ルール・持ち込み先を確認できます。
     </p>
   </section>
 

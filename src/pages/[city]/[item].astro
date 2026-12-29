@@ -1,6 +1,7 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import DisposalFlowSvg from '../../components/DisposalFlowSvg.astro';
+import AdSenseSlot from '../../components/AdSenseSlot.astro';
 import {
   items,
   municipalities,
@@ -27,20 +28,21 @@ const { rule } = Astro.props;
 const city = getMunicipalityBySlug(rule.municipalitySlug)!;
 const item = getItemBySlug(rule.itemSlug)!;
 const localProviders = getProvidersFor(city.slug, item.slug);
-const otherItems = items.filter((i) => i.slug !== item.slug).slice(0, 3);
+const otherPool = items.filter((i) => i.slug !== item.slug);
+const cityIdx = Math.max(0, municipalities.findIndex((m) => m.slug === city.slug));
+const itemIdx = Math.max(0, items.findIndex((i) => i.slug === item.slug));
+const startOffset = (cityIdx + itemIdx) % otherPool.length;
+const rotatedPool = [...otherPool.slice(startOffset), ...otherPool.slice(0, startOffset)];
+const sameCategoryItems = rotatedPool.filter((i) => i.category === item.category);
+const otherItems = [
+  ...sameCategoryItems.slice(0, 2),
+  ...rotatedPool.filter((i) => i.category !== item.category),
+].slice(0, 3);
 const ctaConfig = affiliateLinks[item.monetizationType];
 const subCtaMap: Record<string, { title: string; key: string }> = {
   'fireproof-safe': {
     title: '金庫の中身を整理して出た貴金属・アクセサリーがある場合',
     key: 'jewelry_kaitori',
-  },
-  'car-battery': {
-    title: '車両メンテナンス・ヘッドライト交換も検討している場合',
-    key: 'car_lighting',
-  },
-  tires: {
-    title: 'タイヤ交換やドライブ準備にあわせて車内環境も整えたい場合',
-    key: 'car_ottocast',
   },
 };
 const subCtaMeta = subCtaMap[item.slug];
@@ -233,7 +235,7 @@ const jsonLd = [
       {localProviders.length > 0 ? (
         <>
           <p style="margin-top: 0; color: var(--text-muted); font-size: 0.92rem;">
-            自力で運べる場合は、購入店やホームセンター・認定窓口の利用が最も低コストです。店舗ごとに実施状況が異なるため、持ち込み前に各店舗のサービスカウンターへご確認ください。
+            自力で運べる場合は、購入店やホームセンター・認定窓口の利用が最も低コストです。お住まいの市区町村内に店舗がない場合や店舗ごとに実施状況が異なる場合があるため、持ち込み前に各社店舗検索ページ・サービスカウンターへご確認ください。
           </p>
           <div class="table-wrap">
             <table class="stack-table">
@@ -327,6 +329,8 @@ const jsonLd = [
       </>
     )}
 
+    <AdSenseSlot />
+
     <section class={ctaConfig?.url ? 'cta-card' : 'card'}>
       {ctaConfig?.url && (
         <div class="pr-note">PR・広告枠（外部サービスの案内を含みます）</div>
@@ -415,7 +419,7 @@ const jsonLd = [
       </ul>
       <div style="display: flex; flex-wrap: wrap; gap: 12px 20px; margin-top: 12px; font-size: 0.9rem;">
         <a href={`/${city.slug}/`}>→ {city.name}の全品目一覧を見る</a>
-        <a href={`/items/${item.slug}/`}>→ 1都3県の「{item.shortName}」自治体一覧を見る</a>
+        <a href={`/items/${item.slug}/`}>→ 関東1都6県の「{item.shortName}」自治体一覧を見る</a>
       </div>
     </section>
   </article>

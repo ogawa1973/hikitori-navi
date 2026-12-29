@@ -1,6 +1,6 @@
 # AGENTS.md — 手放すナビ（hikitori-navi）開発・運用ガイド
 
-このリポジトリは、1都3県（東京62・神奈川33・埼玉63・千葉54＝計212自治体）を対象に、自治体で捨てにくい「適正処理困難物・特殊ゴミ」の公式収集ルールと持ち込み先・処分ルートを比較できる静的ガイドサイト **「手放すナビ（https://hikitori-navi.com/）」** のソースコードです。
+このリポジトリは、関東1都6県（埼玉63・東京62・千葉54・茨城44・群馬35・神奈川33・栃木25＝計316自治体）を対象に、自治体で捨てにくい「適正処理困難物・特殊ゴミ」の公式収集ルールと持ち込み先・処分ルートを比較できる静的ガイドサイト **「手放すナビ（https://hikitori-navi.com/）」** のソースコードです。
 
 **作業前に必ず [SEO_GUIDELINES.md](./SEO_GUIDELINES.md) も確認してください。**
 
@@ -14,7 +14,7 @@
   - `src/layouts/BaseLayout.astro`: 共通レイアウト（GA4 `G-ZJWL75ER3D`、AdSense `ca-pub-2408759559870561`、CTAクリック計測、ヘッダー・フッター）
   - `src/pages/index.astro`: トップページ（自治体×品目検索、お役立ちコラムグループ表示）
   - `src/pages/[city]/index.astro` / `src/pages/[city]/[item].astro`: 自治体別・自治体×品目別ページ
-  - `src/pages/items/[item].astro`: 品目別の1都3県一覧ページ
+  - `src/pages/items/[item].astro`: 品目別の関東1都6県一覧ページ
   - `src/pages/columns/index.astro` / `src/pages/columns/[slug].astro`: お役立ちコラム
   - `src/pages/services.astro` / `src/pages/contact.astro`: 制作・開発依頼ページ / お問い合わせ（Formspree）
   - `src/data/`:

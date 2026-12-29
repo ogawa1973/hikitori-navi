@@ -5,42 +5,67 @@ import { columns } from '../../lib/data';
 const categoryGroups = [
   {
     id: 'electronics',
-    label: '家電・パソコン・電池',
+    label: '家電・パソコン・電池・暖房器具',
     slugs: [
       'home-appliances-4-recycle-cost-guide',
       'pc-small-appliances-renet-guide',
       'mobile-battery-disposal-tokyo-kanagawa',
+      'stove-heater-konro-disposal-guide',
     ],
   },
   {
     id: 'bulky-special',
-    label: '大型・特殊ゴミ（寝具・金庫・消火器）',
+    label: '大型・特殊ゴミ（家具・寝具・金庫・消火器等）',
     slugs: [
+      'large-furniture-disposal-comparison',
       'spring-mattress-disposal-kanagawa-guide',
       'futon-carpet-tokyo-kanagawa-saving',
       'fireproof-safe-disposal-cost-guide',
       'fire-extinguisher-recycle-seal-guide',
+      'kerosene-paint-oil-disposal-guide',
+    ],
+  },
+  {
+    id: 'daily-car',
+    label: '日用品・旅行・ベビー・車関連',
+    slugs: [
+      'kitchen-metal-pan-knife-disposal-guide',
+      'daily-goods-umbrella-storage-disposal-guide',
+      'suitcase-carrybag-disposal-guide',
+      'childseat-stroller-reuse-disposal',
+      'car-battery-tire-disposal-kanagawa-tokyo',
     ],
   },
   {
     id: 'comparison-appraisal',
     label: '持ち込み・業者比較・買取',
     slugs: [
+      'sell-before-disposal-guide',
+      'self-dropoff-comparison-kanto-guide',
       'homecenter-kanagawa-guide',
+      'saitama-chiba-homecenter-special-rules',
       'fuyohin-vs-self-disposal',
       'piano-bike-appraisal-before-disposal',
     ],
   },
 ];
 
-const groupedSections = categoryGroups
-  .map((group) => ({
-    ...group,
-    items: group.slugs
-      .map((slug) => columns.find((c) => c.slug === slug))
-      .filter((c): c is NonNullable<typeof c> => Boolean(c)),
-  }))
-  .filter((g) => g.items.length > 0);
+const assignedSlugs = new Set(categoryGroups.flatMap((g) => g.slugs));
+const ungroupedColumns = columns.filter((c) => !assignedSlugs.has(c.slug));
+
+const groupedSections = [
+  ...categoryGroups
+    .map((group) => ({
+      ...group,
+      items: group.slugs
+        .map((slug) => columns.find((c) => c.slug === slug))
+        .filter((c): c is NonNullable<typeof c> => Boolean(c)),
+    }))
+    .filter((g) => g.items.length > 0),
+  ...(ungroupedColumns.length > 0
+    ? [{ id: 'other', label: 'その他のガイド', slugs: ungroupedColumns.map((c) => c.slug), items: ungroupedColumns }]
+    : []),
+];
 
 const siteOrigin = Astro.site?.toString().replace(/\/$/, '') ?? '';
 const jsonLd = {
@@ -69,7 +94,7 @@ const jsonLd = {
     <span class="badge badge-neutral">カテゴリ別ガイド（全{columns.length}本）</span>
     <h1 style="margin-top: 10px;">特殊ゴミ・不用品処分のお役立ちコラム</h1>
     <p style="margin-bottom: 14px; color: var(--text-muted);">
-      自治体ごとのルールに加えて、「家電・パソコン」「大型・特殊ゴミ」「持ち込み・業者比較・買取」の3カテゴリ別に実践ガイドをまとめています。
+      自治体ごとのルールに加えて、カテゴリ別に{columns.length}本の実践ガイドをまとめています。
     </p>
     <div class="pref-tabs" style="margin-bottom: 0;" role="tablist" aria-label="コラムカテゴリで絞り込み">
       <button type="button" class="pref-tab is-active" data-col-filter="all" aria-selected="true">

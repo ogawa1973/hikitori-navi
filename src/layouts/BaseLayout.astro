@@ -27,14 +27,15 @@ const fullTitle = title === siteName ? title : `${title} | ${siteName}`;
     <meta property="og:title" content={fullTitle} />
     <meta property="og:description" content={description} />
     <meta property="og:url" content={new URL(canonicalPath, Astro.site)} />
+    <meta property="og:image" content={new URL('/images/hero-illustration.jpg', Astro.site)} />
     <meta property="og:locale" content="ja_JP" />
-    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content={fullTitle} />
     <meta name="twitter:description" content={description} />
+    <meta name="twitter:image" content={new URL('/images/hero-illustration.jpg', Astro.site)} />
     <link rel="dns-prefetch" href="https://www.googletagmanager.com" />
     <link rel="preconnect" href="https://www.googletagmanager.com" crossorigin />
     <link rel="dns-prefetch" href="https://pagead2.googlesyndication.com" />
-    <link rel="preconnect" href="https://pagead2.googlesyndication.com" crossorigin />
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-ZJWL75ER3D"></script>
     <script is:inline>
       window.dataLayer = window.dataLayer || [];
@@ -42,11 +43,31 @@ const fullTitle = title === siteName ? title : `${title} | ${siteName}`;
       gtag('js', new Date());
       gtag('config', 'G-ZJWL75ER3D');
     </script>
-    <script
-      async
-      src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2408759559870561"
-      crossorigin="anonymous"
-    ></script>
+    <script is:inline>
+      (function () {
+        var loaded = false;
+        function loadAdsense() {
+          if (loaded) return;
+          loaded = true;
+          var s = document.createElement('script');
+          s.async = true;
+          s.src =
+            'https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2408759559870561';
+          s.crossOrigin = 'anonymous';
+          document.head.appendChild(s);
+        }
+        ['scroll', 'click', 'keydown', 'touchstart'].forEach(function (ev) {
+          window.addEventListener(ev, loadAdsense, { once: true, passive: true });
+        });
+        window.addEventListener('load', function () {
+          if ('requestIdleCallback' in window) {
+            window.requestIdleCallback(loadAdsense, { timeout: 4000 });
+          } else {
+            setTimeout(loadAdsense, 4000);
+          }
+        });
+      })();
+    </script>
     <meta name="google-adsense-account" content="ca-pub-2408759559870561" />
     {jsonLd && (
       <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />

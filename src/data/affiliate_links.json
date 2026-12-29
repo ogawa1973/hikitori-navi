@@ -1,6 +1,6 @@
 {
   "fuyohin": {
-    "buttonLabel": "【不用品回収】業界最安値に挑戦中！作業実績20万件突破",
+    "buttonLabel": "【不用品回収】無料見積もり・作業実績20万件超の回収サービス",
     "url": "https://px.a8.net/svt/ejp?a8mat=4BJ0PH+F006GI+4X26+NTJWY",
     "trackingPixelUrl": "https://www18.a8.net/0.gif?a8mat=4BJ0PH+F006GI+4X26+NTJWY",
     "note": "一般廃棄物収集運搬業の許可有無と、事前の無料見積もりで追加料金（階段搬出・出張費など）が発生しないかを確認するのが安心です。"
@@ -12,7 +12,7 @@
     "note": "家電・オーディオ・カメラ・ホビー等の買取に対応しており、査定額に納得できない場合の返送料も無料です。事前に対象品目・状態をご確認ください。"
   },
   "kaitori": {
-    "buttonLabel": "電話一本で無料査定・高価買取【カーネクスト】",
+    "buttonLabel": "電話一本で無料査定・廃車手続き代行【カーネクスト】",
     "url": "https://px.a8.net/svt/ejp?a8mat=4BJ0PI+BX9JXU+32YG+HV7V6",
     "trackingPixelUrl": "https://www16.a8.net/0.gif?a8mat=4BJ0PI+BX9JXU+32YG+HV7V6",
     "note": "古い車・不動車・車検切れの車をそのまま手放したい場合は、廃車手続きや引き取り費用がかからない無料査定で価値を確認するのも一つの方法です。"
@@ -22,13 +22,8 @@
     "url": "https://www.renet.jp/",
     "note": "パソコン本体を含む段ボール1箱分が無料で自宅集荷されます（データ消去オプションあり）。"
   },
-  "bike_kaitori": {
-    "buttonLabel": "不動車・原付の無料出張査定を比較する",
-    "url": "",
-    "note": "指定引取場所までの運搬や軽トラ手配が難しい場合、廃車代行つきの出張買取が便利です。"
-  },
   "piano_kaitori": {
-    "buttonLabel": "業界最高クラスの高価買取【楽器買取アローズ】",
+    "buttonLabel": "送料無料・無料査定の楽器買取【楽器買取アローズ】",
     "url": "https://px.a8.net/svt/ejp?a8mat=4BIZ57+63OZ02+3V2O+ZS5GI",
     "trackingPixelUrl": "https://www12.a8.net/0.gif?a8mat=4BIZ57+63OZ02+3V2O+ZS5GI",
     "note": "電子ピアノや楽器類の処分費を払う前に、まずは無料の買取査定で値段が付くか確認するのがおすすめです。"
@@ -38,17 +33,5 @@
     "url": "https://px.a8.net/svt/ejp?a8mat=4BJ0PI+AS6N76+1SOW+1BN3TU",
     "trackingPixelUrl": "https://www16.a8.net/0.gif?a8mat=4BJ0PI+AS6N76+1SOW+1BN3TU",
     "note": "金庫の整理や片付けで出てきた不要なアクセサリー・貴金属がある場合は、処分前に宅配買取の無料査定を試すこともできます。"
-  },
-  "car_lighting": {
-    "buttonLabel": "【暗くならないLEDヘッドライトの日本ライティング】",
-    "url": "https://px.a8.net/svt/ejp?a8mat=4BJ0PI+B1PKVM+4G2S+5YRHE",
-    "trackingPixelUrl": "https://www12.a8.net/0.gif?a8mat=4BJ0PI+B1PKVM+4G2S+5YRHE",
-    "note": "バッテリーやタイヤ交換などの車両メンテナンスにあわせて、LEDヘッドライトの交換・買い替えを検討したい方向けの案内です。"
-  },
-  "car_ottocast": {
-    "buttonLabel": "CES受賞！車内をスマートに変えるCarPlayデバイス【OTTOCAST】",
-    "url": "https://px.a8.net/svt/ejp?a8mat=4BJ0PI+A3RVEA+5YDI+5YJRM",
-    "trackingPixelUrl": "https://www18.a8.net/0.gif?a8mat=4BJ0PI+A3RVEA+5YDI+5YJRM",
-    "note": "タイヤ交換などの車両メンテナンスやドライブ準備にあわせて、車内ナビ・エンタメ環境をアップデートしたい方向けの案内です。"
   }
 }

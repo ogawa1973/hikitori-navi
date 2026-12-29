@@ -1,5 +1,6 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import AdSenseSlot from '../../components/AdSenseSlot.astro';
 import { affiliateLinks, columns, getItemBySlug, getMunicipalityBySlug } from '../../lib/data';
 
 export function getStaticPaths() {
@@ -126,6 +127,8 @@ const subCtaConfig =
       </section>
     ))}
   </article>
+
+  <AdSenseSlot />
 
   {ctaItem && ctaConfig?.url && (
     <section class="cta-card">

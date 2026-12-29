@@ -1,6 +1,6 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
-import { items, municipalities, rules, columns } from '../lib/data';
+import { items, municipalities, columns } from '../lib/data';
 
 const kanagawaList = municipalities.filter((m) => m.prefecture === '神奈川県');
 const tokyoList = municipalities.filter((m) => m.prefecture === '東京都');
@@ -41,6 +41,7 @@ const columnGroups = [
       'daily-goods-umbrella-storage-disposal-guide',
       'suitcase-carrybag-disposal-guide',
       'childseat-stroller-reuse-disposal',
+      'car-battery-tire-disposal-kanagawa-tokyo',
     ],
   },
   {
@@ -57,14 +58,21 @@ const columnGroups = [
   },
 ];
 
-const groupedColumns = columnGroups
-  .map((g) => ({
-    ...g,
-    items: g.slugs
-      .map((slug) => columns.find((c) => c.slug === slug))
-      .filter((c): c is NonNullable<typeof c> => Boolean(c)),
-  }))
-  .filter((g) => g.items.length > 0);
+const assignedColSlugs = new Set(columnGroups.flatMap((g) => g.slugs));
+const ungroupedCols = columns.filter((c) => !assignedColSlugs.has(c.slug));
+const groupedColumns = [
+  ...columnGroups
+    .map((g) => ({
+      ...g,
+      items: g.slugs
+        .map((slug) => columns.find((c) => c.slug === slug))
+        .filter((c): c is NonNullable<typeof c> => Boolean(c)),
+    }))
+    .filter((g) => g.items.length > 0),
+  ...(ungroupedCols.length > 0
+    ? [{ title: '📘 その他の処分ガイド', subtitle: '特定品目の詳しい解説', slugs: ungroupedCols.map((c) => c.slug), items: ungroupedCols }]
+    : []),
+];
 
 const itemIcons: Record<string, string> = {
   'gardening-soil': '🌱',
@@ -92,60 +100,13 @@ const itemIcons: Record<string, string> = {
   'daily-goods': '☂️',
 };
 
-const hiraganaReadings: Record<string, string[]> = {
-  'gardening-soil': ['つち', 'すな', 'じゃり', 'うえきばち', 'ばいようど', 'ざんど'],
-  'home-appliances-4': ['てれび', 'れいぞうこ', 'れいとうこ', 'せんたくき', 'かんそうき', 'えあこん', 'くーらー'],
-  'batteries-spray-fluorescent': ['かんでんち', 'でんち', 'すぷれーかん', 'けいこうとう', 'でんきゅう'],
-  'small-appliances': ['でんしれんじ', 'すいはんき', 'そうじき', 'せんぷうき', 'どらいやー', 'あいろん', 'かしつき', 'とーすたー', 'でんきけとる', 'ほっとぷれーと'],
-  bicycle: ['じてんしゃ', 'ままちゃり', 'でんどうじてんしゃ'],
-  'car-battery': ['ばってりー', 'くるまばってりー'],
-  'fire-extinguisher': ['しょうかき'],
-  'spring-mattress': ['まっとれす', 'べっど'],
-  'fireproof-safe': ['きんこ', 'たいかきんこ'],
-  tires: ['たいや', 'ほいーる'],
-  motorcycle: ['ばいく', 'げんつき', 'すくーたー'],
-  'pc-small-appliances': ['ぱそこん', 'すまほ', 'たぶれっと', 'げーむき', 'もにたー'],
-  piano: ['ぴあの', 'でんしぴあの'],
-  'futon-carpet': ['ふとん', 'もうふ', 'かーぺっと', 'じゅうたん', 'らぐ', 'ざぶとん', 'まくら'],
-  'blocks-bricks': ['ぶろっく', 'れんが', 'いし', 'にわいし'],
-  'mobile-battery': ['もばいるばってりー', 'じゅうでんち', 'はんでぃふぁん', 'でんしたばこ'],
-  'stove-heater-konro': ['すとーぶ', 'せきゆすとーぶ', 'ふぁんひーたー', 'がすこんろ', 'こんろ', 'だんぼう'],
-  'large-furniture': ['そふぁ', 'そふぁー', 'たんす', 'べっどふれーむ', 'つくえ', 'てーぶる', 'かぐ', 'ほんだな', 'しょっきだな'],
-  suitcase: ['すーつけーす', 'きゃりーばっぐ', 'きゃりーけーす', 'とらんく'],
-  'kerosene-paint-oil': ['とうゆ', 'ぺんき', 'とりょう', 'はいゆ', 'えんじんおいる', 'がそりん', 'てんぷらあぶら'],
-  'childseat-stroller': ['ちゃいるどしーと', 'じゅにあしーと', 'べびーかー', 'ばぎー'],
-  'kitchen-metal': ['ふらいぱん', 'なべ', 'どなべ', 'やかん', 'けとる', 'ほうちょう', 'ないふ', 'はさみ', 'ぴーらー', 'ざる', 'ぼうる', 'おたま', 'あつりょくなべ', 'ちょうりきぐ', 'かなもの'],
-  'daily-goods': ['かさ', 'びにーるがさ', 'ひがさ', 'いしょうけーす', 'しゅうのうけーす', 'しゅうのうぼっくす', 'からーぼっくす', 'しょうめいきぐ', 'しーりんぐらいと', 'すたんどらいと', 'かがみ', 'すがたみ', 'おもちゃ', 'ぬいぐるみ', 'うえきばち', 'ぷらんたー', 'はんがー'],
-};
+const clientMunicipalities = municipalities.map((m) => ({
+  slug: m.slug,
+  name: m.name,
+  prefecture: m.prefecture,
+  officialWastePortal: m.officialWastePortal,
+}));
 
-const toHiragana = (str: string) =>
-  str
-    .toLowerCase()
-    .replace(/[\u30a1-\u30f6]/g, (ch) => String.fromCharCode(ch.charCodeAt(0) - 0x60));
-
-const searchIndex = rules.map((rule) => {
-  const city = municipalities.find((m) => m.slug === rule.municipalitySlug)!;
-  const item = items.find((i) => i.slug === rule.itemSlug)!;
-  return {
-    municipalitySlug: city.slug,
-    itemSlug: item.slug,
-    itemName: item.shortName,
-    url: `/${city.slug}/${item.slug}/`,
-    title: `${city.name} × ${item.name}`,
-    status: rule.statusLabel,
-    isCollectible: rule.isCollectible,
-    searchText: toHiragana(
-      [
-        city.name,
-        city.slug,
-        item.name,
-        item.shortName,
-        ...item.keywords,
-        ...(hiraganaReadings[item.slug] ?? []),
-      ].join(' ')
-    ),
-  };
-});
 ---
 
 <BaseLayout
@@ -166,8 +127,8 @@ const searchIndex = rules.map((rule) => {
         <img
           src="/images/hero-illustration.jpg"
           alt="特殊ゴミの持ち込み先やリサイクルルートを案内するイラスト"
-          width="360"
-          height="180"
+          width="720"
+          height="405"
           loading="eager"
           decoding="async"
           fetchpriority="high"
@@ -289,13 +250,53 @@ const searchIndex = rules.map((rule) => {
     </div>
   </section>
 
-  <script define:vars={{ searchIndex, municipalities, itemIcons }}>
+  <script define:vars={{ municipalities: clientMunicipalities, itemIcons }}>
     const input = document.getElementById('guide-search');
     const resultsEl = document.getElementById('search-results');
     const quickForm = document.getElementById('quick-jump-form');
     const quickCity = document.getElementById('quick-city');
 
     let selectedKeywordSlug = '';
+    let searchIndex = null;
+    let searchIndexPromise = null;
+    const prefSlugByName = {
+      東京都: 'tokyo',
+      神奈川県: 'kanagawa',
+      埼玉県: 'saitama',
+      千葉県: 'chiba',
+      茨城県: 'ibaraki',
+      栃木県: 'tochigi',
+      群馬県: 'gunma',
+    };
+    let currentPrefSlug = 'tokyo';
+
+    function ensureSearchIndex() {
+      if (searchIndex) return Promise.resolve(searchIndex);
+      if (!searchIndexPromise) {
+        const prefSlug = currentPrefSlug;
+        searchIndexPromise = fetch(`/search-index/${prefSlug}.json`)
+          .then((res) => {
+            if (!res.ok) throw new Error('search-index fetch failed');
+            return res.json();
+          })
+          .then((data) => {
+            if (prefSlug === currentPrefSlug) searchIndex = data;
+            return data;
+          })
+          .catch(() => {
+            if (prefSlug === currentPrefSlug) searchIndexPromise = null;
+            return null;
+          });
+      }
+      return searchIndexPromise;
+    }
+
+    function renderSearchLoading() {
+      if (!resultsEl) return;
+      resultsEl.innerHTML =
+        '<div class="search-result-item" style="display:block;"><div class="meta-note">検索データを読み込み中です…</div></div>';
+      resultsEl.classList.add('is-open');
+    }
 
     function escapeHtml(str) {
       return String(str)
@@ -313,6 +314,9 @@ const searchIndex = rules.map((rule) => {
     }
 
     function switchPrefecture(pref) {
+      currentPrefSlug = prefSlugByName[pref] ?? 'tokyo';
+      searchIndex = null;
+      searchIndexPromise = null;
       document.querySelectorAll('[data-pref-switch]').forEach((btn) => {
         const active = btn.getAttribute('data-pref-switch') === pref;
         btn.classList.toggle('is-active', active);
@@ -356,6 +360,15 @@ const searchIndex = rules.map((rule) => {
     }
 
     function renderResults(query) {
+      if (!searchIndex) {
+        if (normalizeQuery(query).trim()) {
+          renderSearchLoading();
+          ensureSearchIndex().then(() => {
+            if (input?.value.trim()) renderResults(input.value);
+          });
+        }
+        return;
+      }
       const terms = normalizeQuery(query).trim().split(/[\s\u3000]+/).filter(Boolean);
       if (terms.length === 0) {
         selectedKeywordSlug = '';
@@ -423,6 +436,10 @@ const searchIndex = rules.map((rule) => {
       });
     }
 
+    input?.addEventListener('focus', () => {
+      ensureSearchIndex();
+    });
+
     input?.addEventListener('input', (e) => {
       renderResults(e.target.value);
     });
@@ -438,7 +455,7 @@ const searchIndex = rules.map((rule) => {
         }
         const selectedCitySlug = quickCity?.value || '';
         const terms = current.toLowerCase().split(/[\s\u3000]+/).filter(Boolean);
-        const topMatch = searchIndex.find(
+        const topMatch = (searchIndex ?? []).find(
           (entry) =>
             (!selectedCitySlug || entry.municipalitySlug === selectedCitySlug) &&
             terms.every((t) => entry.searchText.includes(t))
