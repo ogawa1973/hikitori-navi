@@ -2877,5 +2877,101 @@
       "reservationNote": "排出地区により搬入先施設が異なります。受付時間・持込条件は事前にお問い合わせください。",
       "feeNote": "家庭ごみ・粗大ごみ搬入時の手数料は地区・品目により異なるため要事前確認"
     }
+  },
+  {
+    "slug": "toride",
+    "name": "取手市",
+    "prefecture": "茨城県",
+    "populationNote": "常総環境センターへ事前窓口許可証＋指定袋で自己搬入（10kg 143円＋税）",
+    "officialWastePortal": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/",
+    "department": "取手市 環境対策課",
+    "phone": "0297-74-2141",
+    "selfDropoff": {
+      "available": true,
+      "facilityName": "常総環境センター",
+      "addressNote": "茨城県守谷市野木崎4605番地（電話：0297-48-2314）",
+      "reservationNote": "事前に取手市役所4階環境対策課または藤代庁舎総合窓口課で許可申請が必要（平日 9:00〜16:00／土日祝・年末年始休）",
+      "feeNote": "10kgあたり143円＋消費税（現金払い・粗大ごみ以外は取手市指定袋必須）"
+    }
+  },
+  {
+    "slug": "chikusei",
+    "name": "筑西市",
+    "prefecture": "茨城県",
+    "populationNote": "筑西広域環境センターへ自己搬入（家庭10kg 120円）・集積所は45×45×120cmまで",
+    "officialWastePortal": "https://www.city.chikusei.lg.jp/kurashi/gomi/",
+    "department": "筑西市 環境課",
+    "phone": "0296-24-2130",
+    "selfDropoff": {
+      "available": true,
+      "facilityName": "筑西広域環境センター",
+      "addressNote": "筑西市・結城市・桜川市エリアの広域処理施設（事前分別・剪定枝は太さ10cm以下・長さ50cm以下）",
+      "reservationNote": "受付時間・搬入条件の詳細は筑西市環境課または筑西広域環境センターへご確認ください。",
+      "feeNote": "個人家庭一般廃棄物 10kgにつき120円（事業系は10kgにつき220円）"
+    }
+  },
+  {
+    "slug": "kamisu",
+    "name": "神栖市",
+    "prefecture": "茨城県",
+    "populationNote": "家庭ごみの自己搬入は予約不要・無料（神栖・波崎地域で可燃/リサイクル施設が異なる）",
+    "officialWastePortal": "https://www.city.kamisu.ibaraki.jp/kurashi/gomi/",
+    "department": "神栖市 廃棄物対策課",
+    "phone": "0299-90-1148",
+    "selfDropoff": {
+      "available": true,
+      "facilityName": "神栖市第一／第二リサイクルプラザ・鹿島共同可燃ごみクリーンセンター等",
+      "addressNote": "粗大・不燃・資源：第一リサイクルプラザ（南浜1-10）／第二リサイクルプラザ（波崎9602）",
+      "reservationNote": "自己搬入は予約不要（戸別収集は要電話予約／本人確認書類・市内指定袋が必要な場合あり）",
+      "feeNote": "家庭用ごみの自己搬入は無料（荷降ろしは各自実施）"
+    }
+  },
+  {
+    "slug": "ushiku",
+    "name": "牛久市",
+    "prefecture": "茨城県",
+    "populationNote": "牛久クリーンセンター50kg以下無料（要エコカード登録）・50kg超10kg毎165円",
+    "officialWastePortal": "https://www.city.ushiku.lg.jp/page/dir000018.html",
+    "department": "牛久市 廃棄物対策課",
+    "phone": "029-873-2111",
+    "selfDropoff": {
+      "available": true,
+      "facilityName": "牛久クリーンセンター",
+      "addressNote": "茨城県牛久市奥原町3550-2",
+      "reservationNote": "利用登録証（エコカード）が必要（初回は本人確認書類持参で1階事務室登録／月〜土・祝 8:45〜16:30）",
+      "feeNote": "1回50kg以下は無料、50kg超過分は10kgごとに165円加算"
+    }
+  },
+  {
+    "slug": "ryugasaki",
+    "name": "龍ケ崎市",
+    "prefecture": "茨城県",
+    "populationNote": "くりーんプラザ・龍へ予約不要で自己搬入可（10kgにつき160円・顔写真付身分証必須）",
+    "officialWastePortal": "https://www.city.ryugasaki.ibaraki.jp/kurashi/gomi/",
+    "department": "龍ケ崎市 環境対策窓口（市役所代表）",
+    "phone": "0297-64-1111",
+    "selfDropoff": {
+      "available": true,
+      "facilityName": "くりーんプラザ・龍（龍ケ崎地方塵芥処理組合）",
+      "addressNote": "茨城県龍ケ崎市板橋町436-2（電話：0297-60-1777）",
+      "reservationNote": "予約不要（月〜土 8:30〜12:00, 13:00〜16:30 ※祝・GW・年末年始休／顔写真付身分証必須）",
+      "feeNote": "家庭系ごみ 10kg未満一律160円、10kg以上は10kgにつき160円（現金のみ）"
+    }
+  },
+  {
+    "slug": "moriya",
+    "name": "守谷市",
+    "prefecture": "茨城県",
+    "populationNote": "常総環境センターへ事前窓口許可証＋自動車で自己搬入（10kg 143円＋税）",
+    "officialWastePortal": "https://www.city.moriya.ibaraki.jp/kurashi/gomi/",
+    "department": "守谷市 生活環境課",
+    "phone": "0297-45-5339",
+    "selfDropoff": {
+      "available": true,
+      "facilityName": "常総環境センター",
+      "addressNote": "茨城県守谷市野木崎4605番地（電話：0297-48-2314）",
+      "reservationNote": "事前に守谷市役所B棟1階生活環境課で「家庭系一般廃棄物搬入許可証」の交付が必要（平日 9:00〜16:00／自動車のみ）",
+      "feeNote": "10kgにつき143円＋消費税（10kg未満切り上げ）"
+    }
   }
 ]
