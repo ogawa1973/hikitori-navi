@@ -8,6 +8,7 @@ const saitamaList = municipalities.filter((m) => m.prefecture === '埼玉県');
 const chibaList = municipalities.filter((m) => m.prefecture === '千葉県');
 const ibarakiList = municipalities.filter((m) => m.prefecture === '茨城県');
 const tochigiList = municipalities.filter((m) => m.prefecture === '栃木県');
+const gunmaList = municipalities.filter((m) => m.prefecture === '群馬県');
 
 const columnGroups = [
   {
@@ -149,16 +150,16 @@ const searchIndex = rules.map((rule) => {
 
 <BaseLayout
   title="手放すナビ（引取りガイド）"
-  description={`東京都 全${tokyoList.length}区市町村＋神奈川県 全${kanagawaList.length}市町村＋埼玉県 全${saitamaList.length}市町村＋千葉県 全${chibaList.length}市町村＋茨城県 全${ibarakiList.length}市町村＋栃木県 全${tochigiList.length}市町（計${municipalities.length}自治体）の公式ごみルールと特殊ゴミ持ち込み先を比較。`}
+  description={`関東1都6県（東京${tokyoList.length}・神奈川${kanagawaList.length}・埼玉${saitamaList.length}・千葉${chibaList.length}・茨城${ibarakiList.length}・栃木${tochigiList.length}・群馬${gunmaList.length}＝計${municipalities.length}自治体）の公式ごみルールと特殊ゴミ持ち込み先を比較。`}
   canonicalPath="/"
 >
   <section class="card hero-card">
     <div class="hero-grid">
       <div>
-        <span class="badge badge-neutral">東京{tokyoList.length} ＋ 神奈川{kanagawaList.length} ＋ 埼玉{saitamaList.length} ＋ 千葉{chibaList.length} ＋ 茨城{ibarakiList.length} ＋ 栃木{tochigiList.length}（全{municipalities.length}自治体）</span>
+        <span class="badge badge-neutral">東京{tokyoList.length} ＋ 神奈川{kanagawaList.length} ＋ 埼玉{saitamaList.length} ＋ 千葉{chibaList.length} ＋ 茨城{ibarakiList.length} ＋ 栃木{tochigiList.length} ＋ 群馬{gunmaList.length}（全{municipalities.length}自治体）</span>
         <h1 style="margin-top: 8px;">「自治体で捨てられる？」手放すナビ</h1>
         <p style="margin-bottom: 0; color: var(--text-muted);">
-          関東エリア（1都6県順次拡大中）の公式ごみルールと、特殊ゴミの持ち込み先・回収ルートをすぐ確認できます。
+          関東1都6県の公式ごみルールと、特殊ゴミの持ち込み先・回収ルートをすぐ確認できます。
         </p>
       </div>
       <div class="hero-visual">
@@ -217,6 +218,9 @@ const searchIndex = rules.map((rule) => {
         </button>
         <button type="button" class="pref-tab" data-pref-switch="栃木県" aria-selected="false">
           栃木県
+        </button>
+        <button type="button" class="pref-tab" data-pref-switch="群馬県" aria-selected="false">
+          群馬県
         </button>
       </div>
 
