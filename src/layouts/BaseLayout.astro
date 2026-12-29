@@ -106,5 +106,28 @@ const fullTitle = title === siteName ? title : `${title} | ${siteName}`;
         </p>
       </div>
     </footer>
+    <script is:inline>
+      document.addEventListener('click', function (e) {
+        var target = e.target;
+        if (!(target instanceof Element)) return;
+        var link = target.closest('a[href]');
+        if (!link || typeof window.gtag !== 'function') return;
+        var href = link.getAttribute('href') || '';
+        var text = (link.textContent || '').trim().slice(0, 80);
+        if (link.classList.contains('cta-button')) {
+          window.gtag('event', 'affiliate_cta_click', {
+            link_text: text,
+            link_url: href,
+            page_path: window.location.pathname,
+          });
+        } else if (link.getAttribute('target') === '_blank' && href.indexOf('http') === 0) {
+          window.gtag('event', 'outbound_guide_click', {
+            link_text: text,
+            link_url: href,
+            page_path: window.location.pathname,
+          });
+        }
+      });
+    </script>
   </body>
 </html>
