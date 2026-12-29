@@ -37,7 +37,6 @@ const jsonLd = [
 
 const relatedItemObjs = col.relatedItems.map(getItemBySlug).filter(Boolean);
 const relatedCityObjs = col.relatedCities.map(getMunicipalityBySlug).filter(Boolean);
-const otherColumns = columns.filter((c) => c.slug !== col.slug);
 const ctaItem = relatedItemObjs.find((it) => it && affiliateLinks[it.monetizationType]?.url);
 const ctaConfig = ctaItem ? affiliateLinks[ctaItem.monetizationType] : undefined;
 const subCtaConfig =
@@ -205,19 +204,8 @@ const subCtaConfig =
         </ul>
       </div>
     </div>
+    <p style="margin: 12px 0 0; font-size: 0.9rem;">
+      <a href="/columns/">→ お役立ちコラム一覧を見る</a>
+    </p>
   </section>
-
-  {otherColumns.length > 0 && (
-    <section class="card">
-      <h2>あわせて読みたいお役立ちコラム</h2>
-      <div class="grid-2">
-        {otherColumns.map((oc) => (
-          <a href={`/columns/${oc.slug}/`} class="link-tile">
-            <span class="badge badge-neutral" style="margin-bottom: 6px;">{oc.category}</span>
-            <span class="link-tile-title">{oc.title}</span>
-          </a>
-        ))}
-      </div>
-    </section>
-  )}
 </BaseLayout>

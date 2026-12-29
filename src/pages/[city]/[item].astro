@@ -46,7 +46,6 @@ const subCtaMap: Record<string, { title: string; key: string }> = {
 const subCtaMeta = subCtaMap[item.slug];
 const subCtaConfig = subCtaMeta ? affiliateLinks[subCtaMeta.key] : undefined;
 const guide = getItemGuide(item.slug);
-const relatedColumns = getColumnsForItem(item.slug);
 
 const siteOrigin = Astro.site?.toString().replace(/\/$/, '') ?? '';
 const titleItemName = item.name.length > 18 ? item.shortName : item.name;
@@ -368,21 +367,6 @@ const jsonLd = [
         </p>
       </div>
     </section>
-
-    {relatedColumns.length > 0 && (
-      <section class="card">
-        <h2>あわせて読みたいお役立ちコラム</h2>
-        <div class="grid-2">
-          {relatedColumns.map((col) => (
-            <a href={`/columns/${col.slug}/`} class="link-tile">
-              <span class="badge badge-neutral" style="margin-bottom: 6px;">{col.category}</span>
-              <span class="link-tile-title">{col.title}</span>
-              <span class="link-tile-meta">約{col.readMinutes}分</span>
-            </a>
-          ))}
-        </div>
-      </section>
-    )}
 
     <section class="card">
       <h2>{city.name}の他の特殊ゴミ・一覧</h2>
