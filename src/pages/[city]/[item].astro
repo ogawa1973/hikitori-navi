@@ -2,6 +2,7 @@
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import DisposalFlowSvg from '../../components/DisposalFlowSvg.astro';
 import AdSenseSlot from '../../components/AdSenseSlot.astro';
+import { buildSummaryDupCounts, isThinRule } from '../../lib/thinRules.mjs';
 import {
   items,
   municipalities,
@@ -14,6 +15,8 @@ import {
   getColumnsForItem,
 } from '../../lib/data';
 
+const summaryDupCounts = buildSummaryDupCounts(rules);
+
 export function getStaticPaths() {
   return rules.map((rule) => ({
     params: {
@@ -25,6 +28,7 @@ export function getStaticPaths() {
 }
 
 const { rule } = Astro.props;
+const noindex = isThinRule(rule, summaryDupCounts);
 const city = getMunicipalityBySlug(rule.municipalitySlug)!;
 const item = getItemBySlug(rule.itemSlug)!;
 const localProviders = getProvidersFor(city.slug, item.slug);
@@ -103,9 +107,10 @@ const jsonLd = [
 ---
 
 <BaseLayout
-  title={`${city.name}の${titleItemName}の捨て方・処分方法【${rule.statusLabel}｜公式ルール】`}
+  title={`${city.name}の${titleItemName}の捨て方【${rule.statusLabel}】`}
   description={`${city.name}で「${item.name}」は自治体収集できる？（判定：${rule.statusLabel}）${rule.officialSummary}${localProviders.length > 0 ? ` 持ち込み先${localProviders.length}件・費用目安・民間回収ルートも比較解説。` : ' 例外条件や持ち込み先・民間回収ルートも比較解説。'}`}
   canonicalPath={`/${city.slug}/${item.slug}/`}
+  noindex={noindex}
   jsonLd={jsonLd}
 >
   <nav class="breadcrumbs" aria-label="パンくずリスト">
@@ -132,6 +137,22 @@ const jsonLd = [
       </div>
       <p style="margin: 0;">{rule.officialSummary}</p>
     </div>
+
+    {ctaConfig?.url && (
+      <div class="mini-cta">
+        <span class="mini-cta-badge">PR</span>
+        <span class="mini-cta-text">運べない・急ぎで処分したい場合：</span>
+        <a
+          href={ctaConfig.url}
+          class="mini-cta-link"
+          data-cta-slot="conclusion_mini"
+          target="_blank"
+          rel="nofollow sponsored noopener noreferrer"
+        >
+          {ctaConfig.buttonLabel} ↗
+        </a>
+      </div>
+    )}
 
     {item.keywords.length > 0 && (
       <div class="keyword-chips-wrap" aria-label="このページの対象製品例">
@@ -163,7 +184,9 @@ const jsonLd = [
         </>
       ) : (
         <p style="margin-top: 0;">
-          {city.name}では原則として一般ごみ・粗大ごみでの収集は行われていません。以下の「持ち込み・リサイクル窓口」または「民間サービス」をご利用ください。
+          {rule.isCollectible
+            ? `${city.name}の通常収集・粗大ごみ区分での排出が可能です（詳細は下の補足・担当窓口をご確認ください）。`
+            : `${city.name}では原則として一般ごみ・粗大ごみでの収集対象外です。下の持ち込み・認定窓口または民間サービスをご利用ください。`}
         </p>
       )}
 
@@ -342,6 +365,7 @@ const jsonLd = [
           <a
             href={ctaConfig.url}
             class="cta-button"
+            data-cta-slot="main_cta"
             target="_blank"
             rel="nofollow sponsored noopener noreferrer"
           >
@@ -373,6 +397,7 @@ const jsonLd = [
         <a
           href={subCtaConfig.url}
           class="cta-button"
+          data-cta-slot="sub_cta"
           target="_blank"
           rel="nofollow sponsored noopener noreferrer"
         >

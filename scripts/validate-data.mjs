@@ -1,5 +1,6 @@
 import fs from 'node:fs';
 import path from 'node:path';
+import { buildSummaryDupCounts, isThinRule } from '../src/lib/thinRules.mjs';
 
 const ROOT = process.cwd();
 const readJson = (rel) => JSON.parse(fs.readFileSync(path.join(ROOT, rel), 'utf8'));
@@ -48,6 +49,9 @@ if (errors.length > 0) {
   for (const e of errors.slice(0, 50)) console.error(` - ${e}`);
   process.exit(1);
 }
+const summaryDupCounts = buildSummaryDupCounts(rules);
+const thinCount = rules.filter((r) => isThinRule(r, summaryDupCounts)).length;
+
 console.log(
-  `validate-data: OK (${rules.length} rules, ${items.length} items, ${Object.keys(affiliateLinks).length} affiliate configs)`
+  `validate-data: OK (${rules.length} rules, thin/noindex=${thinCount}, ${items.length} items, ${Object.keys(affiliateLinks).length} affiliate configs)`
 );

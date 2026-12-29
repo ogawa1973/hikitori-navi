@@ -5,12 +5,33 @@ interface Props {
   title: string;
   description: string;
   canonicalPath?: string;
+  noindex?: boolean;
   jsonLd?: Record<string, unknown> | Record<string, unknown>[];
 }
 
-const { title, description, canonicalPath = '/', jsonLd } = Astro.props;
+const { title, description, canonicalPath = '/', noindex = false, jsonLd } = Astro.props;
 const siteName = '手放すナビ（引取りガイド）';
-const fullTitle = title === siteName ? title : `${title} | ${siteName}`;
+const shortSiteName = '手放すナビ';
+const fullTitle = title === siteName ? title : `${title} | ${shortSiteName}`;
+const siteOrigin = Astro.site?.toString().replace(/\/$/, '') ?? 'https://hikitori-navi.com';
+const siteJsonLd =
+  canonicalPath === '/'
+    ? [
+        {
+          '@context': 'https://schema.org',
+          '@type': 'Organization',
+          name: shortSiteName,
+          url: `${siteOrigin}/`,
+          logo: `${siteOrigin}/favicon.svg`,
+        },
+        {
+          '@context': 'https://schema.org',
+          '@type': 'WebSite',
+          name: siteName,
+          url: `${siteOrigin}/`,
+        },
+      ]
+    : null;
 ---
 
 <!doctype html>
@@ -21,6 +42,7 @@ const fullTitle = title === siteName ? title : `${title} | ${siteName}`;
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <title>{fullTitle}</title>
     <meta name="description" content={description} />
+    {noindex && <meta name="robots" content="noindex,follow" />}
     <link rel="canonical" href={new URL(canonicalPath, Astro.site)} />
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content={siteName} />
@@ -69,6 +91,9 @@ const fullTitle = title === siteName ? title : `${title} | ${siteName}`;
       })();
     </script>
     <meta name="google-adsense-account" content="ca-pub-2408759559870561" />
+    {siteJsonLd && (
+      <script type="application/ld+json" set:html={JSON.stringify(siteJsonLd)} />
+    )}
     {jsonLd && (
       <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
     )}
@@ -128,27 +153,65 @@ const fullTitle = title === siteName ? title : `${title} | ${siteName}`;
       </div>
     </footer>
     <script is:inline>
-      document.addEventListener('click', function (e) {
-        var target = e.target;
-        if (!(target instanceof Element)) return;
-        var link = target.closest('a[href]');
-        if (!link || typeof window.gtag !== 'function') return;
-        var href = link.getAttribute('href') || '';
-        var text = (link.textContent || '').trim().slice(0, 80);
-        if (link.classList.contains('cta-button')) {
-          window.gtag('event', 'affiliate_cta_click', {
-            link_text: text,
-            link_url: href,
-            page_path: window.location.pathname,
-          });
-        } else if (link.getAttribute('target') === '_blank' && href.indexOf('http') === 0) {
-          window.gtag('event', 'outbound_guide_click', {
-            link_text: text,
-            link_url: href,
-            page_path: window.location.pathname,
-          });
-        }
-      });
+      (function () {
+        document.addEventListener('click', function (e) {
+          var target = e.target;
+          if (!(target instanceof Element)) return;
+          var link = target.closest('a[href]');
+          if (!link || typeof window.gtag !== 'function') return;
+          var href = link.getAttribute('href') || '';
+          var text = (link.textContent || '').trim().slice(0, 80);
+          var ctaSlot = link.getAttribute('data-cta-slot');
+          if (link.classList.contains('cta-button') || ctaSlot) {
+            window.gtag('event', 'affiliate_cta_click', {
+              cta_slot: ctaSlot || 'unknown',
+              link_text: text,
+              link_url: href,
+              page_path: window.location.pathname,
+            });
+          } else if (link.getAttribute('target') === '_blank' && href.indexOf('http') === 0) {
+            window.gtag('event', 'outbound_guide_click', {
+              link_text: text,
+              link_url: href,
+              page_path: window.location.pathname,
+            });
+          }
+        });
+
+        if (!('IntersectionObserver' in window)) return;
+        var seen = {};
+        var io = new IntersectionObserver(
+          function (entries) {
+            if (typeof window.gtag !== 'function') return;
+            entries.forEach(function (entry) {
+              if (!entry.isIntersecting) return;
+              var el = entry.target;
+              var ctaSlot = el.getAttribute('data-cta-slot');
+              var adSlot = el.getAttribute('data-ad-slot-name');
+              if (ctaSlot && !seen['cta:' + ctaSlot]) {
+                seen['cta:' + ctaSlot] = true;
+                window.gtag('event', 'cta_impression', {
+                  cta_slot: ctaSlot,
+                  page_path: window.location.pathname,
+                });
+                io.unobserve(el);
+              } else if (adSlot && !seen['ad:' + adSlot]) {
+                seen['ad:' + adSlot] = true;
+                window.gtag('event', 'ad_slot_impression', {
+                  ad_slot: adSlot,
+                  page_path: window.location.pathname,
+                });
+                io.unobserve(el);
+              }
+            });
+          },
+          { threshold: 0.25 }
+        );
+
+        document.querySelectorAll('[data-cta-slot], [data-ad-slot-name]').forEach(function (el) {
+          io.observe(el);
+        });
+      })();
     </script>
   </body>
 </html>
