@@ -41,8 +41,8 @@ const jsonLd = {
 ---
 
 <BaseLayout
-  title={`${titleItemName}の捨て方・処分方法（東京・神奈川・埼玉・千葉・茨城 全${municipalities.length}自治体比較）`}
-  description={`${item.name}を東京都・神奈川県・埼玉県・千葉県・茨城県の全${municipalities.length}自治体で処分する方法・捨て方を一覧比較。自治体ごとの収集可否や特例、店舗持ち込み・回収ルートを案内。`}
+  title={`${titleItemName}の捨て方・処分方法（関東1都6県 全${municipalities.length}自治体比較）`}
+  description={`${item.name}を関東エリア（東京都・神奈川県・埼玉県・千葉県・茨城県・栃木県など）の全${municipalities.length}自治体で処分する方法・捨て方を一覧比較。自治体ごとの収集可否や特例、店舗持ち込み・回収ルートを案内。`}
   canonicalPath={`/items/${item.slug}/`}
   jsonLd={jsonLd}
 >
@@ -56,12 +56,12 @@ const jsonLd = {
 
   <section class="card">
     <span class="badge badge-neutral">{item.categoryLabel}</span>
-    <h1 style="margin-top: 10px;">{item.name}の処分方法（東京・神奈川・埼玉・千葉・茨城 全{municipalities.length}自治体）</h1>
+    <h1 style="margin-top: 10px;">{item.name}の処分方法（関東エリア 全{municipalities.length}自治体）</h1>
     <p style="color: var(--text-muted); margin-bottom: 0;">{item.description}</p>
   </section>
 
   <section class="card">
-    <h2>東京・神奈川・埼玉・千葉・茨城 全{municipalities.length}自治体の公式ルール比較</h2>
+    <h2>関東エリア 全{municipalities.length}自治体の公式ルール比較</h2>
     <div class="table-wrap">
       <table class="stack-table">
         <thead>

@@ -3514,5 +3514,101 @@
       "reservationNote": "月〜土 8:30〜12:00, 13:00〜16:30（祝・GW・年末年始休／指定袋不要・顔写真付身分証提示必須）",
       "feeNote": "家庭系 10kg未満160円、10kg以上は10kgごとに160円"
     }
+  },
+  {
+    "slug": "utsunomiya",
+    "name": "宇都宮市",
+    "prefecture": "栃木県",
+    "populationNote": "県庁所在地・クリーンパーク茂原・クリーンセンター下田原へ自己搬入可（要免許証提示）",
+    "officialWastePortal": "https://www.city.utsunomiya.lg.jp/kurashi/gomi/",
+    "department": "宇都宮市 ごみ減量課",
+    "phone": "028-632-2423",
+    "selfDropoff": {
+      "available": true,
+      "facilityName": "クリーンパーク茂原／クリーンセンター下田原",
+      "addressNote": "茂原：宇都宮市茂原町777-1（028-654-0018）／下田原：宇都宮市下田原町3435（028-672-1997）",
+      "reservationNote": "月〜土 8:30〜16:30（12:00〜13:00休止・日・年末年始・祝日重なる土曜休／市内住所確認のため免許証等提示要）",
+      "feeNote": "家庭ごみの自己搬入手数料は施設・品目により異なるため公式サイト・廃棄物施設課（028-632-2666）へ要確認"
+    }
+  },
+  {
+    "slug": "oyama",
+    "name": "小山市",
+    "prefecture": "栃木県",
+    "populationNote": "小山広域施設（中央清掃・リサイクル・南部清掃センター）への家庭ごみ自己搬入は予約不要・無料",
+    "officialWastePortal": "https://www.city.oyama.tochigi.jp/kurashi/gomi/",
+    "department": "小山市 環境課（ごみ減量対策係）",
+    "phone": "0285-22-9286",
+    "selfDropoff": {
+      "available": true,
+      "facilityName": "中央清掃センター／小山広域リサイクルセンター／南部清掃センター",
+      "addressNote": "中央（可燃・布団畳等）：小山市塩沢576-15（0285-24-3194）／リサイクル（家具・不燃等）：下野市下坪山1632（0285-39-8844）",
+      "reservationNote": "平日（祝除く）＋第2・第4土曜（祝含む）8:30〜11:30, 13:00〜16:30（予約不要・免許証提示要）",
+      "feeNote": "家庭から出たごみの自己搬入は無料（事業系は有料10kgあたり250円）"
+    }
+  },
+  {
+    "slug": "tochigi",
+    "name": "栃木市",
+    "prefecture": "栃木県",
+    "populationNote": "とちぎクリーンプラザへ自己搬入可（一辺60cm超は粗大ごみ・要分別）",
+    "officialWastePortal": "https://www.city.tochigi.lg.jp/soshiki/27/",
+    "department": "栃木市 クリーン推進課",
+    "phone": "0282-31-2446",
+    "selfDropoff": {
+      "available": true,
+      "facilityName": "とちぎクリーンプラザ",
+      "addressNote": "栃木県栃木市梓町456番地32",
+      "reservationNote": "月〜土（日・祝・1/2〜1/3除く）8:30〜16:30（ステーション同様の事前分別必須）",
+      "feeNote": "処理手数料・搬入条件の詳細はとちぎクリーンプラザ（0282-31-2446）へ要確認"
+    }
+  },
+  {
+    "slug": "ashikaga",
+    "name": "足利市",
+    "prefecture": "栃木県",
+    "populationNote": "南部クリーンセンターへの自己搬入が原則（10kgにつき220円・本人確認書類要）",
+    "officialWastePortal": "https://www.city.ashikaga.tochigi.jp/life/000037/",
+    "department": "足利市 資源循環推進課",
+    "phone": "0284-20-2141",
+    "selfDropoff": {
+      "available": true,
+      "facilityName": "足利市 南部クリーンセンター",
+      "addressNote": "栃木県足利市野田町826番地1（電話：0284-72-5300）",
+      "reservationNote": "排出者本人の自己搬入が原則（運転免許証等の本人確認書類持参・受付時間は公式サイトで要確認）",
+      "feeNote": "搬入重量10kgにつき220円"
+    }
+  },
+  {
+    "slug": "sano",
+    "name": "佐野市",
+    "prefecture": "栃木県",
+    "populationNote": "みかもクリーンセンター（佐野）・葛生清掃センター（田沼・葛生）へ10kg 220円（初回届出証要）",
+    "officialWastePortal": "https://www.city.sano.lg.jp/kurashi_tetsuzuki/gomi_recycle/",
+    "department": "佐野市 環境政策課",
+    "phone": "0283-23-8153",
+    "selfDropoff": {
+      "available": true,
+      "facilityName": "みかもクリーンセンター（佐野地域）／葛生清掃センター（田沼・葛生地域）",
+      "addressNote": "みかも：佐野市町谷町206-13",
+      "reservationNote": "月〜土（祝・年末年始一部除く）9:00〜11:50, 13:00〜16:30（初回は現住所確認書類で「ごみ搬入届出証」の申請必須）",
+      "feeNote": "10kgにつき220円（税込・透明/半透明袋使用、レジ袋不可）"
+    }
+  },
+  {
+    "slug": "nasushiobara",
+    "name": "那須塩原市",
+    "prefecture": "栃木県",
+    "populationNote": "那須塩原クリーンセンター自己搬入10kg 150円（資源物は無料・指定袋なら無料の場合あり）",
+    "officialWastePortal": "https://www.city.nasushiobara.tochigi.jp/soshikikarasagasu/seikatsukankyo/",
+    "department": "那須塩原市 サーキュラーエコノミー課",
+    "phone": "0287-62-7301",
+    "selfDropoff": {
+      "available": true,
+      "facilityName": "那須塩原クリーンセンター",
+      "addressNote": "栃木県那須塩原市蟇沼593（電話：0287-68-1881）",
+      "reservationNote": "月〜土（祝日も受入・日曜・1/1〜1/3休）9:00〜12:00, 13:00〜17:00（免許証提示要）",
+      "feeNote": "可燃・不燃・粗大ごみ10kgにつき150円（資源物は無料・市指定袋持込時は無料の特例あり）"
+    }
   }
 ]
