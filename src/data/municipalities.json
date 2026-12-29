@@ -3165,5 +3165,325 @@
       "reservationNote": "月〜土 9:00〜12:00, 13:00〜16:30（12/31〜1/3休／運転免許証提示・透明/半透明袋で分別搬入）",
       "feeNote": "重量に応じた処理手数料（現金払い）"
     }
+  },
+  {
+    "slug": "shimotsuma",
+    "name": "下妻市",
+    "prefecture": "茨城県",
+    "populationNote": "クリーンポート・きぬ自己搬入10kg 152.9円（第2・第4土曜も一部受付あり）",
+    "officialWastePortal": "https://www.city.shimotsuma.lg.jp/page/dir000246.html",
+    "department": "下妻市 環境課",
+    "phone": "0296-43-8234",
+    "selfDropoff": {
+      "available": true,
+      "facilityName": "クリーンポート・きぬ（下妻地方広域事務組合）",
+      "addressNote": "茨城県下妻市中居指1100番地（電話：0296-43-8822）",
+      "reservationNote": "平日 9:00〜11:45, 13:00〜16:30／第2土曜（可燃・不燃・粗大）・第4土曜（不燃・粗大のみ）※2t車まで・本人確認書類要",
+      "feeNote": "家庭ごみ 10kgにつき152.9円（税込・10kg未満も最低料金適用）"
+    }
+  },
+  {
+    "slug": "hitachiomiya",
+    "name": "常陸大宮市",
+    "prefecture": "茨城県",
+    "populationNote": "大宮地方環境整備組合 環境センターへ自己搬入可（90kgまで一律300円）",
+    "officialWastePortal": "https://www.city.hitachiomiya.lg.jp/kurashi_tetsuzuki/gomi/",
+    "department": "常陸大宮市 生活環境課",
+    "phone": "0295-52-1111",
+    "selfDropoff": {
+      "available": true,
+      "facilityName": "大宮地方環境整備組合 環境センター",
+      "addressNote": "茨城県那珂市静1894番地（電話：029-296-1744）",
+      "reservationNote": "平日 8:30〜11:30, 13:00〜16:30／土曜 8:30〜11:30（日・祝・年末年始休）",
+      "feeNote": "1回90kgまで300円、90kg超は10kgにつき150円加算"
+    }
+  },
+  {
+    "slug": "takahagi",
+    "name": "高萩市",
+    "prefecture": "茨城県",
+    "populationNote": "高北清掃センターへ指定袋不要で自己搬入可（月〜土・要免許証提示）",
+    "officialWastePortal": "https://www.city.takahagi.ibaraki.jp/kurashi_tetsuzuki/gomi/",
+    "department": "高萩市 環境市民協働課",
+    "phone": "0293-23-7031",
+    "selfDropoff": {
+      "available": true,
+      "facilityName": "高北清掃センター（高萩・北茨城広域事務組合）",
+      "addressNote": "茨城県北茨城市中郷町小野矢指959番地1（電話：0293-44-8853）",
+      "reservationNote": "月〜土 9:00〜12:00, 13:00〜16:30（12/31〜1/3休／運転免許証提示・指定袋不要）",
+      "feeNote": "重量に応じた処理手数料（例：20kgまで100円、以降10kgごと100円加算等・要事前確認）"
+    }
+  },
+  {
+    "slug": "sakuragawa",
+    "name": "桜川市",
+    "prefecture": "茨城県",
+    "populationNote": "筑西広域環境センターへ自己搬入可（第1日曜も受付・本人確認書類必須）",
+    "officialWastePortal": "https://www.city.sakuragawa.lg.jp/kurashi/gomi/",
+    "department": "桜川市 生活環境課",
+    "phone": "0296-58-5111",
+    "selfDropoff": {
+      "available": true,
+      "facilityName": "筑西広域市町村圏事務組合 環境センター",
+      "addressNote": "茨城県筑西市下川島658（電話：0296-33-3755）",
+      "reservationNote": "平日・毎月第1日曜 8:30〜11:45, 13:00〜16:30（本人または同居家族による搬入・本人確認書類必須）",
+      "feeNote": "個人搬入：重量従量制（10kgにつき100円〜120円等、施設規定に準ずる）"
+    }
+  },
+  {
+    "slug": "namegata",
+    "name": "行方市",
+    "prefecture": "茨城県",
+    "populationNote": "行方市環境美化センターへ粗大・不燃ごみ等の自己搬入可",
+    "officialWastePortal": "https://www.city.namegata.ibaraki.jp/page/dir000183.html",
+    "department": "行方市 環境課（環境美化センター）",
+    "phone": "0299-72-2413",
+    "selfDropoff": {
+      "available": true,
+      "facilityName": "行方市環境美化センター",
+      "addressNote": "茨城県行方市麻生3268-14",
+      "reservationNote": "受付時間や対象品目の詳細は事前に環境美化センター（0299-72-2413）へご確認ください。",
+      "feeNote": "家庭ごみは一定量まで無料・超過分有料等（品目・重量により異なるため要事前確認）"
+    }
+  },
+  {
+    "slug": "hokota",
+    "name": "鉾田市",
+    "prefecture": "茨城県",
+    "populationNote": "粗大ごみ戸別収集なし・鉾田クリーンセンター（鉾田・大洋）または大洗鉾田水戸環境組合（旭）へ搬入",
+    "officialWastePortal": "https://www.city.hokota.lg.jp/page/dir000148.html",
+    "department": "鉾田市 生活環境課",
+    "phone": "0291-36-7486",
+    "selfDropoff": {
+      "available": true,
+      "facilityName": "鉾田クリーンセンター／大洗、鉾田、水戸環境組合 クリーンセンター",
+      "addressNote": "鉾田・大洋地区：鉾田市串挽2126（0291-32-4187）／旭地区：大洗町成田町4287（029-267-2898）",
+      "reservationNote": "一辺30cm以上の粗大ごみは市の戸別収集がないため各地区の処理施設へ自己搬入が必要です。",
+      "feeNote": "地区・施設により重量別手数料が異なります（搬入前に各施設へご確認ください）"
+    }
+  },
+  {
+    "slug": "inashiki",
+    "name": "稲敷市",
+    "prefecture": "茨城県",
+    "populationNote": "江戸崎地方衛生土木組合 環境センター自己搬入1日100kgまで無料（100kg超10kg 100円）",
+    "officialWastePortal": "https://www.city.inashiki.lg.jp/page/dir000150.html",
+    "department": "稲敷市 廃棄物対策室",
+    "phone": "029-892-2000",
+    "selfDropoff": {
+      "available": true,
+      "facilityName": "江戸崎地方衛生土木組合 環境センター",
+      "addressNote": "茨城県稲敷市高田424番地（電話：029-892-2841）",
+      "reservationNote": "平日 8:40〜16:30、土曜 8:40〜11:30（日祝休／一時多量ごみは事前連絡要）",
+      "feeNote": "家庭系は1日100kgまで無料、超過は10kgにつき100円（家電4品目はリサイクル券貼付で運搬費1点2,000円）"
+    }
+  },
+  {
+    "slug": "itako",
+    "name": "潮来市",
+    "prefecture": "茨城県",
+    "populationNote": "潮来クリーンセンターへ自己搬入可（家庭ごみ1kgにつき10円・土曜も受付）",
+    "officialWastePortal": "https://www.city.itako.lg.jp/page/dir000148.html",
+    "department": "潮来市 環境課",
+    "phone": "0299-63-1111",
+    "selfDropoff": {
+      "available": true,
+      "facilityName": "潮来クリーンセンター（イーアールエー潮来クリーンセンター）",
+      "addressNote": "茨城県潮来市島須1255（電話：0299-64-5311）",
+      "reservationNote": "月〜土 9:00〜16:00（日・年末年始休）",
+      "feeNote": "家庭ごみ 1kgにつき10円"
+    }
+  },
+  {
+    "slug": "ami",
+    "name": "阿見町",
+    "prefecture": "茨城県",
+    "populationNote": "霞クリーンセンターへ予約不要で自己搬入可（町民確認の身分証必須）",
+    "officialWastePortal": "https://www.town.ami.lg.jp/0000001501.html",
+    "department": "阿見町 廃棄物対策課（霞クリーンセンター内）",
+    "phone": "029-889-0091",
+    "selfDropoff": {
+      "available": true,
+      "facilityName": "霞クリーンセンター",
+      "addressNote": "茨城県稲敷郡阿見町大字追原2731-2",
+      "reservationNote": "平日 9:00〜12:00, 13:00〜16:00／土曜 9:00〜11:00（日祝・年末年始休／予約不要・阿見町民の身分証提示必須）",
+      "feeNote": "条件により無料または重量・品目に応じた処理手数料（現地または廃棄物対策課へ確認）"
+    }
+  },
+  {
+    "slug": "oarai",
+    "name": "大洗町",
+    "prefecture": "茨城県",
+    "populationNote": "大洗、鉾田、水戸環境組合クリーンセンターへ指定袋不要で自己搬入（60kg未満300円）",
+    "officialWastePortal": "https://www.town.oarai.lg.jp/life/gomi/",
+    "department": "大洗町 生活環境課",
+    "phone": "029-267-5111",
+    "selfDropoff": {
+      "available": true,
+      "facilityName": "大洗、鉾田、水戸環境組合 クリーンセンター",
+      "addressNote": "茨城県東茨城郡大洗町成田町4287（電話：029-267-2898）",
+      "reservationNote": "平日 8:30〜16:30／第2・第4土曜 8:30〜11:30（指定袋・処理券不要・要事前分別）",
+      "feeNote": "家庭ごみ 60kg未満一律300円、60kg以上は10kgあたり130円"
+    }
+  },
+  {
+    "slug": "ibarakimachi",
+    "name": "茨城町",
+    "prefecture": "茨城県",
+    "populationNote": "霞台クリーンセンターみらい・中継センターへ指定袋不要で自己搬入可（10kg 100円）",
+    "officialWastePortal": "https://www.town.ibaraki.lg.jp/kurashi/gomi/",
+    "department": "茨城町 みどり環境課",
+    "phone": "029-240-7135",
+    "selfDropoff": {
+      "available": true,
+      "facilityName": "霞台クリーンセンターみらい／中継センター",
+      "addressNote": "みらい：小美玉市高崎1824-2（0299-26-0246）／中継：小美玉市堅倉1725-2（0299-48-1571）",
+      "reservationNote": "みらい：月〜土（祝含む）8:30〜16:30（大量搬入時は事前連絡要・身分証提示）",
+      "feeNote": "生活系ごみ 10kgにつき100円（10kg未満も100円・指定袋不要）"
+    }
+  },
+  {
+    "slug": "shirosato",
+    "name": "城里町",
+    "prefecture": "茨城県",
+    "populationNote": "城里町環境センターへ自己搬入30kgまで無料（30kg超は10kg 100円・第3日曜も受付）",
+    "officialWastePortal": "https://www.town.shirosato.lg.jp/page/dir000161.html",
+    "department": "城里町 町民課（環境衛生グループ）",
+    "phone": "029-288-3111",
+    "selfDropoff": {
+      "available": true,
+      "facilityName": "城里町環境センター",
+      "addressNote": "茨城県東茨城郡城里町大字下古内1680（電話：029-288-5525）",
+      "reservationNote": "平日・祝日・第3日曜 8:00〜16:00（12/29〜1/3休／飛散防止シート掛け要）",
+      "feeNote": "30kgまで無料、30kg超過分は10kgにつき100円"
+    }
+  },
+  {
+    "slug": "tokai",
+    "name": "東海村",
+    "prefecture": "茨城県",
+    "populationNote": "燃やせるごみ（ひたちなか・東海クリーンセンター）と粗大・不燃（東海村清掃センター）で搬入先が分かれる",
+    "officialWastePortal": "https://www.vill.tokai.ibaraki.jp/soshikikarasagasu/juminseikatsubu/kankyoseisakuka/",
+    "department": "東海村 環境政策課 ごみゼロ推進室",
+    "phone": "029-282-7289",
+    "selfDropoff": {
+      "available": true,
+      "facilityName": "東海村清掃センター／ひたちなか・東海クリーンセンター",
+      "addressNote": "粗大・不燃：東海村村松2083（029-282-7289）／可燃：ひたちなか市新光町103-2（土曜は要事前予約029-219-5553）",
+      "reservationNote": "清掃センターは平日（祝含む）8:30〜12:00, 13:00〜16:30＋第2・第4土曜午前（1,000kg以上は7日前届出要）",
+      "feeNote": "計量後、規定の処理手数料がかかります（指定袋・処理券は不要）"
+    }
+  },
+  {
+    "slug": "daigo",
+    "name": "大子町",
+    "prefecture": "茨城県",
+    "populationNote": "大子町環境センター（袋田）がごみ処理・自己搬入窓口",
+    "officialWastePortal": "https://www.town.daigo.ibaraki.jp/page/dir000180.html",
+    "department": "大子町 環境センター",
+    "phone": "0295-72-3042",
+    "selfDropoff": {
+      "available": true,
+      "facilityName": "大子町環境センター",
+      "addressNote": "茨城県久慈郡大子町大字袋田2464",
+      "reservationNote": "持ち込みの受付時間・受入可否は事前に大子町環境センター（0295-72-3042）へご確認ください。",
+      "feeNote": "町の規定に基づく処理手数料（搬入時にご確認ください）"
+    }
+  },
+  {
+    "slug": "miho",
+    "name": "美浦村",
+    "prefecture": "茨城県",
+    "populationNote": "江戸崎地方衛生土木組合 環境センター自己搬入1日100kgまで無料（100kg超10kg 100円）",
+    "officialWastePortal": "https://www.vill.miho.lg.jp/page/dir000150.html",
+    "department": "美浦村 生活安全課",
+    "phone": "029-885-0340",
+    "selfDropoff": {
+      "available": true,
+      "facilityName": "江戸崎地方衛生土木組合 環境センター",
+      "addressNote": "茨城県稲敷市高田424（電話：029-892-2841）",
+      "reservationNote": "平日 8:40〜16:30、土曜 8:40〜11:30（日祝休／免許証等の提示・一時多量ごみは事前連絡要）",
+      "feeNote": "家庭系は1日100kgまで無料、超過は10kgにつき100円（家電4品目はリサイクル券貼付で運搬費1点2,000円）"
+    }
+  },
+  {
+    "slug": "yachiyo-ibaraki",
+    "name": "八千代町",
+    "prefecture": "茨城県",
+    "populationNote": "クリーンポート・きぬ自己搬入10kg 152.9円（第2・第4土曜も一部受付あり）",
+    "officialWastePortal": "https://www.town.ibaraki-yachiyo.lg.jp/page/dir000246.html",
+    "department": "八千代町 環境対策課",
+    "phone": "0296-48-1111",
+    "selfDropoff": {
+      "available": true,
+      "facilityName": "クリーンポート・きぬ（下妻地方広域事務組合）",
+      "addressNote": "茨城県下妻市中居指1100番地（電話：0296-43-8822）",
+      "reservationNote": "平日 9:00〜11:45, 13:00〜16:30／第2・第4土曜も受付（祝・年末年始休／2t車まで・運転免許証要）",
+      "feeNote": "10kgにつき152.9円（税込）"
+    }
+  },
+  {
+    "slug": "goka",
+    "name": "五霞町",
+    "prefecture": "茨城県",
+    "populationNote": "さしまクリーンセンター寺久へ自己搬入可（10kg 200円・要事前電話確認）",
+    "officialWastePortal": "https://www.town.goka.lg.jp/kurashi/gomi/",
+    "department": "五霞町 産業課 くらし環境係",
+    "phone": "0280-84-2582",
+    "selfDropoff": {
+      "available": true,
+      "facilityName": "さしまクリーンセンター寺久",
+      "addressNote": "茨城県坂東市寺久1353-1（電話：0297-20-9977）",
+      "reservationNote": "平日 9:00〜11:30, 13:00〜16:30（土日祝・年末年始休／事前に電話にてごみの種類等を確認）",
+      "feeNote": "10kgあたり200円（10kg未満も200円）"
+    }
+  },
+  {
+    "slug": "sakai-ibaraki",
+    "name": "境町",
+    "prefecture": "茨城県",
+    "populationNote": "さしまクリーンセンター寺久へ自己搬入可（10kg 200円・身分証必須）",
+    "officialWastePortal": "https://www.town.ibaraki-sakai.lg.jp/page/dir000180.html",
+    "department": "境町 防災安全課 環境対策室",
+    "phone": "0280-81-1307",
+    "selfDropoff": {
+      "available": true,
+      "facilityName": "さしまクリーンセンター寺久",
+      "addressNote": "茨城県坂東市寺久1353-1（電話：0297-20-9977）",
+      "reservationNote": "平日 9:00〜11:30, 13:00〜16:30（祝・年末年始休／2t車まで手下ろし・身分証明書提示必須）",
+      "feeNote": "10kgにつき200円（重量精算）"
+    }
+  },
+  {
+    "slug": "tone",
+    "name": "利根町",
+    "prefecture": "茨城県",
+    "populationNote": "くりーんプラザ・龍へ予約不要で自己搬入可（10kg 160円・顔写真付身分証必須）",
+    "officialWastePortal": "https://www.town.tone.ibaraki.jp/page/dir000148.html",
+    "department": "利根町 生活環境課",
+    "phone": "0297-68-2211",
+    "selfDropoff": {
+      "available": true,
+      "facilityName": "くりーんプラザ・龍（龍ケ崎地方塵芥処理組合）",
+      "addressNote": "茨城県龍ケ崎市板橋町436-2（電話：0297-60-1777）",
+      "reservationNote": "月〜土 8:30〜12:00, 13:00〜16:30（祝・年末年始休／予約不要・顔写真付身分証提示必須）",
+      "feeNote": "ごみの種類を問わず 10kgごとに160円（10kg未満も160円・現金のみ）"
+    }
+  },
+  {
+    "slug": "kawachi",
+    "name": "河内町",
+    "prefecture": "茨城県",
+    "populationNote": "くりーんプラザ・龍へ指定袋不要で自己搬入可（10kg 160円・顔写真付身分証必須）",
+    "officialWastePortal": "https://www.town.ibaraki-kawachi.lg.jp/page/dir000148.html",
+    "department": "河内町 生活環境課",
+    "phone": "0297-84-6957",
+    "selfDropoff": {
+      "available": true,
+      "facilityName": "くりーんプラザ・龍（龍ケ崎地方塵芥処理組合）",
+      "addressNote": "茨城県龍ケ崎市板橋町436-2（電話：0297-60-1777）",
+      "reservationNote": "月〜土 8:30〜12:00, 13:00〜16:30（祝・GW・年末年始休／指定袋不要・顔写真付身分証提示必須）",
+      "feeNote": "家庭系 10kg未満160円、10kg以上は10kgごとに160円"
+    }
   }
 ]

@@ -35,7 +35,7 @@ const jsonLd = {
   <section class="card">
     <h1 style="margin-top: 0;">対応自治体一覧（全{municipalities.length}区市町村）</h1>
     <p style="margin-bottom: 0; color: var(--text-muted);">
-      東京都 全{tokyoList.length}区市町村・神奈川県 全{kanagawaList.length}市町村・埼玉県 全{saitamaList.length}市町村・千葉県 全{chibaList.length}市町村・茨城県 {ibarakiList.length}市の自治体公式ごみルールと特殊ゴミ持ち込み先を確認できます。
+      東京都 全{tokyoList.length}区市町村・神奈川県 全{kanagawaList.length}市町村・埼玉県 全{saitamaList.length}市町村・千葉県 全{chibaList.length}市町村・茨城県 全{ibarakiList.length}市町村の自治体公式ごみルールと特殊ゴミ持ち込み先を確認できます。
     </p>
   </section>
 
@@ -112,7 +112,7 @@ const jsonLd = {
   </section>
 
   <section class="card">
-    <h2>茨城県（{ibarakiList.length}市）</h2>
+    <h2>茨城県（全{ibarakiList.length}市町村）</h2>
     <div class="grid-3">
       {ibarakiList.map((city) => (
         <a href={`/${city.slug}/`} class="link-tile">
