@@ -3706,5 +3706,213 @@
       "reservationNote": "地区により搬入先が異なる。月〜土 8:30〜16:30等（住所確認書類の提示・事前分別必須）",
       "feeNote": "家庭系ごみの自己搬入は基本的に無料（品目・地区により確認推奨）"
     }
+  },
+  {
+    "slug": "yaita",
+    "name": "矢板市",
+    "prefecture": "栃木県",
+    "populationNote": "エコパークしおやへ自己搬入可（10kg 100円・市指定可燃ごみ袋使用時は無料）",
+    "officialWastePortal": "https://www.city.yaita.tochigi.jp/soshiki/seikatsukankyo/",
+    "department": "矢板市 生活環境局 生活業務担当",
+    "phone": "0287-43-6755",
+    "selfDropoff": {
+      "available": true,
+      "facilityName": "エコパークしおや（塩谷広域行政組合）",
+      "addressNote": "栃木県矢板市安沢3640番地（電話：0287-46-5711／0287-53-7370）",
+      "reservationNote": "平日 8:30〜17:00、土曜 8:30〜12:00（祝日も曜日通り・日・1/1〜1/3休／運転免許証等の提示要）",
+      "feeNote": "家庭ごみ 10kgにつき100円（市指定の可燃ごみ袋使用時は無料）"
+    }
+  },
+  {
+    "slug": "nasukarasuyama",
+    "name": "那須烏山市",
+    "prefecture": "栃木県",
+    "populationNote": "南那須地区広域行政事務組合の保健衛生センターへ自己搬入可（10kg 100円目安）",
+    "officialWastePortal": "https://www.city.nasukarasuyama.lg.jp/kurashi/gomi/",
+    "department": "那須烏山市 まちづくり課 環境グループ",
+    "phone": "0287-83-1120",
+    "selfDropoff": {
+      "available": true,
+      "facilityName": "南那須地区広域行政事務組合 保健衛生センター",
+      "addressNote": "那須烏山市・那珂川町エリアの広域処理施設（詳細はまちづくり課環境グループへ要確認）",
+      "reservationNote": "平日・毎月第1日曜に受入あり（受付時間・持込条件は事前にまちづくり課環境グループへご確認推奨）",
+      "feeNote": "一般家庭ごみ 10kgあたり100円目安"
+    }
+  },
+  {
+    "slug": "kaminokawa",
+    "name": "上三川町",
+    "prefecture": "栃木県",
+    "populationNote": "クリーンパーク茂原への家庭ごみ自己搬入が予約不要・無料（紙・布・スプリング等は不可）",
+    "officialWastePortal": "https://www.town.kaminokawa.lg.jp/0120/genre-0000000005.html",
+    "department": "上三川町 地域生活課 環境係",
+    "phone": "0285-56-9131",
+    "selfDropoff": {
+      "available": true,
+      "facilityName": "クリーンパーク茂原",
+      "addressNote": "栃木県宇都宮市茂原町777-1（電話：028-654-0018）",
+      "reservationNote": "月〜土 8:30〜12:00, 13:00〜16:30（日・年末年始・祝日重なる土曜休／予約不要・免許証提示要）",
+      "feeNote": "家庭ごみは無料（1日トラック1台分程度まで／町戸別粗大ごみ収集は1個800円）"
+    }
+  },
+  {
+    "slug": "mashiko",
+    "name": "益子町",
+    "prefecture": "栃木県",
+    "populationNote": "芳賀地区エコステーションへ自己搬入可（10kg 100円・タイヤ/消火器等の別料金受入あり）",
+    "officialWastePortal": "https://www.town.mashiko.tochigi.jp/page/dir000148.html",
+    "department": "益子町 町民くらし課 環境係",
+    "phone": "0285-72-8101",
+    "selfDropoff": {
+      "available": true,
+      "facilityName": "芳賀地区エコステーション",
+      "addressNote": "栃木県真岡市堀内1839番地（電話：0285-81-1244）",
+      "reservationNote": "平日 9:00〜12:00, 13:00〜16:30（土日祝・年末年始休・隔月休日受入あり／免許証提示要）",
+      "feeNote": "家庭ごみ 10kgあたり100円（タイヤ・消火器・バッテリー等の処理困難物は別料金受入）"
+    }
+  },
+  {
+    "slug": "motegi",
+    "name": "茂木町",
+    "prefecture": "栃木県",
+    "populationNote": "芳賀地区エコステーションへ自己搬入可（10kg 100円）・充電式電池は住民課窓口へ持参",
+    "officialWastePortal": "https://www.town.motegi.tochigi.jp/motegi/kurashi/gomi/",
+    "department": "茂木町 住民課 環境係",
+    "phone": "0285-63-5628",
+    "selfDropoff": {
+      "available": true,
+      "facilityName": "芳賀地区エコステーション",
+      "addressNote": "栃木県真岡市堀内1839番地（電話：0285-81-1244）",
+      "reservationNote": "平日 9:00〜12:00, 13:00〜16:30（土日祝・年末年始休・隔月休日受入あり／詳細要事前確認）",
+      "feeNote": "家庭ごみ 10kgあたり100円（タイヤ・消火器・バッテリー等の処理困難物は別料金受入）"
+    }
+  },
+  {
+    "slug": "ichikai",
+    "name": "市貝町",
+    "prefecture": "栃木県",
+    "populationNote": "芳賀地区エコステーションへ自己搬入可（10kg 100円・隔月休日受入あり）",
+    "officialWastePortal": "https://www.town.ichikai.tochigi.jp/kurashi/gomi/",
+    "department": "市貝町 町民くらし課（代表）",
+    "phone": "0285-68-1114",
+    "selfDropoff": {
+      "available": true,
+      "facilityName": "芳賀地区エコステーション",
+      "addressNote": "栃木県真岡市堀内1839番地（電話：0285-81-1244）",
+      "reservationNote": "平日 9:00〜12:00, 13:00〜16:30（土日祝・年末年始休・2か月に1回休日受入あり／運転免許証提示要）",
+      "feeNote": "家庭ごみ 10kgあたり100円（タイヤ・消火器・バッテリー等の処理困難物は別料金受入）"
+    }
+  },
+  {
+    "slug": "haga",
+    "name": "芳賀町",
+    "prefecture": "栃木県",
+    "populationNote": "芳賀地区エコステーション自己搬入10kg 100円（タイヤ1,000円/本・消火器1,500円/本等）",
+    "officialWastePortal": "https://www.town.tochigi-haga.lg.jp/kurashi/gomi/",
+    "department": "芳賀町 環境課",
+    "phone": "028-677-6041",
+    "selfDropoff": {
+      "available": true,
+      "facilityName": "芳賀地区エコステーション",
+      "addressNote": "栃木県真岡市堀内1839番地（電話：0285-81-1244）",
+      "reservationNote": "平日 9:00〜12:00, 13:00〜16:30（土日祝・年末年始休・隔月休日受入あり／免許証提示要）",
+      "feeNote": "家庭ごみ 10kgあたり100円（タイヤ1,000円/本、消火器1,500円/本、車バッテリー500円/個等の別料金規定あり）"
+    }
+  },
+  {
+    "slug": "mibu",
+    "name": "壬生町",
+    "prefecture": "栃木県",
+    "populationNote": "壬生町清掃センター自己搬入10kgあたり250円（土曜午前も受付）",
+    "officialWastePortal": "https://www.town.mibu.tochigi.jp/category/bunya/kurashi/gomi/",
+    "department": "壬生町 生活環境課 環境保全係",
+    "phone": "0282-81-1834",
+    "selfDropoff": {
+      "available": true,
+      "facilityName": "壬生町清掃センター",
+      "addressNote": "栃木県下都賀郡壬生町大字羽生田1350番地3（電話：0282-82-3424）",
+      "reservationNote": "平日 8:30〜17:00、土曜 8:30〜12:00（日・祝・年末年始休）",
+      "feeNote": "家庭系・事業系ともに 10kgあたり250円（50kg以上等の規定あり）"
+    }
+  },
+  {
+    "slug": "nogi",
+    "name": "野木町",
+    "prefecture": "栃木県",
+    "populationNote": "小山広域施設（南部清掃センター・中央清掃センター等）への家庭ごみ自己搬入は予約不要・無料",
+    "officialWastePortal": "https://www.town.nogi.lg.jp/kurashi/gomi/",
+    "department": "野木町 生活環境課 環境リサイクル係",
+    "phone": "0280-57-4131",
+    "selfDropoff": {
+      "available": true,
+      "facilityName": "小山広域 南部清掃センター／中央清掃センター等",
+      "addressNote": "南部：野木町大字南赤塚1513-2（0280-33-3310）／中央：小山市塩沢604",
+      "reservationNote": "平日＋第2・第4土曜 8:30〜11:30, 13:00〜16:30（予約不要）",
+      "feeNote": "家庭から出たごみの直接搬入は無料（事業系は有料）"
+    }
+  },
+  {
+    "slug": "shioya",
+    "name": "塩谷町",
+    "prefecture": "栃木県",
+    "populationNote": "エコパークしおやへ自己搬入可（10kg 100円・可燃ごみ指定袋使用時は無料）",
+    "officialWastePortal": "https://www.town.shioya.tochigi.jp/kurashi/gomi/",
+    "department": "塩谷町 くらし安全課",
+    "phone": "0287-45-1115",
+    "selfDropoff": {
+      "available": true,
+      "facilityName": "エコパークしおや（塩谷広域行政組合）",
+      "addressNote": "栃木県矢板市安沢3640番地（電話：0287-53-7370／0287-46-5711）",
+      "reservationNote": "平日 8:30〜17:00、土曜 8:30〜12:00（祝日も営業・日・1/1〜1/3休／運転免許証等の提示要）",
+      "feeNote": "家庭ごみ 10kgにつき100円（可燃ごみ等で指定袋使用時は無料）"
+    }
+  },
+  {
+    "slug": "takanezawa",
+    "name": "高根沢町",
+    "prefecture": "栃木県",
+    "populationNote": "エコパークしおやへ予約不要で自己搬入可（10kg 100円・町指定可燃袋使用時は無料）",
+    "officialWastePortal": "https://www.town.takanezawa.tochigi.jp/kurashi/gomi/",
+    "department": "高根沢町 環境課",
+    "phone": "028-675-8109",
+    "selfDropoff": {
+      "available": true,
+      "facilityName": "エコパークしおや（塩谷広域行政組合）",
+      "addressNote": "栃木県矢板市安沢3640番地（電話：0287-46-5711／0287-53-7370）",
+      "reservationNote": "平日（祝含む）8:30〜17:00、土曜 8:30〜12:00（日・1/1〜1/3休／予約不要・免許証提示要）",
+      "feeNote": "不燃・粗大ごみ10kgにつき100円（可燃ごみは高根沢町指定袋使用時無料）"
+    }
+  },
+  {
+    "slug": "nasu",
+    "name": "那須町",
+    "prefecture": "栃木県",
+    "populationNote": "広域クリーンセンター大田原（10kg 150円）またはクリーンステーション那須へ自己搬入可",
+    "officialWastePortal": "https://www.town.nasu.lg.jp/0086/genre-0000000005.html",
+    "department": "那須町 環境課 環境衛生係",
+    "phone": "0287-72-6916",
+    "selfDropoff": {
+      "available": true,
+      "facilityName": "広域クリーンセンター大田原／クリーンステーション那須",
+      "addressNote": "大田原：大田原市若草1-1484-2（0287-20-2270）／那須：那須町富岡736-1（0287-74-0420）",
+      "reservationNote": "搬入時間・受入品目は施設により異なるため事前にご確認ください。",
+      "feeNote": "粗大ごみ等は10kgあたり150円（広域クリーンセンター大田原の例）"
+    }
+  },
+  {
+    "slug": "nakagawa-tochigi",
+    "name": "那珂川町",
+    "prefecture": "栃木県",
+    "populationNote": "南那須地区広域行政事務組合 保健衛生センター自己搬入10kg 100円（第1日曜も受付）",
+    "officialWastePortal": "https://www.town.tochiginakagawa.lg.jp/kurashi/gomi/",
+    "department": "那珂川町 住民生活課 生活環境係",
+    "phone": "0287-92-1110",
+    "selfDropoff": {
+      "available": true,
+      "facilityName": "南那須地区広域行政事務組合 保健衛生センター",
+      "addressNote": "那須烏山市・那珂川町エリアの広域処理施設",
+      "reservationNote": "平日＋毎月第1日曜 8:30〜11:30, 13:00〜16:30（対象品目・詳細は生活環境係へ要確認）",
+      "feeNote": "一般家庭ごみ 10kgあたり100円（事業系は10kgあたり150円）"
+    }
   }
 ]
