@@ -24,8 +24,8 @@
     "checkedAt": "2026-12-26"
   },
   "minamiashigara": {
-    "hash": "49d98cb589d2438969b60bdb38a05620056f5d2320290def34c6dd5d9f43d6ca",
-    "checkedAt": "2026-12-26"
+    "hash": "df706c9e6f51882d4baa493c9e5e4c53b1f6cf125db239717aad798e9a397b38",
+    "checkedAt": "2026-12-29"
   },
   "hakone": {
     "hash": "078040d6b5ff38f189fbd7b1c31748423b649eb8f8d9e3df0d48e27dcdd4c4e1",
@@ -40,8 +40,8 @@
     "checkedAt": "2026-12-28"
   },
   "ota": {
-    "hash": "2748666fa453da6180c0eecb1c94504fc9e76acc2943882e8a96e1a59aceffb8",
-    "checkedAt": "2026-12-28"
+    "hash": "ffe25ad5e48b7c398a4c1f5d91cb526a5ebf1918482b9d75e2ae971f153d5e72",
+    "checkedAt": "2026-12-29"
   },
   "meguro": {
     "hash": "2b3a4eaef52f681aab68851a20a3bc3d662b1502cdcbe857148b48302461143a",
@@ -56,8 +56,8 @@
     "checkedAt": "2026-12-28"
   },
   "nakano": {
-    "hash": "d1867e01cd01b5a8e9809370157386cba41a7a00a1774f45d4ce663c2a1c98cf",
-    "checkedAt": "2026-12-28"
+    "hash": "170b5e18161abad36188bb17f026636052ee1c5563cfea6464ff56c973914b50",
+    "checkedAt": "2026-12-29"
   },
   "chiyoda": {
     "hash": "db46d2509858cbb78959ad4cdda4efa50e52e7cf86463030097933ffeb5680e2",
@@ -68,8 +68,8 @@
     "checkedAt": "2026-12-28"
   },
   "toshima": {
-    "hash": "c7bb2f49cac2f188993e597e1f5366bb386d2c9a015dfccf05a94fc2c18d2f14",
-    "checkedAt": "2026-12-28"
+    "hash": "855c356bca3273ecd687d5d0554c06f109f51ae4a4bec69f837d48e1827e17ef",
+    "checkedAt": "2026-12-29"
   },
   "taito": {
     "hash": "b823dbafa2459cef62dac5bc5fc72cf9c62af4d92e9c06277e33ed91ac365cd6",
@@ -84,8 +84,8 @@
     "checkedAt": "2026-12-28"
   },
   "hachioji": {
-    "hash": "0a0c3704ef33565dbbed37cfe788cb6c6af901eac0e23ed5b52bfd51c3ac1ce5",
-    "checkedAt": "2026-12-28"
+    "hash": "f1325c4f6a0a8b70171e7337eb88f30a30c672dbdd236f6f0ffdbf78f0069190",
+    "checkedAt": "2026-12-29"
   },
   "tachikawa": {
     "hash": "0bb68debefa4ff4a5b089a02e5ed341cf7ef26e401570f7d861f10332b4b07f6",
@@ -128,8 +128,8 @@
     "checkedAt": "2026-12-28"
   },
   "hamura": {
-    "hash": "b253aee1714764e9a734cfc9de93241f43e33f7bde46902f8a346e71b3a8ceb7",
-    "checkedAt": "2026-12-28"
+    "hash": "dcdd79ffdccb91fe070ea1c582f149822563a32a90816e4ceb88142eee2b426e",
+    "checkedAt": "2026-12-29"
   },
   "niijima": {
     "hash": "f8da1b86d2deddebe869dba2dc8aa66f859339a85d7473fab63d4953fa6ce008",
@@ -138,5 +138,193 @@
   "kozushima": {
     "hash": "d7bcd4cb3f92af2bd028c603281ff4f7f87fa94a312dbc2b6a9d460d028d565e",
     "checkedAt": "2026-12-28"
+  },
+  "saitama": {
+    "hash": "ce9619cbff91920b0c366720a3ca9df132aaba842d04285b3f7be2ad40635b18",
+    "checkedAt": "2026-12-29"
+  },
+  "kawagoe": {
+    "hash": "a6e18ef294382fc3f874f00b8eb257937e4b7dd00110f0b14a60c9c30425808e",
+    "checkedAt": "2026-12-29"
+  },
+  "tokorozawa": {
+    "hash": "aef0c9d2f00e9e07497df1483e6a562549d9a764094c111c609206ed76c054ef",
+    "checkedAt": "2026-12-29"
+  },
+  "koshigaya": {
+    "hash": "213ef83c2674be13ede4bab8d6b94397a9ca51c4bedf70276b20c43199b168c1",
+    "checkedAt": "2026-12-29"
+  },
+  "soka": {
+    "hash": "270953ff782e6e127fdb53e0a2479f0330614d25bda7c05b7158d7e91c3853bd",
+    "checkedAt": "2026-12-29"
+  },
+  "kasukabe": {
+    "hash": "d00d4f1f70c919cf22a84327d925a2e46a7dc3d512e2b5d8cd56cdeaeb514575",
+    "checkedAt": "2026-12-29"
+  },
+  "kumagaya": {
+    "hash": "3d679f1708a2ed34bb67341a20e0232110844414b12d14f2264d98d54bffd3fb",
+    "checkedAt": "2026-12-29"
+  },
+  "asaka": {
+    "hash": "be845cee3ccaf8cbf5f8d3d9d832e4adf393d8b580538293c4b5c35bffc3dd95",
+    "checkedAt": "2026-12-29"
+  },
+  "sayama": {
+    "hash": "4d700f3d9525ca976ef418c9887ef07e26a3a9b6bd625a7c4b7e7dfba7dbe8ac",
+    "checkedAt": "2026-12-29"
+  },
+  "gyoda": {
+    "hash": "5122229c5bd1952fd39448201f469ef6cd4564d47f79dcfee631fc40a2d77674",
+    "checkedAt": "2026-12-29"
+  },
+  "hasuda": {
+    "hash": "8a06517f275013c2decc73822ede76bd7ab9bca74ef6ac5983e9e53a400bf0ff",
+    "checkedAt": "2026-12-29"
+  },
+  "sakado": {
+    "hash": "24ec2dc067aba4473f340c241fd928de659e8dc73cc0fa7ee1a5868ca122291b",
+    "checkedAt": "2026-12-29"
+  },
+  "tsurugashima": {
+    "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "checkedAt": "2026-12-29"
+  },
+  "hidaka": {
+    "hash": "dea40d9b0babf5962a6ad5c72f0bcaf356bcfa08c5816700f9a5642e17484fd0",
+    "checkedAt": "2026-12-29"
+  },
+  "wako": {
+    "hash": "4222c5f99dffa9ee5b1971a43b61eb1b7d00cbf1e6ab3aa112dcb1b52fbdce0e",
+    "checkedAt": "2026-12-29"
+  },
+  "shiki": {
+    "hash": "7914cde2229f6b082f17111b81069c2fd5587453dc9d265bc030b8efdef1bcfa",
+    "checkedAt": "2026-12-29"
+  },
+  "warabi": {
+    "hash": "235c69f54a515bb77353d8c1a06da222a97435dccddf761cf1a2e4db5c8afa21",
+    "checkedAt": "2026-12-29"
+  },
+  "yoshikawa": {
+    "hash": "2b6f8f64d1282c98a824ad229c3d89a96c78de3f44e0e8af26d6f0acb37eba3c",
+    "checkedAt": "2026-12-29"
+  },
+  "ina": {
+    "hash": "813eb1c10bd20158a7fbb186dabbce8a922ec14a5f21a24be8e295d333d19803",
+    "checkedAt": "2026-12-29"
+  },
+  "miyoshi": {
+    "hash": "d7c498e32aa5c271f7a578e6daa723885ffb081559cb6695dcbfacbfbb1791f8",
+    "checkedAt": "2026-12-29"
+  },
+  "ranzan": {
+    "hash": "0eb86917dc56553ff0ec19057338789dbb5c43a3f702e173880efbf283d6d6c6",
+    "checkedAt": "2026-12-29"
+  },
+  "minano": {
+    "hash": "ab1560fe2de14719e441e63192968fcf221553363345611b3887c374e6a9b73e",
+    "checkedAt": "2026-12-29"
+  },
+  "ogano": {
+    "hash": "0baa160436ff466f8d47f4a849428795bbc11976143e33ff1322a90f6e5fdbb1",
+    "checkedAt": "2026-12-29"
+  },
+  "kamisato": {
+    "hash": "acc5fca1e6d85a029ae9cf373e58b6c0ef3ec49498bdcca088befc7752622a8e",
+    "checkedAt": "2026-12-29"
+  },
+  "miyashiro": {
+    "hash": "2d16a6f4dec77ce8d119b8abd007b00752e181c2c8093c6371f2ecff78af7964",
+    "checkedAt": "2026-12-29"
+  },
+  "funabashi": {
+    "hash": "662e3f9c272432fa0c2be62119f1dc9bd6609ec557d97dcca64e04939f6fea17",
+    "checkedAt": "2026-12-29"
+  },
+  "matsudo": {
+    "hash": "4e97b77e7fc47875452d6df539f556c01f43d64ffc457d48ac9db5b415ca883a",
+    "checkedAt": "2026-12-29"
+  },
+  "ichihara": {
+    "hash": "ca83c71a85ad2b32bc639010e8d6641ff2242496fd2a376b3db7ec4499dbd909",
+    "checkedAt": "2026-12-29"
+  },
+  "yachiyo": {
+    "hash": "ee554d0d18d91b31cdac092542c83f98cc1d0af7c9299d68d035461e5439cbc3",
+    "checkedAt": "2026-12-29"
+  },
+  "narashino": {
+    "hash": "f5904d6c82824cc93481d60389253a8d1bc4cdacea5363b5c085b9174ec6ba4b",
+    "checkedAt": "2026-12-29"
+  },
+  "urayasu": {
+    "hash": "c38a79e6e4357b18dc10dc4130f843f531af7be81817b4c5448297a6b45c0d43",
+    "checkedAt": "2026-12-29"
+  },
+  "sakura": {
+    "hash": "4c75df85bdc1c83aeb97114bf228d2b5467ff02340b834c2516ab9ff5e8b7f43",
+    "checkedAt": "2026-12-29"
+  },
+  "yotsukaido": {
+    "hash": "b573c97c130030ef06c1497319f235a731987bc7a253022b365e6668ee563c2b",
+    "checkedAt": "2026-12-29"
+  },
+  "shiroi": {
+    "hash": "72ebaa9b6185b2a9b4a565c2fda665d2f5e4ffccc507124b536f32207cb76fd5",
+    "checkedAt": "2026-12-29"
+  },
+  "tomisato": {
+    "hash": "69a550b1935e556cdfc43609e196121ac9601af71f876b55eb7dc383de213359",
+    "checkedAt": "2026-12-29"
+  },
+  "togane": {
+    "hash": "c32a441192f112533367b2ff767bcfa0dc8f0bbe6792317079a7b58557712948",
+    "checkedAt": "2026-12-29"
+  },
+  "sammu": {
+    "hash": "78264582d0d6a9489c1c7a41308f512a0042f6467924be6516c6082bb0a4a034",
+    "checkedAt": "2026-12-29"
+  },
+  "asahi": {
+    "hash": "00a07bf4714d41ebf82186f1933440e90cb085c36cd19234067bb021b2682ff9",
+    "checkedAt": "2026-12-29"
+  },
+  "kamogawa": {
+    "hash": "11e2cc63233b33d9531d0d02bf31bc04227104ddd055a60d76c1f08f5ff23554",
+    "checkedAt": "2026-12-29"
+  },
+  "sakae": {
+    "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "checkedAt": "2026-12-29"
+  },
+  "kujukuri": {
+    "hash": "41414dbcd97915b030ff1db2082f3c9f1adac37aaa52ba9d9e9b226a3e1c24f8",
+    "checkedAt": "2026-12-29"
+  },
+  "yokoshibahikari": {
+    "hash": "618bd67920ca015fae18345e122dce6b2db6823bd416af0c03a862bab3de5cf2",
+    "checkedAt": "2026-12-29"
+  },
+  "nagara": {
+    "hash": "69f59a72c422bd33369cc10c3b3eccff15ac7e685796d61e9a4551dba4e40b37",
+    "checkedAt": "2026-12-29"
+  },
+  "chonan": {
+    "hash": "ebe633b14933abe1bf12660eac3e5371b97d73f00dcf2c18e1dd2c608c631617",
+    "checkedAt": "2026-12-29"
+  },
+  "otaki": {
+    "hash": "9dd39624eab050e5cfd2b25351e97df16b8a090ff11d8332650358f3cead6b7c",
+    "checkedAt": "2026-12-29"
+  },
+  "onjuku": {
+    "hash": "4e3bae33d975547c1238d76330fa8ad6438b960d19b546f6753326cfa8565528",
+    "checkedAt": "2026-12-29"
+  },
+  "kyonan": {
+    "hash": "ed8bc441bf828bbb6eca51591f5d848fdae48ec62ce4e1ae289ceb19f2bc61b7",
+    "checkedAt": "2026-12-29"
   }
 }
