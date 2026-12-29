@@ -1292,19 +1292,29 @@ th {
 }
 
 .ad-slot {
+  margin: 0;
+  padding: 0;
+  text-align: center;
+  overflow: hidden;
+}
+
+.ad-slot-label {
+  display: none;
+  font-size: 0.72rem;
+  color: var(--text-muted);
+  margin-bottom: 6px;
+}
+
+.ad-slot:has(ins[data-ad-status="filled"]) {
   margin: 20px 0;
   padding: 12px;
   background: var(--surface);
   border: 1px solid var(--border);
   border-radius: var(--radius);
-  text-align: center;
-  min-height: 120px;
 }
 
-.ad-slot-label {
-  font-size: 0.72rem;
-  color: var(--text-muted);
-  margin-bottom: 6px;
+.ad-slot:has(ins[data-ad-status="filled"]) .ad-slot-label {
+  display: block;
 }
 
 .mini-cta {
