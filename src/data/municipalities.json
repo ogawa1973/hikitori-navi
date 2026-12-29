@@ -3610,5 +3610,101 @@
       "reservationNote": "月〜土（祝日も受入・日曜・1/1〜1/3休）9:00〜12:00, 13:00〜17:00（免許証提示要）",
       "feeNote": "可燃・不燃・粗大ごみ10kgにつき150円（資源物は無料・市指定袋持込時は無料の特例あり）"
     }
+  },
+  {
+    "slug": "kanuma",
+    "name": "鹿沼市",
+    "prefecture": "栃木県",
+    "populationNote": "鹿沼市環境クリーンセンター自己搬入可（本人/同居親族・2t車未満・原則1日1回）",
+    "officialWastePortal": "https://www.city.kanuma.tochigi.jp/0089/info-0000002460-0.html",
+    "department": "鹿沼市 資源循環課（環境クリーンセンター）",
+    "phone": "0289-64-3241",
+    "selfDropoff": {
+      "available": true,
+      "facilityName": "鹿沼市環境クリーンセンター",
+      "addressNote": "栃木県鹿沼市上殿町695-7",
+      "reservationNote": "本人または同居親族が2t車未満で搬入（原則1日1回・事前分別必須・荷下ろし各自）",
+      "feeNote": "有料（重量等に応じた手数料／詳細は資源循環課へ確認）"
+    }
+  },
+  {
+    "slug": "nikko",
+    "name": "日光市",
+    "prefecture": "栃木県",
+    "populationNote": "可燃ごみ（日光市クリーンセンター）と粗大・不燃・資源（リサイクルセンター）で搬入先が分かれる",
+    "officialWastePortal": "https://www.city.nikko.lg.jp/kurashi/gomi/",
+    "department": "日光市 資源循環推進課",
+    "phone": "0288-21-5138",
+    "selfDropoff": {
+      "available": true,
+      "facilityName": "日光市クリーンセンター（可燃）／日光市リサイクルセンター（不燃・粗大・資源）",
+      "addressNote": "クリーンセンター：千本木945-1（0288-22-7762）／リサイクル：町谷809-2（0288-21-7221）",
+      "reservationNote": "月〜土 9:00〜16:30（日・年末年始休／一辺60cm以上または10kg以上は粗大ごみ）",
+      "feeNote": "重量に応じた処理手数料（例：可燃10kgまでごとに150円等）"
+    }
+  },
+  {
+    "slug": "moka",
+    "name": "真岡市",
+    "prefecture": "栃木県",
+    "populationNote": "芳賀地区エコステーションへ要事前連絡で自己搬入可（10kgあたり100円）",
+    "officialWastePortal": "https://www.city.moka.lg.jp/kakuka/kankyo/",
+    "department": "真岡市 環境課（ごみ減量係）",
+    "phone": "0285-83-8126",
+    "selfDropoff": {
+      "available": true,
+      "facilityName": "芳賀地区エコステーション",
+      "addressNote": "栃木県真岡市堀内1839番地（電話：0285-81-1244）",
+      "reservationNote": "平日 9:00〜12:00, 13:00〜16:30（土日祝・年末年始休・2か月に1回休日受入あり／要事前連絡・免許証要）",
+      "feeNote": "10kgあたり100円（指定ごみ袋使用時も同料金）"
+    }
+  },
+  {
+    "slug": "otawara",
+    "name": "大田原市",
+    "prefecture": "栃木県",
+    "populationNote": "広域クリーンセンター大田原へ自己搬入可（10kgあたり150円・指定袋不要）",
+    "officialWastePortal": "https://www.city.ohtawara.tochigi.jp/category/bunya/kurashi/gomi/",
+    "department": "大田原市 生活環境課（廃棄物対策係）",
+    "phone": "0287-23-8706",
+    "selfDropoff": {
+      "available": true,
+      "facilityName": "広域クリーンセンター大田原",
+      "addressNote": "栃木県大田原市若草1丁目1484番地2（電話：0287-20-2270）",
+      "reservationNote": "月〜土 8:30〜12:00, 13:00〜16:30（日・12/31〜1/3休／本人・家族等による搬入・免許証提示）",
+      "feeNote": "10kgあたり150円（10kg未満も150円・透明/半透明袋使用）"
+    }
+  },
+  {
+    "slug": "sakura-tochigi",
+    "name": "さくら市",
+    "prefecture": "栃木県",
+    "populationNote": "塩谷広域・エコパークしおやへ自己搬入可（10kg 100円・指定袋無料特例あり）",
+    "officialWastePortal": "https://www.city.tochigi-sakura.lg.jp/life/gomi/",
+    "department": "さくら市 生活環境課",
+    "phone": "028-681-1126",
+    "selfDropoff": {
+      "available": true,
+      "facilityName": "エコパークしおや（塩谷広域行政組合）",
+      "addressNote": "栃木県矢板市安沢3640番地（電話：0287-53-7370）",
+      "reservationNote": "平日 8:30〜17:00、土曜 8:30〜12:00（日・1/1〜1/3休／管内在住確認の免許証等提示要）",
+      "feeNote": "家庭ごみ 10kgにつき100円（指定袋使用時は無料となる場合あり）"
+    }
+  },
+  {
+    "slug": "shimotsuke",
+    "name": "下野市",
+    "prefecture": "栃木県",
+    "populationNote": "石橋地区（クリーンパーク茂原）と国分寺・南河内地区（小山広域施設）で搬入先が分かれる",
+    "officialWastePortal": "https://www.city.shimotsuke.lg.jp/0120/genre-0000000005.html",
+    "department": "下野市 環境課",
+    "phone": "0285-32-8898",
+    "selfDropoff": {
+      "available": true,
+      "facilityName": "クリーンパーク茂原（石橋地区）／小山広域各施設（国分寺・南河内地区）",
+      "addressNote": "茂原：宇都宮市茂原町777-1（028-654-0018）／小山広域リサイクル：下野市下坪山1632",
+      "reservationNote": "地区により搬入先が異なる。月〜土 8:30〜16:30等（住所確認書類の提示・事前分別必須）",
+      "feeNote": "家庭系ごみの自己搬入は基本的に無料（品目・地区により確認推奨）"
+    }
   }
 ]

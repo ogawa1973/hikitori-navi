@@ -72371,5 +72371,1859 @@
     ],
     "officialNote": "細かいサイズ上限は那須塩原市公式サイトの分別辞典でご確認ください。",
     "lastCheckedAt": "2026-12-29"
+  },
+  {
+    "id": "kanuma-gardening-soil",
+    "municipalitySlug": "kanuma",
+    "itemSlug": "gardening-soil",
+    "isCollectible": false,
+    "statusLabel": "市では収集・搬入不可",
+    "officialSummary": "鹿沼市では土・砂・石は通常収集および清掃施設（鹿沼市環境クリーンセンター）の受け入れ対象外です。購入したホームセンターの引き取りサービスや専門業者へご相談ください。",
+    "exceptions": [
+      "【ホームセンターの購入時引き取り】カインズ・ジョイフル本田・コメリ等の一部店舗では、新しい土の購入を条件に古い土を引き取る場合があります（店舗により異なるため要事前確認）。",
+      "【植木鉢・プランター本体】土を完全に落とした空の容器は、鹿沼市の分別ルールに従って処分可能です。"
+    ],
+    "officialNote": "公園や山林・河川敷への廃棄は不法投棄となるため厳禁です。",
+    "lastCheckedAt": "2026-12-29"
+  },
+  {
+    "id": "kanuma-home-appliances-4",
+    "municipalitySlug": "kanuma",
+    "itemSlug": "home-appliances-4",
+    "isCollectible": false,
+    "statusLabel": "市では収集不可（家電リサイクル法対象）",
+    "officialSummary": "テレビ・エアコン・冷蔵庫（冷凍庫）・洗濯機（衣類乾燥機）の家電4品目は家電リサイクル法対象のため、鹿沼市では通常収集していません。買い替え時の販売店引取、または郵便局でリサイクル券を購入し指定引取場所へ搬入してください。",
+    "exceptions": [
+      "鹿沼市環境クリーンセンターでも家電4品目の通常持ち込みはできません。"
+    ],
+    "officialNote": "無許可の不用品回収業者による高額請求トラブルに注意し、必ず正規ルートをご利用ください。",
+    "lastCheckedAt": "2026-12-29"
+  },
+  {
+    "id": "kanuma-batteries-spray-fluorescent",
+    "municipalitySlug": "kanuma",
+    "itemSlug": "batteries-spray-fluorescent",
+    "isCollectible": true,
+    "statusLabel": "有害・危険ごみ等で収集可（ルール厳守）",
+    "officialSummary": "鹿沼市では乾電池・スプレー缶・蛍光灯は有害ごみ・危険ごみ等の指定区分で回収しています。スプレー缶の穴あけ要否や出し方は鹿沼市の分別ガイドをご確認ください。",
+    "exceptions": [
+      "【発火防止】乾電池の端子絶縁や、スプレー缶を使い切ってから出す点にご注意ください。",
+      "【業務用・大量】事業所から出たものは市で収集不可です。"
+    ],
+    "officialNote": "地区ごとの収集日・拠点回収場所は鹿沼市公式サイトの分別カレンダーで確認できます。",
+    "lastCheckedAt": "2026-12-29"
+  },
+  {
+    "id": "kanuma-small-appliances",
+    "municipalitySlug": "kanuma",
+    "itemSlug": "small-appliances",
+    "isCollectible": true,
+    "statusLabel": "不燃ごみ・小型家電回収等で収集可",
+    "officialSummary": "鹿沼市では電子レンジ・炊飯器・掃除機・ドライヤー等の小型家電は、サイズに応じて不燃ごみ・粗大ごみ、または公共施設・家電量販店の小型家電回収ボックスで処分できます。",
+    "exceptions": [
+      "【リチウムイオン電池内蔵品】取り外せる電池・バッテリーは必ず外し、本体と分けて出してください。",
+      "【直接持ち込み】集積所に出せないサイズは鹿沼市環境クリーンセンターへの自己搬入（有料（重量等に応じた手数料／詳細は資源循環課へ確認））も利用できます。"
+    ],
+    "officialNote": "ケーズデンキ・ヤマダデンキ・コジマ等の店頭小型家電回収も併用できます。",
+    "lastCheckedAt": "2026-12-29"
+  },
+  {
+    "id": "kanuma-bicycle",
+    "municipalitySlug": "kanuma",
+    "itemSlug": "bicycle",
+    "isCollectible": true,
+    "statusLabel": "粗大ごみ・自己搬入で処分可",
+    "officialSummary": "鹿沼市では自転車は粗大ごみ収集（事前申込制）または鹿沼市環境クリーンセンターへの自己搬入で処分できます。",
+    "exceptions": [
+      "【防犯登録の抹消】手放す前に交番・自転車販売店で防犯登録抹消手続きを行うと安心です。",
+      "【電動アシスト自転車のバッテリー】本体とは分け、販売店やJBRC協力店の回収ボックスへ出してください。"
+    ],
+    "officialNote": "まだ乗れる自転車はリサイクルショップや買い替え時の店舗引き取りも検討できます。",
+    "lastCheckedAt": "2026-12-29"
+  },
+  {
+    "id": "kanuma-car-battery",
+    "municipalitySlug": "kanuma",
+    "itemSlug": "car-battery",
+    "isCollectible": false,
+    "statusLabel": "市では収集不可（処理困難物）",
+    "officialSummary": "自動車・バイク用の鉛バッテリーは処理困難物に該当するため、鹿沼市では収集および清掃施設への持ち込みができません。カー用品店・ガソリンスタンド・ホームセンター・販売店へ引き取りを依頼してください。",
+    "exceptions": [
+      "【カー用品店・ホームセンター】交換時や新規購入時は無料回収、単体持ち込みは店舗により無料〜数百円（要事前確認）。"
+    ],
+    "officialNote": "希硫酸を含み危険なため、家庭ごみに混ぜないでください。",
+    "lastCheckedAt": "2026-12-29"
+  },
+  {
+    "id": "kanuma-fire-extinguisher",
+    "municipalitySlug": "kanuma",
+    "itemSlug": "fire-extinguisher",
+    "isCollectible": false,
+    "statusLabel": "市では収集不可（特定窓口へ依頼）",
+    "officialSummary": "消火器は鹿沼市の収集および清掃施設への搬入対象外です。消火器リサイクル推進センターの「特定窓口」への持ち込み、またはゆうパック回収（要リサイクルシール）をご利用ください。",
+    "exceptions": [
+      "【エアゾール式消火具】スプレー缶状の簡易消火具は中身を使い切る等の処理で自治体回収できる場合があります（要事前確認）。"
+    ],
+    "officialNote": "古い消火器は破裂事故の恐れがあるため、絶対に自分で分解・放射しないでください。",
+    "lastCheckedAt": "2026-12-29"
+  },
+  {
+    "id": "kanuma-spring-mattress",
+    "municipalitySlug": "kanuma",
+    "itemSlug": "spring-mattress",
+    "isCollectible": true,
+    "statusLabel": "粗大ごみ・自己搬入可（一部制限は要確認）",
+    "officialSummary": "鹿沼市ではスプリング入りマットレスは粗大ごみ（または鹿沼市環境クリーンセンターへの自己搬入）で処分できますが、サイズ・重量上限や解体要否が自治体により異なります。申込・搬入前に必ずご確認ください。",
+    "exceptions": [
+      "【買い替え時の引き取り】ニトリや家具店の有料引き取りサービスを利用すると搬出の手間を省けます。",
+      "【サイズ超過】極端に大きい・重いベッドマットレスは許可業者への依頼が必要になる場合があります。"
+    ],
+    "officialNote": "戸別収集の予約状況や搬入条件は鹿沼市 資源循環課（環境クリーンセンター）（0289-64-3241）へご確認ください。",
+    "lastCheckedAt": "2026-12-29"
+  },
+  {
+    "id": "kanuma-fireproof-safe",
+    "municipalitySlug": "kanuma",
+    "itemSlug": "fireproof-safe",
+    "isCollectible": false,
+    "statusLabel": "市では収集不可（処理困難物）",
+    "officialSummary": "耐火金庫は内部の断熱材・コンクリートや重量のため、鹿沼市の収集および清掃施設での処理ができません。金庫メーカー、購入店、または一般廃棄物許可業者・専門業者へご相談ください。",
+    "exceptions": [
+      "【手提げ金庫】耐火材が入っていない小型のスチール製手提げ金庫は、自治体ルールで不燃・金属ごみ等に出せる場合があります。"
+    ],
+    "officialNote": "搬出前に中身（貴金属や書類等）の確認をおすすめします。",
+    "lastCheckedAt": "2026-12-29"
+  },
+  {
+    "id": "kanuma-tires",
+    "municipalitySlug": "kanuma",
+    "itemSlug": "tires",
+    "isCollectible": false,
+    "statusLabel": "市では収集不可（処理困難物）",
+    "officialSummary": "自動車・バイク用タイヤ（ホイール付き含む）は処理困難物のため鹿沼市では収集していません。カー用品店（オートバックス・イエローハット等）、タイヤ専門店、ガソリンスタンドへ引き取りをご依頼ください。",
+    "exceptions": [
+      "【自転車のタイヤ】自動車用タイヤとは別扱いとなり、自治体の分別（可燃・粗大等）で出せる場合があります。",
+      "【アルミホイール付き】溝が残っている場合はタイヤ買取店やカー用品店で買取対象になることがあります。"
+    ],
+    "officialNote": "店頭持ち込みの処分費用は1本あたり数百円〜（ホイール脱着有無で変動）となるため事前にご確認ください。",
+    "lastCheckedAt": "2026-12-29"
+  },
+  {
+    "id": "kanuma-motorcycle",
+    "municipalitySlug": "kanuma",
+    "itemSlug": "motorcycle",
+    "isCollectible": false,
+    "statusLabel": "市では収集不可（二輪車リサイクル等）",
+    "officialSummary": "原付・自動二輪車（バイク）は鹿沼市では収集できません。二輪車リサイクルシステムの指定引取場所・廃棄二輪車取扱店、または無料出張査定のバイク買取業者をご利用ください。",
+    "exceptions": [
+      "【廃車手続き】原付（125cc以下）は毎年4月1日時点の所有者に軽自動車税がかかるため、3月末までに市役所でナンバー返納（廃車）手続きを行ってください。"
+    ],
+    "officialNote": "不動車でもパーツ・輸出需要で無料引取〜買取になるケースがあります。",
+    "lastCheckedAt": "2026-12-29"
+  },
+  {
+    "id": "kanuma-pc-small-appliances",
+    "municipalitySlug": "kanuma",
+    "itemSlug": "pc-small-appliances",
+    "isCollectible": true,
+    "statusLabel": "宅配回収・小型家電ボックス等を利用",
+    "officialSummary": "パソコン本体・ディスプレイは資源有効利用促進法に基づきメーカー回収または国認定の宅配回収（リネットジャパン等）での処分が推奨されています。一部自治体・家電量販店の回収ボックスも利用可能です。",
+    "exceptions": [
+      "【データ消去】回収に出す前に必ずデータのバックアップと初期化を行ってください。",
+      "【無料条件】宅配回収はパソコン本体を含む段ボール1箱分が無料になるルートが便利です。"
+    ],
+    "officialNote": "周辺機器（マウス・キーボード・ケーブル等）も同梱できる場合があります。",
+    "lastCheckedAt": "2026-12-29"
+  },
+  {
+    "id": "kanuma-piano",
+    "municipalitySlug": "kanuma",
+    "itemSlug": "piano",
+    "isCollectible": false,
+    "statusLabel": "市では収集不可（専門業者へ依頼）",
+    "officialSummary": "アップライトピアノ・グランドピアノは重量物のため鹿沼市では収集できません。ピアノ専門の買取・運送業者へご相談ください。なお、電子ピアノはサイズ上限内で粗大ごみ・自己搬入できる場合があります（要事前確認）。",
+    "exceptions": [
+      "【古いピアノの査定】音が一部鳴らない・古いピアノでも海外輸出需要により無料引取〜買取になる場合があります。"
+    ],
+    "officialNote": "処分費を払う前に、メーカー・型番を確認して無料査定を比較するのがおすすめです。",
+    "lastCheckedAt": "2026-12-29"
+  },
+  {
+    "id": "kanuma-futon-carpet",
+    "municipalitySlug": "kanuma",
+    "itemSlug": "futon-carpet",
+    "isCollectible": true,
+    "statusLabel": "粗大ごみ・自己搬入で収集可",
+    "officialSummary": "鹿沼市では布団・毛布・カーペットは粗大ごみ収集または鹿沼市環境クリーンセンターへの自己搬入で処分できます。小さく切断・指定袋に入るサイズに畳める場合は一般ごみ扱いにできるか分別ルールをご確認ください。",
+    "exceptions": [
+      "【電気毛布・ホットカーペット】コントローラーや電熱線の扱いが異なる場合があるため、粗大ごみ申込時に品目名をお伝えください。"
+    ],
+    "officialNote": "雨天時は布団が水を吸って重くなるため、カバー等で保護して出すと安心です。",
+    "lastCheckedAt": "2026-12-29"
+  },
+  {
+    "id": "kanuma-blocks-bricks",
+    "municipalitySlug": "kanuma",
+    "itemSlug": "blocks-bricks",
+    "isCollectible": false,
+    "statusLabel": "市では収集・搬入不可",
+    "officialSummary": "コンクリートブロック・レンガ・石・瓦・建築廃材は鹿沼市の通常収集および清掃施設での受け入れ対象外です。購入店（ホームセンター等）や外構・解体・不用品回収業者へご相談ください。",
+    "exceptions": [
+      "【少量・園芸用】購入時引き取りに対応しているホームセンターや、専門の残土・ガラ処理業者を利用するのが確実です。"
+    ],
+    "officialNote": "事業やリフォームに伴う廃材は産業廃棄物扱いとなります。",
+    "lastCheckedAt": "2026-12-29"
+  },
+  {
+    "id": "kanuma-mobile-battery",
+    "municipalitySlug": "kanuma",
+    "itemSlug": "mobile-battery",
+    "isCollectible": true,
+    "statusLabel": "拠点回収・JBRC協力店ボックスへ（通常ごみ厳禁）",
+    "officialSummary": "モバイルバッテリー・リチウムイオン電池は一般ごみ・不燃ごみに混ぜると収集車や処理施設で発火事故の原因になるため厳禁です。鹿沼市の拠点回収または家電量販店・ホームセンターのJBRC回収ボックスへお出しください。",
+    "exceptions": [
+      "【膨張・破損したバッテリー】発火リスクが高いため店舗の一般回収ボックスには入れず、鹿沼市 資源循環課（環境クリーンセンター）（0289-64-3241）またはメーカー窓口へ必ずご相談ください。"
+    ],
+    "officialNote": "金属端子部分は必ずビニールテープやセロハンテープで絶縁してから出してください。",
+    "lastCheckedAt": "2026-12-29"
+  },
+  {
+    "id": "kanuma-stove-heater-konro",
+    "municipalitySlug": "kanuma",
+    "itemSlug": "stove-heater-konro",
+    "isCollectible": true,
+    "statusLabel": "粗大ごみ・自己搬入で収集可（灯油・電池抜き必須）",
+    "officialSummary": "鹿沼市では石油ストーブ・ファンヒーター・ガスコンロは粗大ごみまたは鹿沼市環境クリーンセンターへの自己搬入で処分できます。必ず灯油を完全に抜き、乾電池を外してから出してください。",
+    "exceptions": [
+      "【抜いた余り灯油】ごみ集積所には絶対に出さず、ガソリンスタンド等の引き取り窓口へご相談ください。"
+    ],
+    "officialNote": "タンク内に灯油が残っていると収集車での火災・漏れの原因になります。",
+    "lastCheckedAt": "2026-12-29"
+  },
+  {
+    "id": "kanuma-large-furniture",
+    "municipalitySlug": "kanuma",
+    "itemSlug": "large-furniture",
+    "isCollectible": true,
+    "statusLabel": "粗大ごみ・自己搬入で処分可",
+    "officialSummary": "鹿沼市ではソファ・タンス・ベッドフレーム等の大型家具は、戸別粗大ごみ収集（事前予約制）または鹿沼市環境クリーンセンターへの自己搬入で処分できます。",
+    "exceptions": [
+      "【電動リクライニング・介護ベッド等】モーター内蔵品や一定重量・サイズを超えるものは市で収集不可となる場合があります。",
+      "【搬出が難しい場合】2階からの吊り下げや分解が必要な場合は、買取・不用品回収業者の見積もりも比較してください。"
+    ],
+    "officialNote": "自己搬入時は原則としてご自身での荷降ろしが必要です。",
+    "lastCheckedAt": "2026-12-29"
+  },
+  {
+    "id": "kanuma-suitcase",
+    "municipalitySlug": "kanuma",
+    "itemSlug": "suitcase",
+    "isCollectible": true,
+    "statusLabel": "粗大ごみ・自己搬入で処分可",
+    "officialSummary": "鹿沼市ではスーツケース・キャリーバッグはサイズに応じて粗大ごみまたは自己搬入で処分できます。",
+    "exceptions": [
+      "【スマートスーツケース】モバイルバッテリーやリチウムイオン電池内蔵タイプは、必ずバッテリーを取り外してから出してください。"
+    ],
+    "officialNote": "TSAロック付きの美品や人気ブランド品はリサイクルショップ等で売却できる場合もあります。",
+    "lastCheckedAt": "2026-12-29"
+  },
+  {
+    "id": "kanuma-kerosene-paint-oil",
+    "municipalitySlug": "kanuma",
+    "itemSlug": "kerosene-paint-oil",
+    "isCollectible": false,
+    "statusLabel": "市では収集不可（危険物・処理困難物）",
+    "officialSummary": "余った灯油・ガソリン・ペンキ（塗料）・廃油などの液体危険物は鹿沼市では収集および清掃施設への持ち込みができません。購入店、ガソリンスタンド、または専門業者へ引き取りをご相談ください。",
+    "exceptions": [
+      "【少量の塗料・食用油】新聞紙や凝固剤で固めて可燃ごみに出せるかは成分（油性/水性）と自治体ルールによりますので、必ず事前にご確認ください。"
+    ],
+    "officialNote": "排水溝や側溝へ流す行為は環境汚染・火災事故に繋がるため厳禁です。",
+    "lastCheckedAt": "2026-12-29"
+  },
+  {
+    "id": "kanuma-childseat-stroller",
+    "municipalitySlug": "kanuma",
+    "itemSlug": "childseat-stroller",
+    "isCollectible": true,
+    "statusLabel": "粗大ごみ・自己搬入で処分可",
+    "officialSummary": "鹿沼市ではチャイルドシート・ベビーカーは粗大ごみ収集（事前申込）または鹿沼市環境クリーンセンターへの自己搬入で処分できます。",
+    "exceptions": [
+      "【ISOFIX・電動機能付き等】重量やバッテリー内蔵有無により分別が変わる場合があります。",
+      "【リユース】状態が良い人気メーカー品は、処分前に買取・リユースも検討できます。"
+    ],
+    "officialNote": "安全基準（R129等）や使用期限を過ぎたチャイルドシートは譲渡せず廃棄を推奨します。",
+    "lastCheckedAt": "2026-12-29"
+  },
+  {
+    "id": "kanuma-kitchen-metal",
+    "municipalitySlug": "kanuma",
+    "itemSlug": "kitchen-metal",
+    "isCollectible": true,
+    "statusLabel": "不燃・金属ごみ等（大型は粗大ごみ）",
+    "officialSummary": "鹿沼市ではフライパン・鍋・やかん・包丁などの金属調理器具は不燃ごみ・金属ごみ等で収集されます（指定サイズを超える大型品は粗大ごみ）。",
+    "exceptions": [
+      "【包丁・刃物の出し方】収集作業員のけが防止のため、刃先を厚紙や新聞紙で厳重に包み、「キケン」「包丁」等と大きく明記して出してください。"
+    ],
+    "officialNote": "IH対応や鉄製フライパンは重いため、袋が破れないようご注意ください。",
+    "lastCheckedAt": "2026-12-29"
+  },
+  {
+    "id": "kanuma-daily-goods",
+    "municipalitySlug": "kanuma",
+    "itemSlug": "daily-goods",
+    "isCollectible": true,
+    "statusLabel": "サイズに応じて不燃・粗大ごみ等で収集可",
+    "officialSummary": "鹿沼市では傘・衣装ケース・照明器具・鏡などの日用品は、素材と大きさ（目安30cm〜60cm超で粗大ごみ等）に応じて市の分別ルールで処分できます。",
+    "exceptions": [
+      "【照明器具の蛍光管・LED】蛍光灯は割れ物・有害ごみとして本体と分けて出す必要があります。",
+      "【割れた鏡・ガラス】厚紙等で包んで「キケン」と表示してください。"
+    ],
+    "officialNote": "細かいサイズ上限は鹿沼市公式サイトの分別辞典でご確認ください。",
+    "lastCheckedAt": "2026-12-29"
+  },
+  {
+    "id": "nikko-gardening-soil",
+    "municipalitySlug": "nikko",
+    "itemSlug": "gardening-soil",
+    "isCollectible": false,
+    "statusLabel": "市では収集・搬入不可",
+    "officialSummary": "日光市では土・砂・石は通常収集および清掃施設（日光市クリーンセンター（可燃）／日光市リサイクルセンター（不燃・粗大・資源））の受け入れ対象外です。購入したホームセンターの引き取りサービスや専門業者へご相談ください。",
+    "exceptions": [
+      "【ホームセンターの購入時引き取り】カインズ・ジョイフル本田・コメリ等の一部店舗では、新しい土の購入を条件に古い土を引き取る場合があります（店舗により異なるため要事前確認）。",
+      "【植木鉢・プランター本体】土を完全に落とした空の容器は、日光市の分別ルールに従って処分可能です。"
+    ],
+    "officialNote": "公園や山林・河川敷への廃棄は不法投棄となるため厳禁です。",
+    "lastCheckedAt": "2026-12-29"
+  },
+  {
+    "id": "nikko-home-appliances-4",
+    "municipalitySlug": "nikko",
+    "itemSlug": "home-appliances-4",
+    "isCollectible": false,
+    "statusLabel": "市では収集不可（家電リサイクル法対象）",
+    "officialSummary": "テレビ・エアコン・冷蔵庫（冷凍庫）・洗濯機（衣類乾燥機）の家電4品目は家電リサイクル法対象のため、日光市では通常収集していません。買い替え時の販売店引取、または郵便局でリサイクル券を購入し指定引取場所へ搬入してください。",
+    "exceptions": [
+      "日光市クリーンセンター（可燃）／日光市リサイクルセンター（不燃・粗大・資源）でも家電4品目の通常持ち込みはできません。"
+    ],
+    "officialNote": "無許可の不用品回収業者による高額請求トラブルに注意し、必ず正規ルートをご利用ください。",
+    "lastCheckedAt": "2026-12-29"
+  },
+  {
+    "id": "nikko-batteries-spray-fluorescent",
+    "municipalitySlug": "nikko",
+    "itemSlug": "batteries-spray-fluorescent",
+    "isCollectible": true,
+    "statusLabel": "有害・危険ごみ等で収集可（ルール厳守）",
+    "officialSummary": "日光市では乾電池・スプレー缶・蛍光灯は有害ごみ・危険ごみ等の指定区分で回収しています。スプレー缶の穴あけ要否や出し方は日光市の分別ガイドをご確認ください。",
+    "exceptions": [
+      "【発火防止】乾電池の端子絶縁や、スプレー缶を使い切ってから出す点にご注意ください。",
+      "【業務用・大量】事業所から出たものは市で収集不可です。"
+    ],
+    "officialNote": "地区ごとの収集日・拠点回収場所は日光市公式サイトの分別カレンダーで確認できます。",
+    "lastCheckedAt": "2026-12-29"
+  },
+  {
+    "id": "nikko-small-appliances",
+    "municipalitySlug": "nikko",
+    "itemSlug": "small-appliances",
+    "isCollectible": true,
+    "statusLabel": "不燃ごみ・小型家電回収等で収集可",
+    "officialSummary": "日光市では電子レンジ・炊飯器・掃除機・ドライヤー等の小型家電は、サイズに応じて不燃ごみ・粗大ごみ、または公共施設・家電量販店の小型家電回収ボックスで処分できます。",
+    "exceptions": [
+      "【リチウムイオン電池内蔵品】取り外せる電池・バッテリーは必ず外し、本体と分けて出してください。",
+      "【直接持ち込み】集積所に出せないサイズは日光市クリーンセンター（可燃）／日光市リサイクルセンター（不燃・粗大・資源）への自己搬入（重量に応じた処理手数料（例：可燃10kgまでごとに150円等））も利用できます。"
+    ],
+    "officialNote": "ケーズデンキ・ヤマダデンキ・コジマ等の店頭小型家電回収も併用できます。",
+    "lastCheckedAt": "2026-12-29"
+  },
+  {
+    "id": "nikko-bicycle",
+    "municipalitySlug": "nikko",
+    "itemSlug": "bicycle",
+    "isCollectible": true,
+    "statusLabel": "粗大ごみ・自己搬入で処分可",
+    "officialSummary": "日光市では自転車は粗大ごみ収集（事前申込制）または日光市クリーンセンター（可燃）／日光市リサイクルセンター（不燃・粗大・資源）への自己搬入で処分できます。",
+    "exceptions": [
+      "【防犯登録の抹消】手放す前に交番・自転車販売店で防犯登録抹消手続きを行うと安心です。",
+      "【電動アシスト自転車のバッテリー】本体とは分け、販売店やJBRC協力店の回収ボックスへ出してください。"
+    ],
+    "officialNote": "まだ乗れる自転車はリサイクルショップや買い替え時の店舗引き取りも検討できます。",
+    "lastCheckedAt": "2026-12-29"
+  },
+  {
+    "id": "nikko-car-battery",
+    "municipalitySlug": "nikko",
+    "itemSlug": "car-battery",
+    "isCollectible": false,
+    "statusLabel": "市では収集不可（処理困難物）",
+    "officialSummary": "自動車・バイク用の鉛バッテリーは処理困難物に該当するため、日光市では収集および清掃施設への持ち込みができません。カー用品店・ガソリンスタンド・ホームセンター・販売店へ引き取りを依頼してください。",
+    "exceptions": [
+      "【カー用品店・ホームセンター】交換時や新規購入時は無料回収、単体持ち込みは店舗により無料〜数百円（要事前確認）。"
+    ],
+    "officialNote": "希硫酸を含み危険なため、家庭ごみに混ぜないでください。",
+    "lastCheckedAt": "2026-12-29"
+  },
+  {
+    "id": "nikko-fire-extinguisher",
+    "municipalitySlug": "nikko",
+    "itemSlug": "fire-extinguisher",
+    "isCollectible": false,
+    "statusLabel": "市では収集不可（特定窓口へ依頼）",
+    "officialSummary": "消火器は日光市の収集および清掃施設への搬入対象外です。消火器リサイクル推進センターの「特定窓口」への持ち込み、またはゆうパック回収（要リサイクルシール）をご利用ください。",
+    "exceptions": [
+      "【エアゾール式消火具】スプレー缶状の簡易消火具は中身を使い切る等の処理で自治体回収できる場合があります（要事前確認）。"
+    ],
+    "officialNote": "古い消火器は破裂事故の恐れがあるため、絶対に自分で分解・放射しないでください。",
+    "lastCheckedAt": "2026-12-29"
+  },
+  {
+    "id": "nikko-spring-mattress",
+    "municipalitySlug": "nikko",
+    "itemSlug": "spring-mattress",
+    "isCollectible": true,
+    "statusLabel": "粗大ごみ・自己搬入可（一部制限は要確認）",
+    "officialSummary": "日光市ではスプリング入りマットレスは粗大ごみ（または日光市クリーンセンター（可燃）／日光市リサイクルセンター（不燃・粗大・資源）への自己搬入）で処分できますが、サイズ・重量上限や解体要否が自治体により異なります。申込・搬入前に必ずご確認ください。",
+    "exceptions": [
+      "【買い替え時の引き取り】ニトリや家具店の有料引き取りサービスを利用すると搬出の手間を省けます。",
+      "【サイズ超過】極端に大きい・重いベッドマットレスは許可業者への依頼が必要になる場合があります。"
+    ],
+    "officialNote": "戸別収集の予約状況や搬入条件は日光市 資源循環推進課（0288-21-5138）へご確認ください。",
+    "lastCheckedAt": "2026-12-29"
+  },
+  {
+    "id": "nikko-fireproof-safe",
+    "municipalitySlug": "nikko",
+    "itemSlug": "fireproof-safe",
+    "isCollectible": false,
+    "statusLabel": "市では収集不可（処理困難物）",
+    "officialSummary": "耐火金庫は内部の断熱材・コンクリートや重量のため、日光市の収集および清掃施設での処理ができません。金庫メーカー、購入店、または一般廃棄物許可業者・専門業者へご相談ください。",
+    "exceptions": [
+      "【手提げ金庫】耐火材が入っていない小型のスチール製手提げ金庫は、自治体ルールで不燃・金属ごみ等に出せる場合があります。"
+    ],
+    "officialNote": "搬出前に中身（貴金属や書類等）の確認をおすすめします。",
+    "lastCheckedAt": "2026-12-29"
+  },
+  {
+    "id": "nikko-tires",
+    "municipalitySlug": "nikko",
+    "itemSlug": "tires",
+    "isCollectible": false,
+    "statusLabel": "市では収集不可（処理困難物）",
+    "officialSummary": "自動車・バイク用タイヤ（ホイール付き含む）は処理困難物のため日光市では収集していません。カー用品店（オートバックス・イエローハット等）、タイヤ専門店、ガソリンスタンドへ引き取りをご依頼ください。",
+    "exceptions": [
+      "【自転車のタイヤ】自動車用タイヤとは別扱いとなり、自治体の分別（可燃・粗大等）で出せる場合があります。",
+      "【アルミホイール付き】溝が残っている場合はタイヤ買取店やカー用品店で買取対象になることがあります。"
+    ],
+    "officialNote": "店頭持ち込みの処分費用は1本あたり数百円〜（ホイール脱着有無で変動）となるため事前にご確認ください。",
+    "lastCheckedAt": "2026-12-29"
+  },
+  {
+    "id": "nikko-motorcycle",
+    "municipalitySlug": "nikko",
+    "itemSlug": "motorcycle",
+    "isCollectible": false,
+    "statusLabel": "市では収集不可（二輪車リサイクル等）",
+    "officialSummary": "原付・自動二輪車（バイク）は日光市では収集できません。二輪車リサイクルシステムの指定引取場所・廃棄二輪車取扱店、または無料出張査定のバイク買取業者をご利用ください。",
+    "exceptions": [
+      "【廃車手続き】原付（125cc以下）は毎年4月1日時点の所有者に軽自動車税がかかるため、3月末までに市役所でナンバー返納（廃車）手続きを行ってください。"
+    ],
+    "officialNote": "不動車でもパーツ・輸出需要で無料引取〜買取になるケースがあります。",
+    "lastCheckedAt": "2026-12-29"
+  },
+  {
+    "id": "nikko-pc-small-appliances",
+    "municipalitySlug": "nikko",
+    "itemSlug": "pc-small-appliances",
+    "isCollectible": true,
+    "statusLabel": "宅配回収・小型家電ボックス等を利用",
+    "officialSummary": "パソコン本体・ディスプレイは資源有効利用促進法に基づきメーカー回収または国認定の宅配回収（リネットジャパン等）での処分が推奨されています。一部自治体・家電量販店の回収ボックスも利用可能です。",
+    "exceptions": [
+      "【データ消去】回収に出す前に必ずデータのバックアップと初期化を行ってください。",
+      "【無料条件】宅配回収はパソコン本体を含む段ボール1箱分が無料になるルートが便利です。"
+    ],
+    "officialNote": "周辺機器（マウス・キーボード・ケーブル等）も同梱できる場合があります。",
+    "lastCheckedAt": "2026-12-29"
+  },
+  {
+    "id": "nikko-piano",
+    "municipalitySlug": "nikko",
+    "itemSlug": "piano",
+    "isCollectible": false,
+    "statusLabel": "市では収集不可（専門業者へ依頼）",
+    "officialSummary": "アップライトピアノ・グランドピアノは重量物のため日光市では収集できません。ピアノ専門の買取・運送業者へご相談ください。なお、電子ピアノはサイズ上限内で粗大ごみ・自己搬入できる場合があります（要事前確認）。",
+    "exceptions": [
+      "【古いピアノの査定】音が一部鳴らない・古いピアノでも海外輸出需要により無料引取〜買取になる場合があります。"
+    ],
+    "officialNote": "処分費を払う前に、メーカー・型番を確認して無料査定を比較するのがおすすめです。",
+    "lastCheckedAt": "2026-12-29"
+  },
+  {
+    "id": "nikko-futon-carpet",
+    "municipalitySlug": "nikko",
+    "itemSlug": "futon-carpet",
+    "isCollectible": true,
+    "statusLabel": "粗大ごみ・自己搬入で収集可",
+    "officialSummary": "日光市では布団・毛布・カーペットは粗大ごみ収集または日光市クリーンセンター（可燃）／日光市リサイクルセンター（不燃・粗大・資源）への自己搬入で処分できます。小さく切断・指定袋に入るサイズに畳める場合は一般ごみ扱いにできるか分別ルールをご確認ください。",
+    "exceptions": [
+      "【電気毛布・ホットカーペット】コントローラーや電熱線の扱いが異なる場合があるため、粗大ごみ申込時に品目名をお伝えください。"
+    ],
+    "officialNote": "雨天時は布団が水を吸って重くなるため、カバー等で保護して出すと安心です。",
+    "lastCheckedAt": "2026-12-29"
+  },
+  {
+    "id": "nikko-blocks-bricks",
+    "municipalitySlug": "nikko",
+    "itemSlug": "blocks-bricks",
+    "isCollectible": false,
+    "statusLabel": "市では収集・搬入不可",
+    "officialSummary": "コンクリートブロック・レンガ・石・瓦・建築廃材は日光市の通常収集および清掃施設での受け入れ対象外です。購入店（ホームセンター等）や外構・解体・不用品回収業者へご相談ください。",
+    "exceptions": [
+      "【少量・園芸用】購入時引き取りに対応しているホームセンターや、専門の残土・ガラ処理業者を利用するのが確実です。"
+    ],
+    "officialNote": "事業やリフォームに伴う廃材は産業廃棄物扱いとなります。",
+    "lastCheckedAt": "2026-12-29"
+  },
+  {
+    "id": "nikko-mobile-battery",
+    "municipalitySlug": "nikko",
+    "itemSlug": "mobile-battery",
+    "isCollectible": true,
+    "statusLabel": "拠点回収・JBRC協力店ボックスへ（通常ごみ厳禁）",
+    "officialSummary": "モバイルバッテリー・リチウムイオン電池は一般ごみ・不燃ごみに混ぜると収集車や処理施設で発火事故の原因になるため厳禁です。日光市の拠点回収または家電量販店・ホームセンターのJBRC回収ボックスへお出しください。",
+    "exceptions": [
+      "【膨張・破損したバッテリー】発火リスクが高いため店舗の一般回収ボックスには入れず、日光市 資源循環推進課（0288-21-5138）またはメーカー窓口へ必ずご相談ください。"
+    ],
+    "officialNote": "金属端子部分は必ずビニールテープやセロハンテープで絶縁してから出してください。",
+    "lastCheckedAt": "2026-12-29"
+  },
+  {
+    "id": "nikko-stove-heater-konro",
+    "municipalitySlug": "nikko",
+    "itemSlug": "stove-heater-konro",
+    "isCollectible": true,
+    "statusLabel": "粗大ごみ・自己搬入で収集可（灯油・電池抜き必須）",
+    "officialSummary": "日光市では石油ストーブ・ファンヒーター・ガスコンロは粗大ごみまたは日光市クリーンセンター（可燃）／日光市リサイクルセンター（不燃・粗大・資源）への自己搬入で処分できます。必ず灯油を完全に抜き、乾電池を外してから出してください。",
+    "exceptions": [
+      "【抜いた余り灯油】ごみ集積所には絶対に出さず、ガソリンスタンド等の引き取り窓口へご相談ください。"
+    ],
+    "officialNote": "タンク内に灯油が残っていると収集車での火災・漏れの原因になります。",
+    "lastCheckedAt": "2026-12-29"
+  },
+  {
+    "id": "nikko-large-furniture",
+    "municipalitySlug": "nikko",
+    "itemSlug": "large-furniture",
+    "isCollectible": true,
+    "statusLabel": "粗大ごみ・自己搬入で処分可",
+    "officialSummary": "日光市ではソファ・タンス・ベッドフレーム等の大型家具は、戸別粗大ごみ収集（事前予約制）または日光市クリーンセンター（可燃）／日光市リサイクルセンター（不燃・粗大・資源）への自己搬入で処分できます。",
+    "exceptions": [
+      "【電動リクライニング・介護ベッド等】モーター内蔵品や一定重量・サイズを超えるものは市で収集不可となる場合があります。",
+      "【搬出が難しい場合】2階からの吊り下げや分解が必要な場合は、買取・不用品回収業者の見積もりも比較してください。"
+    ],
+    "officialNote": "自己搬入時は原則としてご自身での荷降ろしが必要です。",
+    "lastCheckedAt": "2026-12-29"
+  },
+  {
+    "id": "nikko-suitcase",
+    "municipalitySlug": "nikko",
+    "itemSlug": "suitcase",
+    "isCollectible": true,
+    "statusLabel": "粗大ごみ・自己搬入で処分可",
+    "officialSummary": "日光市ではスーツケース・キャリーバッグはサイズに応じて粗大ごみまたは自己搬入で処分できます。",
+    "exceptions": [
+      "【スマートスーツケース】モバイルバッテリーやリチウムイオン電池内蔵タイプは、必ずバッテリーを取り外してから出してください。"
+    ],
+    "officialNote": "TSAロック付きの美品や人気ブランド品はリサイクルショップ等で売却できる場合もあります。",
+    "lastCheckedAt": "2026-12-29"
+  },
+  {
+    "id": "nikko-kerosene-paint-oil",
+    "municipalitySlug": "nikko",
+    "itemSlug": "kerosene-paint-oil",
+    "isCollectible": false,
+    "statusLabel": "市では収集不可（危険物・処理困難物）",
+    "officialSummary": "余った灯油・ガソリン・ペンキ（塗料）・廃油などの液体危険物は日光市では収集および清掃施設への持ち込みができません。購入店、ガソリンスタンド、または専門業者へ引き取りをご相談ください。",
+    "exceptions": [
+      "【少量の塗料・食用油】新聞紙や凝固剤で固めて可燃ごみに出せるかは成分（油性/水性）と自治体ルールによりますので、必ず事前にご確認ください。"
+    ],
+    "officialNote": "排水溝や側溝へ流す行為は環境汚染・火災事故に繋がるため厳禁です。",
+    "lastCheckedAt": "2026-12-29"
+  },
+  {
+    "id": "nikko-childseat-stroller",
+    "municipalitySlug": "nikko",
+    "itemSlug": "childseat-stroller",
+    "isCollectible": true,
+    "statusLabel": "粗大ごみ・自己搬入で処分可",
+    "officialSummary": "日光市ではチャイルドシート・ベビーカーは粗大ごみ収集（事前申込）または日光市クリーンセンター（可燃）／日光市リサイクルセンター（不燃・粗大・資源）への自己搬入で処分できます。",
+    "exceptions": [
+      "【ISOFIX・電動機能付き等】重量やバッテリー内蔵有無により分別が変わる場合があります。",
+      "【リユース】状態が良い人気メーカー品は、処分前に買取・リユースも検討できます。"
+    ],
+    "officialNote": "安全基準（R129等）や使用期限を過ぎたチャイルドシートは譲渡せず廃棄を推奨します。",
+    "lastCheckedAt": "2026-12-29"
+  },
+  {
+    "id": "nikko-kitchen-metal",
+    "municipalitySlug": "nikko",
+    "itemSlug": "kitchen-metal",
+    "isCollectible": true,
+    "statusLabel": "不燃・金属ごみ等（大型は粗大ごみ）",
+    "officialSummary": "日光市ではフライパン・鍋・やかん・包丁などの金属調理器具は不燃ごみ・金属ごみ等で収集されます（指定サイズを超える大型品は粗大ごみ）。",
+    "exceptions": [
+      "【包丁・刃物の出し方】収集作業員のけが防止のため、刃先を厚紙や新聞紙で厳重に包み、「キケン」「包丁」等と大きく明記して出してください。"
+    ],
+    "officialNote": "IH対応や鉄製フライパンは重いため、袋が破れないようご注意ください。",
+    "lastCheckedAt": "2026-12-29"
+  },
+  {
+    "id": "nikko-daily-goods",
+    "municipalitySlug": "nikko",
+    "itemSlug": "daily-goods",
+    "isCollectible": true,
+    "statusLabel": "サイズに応じて不燃・粗大ごみ等で収集可",
+    "officialSummary": "日光市では傘・衣装ケース・照明器具・鏡などの日用品は、素材と大きさ（目安30cm〜60cm超で粗大ごみ等）に応じて市の分別ルールで処分できます。",
+    "exceptions": [
+      "【照明器具の蛍光管・LED】蛍光灯は割れ物・有害ごみとして本体と分けて出す必要があります。",
+      "【割れた鏡・ガラス】厚紙等で包んで「キケン」と表示してください。"
+    ],
+    "officialNote": "細かいサイズ上限は日光市公式サイトの分別辞典でご確認ください。",
+    "lastCheckedAt": "2026-12-29"
+  },
+  {
+    "id": "moka-gardening-soil",
+    "municipalitySlug": "moka",
+    "itemSlug": "gardening-soil",
+    "isCollectible": false,
+    "statusLabel": "市では収集・搬入不可",
+    "officialSummary": "真岡市では土・砂・石は通常収集および清掃施設（芳賀地区エコステーション）の受け入れ対象外です。購入したホームセンターの引き取りサービスや専門業者へご相談ください。",
+    "exceptions": [
+      "【ホームセンターの購入時引き取り】カインズ・ジョイフル本田・コメリ等の一部店舗では、新しい土の購入を条件に古い土を引き取る場合があります（店舗により異なるため要事前確認）。",
+      "【植木鉢・プランター本体】土を完全に落とした空の容器は、真岡市の分別ルールに従って処分可能です。"
+    ],
+    "officialNote": "公園や山林・河川敷への廃棄は不法投棄となるため厳禁です。",
+    "lastCheckedAt": "2026-12-29"
+  },
+  {
+    "id": "moka-home-appliances-4",
+    "municipalitySlug": "moka",
+    "itemSlug": "home-appliances-4",
+    "isCollectible": false,
+    "statusLabel": "市では収集不可（家電リサイクル法対象）",
+    "officialSummary": "テレビ・エアコン・冷蔵庫（冷凍庫）・洗濯機（衣類乾燥機）の家電4品目は家電リサイクル法対象のため、真岡市では通常収集していません。買い替え時の販売店引取、または郵便局でリサイクル券を購入し指定引取場所へ搬入してください。",
+    "exceptions": [
+      "芳賀地区エコステーションでも家電4品目の通常持ち込みはできません。"
+    ],
+    "officialNote": "無許可の不用品回収業者による高額請求トラブルに注意し、必ず正規ルートをご利用ください。",
+    "lastCheckedAt": "2026-12-29"
+  },
+  {
+    "id": "moka-batteries-spray-fluorescent",
+    "municipalitySlug": "moka",
+    "itemSlug": "batteries-spray-fluorescent",
+    "isCollectible": true,
+    "statusLabel": "有害・危険ごみ等で収集可（ルール厳守）",
+    "officialSummary": "真岡市では乾電池・スプレー缶・蛍光灯は有害ごみ・危険ごみ等の指定区分で回収しています。スプレー缶の穴あけ要否や出し方は真岡市の分別ガイドをご確認ください。",
+    "exceptions": [
+      "【発火防止】乾電池の端子絶縁や、スプレー缶を使い切ってから出す点にご注意ください。",
+      "【業務用・大量】事業所から出たものは市で収集不可です。"
+    ],
+    "officialNote": "地区ごとの収集日・拠点回収場所は真岡市公式サイトの分別カレンダーで確認できます。",
+    "lastCheckedAt": "2026-12-29"
+  },
+  {
+    "id": "moka-small-appliances",
+    "municipalitySlug": "moka",
+    "itemSlug": "small-appliances",
+    "isCollectible": true,
+    "statusLabel": "不燃ごみ・小型家電回収等で収集可",
+    "officialSummary": "真岡市では電子レンジ・炊飯器・掃除機・ドライヤー等の小型家電は、サイズに応じて不燃ごみ・粗大ごみ、または公共施設・家電量販店の小型家電回収ボックスで処分できます。",
+    "exceptions": [
+      "【リチウムイオン電池内蔵品】取り外せる電池・バッテリーは必ず外し、本体と分けて出してください。",
+      "【直接持ち込み】集積所に出せないサイズは芳賀地区エコステーションへの自己搬入（10kgあたり100円（指定ごみ袋使用時も同料金））も利用できます。"
+    ],
+    "officialNote": "ケーズデンキ・ヤマダデンキ・コジマ等の店頭小型家電回収も併用できます。",
+    "lastCheckedAt": "2026-12-29"
+  },
+  {
+    "id": "moka-bicycle",
+    "municipalitySlug": "moka",
+    "itemSlug": "bicycle",
+    "isCollectible": true,
+    "statusLabel": "粗大ごみ・自己搬入で処分可",
+    "officialSummary": "真岡市では自転車は粗大ごみ収集（事前申込制）または芳賀地区エコステーションへの自己搬入で処分できます。",
+    "exceptions": [
+      "【防犯登録の抹消】手放す前に交番・自転車販売店で防犯登録抹消手続きを行うと安心です。",
+      "【電動アシスト自転車のバッテリー】本体とは分け、販売店やJBRC協力店の回収ボックスへ出してください。"
+    ],
+    "officialNote": "まだ乗れる自転車はリサイクルショップや買い替え時の店舗引き取りも検討できます。",
+    "lastCheckedAt": "2026-12-29"
+  },
+  {
+    "id": "moka-car-battery",
+    "municipalitySlug": "moka",
+    "itemSlug": "car-battery",
+    "isCollectible": false,
+    "statusLabel": "市では収集不可（処理困難物）",
+    "officialSummary": "自動車・バイク用の鉛バッテリーは処理困難物に該当するため、真岡市では収集および清掃施設への持ち込みができません。カー用品店・ガソリンスタンド・ホームセンター・販売店へ引き取りを依頼してください。",
+    "exceptions": [
+      "【カー用品店・ホームセンター】交換時や新規購入時は無料回収、単体持ち込みは店舗により無料〜数百円（要事前確認）。"
+    ],
+    "officialNote": "希硫酸を含み危険なため、家庭ごみに混ぜないでください。",
+    "lastCheckedAt": "2026-12-29"
+  },
+  {
+    "id": "moka-fire-extinguisher",
+    "municipalitySlug": "moka",
+    "itemSlug": "fire-extinguisher",
+    "isCollectible": false,
+    "statusLabel": "市では収集不可（特定窓口へ依頼）",
+    "officialSummary": "消火器は真岡市の収集および清掃施設への搬入対象外です。消火器リサイクル推進センターの「特定窓口」への持ち込み、またはゆうパック回収（要リサイクルシール）をご利用ください。",
+    "exceptions": [
+      "【エアゾール式消火具】スプレー缶状の簡易消火具は中身を使い切る等の処理で自治体回収できる場合があります（要事前確認）。"
+    ],
+    "officialNote": "古い消火器は破裂事故の恐れがあるため、絶対に自分で分解・放射しないでください。",
+    "lastCheckedAt": "2026-12-29"
+  },
+  {
+    "id": "moka-spring-mattress",
+    "municipalitySlug": "moka",
+    "itemSlug": "spring-mattress",
+    "isCollectible": true,
+    "statusLabel": "粗大ごみ・自己搬入可（一部制限は要確認）",
+    "officialSummary": "真岡市ではスプリング入りマットレスは粗大ごみ（または芳賀地区エコステーションへの自己搬入）で処分できますが、サイズ・重量上限や解体要否が自治体により異なります。申込・搬入前に必ずご確認ください。",
+    "exceptions": [
+      "【買い替え時の引き取り】ニトリや家具店の有料引き取りサービスを利用すると搬出の手間を省けます。",
+      "【サイズ超過】極端に大きい・重いベッドマットレスは許可業者への依頼が必要になる場合があります。"
+    ],
+    "officialNote": "戸別収集の予約状況や搬入条件は真岡市 環境課（ごみ減量係）（0285-83-8126）へご確認ください。",
+    "lastCheckedAt": "2026-12-29"
+  },
+  {
+    "id": "moka-fireproof-safe",
+    "municipalitySlug": "moka",
+    "itemSlug": "fireproof-safe",
+    "isCollectible": false,
+    "statusLabel": "市では収集不可（処理困難物）",
+    "officialSummary": "耐火金庫は内部の断熱材・コンクリートや重量のため、真岡市の収集および清掃施設での処理ができません。金庫メーカー、購入店、または一般廃棄物許可業者・専門業者へご相談ください。",
+    "exceptions": [
+      "【手提げ金庫】耐火材が入っていない小型のスチール製手提げ金庫は、自治体ルールで不燃・金属ごみ等に出せる場合があります。"
+    ],
+    "officialNote": "搬出前に中身（貴金属や書類等）の確認をおすすめします。",
+    "lastCheckedAt": "2026-12-29"
+  },
+  {
+    "id": "moka-tires",
+    "municipalitySlug": "moka",
+    "itemSlug": "tires",
+    "isCollectible": false,
+    "statusLabel": "市では収集不可（処理困難物）",
+    "officialSummary": "自動車・バイク用タイヤ（ホイール付き含む）は処理困難物のため真岡市では収集していません。カー用品店（オートバックス・イエローハット等）、タイヤ専門店、ガソリンスタンドへ引き取りをご依頼ください。",
+    "exceptions": [
+      "【自転車のタイヤ】自動車用タイヤとは別扱いとなり、自治体の分別（可燃・粗大等）で出せる場合があります。",
+      "【アルミホイール付き】溝が残っている場合はタイヤ買取店やカー用品店で買取対象になることがあります。"
+    ],
+    "officialNote": "店頭持ち込みの処分費用は1本あたり数百円〜（ホイール脱着有無で変動）となるため事前にご確認ください。",
+    "lastCheckedAt": "2026-12-29"
+  },
+  {
+    "id": "moka-motorcycle",
+    "municipalitySlug": "moka",
+    "itemSlug": "motorcycle",
+    "isCollectible": false,
+    "statusLabel": "市では収集不可（二輪車リサイクル等）",
+    "officialSummary": "原付・自動二輪車（バイク）は真岡市では収集できません。二輪車リサイクルシステムの指定引取場所・廃棄二輪車取扱店、または無料出張査定のバイク買取業者をご利用ください。",
+    "exceptions": [
+      "【廃車手続き】原付（125cc以下）は毎年4月1日時点の所有者に軽自動車税がかかるため、3月末までに市役所でナンバー返納（廃車）手続きを行ってください。"
+    ],
+    "officialNote": "不動車でもパーツ・輸出需要で無料引取〜買取になるケースがあります。",
+    "lastCheckedAt": "2026-12-29"
+  },
+  {
+    "id": "moka-pc-small-appliances",
+    "municipalitySlug": "moka",
+    "itemSlug": "pc-small-appliances",
+    "isCollectible": true,
+    "statusLabel": "宅配回収・小型家電ボックス等を利用",
+    "officialSummary": "パソコン本体・ディスプレイは資源有効利用促進法に基づきメーカー回収または国認定の宅配回収（リネットジャパン等）での処分が推奨されています。一部自治体・家電量販店の回収ボックスも利用可能です。",
+    "exceptions": [
+      "【データ消去】回収に出す前に必ずデータのバックアップと初期化を行ってください。",
+      "【無料条件】宅配回収はパソコン本体を含む段ボール1箱分が無料になるルートが便利です。"
+    ],
+    "officialNote": "周辺機器（マウス・キーボード・ケーブル等）も同梱できる場合があります。",
+    "lastCheckedAt": "2026-12-29"
+  },
+  {
+    "id": "moka-piano",
+    "municipalitySlug": "moka",
+    "itemSlug": "piano",
+    "isCollectible": false,
+    "statusLabel": "市では収集不可（専門業者へ依頼）",
+    "officialSummary": "アップライトピアノ・グランドピアノは重量物のため真岡市では収集できません。ピアノ専門の買取・運送業者へご相談ください。なお、電子ピアノはサイズ上限内で粗大ごみ・自己搬入できる場合があります（要事前確認）。",
+    "exceptions": [
+      "【古いピアノの査定】音が一部鳴らない・古いピアノでも海外輸出需要により無料引取〜買取になる場合があります。"
+    ],
+    "officialNote": "処分費を払う前に、メーカー・型番を確認して無料査定を比較するのがおすすめです。",
+    "lastCheckedAt": "2026-12-29"
+  },
+  {
+    "id": "moka-futon-carpet",
+    "municipalitySlug": "moka",
+    "itemSlug": "futon-carpet",
+    "isCollectible": true,
+    "statusLabel": "粗大ごみ・自己搬入で収集可",
+    "officialSummary": "真岡市では布団・毛布・カーペットは粗大ごみ収集または芳賀地区エコステーションへの自己搬入で処分できます。小さく切断・指定袋に入るサイズに畳める場合は一般ごみ扱いにできるか分別ルールをご確認ください。",
+    "exceptions": [
+      "【電気毛布・ホットカーペット】コントローラーや電熱線の扱いが異なる場合があるため、粗大ごみ申込時に品目名をお伝えください。"
+    ],
+    "officialNote": "雨天時は布団が水を吸って重くなるため、カバー等で保護して出すと安心です。",
+    "lastCheckedAt": "2026-12-29"
+  },
+  {
+    "id": "moka-blocks-bricks",
+    "municipalitySlug": "moka",
+    "itemSlug": "blocks-bricks",
+    "isCollectible": false,
+    "statusLabel": "市では収集・搬入不可",
+    "officialSummary": "コンクリートブロック・レンガ・石・瓦・建築廃材は真岡市の通常収集および清掃施設での受け入れ対象外です。購入店（ホームセンター等）や外構・解体・不用品回収業者へご相談ください。",
+    "exceptions": [
+      "【少量・園芸用】購入時引き取りに対応しているホームセンターや、専門の残土・ガラ処理業者を利用するのが確実です。"
+    ],
+    "officialNote": "事業やリフォームに伴う廃材は産業廃棄物扱いとなります。",
+    "lastCheckedAt": "2026-12-29"
+  },
+  {
+    "id": "moka-mobile-battery",
+    "municipalitySlug": "moka",
+    "itemSlug": "mobile-battery",
+    "isCollectible": true,
+    "statusLabel": "拠点回収・JBRC協力店ボックスへ（通常ごみ厳禁）",
+    "officialSummary": "モバイルバッテリー・リチウムイオン電池は一般ごみ・不燃ごみに混ぜると収集車や処理施設で発火事故の原因になるため厳禁です。真岡市の拠点回収または家電量販店・ホームセンターのJBRC回収ボックスへお出しください。",
+    "exceptions": [
+      "【膨張・破損したバッテリー】発火リスクが高いため店舗の一般回収ボックスには入れず、真岡市 環境課（ごみ減量係）（0285-83-8126）またはメーカー窓口へ必ずご相談ください。"
+    ],
+    "officialNote": "金属端子部分は必ずビニールテープやセロハンテープで絶縁してから出してください。",
+    "lastCheckedAt": "2026-12-29"
+  },
+  {
+    "id": "moka-stove-heater-konro",
+    "municipalitySlug": "moka",
+    "itemSlug": "stove-heater-konro",
+    "isCollectible": true,
+    "statusLabel": "粗大ごみ・自己搬入で収集可（灯油・電池抜き必須）",
+    "officialSummary": "真岡市では石油ストーブ・ファンヒーター・ガスコンロは粗大ごみまたは芳賀地区エコステーションへの自己搬入で処分できます。必ず灯油を完全に抜き、乾電池を外してから出してください。",
+    "exceptions": [
+      "【抜いた余り灯油】ごみ集積所には絶対に出さず、ガソリンスタンド等の引き取り窓口へご相談ください。"
+    ],
+    "officialNote": "タンク内に灯油が残っていると収集車での火災・漏れの原因になります。",
+    "lastCheckedAt": "2026-12-29"
+  },
+  {
+    "id": "moka-large-furniture",
+    "municipalitySlug": "moka",
+    "itemSlug": "large-furniture",
+    "isCollectible": true,
+    "statusLabel": "粗大ごみ・自己搬入で処分可",
+    "officialSummary": "真岡市ではソファ・タンス・ベッドフレーム等の大型家具は、戸別粗大ごみ収集（事前予約制）または芳賀地区エコステーションへの自己搬入で処分できます。",
+    "exceptions": [
+      "【電動リクライニング・介護ベッド等】モーター内蔵品や一定重量・サイズを超えるものは市で収集不可となる場合があります。",
+      "【搬出が難しい場合】2階からの吊り下げや分解が必要な場合は、買取・不用品回収業者の見積もりも比較してください。"
+    ],
+    "officialNote": "自己搬入時は原則としてご自身での荷降ろしが必要です。",
+    "lastCheckedAt": "2026-12-29"
+  },
+  {
+    "id": "moka-suitcase",
+    "municipalitySlug": "moka",
+    "itemSlug": "suitcase",
+    "isCollectible": true,
+    "statusLabel": "粗大ごみ・自己搬入で処分可",
+    "officialSummary": "真岡市ではスーツケース・キャリーバッグはサイズに応じて粗大ごみまたは自己搬入で処分できます。",
+    "exceptions": [
+      "【スマートスーツケース】モバイルバッテリーやリチウムイオン電池内蔵タイプは、必ずバッテリーを取り外してから出してください。"
+    ],
+    "officialNote": "TSAロック付きの美品や人気ブランド品はリサイクルショップ等で売却できる場合もあります。",
+    "lastCheckedAt": "2026-12-29"
+  },
+  {
+    "id": "moka-kerosene-paint-oil",
+    "municipalitySlug": "moka",
+    "itemSlug": "kerosene-paint-oil",
+    "isCollectible": false,
+    "statusLabel": "市では収集不可（危険物・処理困難物）",
+    "officialSummary": "余った灯油・ガソリン・ペンキ（塗料）・廃油などの液体危険物は真岡市では収集および清掃施設への持ち込みができません。購入店、ガソリンスタンド、または専門業者へ引き取りをご相談ください。",
+    "exceptions": [
+      "【少量の塗料・食用油】新聞紙や凝固剤で固めて可燃ごみに出せるかは成分（油性/水性）と自治体ルールによりますので、必ず事前にご確認ください。"
+    ],
+    "officialNote": "排水溝や側溝へ流す行為は環境汚染・火災事故に繋がるため厳禁です。",
+    "lastCheckedAt": "2026-12-29"
+  },
+  {
+    "id": "moka-childseat-stroller",
+    "municipalitySlug": "moka",
+    "itemSlug": "childseat-stroller",
+    "isCollectible": true,
+    "statusLabel": "粗大ごみ・自己搬入で処分可",
+    "officialSummary": "真岡市ではチャイルドシート・ベビーカーは粗大ごみ収集（事前申込）または芳賀地区エコステーションへの自己搬入で処分できます。",
+    "exceptions": [
+      "【ISOFIX・電動機能付き等】重量やバッテリー内蔵有無により分別が変わる場合があります。",
+      "【リユース】状態が良い人気メーカー品は、処分前に買取・リユースも検討できます。"
+    ],
+    "officialNote": "安全基準（R129等）や使用期限を過ぎたチャイルドシートは譲渡せず廃棄を推奨します。",
+    "lastCheckedAt": "2026-12-29"
+  },
+  {
+    "id": "moka-kitchen-metal",
+    "municipalitySlug": "moka",
+    "itemSlug": "kitchen-metal",
+    "isCollectible": true,
+    "statusLabel": "不燃・金属ごみ等（大型は粗大ごみ）",
+    "officialSummary": "真岡市ではフライパン・鍋・やかん・包丁などの金属調理器具は不燃ごみ・金属ごみ等で収集されます（指定サイズを超える大型品は粗大ごみ）。",
+    "exceptions": [
+      "【包丁・刃物の出し方】収集作業員のけが防止のため、刃先を厚紙や新聞紙で厳重に包み、「キケン」「包丁」等と大きく明記して出してください。"
+    ],
+    "officialNote": "IH対応や鉄製フライパンは重いため、袋が破れないようご注意ください。",
+    "lastCheckedAt": "2026-12-29"
+  },
+  {
+    "id": "moka-daily-goods",
+    "municipalitySlug": "moka",
+    "itemSlug": "daily-goods",
+    "isCollectible": true,
+    "statusLabel": "サイズに応じて不燃・粗大ごみ等で収集可",
+    "officialSummary": "真岡市では傘・衣装ケース・照明器具・鏡などの日用品は、素材と大きさ（目安30cm〜60cm超で粗大ごみ等）に応じて市の分別ルールで処分できます。",
+    "exceptions": [
+      "【照明器具の蛍光管・LED】蛍光灯は割れ物・有害ごみとして本体と分けて出す必要があります。",
+      "【割れた鏡・ガラス】厚紙等で包んで「キケン」と表示してください。"
+    ],
+    "officialNote": "細かいサイズ上限は真岡市公式サイトの分別辞典でご確認ください。",
+    "lastCheckedAt": "2026-12-29"
+  },
+  {
+    "id": "otawara-gardening-soil",
+    "municipalitySlug": "otawara",
+    "itemSlug": "gardening-soil",
+    "isCollectible": false,
+    "statusLabel": "市では収集・搬入不可",
+    "officialSummary": "大田原市では土・砂・石は通常収集および清掃施設（広域クリーンセンター大田原）の受け入れ対象外です。購入したホームセンターの引き取りサービスや専門業者へご相談ください。",
+    "exceptions": [
+      "【ホームセンターの購入時引き取り】カインズ・ジョイフル本田・コメリ等の一部店舗では、新しい土の購入を条件に古い土を引き取る場合があります（店舗により異なるため要事前確認）。",
+      "【植木鉢・プランター本体】土を完全に落とした空の容器は、大田原市の分別ルールに従って処分可能です。"
+    ],
+    "officialNote": "公園や山林・河川敷への廃棄は不法投棄となるため厳禁です。",
+    "lastCheckedAt": "2026-12-29"
+  },
+  {
+    "id": "otawara-home-appliances-4",
+    "municipalitySlug": "otawara",
+    "itemSlug": "home-appliances-4",
+    "isCollectible": false,
+    "statusLabel": "市では収集不可（家電リサイクル法対象）",
+    "officialSummary": "テレビ・エアコン・冷蔵庫（冷凍庫）・洗濯機（衣類乾燥機）の家電4品目は家電リサイクル法対象のため、大田原市では通常収集していません。買い替え時の販売店引取、または郵便局でリサイクル券を購入し指定引取場所へ搬入してください。",
+    "exceptions": [
+      "広域クリーンセンター大田原でも家電4品目の通常持ち込みはできません。"
+    ],
+    "officialNote": "無許可の不用品回収業者による高額請求トラブルに注意し、必ず正規ルートをご利用ください。",
+    "lastCheckedAt": "2026-12-29"
+  },
+  {
+    "id": "otawara-batteries-spray-fluorescent",
+    "municipalitySlug": "otawara",
+    "itemSlug": "batteries-spray-fluorescent",
+    "isCollectible": true,
+    "statusLabel": "有害・危険ごみ等で収集可（ルール厳守）",
+    "officialSummary": "大田原市では乾電池・スプレー缶・蛍光灯は有害ごみ・危険ごみ等の指定区分で回収しています。スプレー缶の穴あけ要否や出し方は大田原市の分別ガイドをご確認ください。",
+    "exceptions": [
+      "【発火防止】乾電池の端子絶縁や、スプレー缶を使い切ってから出す点にご注意ください。",
+      "【業務用・大量】事業所から出たものは市で収集不可です。"
+    ],
+    "officialNote": "地区ごとの収集日・拠点回収場所は大田原市公式サイトの分別カレンダーで確認できます。",
+    "lastCheckedAt": "2026-12-29"
+  },
+  {
+    "id": "otawara-small-appliances",
+    "municipalitySlug": "otawara",
+    "itemSlug": "small-appliances",
+    "isCollectible": true,
+    "statusLabel": "不燃ごみ・小型家電回収等で収集可",
+    "officialSummary": "大田原市では電子レンジ・炊飯器・掃除機・ドライヤー等の小型家電は、サイズに応じて不燃ごみ・粗大ごみ、または公共施設・家電量販店の小型家電回収ボックスで処分できます。",
+    "exceptions": [
+      "【リチウムイオン電池内蔵品】取り外せる電池・バッテリーは必ず外し、本体と分けて出してください。",
+      "【直接持ち込み】集積所に出せないサイズは広域クリーンセンター大田原への自己搬入（10kgあたり150円（10kg未満も150円・透明/半透明袋使用））も利用できます。"
+    ],
+    "officialNote": "ケーズデンキ・ヤマダデンキ・コジマ等の店頭小型家電回収も併用できます。",
+    "lastCheckedAt": "2026-12-29"
+  },
+  {
+    "id": "otawara-bicycle",
+    "municipalitySlug": "otawara",
+    "itemSlug": "bicycle",
+    "isCollectible": true,
+    "statusLabel": "粗大ごみ・自己搬入で処分可",
+    "officialSummary": "大田原市では自転車は粗大ごみ収集（事前申込制）または広域クリーンセンター大田原への自己搬入で処分できます。",
+    "exceptions": [
+      "【防犯登録の抹消】手放す前に交番・自転車販売店で防犯登録抹消手続きを行うと安心です。",
+      "【電動アシスト自転車のバッテリー】本体とは分け、販売店やJBRC協力店の回収ボックスへ出してください。"
+    ],
+    "officialNote": "まだ乗れる自転車はリサイクルショップや買い替え時の店舗引き取りも検討できます。",
+    "lastCheckedAt": "2026-12-29"
+  },
+  {
+    "id": "otawara-car-battery",
+    "municipalitySlug": "otawara",
+    "itemSlug": "car-battery",
+    "isCollectible": false,
+    "statusLabel": "市では収集不可（処理困難物）",
+    "officialSummary": "自動車・バイク用の鉛バッテリーは処理困難物に該当するため、大田原市では収集および清掃施設への持ち込みができません。カー用品店・ガソリンスタンド・ホームセンター・販売店へ引き取りを依頼してください。",
+    "exceptions": [
+      "【カー用品店・ホームセンター】交換時や新規購入時は無料回収、単体持ち込みは店舗により無料〜数百円（要事前確認）。"
+    ],
+    "officialNote": "希硫酸を含み危険なため、家庭ごみに混ぜないでください。",
+    "lastCheckedAt": "2026-12-29"
+  },
+  {
+    "id": "otawara-fire-extinguisher",
+    "municipalitySlug": "otawara",
+    "itemSlug": "fire-extinguisher",
+    "isCollectible": false,
+    "statusLabel": "市では収集不可（特定窓口へ依頼）",
+    "officialSummary": "消火器は大田原市の収集および清掃施設への搬入対象外です。消火器リサイクル推進センターの「特定窓口」への持ち込み、またはゆうパック回収（要リサイクルシール）をご利用ください。",
+    "exceptions": [
+      "【エアゾール式消火具】スプレー缶状の簡易消火具は中身を使い切る等の処理で自治体回収できる場合があります（要事前確認）。"
+    ],
+    "officialNote": "古い消火器は破裂事故の恐れがあるため、絶対に自分で分解・放射しないでください。",
+    "lastCheckedAt": "2026-12-29"
+  },
+  {
+    "id": "otawara-spring-mattress",
+    "municipalitySlug": "otawara",
+    "itemSlug": "spring-mattress",
+    "isCollectible": true,
+    "statusLabel": "粗大ごみ・自己搬入可（一部制限は要確認）",
+    "officialSummary": "大田原市ではスプリング入りマットレスは粗大ごみ（または広域クリーンセンター大田原への自己搬入）で処分できますが、サイズ・重量上限や解体要否が自治体により異なります。申込・搬入前に必ずご確認ください。",
+    "exceptions": [
+      "【買い替え時の引き取り】ニトリや家具店の有料引き取りサービスを利用すると搬出の手間を省けます。",
+      "【サイズ超過】極端に大きい・重いベッドマットレスは許可業者への依頼が必要になる場合があります。"
+    ],
+    "officialNote": "戸別収集の予約状況や搬入条件は大田原市 生活環境課（廃棄物対策係）（0287-23-8706）へご確認ください。",
+    "lastCheckedAt": "2026-12-29"
+  },
+  {
+    "id": "otawara-fireproof-safe",
+    "municipalitySlug": "otawara",
+    "itemSlug": "fireproof-safe",
+    "isCollectible": false,
+    "statusLabel": "市では収集不可（処理困難物）",
+    "officialSummary": "耐火金庫は内部の断熱材・コンクリートや重量のため、大田原市の収集および清掃施設での処理ができません。金庫メーカー、購入店、または一般廃棄物許可業者・専門業者へご相談ください。",
+    "exceptions": [
+      "【手提げ金庫】耐火材が入っていない小型のスチール製手提げ金庫は、自治体ルールで不燃・金属ごみ等に出せる場合があります。"
+    ],
+    "officialNote": "搬出前に中身（貴金属や書類等）の確認をおすすめします。",
+    "lastCheckedAt": "2026-12-29"
+  },
+  {
+    "id": "otawara-tires",
+    "municipalitySlug": "otawara",
+    "itemSlug": "tires",
+    "isCollectible": false,
+    "statusLabel": "市では収集不可（処理困難物）",
+    "officialSummary": "自動車・バイク用タイヤ（ホイール付き含む）は処理困難物のため大田原市では収集していません。カー用品店（オートバックス・イエローハット等）、タイヤ専門店、ガソリンスタンドへ引き取りをご依頼ください。",
+    "exceptions": [
+      "【自転車のタイヤ】自動車用タイヤとは別扱いとなり、自治体の分別（可燃・粗大等）で出せる場合があります。",
+      "【アルミホイール付き】溝が残っている場合はタイヤ買取店やカー用品店で買取対象になることがあります。"
+    ],
+    "officialNote": "店頭持ち込みの処分費用は1本あたり数百円〜（ホイール脱着有無で変動）となるため事前にご確認ください。",
+    "lastCheckedAt": "2026-12-29"
+  },
+  {
+    "id": "otawara-motorcycle",
+    "municipalitySlug": "otawara",
+    "itemSlug": "motorcycle",
+    "isCollectible": false,
+    "statusLabel": "市では収集不可（二輪車リサイクル等）",
+    "officialSummary": "原付・自動二輪車（バイク）は大田原市では収集できません。二輪車リサイクルシステムの指定引取場所・廃棄二輪車取扱店、または無料出張査定のバイク買取業者をご利用ください。",
+    "exceptions": [
+      "【廃車手続き】原付（125cc以下）は毎年4月1日時点の所有者に軽自動車税がかかるため、3月末までに市役所でナンバー返納（廃車）手続きを行ってください。"
+    ],
+    "officialNote": "不動車でもパーツ・輸出需要で無料引取〜買取になるケースがあります。",
+    "lastCheckedAt": "2026-12-29"
+  },
+  {
+    "id": "otawara-pc-small-appliances",
+    "municipalitySlug": "otawara",
+    "itemSlug": "pc-small-appliances",
+    "isCollectible": true,
+    "statusLabel": "宅配回収・小型家電ボックス等を利用",
+    "officialSummary": "パソコン本体・ディスプレイは資源有効利用促進法に基づきメーカー回収または国認定の宅配回収（リネットジャパン等）での処分が推奨されています。一部自治体・家電量販店の回収ボックスも利用可能です。",
+    "exceptions": [
+      "【データ消去】回収に出す前に必ずデータのバックアップと初期化を行ってください。",
+      "【無料条件】宅配回収はパソコン本体を含む段ボール1箱分が無料になるルートが便利です。"
+    ],
+    "officialNote": "周辺機器（マウス・キーボード・ケーブル等）も同梱できる場合があります。",
+    "lastCheckedAt": "2026-12-29"
+  },
+  {
+    "id": "otawara-piano",
+    "municipalitySlug": "otawara",
+    "itemSlug": "piano",
+    "isCollectible": false,
+    "statusLabel": "市では収集不可（専門業者へ依頼）",
+    "officialSummary": "アップライトピアノ・グランドピアノは重量物のため大田原市では収集できません。ピアノ専門の買取・運送業者へご相談ください。なお、電子ピアノはサイズ上限内で粗大ごみ・自己搬入できる場合があります（要事前確認）。",
+    "exceptions": [
+      "【古いピアノの査定】音が一部鳴らない・古いピアノでも海外輸出需要により無料引取〜買取になる場合があります。"
+    ],
+    "officialNote": "処分費を払う前に、メーカー・型番を確認して無料査定を比較するのがおすすめです。",
+    "lastCheckedAt": "2026-12-29"
+  },
+  {
+    "id": "otawara-futon-carpet",
+    "municipalitySlug": "otawara",
+    "itemSlug": "futon-carpet",
+    "isCollectible": true,
+    "statusLabel": "粗大ごみ・自己搬入で収集可",
+    "officialSummary": "大田原市では布団・毛布・カーペットは粗大ごみ収集または広域クリーンセンター大田原への自己搬入で処分できます。小さく切断・指定袋に入るサイズに畳める場合は一般ごみ扱いにできるか分別ルールをご確認ください。",
+    "exceptions": [
+      "【電気毛布・ホットカーペット】コントローラーや電熱線の扱いが異なる場合があるため、粗大ごみ申込時に品目名をお伝えください。"
+    ],
+    "officialNote": "雨天時は布団が水を吸って重くなるため、カバー等で保護して出すと安心です。",
+    "lastCheckedAt": "2026-12-29"
+  },
+  {
+    "id": "otawara-blocks-bricks",
+    "municipalitySlug": "otawara",
+    "itemSlug": "blocks-bricks",
+    "isCollectible": false,
+    "statusLabel": "市では収集・搬入不可",
+    "officialSummary": "コンクリートブロック・レンガ・石・瓦・建築廃材は大田原市の通常収集および清掃施設での受け入れ対象外です。購入店（ホームセンター等）や外構・解体・不用品回収業者へご相談ください。",
+    "exceptions": [
+      "【少量・園芸用】購入時引き取りに対応しているホームセンターや、専門の残土・ガラ処理業者を利用するのが確実です。"
+    ],
+    "officialNote": "事業やリフォームに伴う廃材は産業廃棄物扱いとなります。",
+    "lastCheckedAt": "2026-12-29"
+  },
+  {
+    "id": "otawara-mobile-battery",
+    "municipalitySlug": "otawara",
+    "itemSlug": "mobile-battery",
+    "isCollectible": true,
+    "statusLabel": "拠点回収・JBRC協力店ボックスへ（通常ごみ厳禁）",
+    "officialSummary": "モバイルバッテリー・リチウムイオン電池は一般ごみ・不燃ごみに混ぜると収集車や処理施設で発火事故の原因になるため厳禁です。大田原市の拠点回収または家電量販店・ホームセンターのJBRC回収ボックスへお出しください。",
+    "exceptions": [
+      "【膨張・破損したバッテリー】発火リスクが高いため店舗の一般回収ボックスには入れず、大田原市 生活環境課（廃棄物対策係）（0287-23-8706）またはメーカー窓口へ必ずご相談ください。"
+    ],
+    "officialNote": "金属端子部分は必ずビニールテープやセロハンテープで絶縁してから出してください。",
+    "lastCheckedAt": "2026-12-29"
+  },
+  {
+    "id": "otawara-stove-heater-konro",
+    "municipalitySlug": "otawara",
+    "itemSlug": "stove-heater-konro",
+    "isCollectible": true,
+    "statusLabel": "粗大ごみ・自己搬入で収集可（灯油・電池抜き必須）",
+    "officialSummary": "大田原市では石油ストーブ・ファンヒーター・ガスコンロは粗大ごみまたは広域クリーンセンター大田原への自己搬入で処分できます。必ず灯油を完全に抜き、乾電池を外してから出してください。",
+    "exceptions": [
+      "【抜いた余り灯油】ごみ集積所には絶対に出さず、ガソリンスタンド等の引き取り窓口へご相談ください。"
+    ],
+    "officialNote": "タンク内に灯油が残っていると収集車での火災・漏れの原因になります。",
+    "lastCheckedAt": "2026-12-29"
+  },
+  {
+    "id": "otawara-large-furniture",
+    "municipalitySlug": "otawara",
+    "itemSlug": "large-furniture",
+    "isCollectible": true,
+    "statusLabel": "粗大ごみ・自己搬入で処分可",
+    "officialSummary": "大田原市ではソファ・タンス・ベッドフレーム等の大型家具は、戸別粗大ごみ収集（事前予約制）または広域クリーンセンター大田原への自己搬入で処分できます。",
+    "exceptions": [
+      "【電動リクライニング・介護ベッド等】モーター内蔵品や一定重量・サイズを超えるものは市で収集不可となる場合があります。",
+      "【搬出が難しい場合】2階からの吊り下げや分解が必要な場合は、買取・不用品回収業者の見積もりも比較してください。"
+    ],
+    "officialNote": "自己搬入時は原則としてご自身での荷降ろしが必要です。",
+    "lastCheckedAt": "2026-12-29"
+  },
+  {
+    "id": "otawara-suitcase",
+    "municipalitySlug": "otawara",
+    "itemSlug": "suitcase",
+    "isCollectible": true,
+    "statusLabel": "粗大ごみ・自己搬入で処分可",
+    "officialSummary": "大田原市ではスーツケース・キャリーバッグはサイズに応じて粗大ごみまたは自己搬入で処分できます。",
+    "exceptions": [
+      "【スマートスーツケース】モバイルバッテリーやリチウムイオン電池内蔵タイプは、必ずバッテリーを取り外してから出してください。"
+    ],
+    "officialNote": "TSAロック付きの美品や人気ブランド品はリサイクルショップ等で売却できる場合もあります。",
+    "lastCheckedAt": "2026-12-29"
+  },
+  {
+    "id": "otawara-kerosene-paint-oil",
+    "municipalitySlug": "otawara",
+    "itemSlug": "kerosene-paint-oil",
+    "isCollectible": false,
+    "statusLabel": "市では収集不可（危険物・処理困難物）",
+    "officialSummary": "余った灯油・ガソリン・ペンキ（塗料）・廃油などの液体危険物は大田原市では収集および清掃施設への持ち込みができません。購入店、ガソリンスタンド、または専門業者へ引き取りをご相談ください。",
+    "exceptions": [
+      "【少量の塗料・食用油】新聞紙や凝固剤で固めて可燃ごみに出せるかは成分（油性/水性）と自治体ルールによりますので、必ず事前にご確認ください。"
+    ],
+    "officialNote": "排水溝や側溝へ流す行為は環境汚染・火災事故に繋がるため厳禁です。",
+    "lastCheckedAt": "2026-12-29"
+  },
+  {
+    "id": "otawara-childseat-stroller",
+    "municipalitySlug": "otawara",
+    "itemSlug": "childseat-stroller",
+    "isCollectible": true,
+    "statusLabel": "粗大ごみ・自己搬入で処分可",
+    "officialSummary": "大田原市ではチャイルドシート・ベビーカーは粗大ごみ収集（事前申込）または広域クリーンセンター大田原への自己搬入で処分できます。",
+    "exceptions": [
+      "【ISOFIX・電動機能付き等】重量やバッテリー内蔵有無により分別が変わる場合があります。",
+      "【リユース】状態が良い人気メーカー品は、処分前に買取・リユースも検討できます。"
+    ],
+    "officialNote": "安全基準（R129等）や使用期限を過ぎたチャイルドシートは譲渡せず廃棄を推奨します。",
+    "lastCheckedAt": "2026-12-29"
+  },
+  {
+    "id": "otawara-kitchen-metal",
+    "municipalitySlug": "otawara",
+    "itemSlug": "kitchen-metal",
+    "isCollectible": true,
+    "statusLabel": "不燃・金属ごみ等（大型は粗大ごみ）",
+    "officialSummary": "大田原市ではフライパン・鍋・やかん・包丁などの金属調理器具は不燃ごみ・金属ごみ等で収集されます（指定サイズを超える大型品は粗大ごみ）。",
+    "exceptions": [
+      "【包丁・刃物の出し方】収集作業員のけが防止のため、刃先を厚紙や新聞紙で厳重に包み、「キケン」「包丁」等と大きく明記して出してください。"
+    ],
+    "officialNote": "IH対応や鉄製フライパンは重いため、袋が破れないようご注意ください。",
+    "lastCheckedAt": "2026-12-29"
+  },
+  {
+    "id": "otawara-daily-goods",
+    "municipalitySlug": "otawara",
+    "itemSlug": "daily-goods",
+    "isCollectible": true,
+    "statusLabel": "サイズに応じて不燃・粗大ごみ等で収集可",
+    "officialSummary": "大田原市では傘・衣装ケース・照明器具・鏡などの日用品は、素材と大きさ（目安30cm〜60cm超で粗大ごみ等）に応じて市の分別ルールで処分できます。",
+    "exceptions": [
+      "【照明器具の蛍光管・LED】蛍光灯は割れ物・有害ごみとして本体と分けて出す必要があります。",
+      "【割れた鏡・ガラス】厚紙等で包んで「キケン」と表示してください。"
+    ],
+    "officialNote": "細かいサイズ上限は大田原市公式サイトの分別辞典でご確認ください。",
+    "lastCheckedAt": "2026-12-29"
+  },
+  {
+    "id": "sakura-tochigi-gardening-soil",
+    "municipalitySlug": "sakura-tochigi",
+    "itemSlug": "gardening-soil",
+    "isCollectible": false,
+    "statusLabel": "市では収集・搬入不可",
+    "officialSummary": "さくら市では土・砂・石は通常収集および清掃施設（エコパークしおや（塩谷広域行政組合））の受け入れ対象外です。購入したホームセンターの引き取りサービスや専門業者へご相談ください。",
+    "exceptions": [
+      "【ホームセンターの購入時引き取り】カインズ・ジョイフル本田・コメリ等の一部店舗では、新しい土の購入を条件に古い土を引き取る場合があります（店舗により異なるため要事前確認）。",
+      "【植木鉢・プランター本体】土を完全に落とした空の容器は、さくら市の分別ルールに従って処分可能です。"
+    ],
+    "officialNote": "公園や山林・河川敷への廃棄は不法投棄となるため厳禁です。",
+    "lastCheckedAt": "2026-12-29"
+  },
+  {
+    "id": "sakura-tochigi-home-appliances-4",
+    "municipalitySlug": "sakura-tochigi",
+    "itemSlug": "home-appliances-4",
+    "isCollectible": false,
+    "statusLabel": "市では収集不可（家電リサイクル法対象）",
+    "officialSummary": "テレビ・エアコン・冷蔵庫（冷凍庫）・洗濯機（衣類乾燥機）の家電4品目は家電リサイクル法対象のため、さくら市では通常収集していません。買い替え時の販売店引取、または郵便局でリサイクル券を購入し指定引取場所へ搬入してください。",
+    "exceptions": [
+      "エコパークしおや（塩谷広域行政組合）でも家電4品目の通常持ち込みはできません。"
+    ],
+    "officialNote": "無許可の不用品回収業者による高額請求トラブルに注意し、必ず正規ルートをご利用ください。",
+    "lastCheckedAt": "2026-12-29"
+  },
+  {
+    "id": "sakura-tochigi-batteries-spray-fluorescent",
+    "municipalitySlug": "sakura-tochigi",
+    "itemSlug": "batteries-spray-fluorescent",
+    "isCollectible": true,
+    "statusLabel": "有害・危険ごみ等で収集可（ルール厳守）",
+    "officialSummary": "さくら市では乾電池・スプレー缶・蛍光灯は有害ごみ・危険ごみ等の指定区分で回収しています。スプレー缶の穴あけ要否や出し方はさくら市の分別ガイドをご確認ください。",
+    "exceptions": [
+      "【発火防止】乾電池の端子絶縁や、スプレー缶を使い切ってから出す点にご注意ください。",
+      "【業務用・大量】事業所から出たものは市で収集不可です。"
+    ],
+    "officialNote": "地区ごとの収集日・拠点回収場所はさくら市公式サイトの分別カレンダーで確認できます。",
+    "lastCheckedAt": "2026-12-29"
+  },
+  {
+    "id": "sakura-tochigi-small-appliances",
+    "municipalitySlug": "sakura-tochigi",
+    "itemSlug": "small-appliances",
+    "isCollectible": true,
+    "statusLabel": "不燃ごみ・小型家電回収等で収集可",
+    "officialSummary": "さくら市では電子レンジ・炊飯器・掃除機・ドライヤー等の小型家電は、サイズに応じて不燃ごみ・粗大ごみ、または公共施設・家電量販店の小型家電回収ボックスで処分できます。",
+    "exceptions": [
+      "【リチウムイオン電池内蔵品】取り外せる電池・バッテリーは必ず外し、本体と分けて出してください。",
+      "【直接持ち込み】集積所に出せないサイズはエコパークしおや（塩谷広域行政組合）への自己搬入（家庭ごみ 10kgにつき100円（指定袋使用時は無料となる場合あり））も利用できます。"
+    ],
+    "officialNote": "ケーズデンキ・ヤマダデンキ・コジマ等の店頭小型家電回収も併用できます。",
+    "lastCheckedAt": "2026-12-29"
+  },
+  {
+    "id": "sakura-tochigi-bicycle",
+    "municipalitySlug": "sakura-tochigi",
+    "itemSlug": "bicycle",
+    "isCollectible": true,
+    "statusLabel": "粗大ごみ・自己搬入で処分可",
+    "officialSummary": "さくら市では自転車は粗大ごみ収集（事前申込制）またはエコパークしおや（塩谷広域行政組合）への自己搬入で処分できます。",
+    "exceptions": [
+      "【防犯登録の抹消】手放す前に交番・自転車販売店で防犯登録抹消手続きを行うと安心です。",
+      "【電動アシスト自転車のバッテリー】本体とは分け、販売店やJBRC協力店の回収ボックスへ出してください。"
+    ],
+    "officialNote": "まだ乗れる自転車はリサイクルショップや買い替え時の店舗引き取りも検討できます。",
+    "lastCheckedAt": "2026-12-29"
+  },
+  {
+    "id": "sakura-tochigi-car-battery",
+    "municipalitySlug": "sakura-tochigi",
+    "itemSlug": "car-battery",
+    "isCollectible": false,
+    "statusLabel": "市では収集不可（処理困難物）",
+    "officialSummary": "自動車・バイク用の鉛バッテリーは処理困難物に該当するため、さくら市では収集および清掃施設への持ち込みができません。カー用品店・ガソリンスタンド・ホームセンター・販売店へ引き取りを依頼してください。",
+    "exceptions": [
+      "【カー用品店・ホームセンター】交換時や新規購入時は無料回収、単体持ち込みは店舗により無料〜数百円（要事前確認）。"
+    ],
+    "officialNote": "希硫酸を含み危険なため、家庭ごみに混ぜないでください。",
+    "lastCheckedAt": "2026-12-29"
+  },
+  {
+    "id": "sakura-tochigi-fire-extinguisher",
+    "municipalitySlug": "sakura-tochigi",
+    "itemSlug": "fire-extinguisher",
+    "isCollectible": false,
+    "statusLabel": "市では収集不可（特定窓口へ依頼）",
+    "officialSummary": "消火器はさくら市の収集および清掃施設への搬入対象外です。消火器リサイクル推進センターの「特定窓口」への持ち込み、またはゆうパック回収（要リサイクルシール）をご利用ください。",
+    "exceptions": [
+      "【エアゾール式消火具】スプレー缶状の簡易消火具は中身を使い切る等の処理で自治体回収できる場合があります（要事前確認）。"
+    ],
+    "officialNote": "古い消火器は破裂事故の恐れがあるため、絶対に自分で分解・放射しないでください。",
+    "lastCheckedAt": "2026-12-29"
+  },
+  {
+    "id": "sakura-tochigi-spring-mattress",
+    "municipalitySlug": "sakura-tochigi",
+    "itemSlug": "spring-mattress",
+    "isCollectible": true,
+    "statusLabel": "粗大ごみ・自己搬入可（一部制限は要確認）",
+    "officialSummary": "さくら市ではスプリング入りマットレスは粗大ごみ（またはエコパークしおや（塩谷広域行政組合）への自己搬入）で処分できますが、サイズ・重量上限や解体要否が自治体により異なります。申込・搬入前に必ずご確認ください。",
+    "exceptions": [
+      "【買い替え時の引き取り】ニトリや家具店の有料引き取りサービスを利用すると搬出の手間を省けます。",
+      "【サイズ超過】極端に大きい・重いベッドマットレスは許可業者への依頼が必要になる場合があります。"
+    ],
+    "officialNote": "戸別収集の予約状況や搬入条件はさくら市 生活環境課（028-681-1126）へご確認ください。",
+    "lastCheckedAt": "2026-12-29"
+  },
+  {
+    "id": "sakura-tochigi-fireproof-safe",
+    "municipalitySlug": "sakura-tochigi",
+    "itemSlug": "fireproof-safe",
+    "isCollectible": false,
+    "statusLabel": "市では収集不可（処理困難物）",
+    "officialSummary": "耐火金庫は内部の断熱材・コンクリートや重量のため、さくら市の収集および清掃施設での処理ができません。金庫メーカー、購入店、または一般廃棄物許可業者・専門業者へご相談ください。",
+    "exceptions": [
+      "【手提げ金庫】耐火材が入っていない小型のスチール製手提げ金庫は、自治体ルールで不燃・金属ごみ等に出せる場合があります。"
+    ],
+    "officialNote": "搬出前に中身（貴金属や書類等）の確認をおすすめします。",
+    "lastCheckedAt": "2026-12-29"
+  },
+  {
+    "id": "sakura-tochigi-tires",
+    "municipalitySlug": "sakura-tochigi",
+    "itemSlug": "tires",
+    "isCollectible": false,
+    "statusLabel": "市では収集不可（処理困難物）",
+    "officialSummary": "自動車・バイク用タイヤ（ホイール付き含む）は処理困難物のためさくら市では収集していません。カー用品店（オートバックス・イエローハット等）、タイヤ専門店、ガソリンスタンドへ引き取りをご依頼ください。",
+    "exceptions": [
+      "【自転車のタイヤ】自動車用タイヤとは別扱いとなり、自治体の分別（可燃・粗大等）で出せる場合があります。",
+      "【アルミホイール付き】溝が残っている場合はタイヤ買取店やカー用品店で買取対象になることがあります。"
+    ],
+    "officialNote": "店頭持ち込みの処分費用は1本あたり数百円〜（ホイール脱着有無で変動）となるため事前にご確認ください。",
+    "lastCheckedAt": "2026-12-29"
+  },
+  {
+    "id": "sakura-tochigi-motorcycle",
+    "municipalitySlug": "sakura-tochigi",
+    "itemSlug": "motorcycle",
+    "isCollectible": false,
+    "statusLabel": "市では収集不可（二輪車リサイクル等）",
+    "officialSummary": "原付・自動二輪車（バイク）はさくら市では収集できません。二輪車リサイクルシステムの指定引取場所・廃棄二輪車取扱店、または無料出張査定のバイク買取業者をご利用ください。",
+    "exceptions": [
+      "【廃車手続き】原付（125cc以下）は毎年4月1日時点の所有者に軽自動車税がかかるため、3月末までに市役所でナンバー返納（廃車）手続きを行ってください。"
+    ],
+    "officialNote": "不動車でもパーツ・輸出需要で無料引取〜買取になるケースがあります。",
+    "lastCheckedAt": "2026-12-29"
+  },
+  {
+    "id": "sakura-tochigi-pc-small-appliances",
+    "municipalitySlug": "sakura-tochigi",
+    "itemSlug": "pc-small-appliances",
+    "isCollectible": true,
+    "statusLabel": "宅配回収・小型家電ボックス等を利用",
+    "officialSummary": "パソコン本体・ディスプレイは資源有効利用促進法に基づきメーカー回収または国認定の宅配回収（リネットジャパン等）での処分が推奨されています。一部自治体・家電量販店の回収ボックスも利用可能です。",
+    "exceptions": [
+      "【データ消去】回収に出す前に必ずデータのバックアップと初期化を行ってください。",
+      "【無料条件】宅配回収はパソコン本体を含む段ボール1箱分が無料になるルートが便利です。"
+    ],
+    "officialNote": "周辺機器（マウス・キーボード・ケーブル等）も同梱できる場合があります。",
+    "lastCheckedAt": "2026-12-29"
+  },
+  {
+    "id": "sakura-tochigi-piano",
+    "municipalitySlug": "sakura-tochigi",
+    "itemSlug": "piano",
+    "isCollectible": false,
+    "statusLabel": "市では収集不可（専門業者へ依頼）",
+    "officialSummary": "アップライトピアノ・グランドピアノは重量物のためさくら市では収集できません。ピアノ専門の買取・運送業者へご相談ください。なお、電子ピアノはサイズ上限内で粗大ごみ・自己搬入できる場合があります（要事前確認）。",
+    "exceptions": [
+      "【古いピアノの査定】音が一部鳴らない・古いピアノでも海外輸出需要により無料引取〜買取になる場合があります。"
+    ],
+    "officialNote": "処分費を払う前に、メーカー・型番を確認して無料査定を比較するのがおすすめです。",
+    "lastCheckedAt": "2026-12-29"
+  },
+  {
+    "id": "sakura-tochigi-futon-carpet",
+    "municipalitySlug": "sakura-tochigi",
+    "itemSlug": "futon-carpet",
+    "isCollectible": true,
+    "statusLabel": "粗大ごみ・自己搬入で収集可",
+    "officialSummary": "さくら市では布団・毛布・カーペットは粗大ごみ収集またはエコパークしおや（塩谷広域行政組合）への自己搬入で処分できます。小さく切断・指定袋に入るサイズに畳める場合は一般ごみ扱いにできるか分別ルールをご確認ください。",
+    "exceptions": [
+      "【電気毛布・ホットカーペット】コントローラーや電熱線の扱いが異なる場合があるため、粗大ごみ申込時に品目名をお伝えください。"
+    ],
+    "officialNote": "雨天時は布団が水を吸って重くなるため、カバー等で保護して出すと安心です。",
+    "lastCheckedAt": "2026-12-29"
+  },
+  {
+    "id": "sakura-tochigi-blocks-bricks",
+    "municipalitySlug": "sakura-tochigi",
+    "itemSlug": "blocks-bricks",
+    "isCollectible": false,
+    "statusLabel": "市では収集・搬入不可",
+    "officialSummary": "コンクリートブロック・レンガ・石・瓦・建築廃材はさくら市の通常収集および清掃施設での受け入れ対象外です。購入店（ホームセンター等）や外構・解体・不用品回収業者へご相談ください。",
+    "exceptions": [
+      "【少量・園芸用】購入時引き取りに対応しているホームセンターや、専門の残土・ガラ処理業者を利用するのが確実です。"
+    ],
+    "officialNote": "事業やリフォームに伴う廃材は産業廃棄物扱いとなります。",
+    "lastCheckedAt": "2026-12-29"
+  },
+  {
+    "id": "sakura-tochigi-mobile-battery",
+    "municipalitySlug": "sakura-tochigi",
+    "itemSlug": "mobile-battery",
+    "isCollectible": true,
+    "statusLabel": "拠点回収・JBRC協力店ボックスへ（通常ごみ厳禁）",
+    "officialSummary": "モバイルバッテリー・リチウムイオン電池は一般ごみ・不燃ごみに混ぜると収集車や処理施設で発火事故の原因になるため厳禁です。さくら市の拠点回収または家電量販店・ホームセンターのJBRC回収ボックスへお出しください。",
+    "exceptions": [
+      "【膨張・破損したバッテリー】発火リスクが高いため店舗の一般回収ボックスには入れず、さくら市 生活環境課（028-681-1126）またはメーカー窓口へ必ずご相談ください。"
+    ],
+    "officialNote": "金属端子部分は必ずビニールテープやセロハンテープで絶縁してから出してください。",
+    "lastCheckedAt": "2026-12-29"
+  },
+  {
+    "id": "sakura-tochigi-stove-heater-konro",
+    "municipalitySlug": "sakura-tochigi",
+    "itemSlug": "stove-heater-konro",
+    "isCollectible": true,
+    "statusLabel": "粗大ごみ・自己搬入で収集可（灯油・電池抜き必須）",
+    "officialSummary": "さくら市では石油ストーブ・ファンヒーター・ガスコンロは粗大ごみまたはエコパークしおや（塩谷広域行政組合）への自己搬入で処分できます。必ず灯油を完全に抜き、乾電池を外してから出してください。",
+    "exceptions": [
+      "【抜いた余り灯油】ごみ集積所には絶対に出さず、ガソリンスタンド等の引き取り窓口へご相談ください。"
+    ],
+    "officialNote": "タンク内に灯油が残っていると収集車での火災・漏れの原因になります。",
+    "lastCheckedAt": "2026-12-29"
+  },
+  {
+    "id": "sakura-tochigi-large-furniture",
+    "municipalitySlug": "sakura-tochigi",
+    "itemSlug": "large-furniture",
+    "isCollectible": true,
+    "statusLabel": "粗大ごみ・自己搬入で処分可",
+    "officialSummary": "さくら市ではソファ・タンス・ベッドフレーム等の大型家具は、戸別粗大ごみ収集（事前予約制）またはエコパークしおや（塩谷広域行政組合）への自己搬入で処分できます。",
+    "exceptions": [
+      "【電動リクライニング・介護ベッド等】モーター内蔵品や一定重量・サイズを超えるものは市で収集不可となる場合があります。",
+      "【搬出が難しい場合】2階からの吊り下げや分解が必要な場合は、買取・不用品回収業者の見積もりも比較してください。"
+    ],
+    "officialNote": "自己搬入時は原則としてご自身での荷降ろしが必要です。",
+    "lastCheckedAt": "2026-12-29"
+  },
+  {
+    "id": "sakura-tochigi-suitcase",
+    "municipalitySlug": "sakura-tochigi",
+    "itemSlug": "suitcase",
+    "isCollectible": true,
+    "statusLabel": "粗大ごみ・自己搬入で処分可",
+    "officialSummary": "さくら市ではスーツケース・キャリーバッグはサイズに応じて粗大ごみまたは自己搬入で処分できます。",
+    "exceptions": [
+      "【スマートスーツケース】モバイルバッテリーやリチウムイオン電池内蔵タイプは、必ずバッテリーを取り外してから出してください。"
+    ],
+    "officialNote": "TSAロック付きの美品や人気ブランド品はリサイクルショップ等で売却できる場合もあります。",
+    "lastCheckedAt": "2026-12-29"
+  },
+  {
+    "id": "sakura-tochigi-kerosene-paint-oil",
+    "municipalitySlug": "sakura-tochigi",
+    "itemSlug": "kerosene-paint-oil",
+    "isCollectible": false,
+    "statusLabel": "市では収集不可（危険物・処理困難物）",
+    "officialSummary": "余った灯油・ガソリン・ペンキ（塗料）・廃油などの液体危険物はさくら市では収集および清掃施設への持ち込みができません。購入店、ガソリンスタンド、または専門業者へ引き取りをご相談ください。",
+    "exceptions": [
+      "【少量の塗料・食用油】新聞紙や凝固剤で固めて可燃ごみに出せるかは成分（油性/水性）と自治体ルールによりますので、必ず事前にご確認ください。"
+    ],
+    "officialNote": "排水溝や側溝へ流す行為は環境汚染・火災事故に繋がるため厳禁です。",
+    "lastCheckedAt": "2026-12-29"
+  },
+  {
+    "id": "sakura-tochigi-childseat-stroller",
+    "municipalitySlug": "sakura-tochigi",
+    "itemSlug": "childseat-stroller",
+    "isCollectible": true,
+    "statusLabel": "粗大ごみ・自己搬入で処分可",
+    "officialSummary": "さくら市ではチャイルドシート・ベビーカーは粗大ごみ収集（事前申込）またはエコパークしおや（塩谷広域行政組合）への自己搬入で処分できます。",
+    "exceptions": [
+      "【ISOFIX・電動機能付き等】重量やバッテリー内蔵有無により分別が変わる場合があります。",
+      "【リユース】状態が良い人気メーカー品は、処分前に買取・リユースも検討できます。"
+    ],
+    "officialNote": "安全基準（R129等）や使用期限を過ぎたチャイルドシートは譲渡せず廃棄を推奨します。",
+    "lastCheckedAt": "2026-12-29"
+  },
+  {
+    "id": "sakura-tochigi-kitchen-metal",
+    "municipalitySlug": "sakura-tochigi",
+    "itemSlug": "kitchen-metal",
+    "isCollectible": true,
+    "statusLabel": "不燃・金属ごみ等（大型は粗大ごみ）",
+    "officialSummary": "さくら市ではフライパン・鍋・やかん・包丁などの金属調理器具は不燃ごみ・金属ごみ等で収集されます（指定サイズを超える大型品は粗大ごみ）。",
+    "exceptions": [
+      "【包丁・刃物の出し方】収集作業員のけが防止のため、刃先を厚紙や新聞紙で厳重に包み、「キケン」「包丁」等と大きく明記して出してください。"
+    ],
+    "officialNote": "IH対応や鉄製フライパンは重いため、袋が破れないようご注意ください。",
+    "lastCheckedAt": "2026-12-29"
+  },
+  {
+    "id": "sakura-tochigi-daily-goods",
+    "municipalitySlug": "sakura-tochigi",
+    "itemSlug": "daily-goods",
+    "isCollectible": true,
+    "statusLabel": "サイズに応じて不燃・粗大ごみ等で収集可",
+    "officialSummary": "さくら市では傘・衣装ケース・照明器具・鏡などの日用品は、素材と大きさ（目安30cm〜60cm超で粗大ごみ等）に応じて市の分別ルールで処分できます。",
+    "exceptions": [
+      "【照明器具の蛍光管・LED】蛍光灯は割れ物・有害ごみとして本体と分けて出す必要があります。",
+      "【割れた鏡・ガラス】厚紙等で包んで「キケン」と表示してください。"
+    ],
+    "officialNote": "細かいサイズ上限はさくら市公式サイトの分別辞典でご確認ください。",
+    "lastCheckedAt": "2026-12-29"
+  },
+  {
+    "id": "shimotsuke-gardening-soil",
+    "municipalitySlug": "shimotsuke",
+    "itemSlug": "gardening-soil",
+    "isCollectible": false,
+    "statusLabel": "市では収集・搬入不可",
+    "officialSummary": "下野市では土・砂・石は通常収集および清掃施設（クリーンパーク茂原（石橋地区）／小山広域各施設（国分寺・南河内地区））の受け入れ対象外です。購入したホームセンターの引き取りサービスや専門業者へご相談ください。",
+    "exceptions": [
+      "【ホームセンターの購入時引き取り】カインズ・ジョイフル本田・コメリ等の一部店舗では、新しい土の購入を条件に古い土を引き取る場合があります（店舗により異なるため要事前確認）。",
+      "【植木鉢・プランター本体】土を完全に落とした空の容器は、下野市の分別ルールに従って処分可能です。"
+    ],
+    "officialNote": "公園や山林・河川敷への廃棄は不法投棄となるため厳禁です。",
+    "lastCheckedAt": "2026-12-29"
+  },
+  {
+    "id": "shimotsuke-home-appliances-4",
+    "municipalitySlug": "shimotsuke",
+    "itemSlug": "home-appliances-4",
+    "isCollectible": false,
+    "statusLabel": "市では収集不可（家電リサイクル法対象）",
+    "officialSummary": "テレビ・エアコン・冷蔵庫（冷凍庫）・洗濯機（衣類乾燥機）の家電4品目は家電リサイクル法対象のため、下野市では通常収集していません。買い替え時の販売店引取、または郵便局でリサイクル券を購入し指定引取場所へ搬入してください。",
+    "exceptions": [
+      "クリーンパーク茂原（石橋地区）／小山広域各施設（国分寺・南河内地区）でも家電4品目の通常持ち込みはできません。"
+    ],
+    "officialNote": "無許可の不用品回収業者による高額請求トラブルに注意し、必ず正規ルートをご利用ください。",
+    "lastCheckedAt": "2026-12-29"
+  },
+  {
+    "id": "shimotsuke-batteries-spray-fluorescent",
+    "municipalitySlug": "shimotsuke",
+    "itemSlug": "batteries-spray-fluorescent",
+    "isCollectible": true,
+    "statusLabel": "有害・危険ごみ等で収集可（ルール厳守）",
+    "officialSummary": "下野市では乾電池・スプレー缶・蛍光灯は有害ごみ・危険ごみ等の指定区分で回収しています。スプレー缶の穴あけ要否や出し方は下野市の分別ガイドをご確認ください。",
+    "exceptions": [
+      "【発火防止】乾電池の端子絶縁や、スプレー缶を使い切ってから出す点にご注意ください。",
+      "【業務用・大量】事業所から出たものは市で収集不可です。"
+    ],
+    "officialNote": "地区ごとの収集日・拠点回収場所は下野市公式サイトの分別カレンダーで確認できます。",
+    "lastCheckedAt": "2026-12-29"
+  },
+  {
+    "id": "shimotsuke-small-appliances",
+    "municipalitySlug": "shimotsuke",
+    "itemSlug": "small-appliances",
+    "isCollectible": true,
+    "statusLabel": "不燃ごみ・小型家電回収等で収集可",
+    "officialSummary": "下野市では電子レンジ・炊飯器・掃除機・ドライヤー等の小型家電は、サイズに応じて不燃ごみ・粗大ごみ、または公共施設・家電量販店の小型家電回収ボックスで処分できます。",
+    "exceptions": [
+      "【リチウムイオン電池内蔵品】取り外せる電池・バッテリーは必ず外し、本体と分けて出してください。",
+      "【直接持ち込み】集積所に出せないサイズはクリーンパーク茂原（石橋地区）／小山広域各施設（国分寺・南河内地区）への自己搬入（家庭系ごみの自己搬入は基本的に無料（品目・地区により確認推奨））も利用できます。"
+    ],
+    "officialNote": "ケーズデンキ・ヤマダデンキ・コジマ等の店頭小型家電回収も併用できます。",
+    "lastCheckedAt": "2026-12-29"
+  },
+  {
+    "id": "shimotsuke-bicycle",
+    "municipalitySlug": "shimotsuke",
+    "itemSlug": "bicycle",
+    "isCollectible": true,
+    "statusLabel": "粗大ごみ・自己搬入で処分可",
+    "officialSummary": "下野市では自転車は粗大ごみ収集（事前申込制）またはクリーンパーク茂原（石橋地区）／小山広域各施設（国分寺・南河内地区）への自己搬入で処分できます。",
+    "exceptions": [
+      "【防犯登録の抹消】手放す前に交番・自転車販売店で防犯登録抹消手続きを行うと安心です。",
+      "【電動アシスト自転車のバッテリー】本体とは分け、販売店やJBRC協力店の回収ボックスへ出してください。"
+    ],
+    "officialNote": "まだ乗れる自転車はリサイクルショップや買い替え時の店舗引き取りも検討できます。",
+    "lastCheckedAt": "2026-12-29"
+  },
+  {
+    "id": "shimotsuke-car-battery",
+    "municipalitySlug": "shimotsuke",
+    "itemSlug": "car-battery",
+    "isCollectible": false,
+    "statusLabel": "市では収集不可（処理困難物）",
+    "officialSummary": "自動車・バイク用の鉛バッテリーは処理困難物に該当するため、下野市では収集および清掃施設への持ち込みができません。カー用品店・ガソリンスタンド・ホームセンター・販売店へ引き取りを依頼してください。",
+    "exceptions": [
+      "【カー用品店・ホームセンター】交換時や新規購入時は無料回収、単体持ち込みは店舗により無料〜数百円（要事前確認）。"
+    ],
+    "officialNote": "希硫酸を含み危険なため、家庭ごみに混ぜないでください。",
+    "lastCheckedAt": "2026-12-29"
+  },
+  {
+    "id": "shimotsuke-fire-extinguisher",
+    "municipalitySlug": "shimotsuke",
+    "itemSlug": "fire-extinguisher",
+    "isCollectible": false,
+    "statusLabel": "市では収集不可（特定窓口へ依頼）",
+    "officialSummary": "消火器は下野市の収集および清掃施設への搬入対象外です。消火器リサイクル推進センターの「特定窓口」への持ち込み、またはゆうパック回収（要リサイクルシール）をご利用ください。",
+    "exceptions": [
+      "【エアゾール式消火具】スプレー缶状の簡易消火具は中身を使い切る等の処理で自治体回収できる場合があります（要事前確認）。"
+    ],
+    "officialNote": "古い消火器は破裂事故の恐れがあるため、絶対に自分で分解・放射しないでください。",
+    "lastCheckedAt": "2026-12-29"
+  },
+  {
+    "id": "shimotsuke-spring-mattress",
+    "municipalitySlug": "shimotsuke",
+    "itemSlug": "spring-mattress",
+    "isCollectible": true,
+    "statusLabel": "粗大ごみ・自己搬入可（一部制限は要確認）",
+    "officialSummary": "下野市ではスプリング入りマットレスは粗大ごみ（またはクリーンパーク茂原（石橋地区）／小山広域各施設（国分寺・南河内地区）への自己搬入）で処分できますが、サイズ・重量上限や解体要否が自治体により異なります。申込・搬入前に必ずご確認ください。",
+    "exceptions": [
+      "【買い替え時の引き取り】ニトリや家具店の有料引き取りサービスを利用すると搬出の手間を省けます。",
+      "【サイズ超過】極端に大きい・重いベッドマットレスは許可業者への依頼が必要になる場合があります。"
+    ],
+    "officialNote": "戸別収集の予約状況や搬入条件は下野市 環境課（0285-32-8898）へご確認ください。",
+    "lastCheckedAt": "2026-12-29"
+  },
+  {
+    "id": "shimotsuke-fireproof-safe",
+    "municipalitySlug": "shimotsuke",
+    "itemSlug": "fireproof-safe",
+    "isCollectible": false,
+    "statusLabel": "市では収集不可（処理困難物）",
+    "officialSummary": "耐火金庫は内部の断熱材・コンクリートや重量のため、下野市の収集および清掃施設での処理ができません。金庫メーカー、購入店、または一般廃棄物許可業者・専門業者へご相談ください。",
+    "exceptions": [
+      "【手提げ金庫】耐火材が入っていない小型のスチール製手提げ金庫は、自治体ルールで不燃・金属ごみ等に出せる場合があります。"
+    ],
+    "officialNote": "搬出前に中身（貴金属や書類等）の確認をおすすめします。",
+    "lastCheckedAt": "2026-12-29"
+  },
+  {
+    "id": "shimotsuke-tires",
+    "municipalitySlug": "shimotsuke",
+    "itemSlug": "tires",
+    "isCollectible": false,
+    "statusLabel": "市では収集不可（処理困難物）",
+    "officialSummary": "自動車・バイク用タイヤ（ホイール付き含む）は処理困難物のため下野市では収集していません。カー用品店（オートバックス・イエローハット等）、タイヤ専門店、ガソリンスタンドへ引き取りをご依頼ください。",
+    "exceptions": [
+      "【自転車のタイヤ】自動車用タイヤとは別扱いとなり、自治体の分別（可燃・粗大等）で出せる場合があります。",
+      "【アルミホイール付き】溝が残っている場合はタイヤ買取店やカー用品店で買取対象になることがあります。"
+    ],
+    "officialNote": "店頭持ち込みの処分費用は1本あたり数百円〜（ホイール脱着有無で変動）となるため事前にご確認ください。",
+    "lastCheckedAt": "2026-12-29"
+  },
+  {
+    "id": "shimotsuke-motorcycle",
+    "municipalitySlug": "shimotsuke",
+    "itemSlug": "motorcycle",
+    "isCollectible": false,
+    "statusLabel": "市では収集不可（二輪車リサイクル等）",
+    "officialSummary": "原付・自動二輪車（バイク）は下野市では収集できません。二輪車リサイクルシステムの指定引取場所・廃棄二輪車取扱店、または無料出張査定のバイク買取業者をご利用ください。",
+    "exceptions": [
+      "【廃車手続き】原付（125cc以下）は毎年4月1日時点の所有者に軽自動車税がかかるため、3月末までに市役所でナンバー返納（廃車）手続きを行ってください。"
+    ],
+    "officialNote": "不動車でもパーツ・輸出需要で無料引取〜買取になるケースがあります。",
+    "lastCheckedAt": "2026-12-29"
+  },
+  {
+    "id": "shimotsuke-pc-small-appliances",
+    "municipalitySlug": "shimotsuke",
+    "itemSlug": "pc-small-appliances",
+    "isCollectible": true,
+    "statusLabel": "宅配回収・小型家電ボックス等を利用",
+    "officialSummary": "パソコン本体・ディスプレイは資源有効利用促進法に基づきメーカー回収または国認定の宅配回収（リネットジャパン等）での処分が推奨されています。一部自治体・家電量販店の回収ボックスも利用可能です。",
+    "exceptions": [
+      "【データ消去】回収に出す前に必ずデータのバックアップと初期化を行ってください。",
+      "【無料条件】宅配回収はパソコン本体を含む段ボール1箱分が無料になるルートが便利です。"
+    ],
+    "officialNote": "周辺機器（マウス・キーボード・ケーブル等）も同梱できる場合があります。",
+    "lastCheckedAt": "2026-12-29"
+  },
+  {
+    "id": "shimotsuke-piano",
+    "municipalitySlug": "shimotsuke",
+    "itemSlug": "piano",
+    "isCollectible": false,
+    "statusLabel": "市では収集不可（専門業者へ依頼）",
+    "officialSummary": "アップライトピアノ・グランドピアノは重量物のため下野市では収集できません。ピアノ専門の買取・運送業者へご相談ください。なお、電子ピアノはサイズ上限内で粗大ごみ・自己搬入できる場合があります（要事前確認）。",
+    "exceptions": [
+      "【古いピアノの査定】音が一部鳴らない・古いピアノでも海外輸出需要により無料引取〜買取になる場合があります。"
+    ],
+    "officialNote": "処分費を払う前に、メーカー・型番を確認して無料査定を比較するのがおすすめです。",
+    "lastCheckedAt": "2026-12-29"
+  },
+  {
+    "id": "shimotsuke-futon-carpet",
+    "municipalitySlug": "shimotsuke",
+    "itemSlug": "futon-carpet",
+    "isCollectible": true,
+    "statusLabel": "粗大ごみ・自己搬入で収集可",
+    "officialSummary": "下野市では布団・毛布・カーペットは粗大ごみ収集またはクリーンパーク茂原（石橋地区）／小山広域各施設（国分寺・南河内地区）への自己搬入で処分できます。小さく切断・指定袋に入るサイズに畳める場合は一般ごみ扱いにできるか分別ルールをご確認ください。",
+    "exceptions": [
+      "【電気毛布・ホットカーペット】コントローラーや電熱線の扱いが異なる場合があるため、粗大ごみ申込時に品目名をお伝えください。"
+    ],
+    "officialNote": "雨天時は布団が水を吸って重くなるため、カバー等で保護して出すと安心です。",
+    "lastCheckedAt": "2026-12-29"
+  },
+  {
+    "id": "shimotsuke-blocks-bricks",
+    "municipalitySlug": "shimotsuke",
+    "itemSlug": "blocks-bricks",
+    "isCollectible": false,
+    "statusLabel": "市では収集・搬入不可",
+    "officialSummary": "コンクリートブロック・レンガ・石・瓦・建築廃材は下野市の通常収集および清掃施設での受け入れ対象外です。購入店（ホームセンター等）や外構・解体・不用品回収業者へご相談ください。",
+    "exceptions": [
+      "【少量・園芸用】購入時引き取りに対応しているホームセンターや、専門の残土・ガラ処理業者を利用するのが確実です。"
+    ],
+    "officialNote": "事業やリフォームに伴う廃材は産業廃棄物扱いとなります。",
+    "lastCheckedAt": "2026-12-29"
+  },
+  {
+    "id": "shimotsuke-mobile-battery",
+    "municipalitySlug": "shimotsuke",
+    "itemSlug": "mobile-battery",
+    "isCollectible": true,
+    "statusLabel": "拠点回収・JBRC協力店ボックスへ（通常ごみ厳禁）",
+    "officialSummary": "モバイルバッテリー・リチウムイオン電池は一般ごみ・不燃ごみに混ぜると収集車や処理施設で発火事故の原因になるため厳禁です。下野市の拠点回収または家電量販店・ホームセンターのJBRC回収ボックスへお出しください。",
+    "exceptions": [
+      "【膨張・破損したバッテリー】発火リスクが高いため店舗の一般回収ボックスには入れず、下野市 環境課（0285-32-8898）またはメーカー窓口へ必ずご相談ください。"
+    ],
+    "officialNote": "金属端子部分は必ずビニールテープやセロハンテープで絶縁してから出してください。",
+    "lastCheckedAt": "2026-12-29"
+  },
+  {
+    "id": "shimotsuke-stove-heater-konro",
+    "municipalitySlug": "shimotsuke",
+    "itemSlug": "stove-heater-konro",
+    "isCollectible": true,
+    "statusLabel": "粗大ごみ・自己搬入で収集可（灯油・電池抜き必須）",
+    "officialSummary": "下野市では石油ストーブ・ファンヒーター・ガスコンロは粗大ごみまたはクリーンパーク茂原（石橋地区）／小山広域各施設（国分寺・南河内地区）への自己搬入で処分できます。必ず灯油を完全に抜き、乾電池を外してから出してください。",
+    "exceptions": [
+      "【抜いた余り灯油】ごみ集積所には絶対に出さず、ガソリンスタンド等の引き取り窓口へご相談ください。"
+    ],
+    "officialNote": "タンク内に灯油が残っていると収集車での火災・漏れの原因になります。",
+    "lastCheckedAt": "2026-12-29"
+  },
+  {
+    "id": "shimotsuke-large-furniture",
+    "municipalitySlug": "shimotsuke",
+    "itemSlug": "large-furniture",
+    "isCollectible": true,
+    "statusLabel": "粗大ごみ・自己搬入で処分可",
+    "officialSummary": "下野市ではソファ・タンス・ベッドフレーム等の大型家具は、戸別粗大ごみ収集（事前予約制）またはクリーンパーク茂原（石橋地区）／小山広域各施設（国分寺・南河内地区）への自己搬入で処分できます。",
+    "exceptions": [
+      "【電動リクライニング・介護ベッド等】モーター内蔵品や一定重量・サイズを超えるものは市で収集不可となる場合があります。",
+      "【搬出が難しい場合】2階からの吊り下げや分解が必要な場合は、買取・不用品回収業者の見積もりも比較してください。"
+    ],
+    "officialNote": "自己搬入時は原則としてご自身での荷降ろしが必要です。",
+    "lastCheckedAt": "2026-12-29"
+  },
+  {
+    "id": "shimotsuke-suitcase",
+    "municipalitySlug": "shimotsuke",
+    "itemSlug": "suitcase",
+    "isCollectible": true,
+    "statusLabel": "粗大ごみ・自己搬入で処分可",
+    "officialSummary": "下野市ではスーツケース・キャリーバッグはサイズに応じて粗大ごみまたは自己搬入で処分できます。",
+    "exceptions": [
+      "【スマートスーツケース】モバイルバッテリーやリチウムイオン電池内蔵タイプは、必ずバッテリーを取り外してから出してください。"
+    ],
+    "officialNote": "TSAロック付きの美品や人気ブランド品はリサイクルショップ等で売却できる場合もあります。",
+    "lastCheckedAt": "2026-12-29"
+  },
+  {
+    "id": "shimotsuke-kerosene-paint-oil",
+    "municipalitySlug": "shimotsuke",
+    "itemSlug": "kerosene-paint-oil",
+    "isCollectible": false,
+    "statusLabel": "市では収集不可（危険物・処理困難物）",
+    "officialSummary": "余った灯油・ガソリン・ペンキ（塗料）・廃油などの液体危険物は下野市では収集および清掃施設への持ち込みができません。購入店、ガソリンスタンド、または専門業者へ引き取りをご相談ください。",
+    "exceptions": [
+      "【少量の塗料・食用油】新聞紙や凝固剤で固めて可燃ごみに出せるかは成分（油性/水性）と自治体ルールによりますので、必ず事前にご確認ください。"
+    ],
+    "officialNote": "排水溝や側溝へ流す行為は環境汚染・火災事故に繋がるため厳禁です。",
+    "lastCheckedAt": "2026-12-29"
+  },
+  {
+    "id": "shimotsuke-childseat-stroller",
+    "municipalitySlug": "shimotsuke",
+    "itemSlug": "childseat-stroller",
+    "isCollectible": true,
+    "statusLabel": "粗大ごみ・自己搬入で処分可",
+    "officialSummary": "下野市ではチャイルドシート・ベビーカーは粗大ごみ収集（事前申込）またはクリーンパーク茂原（石橋地区）／小山広域各施設（国分寺・南河内地区）への自己搬入で処分できます。",
+    "exceptions": [
+      "【ISOFIX・電動機能付き等】重量やバッテリー内蔵有無により分別が変わる場合があります。",
+      "【リユース】状態が良い人気メーカー品は、処分前に買取・リユースも検討できます。"
+    ],
+    "officialNote": "安全基準（R129等）や使用期限を過ぎたチャイルドシートは譲渡せず廃棄を推奨します。",
+    "lastCheckedAt": "2026-12-29"
+  },
+  {
+    "id": "shimotsuke-kitchen-metal",
+    "municipalitySlug": "shimotsuke",
+    "itemSlug": "kitchen-metal",
+    "isCollectible": true,
+    "statusLabel": "不燃・金属ごみ等（大型は粗大ごみ）",
+    "officialSummary": "下野市ではフライパン・鍋・やかん・包丁などの金属調理器具は不燃ごみ・金属ごみ等で収集されます（指定サイズを超える大型品は粗大ごみ）。",
+    "exceptions": [
+      "【包丁・刃物の出し方】収集作業員のけが防止のため、刃先を厚紙や新聞紙で厳重に包み、「キケン」「包丁」等と大きく明記して出してください。"
+    ],
+    "officialNote": "IH対応や鉄製フライパンは重いため、袋が破れないようご注意ください。",
+    "lastCheckedAt": "2026-12-29"
+  },
+  {
+    "id": "shimotsuke-daily-goods",
+    "municipalitySlug": "shimotsuke",
+    "itemSlug": "daily-goods",
+    "isCollectible": true,
+    "statusLabel": "サイズに応じて不燃・粗大ごみ等で収集可",
+    "officialSummary": "下野市では傘・衣装ケース・照明器具・鏡などの日用品は、素材と大きさ（目安30cm〜60cm超で粗大ごみ等）に応じて市の分別ルールで処分できます。",
+    "exceptions": [
+      "【照明器具の蛍光管・LED】蛍光灯は割れ物・有害ごみとして本体と分けて出す必要があります。",
+      "【割れた鏡・ガラス】厚紙等で包んで「キケン」と表示してください。"
+    ],
+    "officialNote": "細かいサイズ上限は下野市公式サイトの分別辞典でご確認ください。",
+    "lastCheckedAt": "2026-12-29"
   }
 ]
