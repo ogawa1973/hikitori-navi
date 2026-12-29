@@ -4010,5 +4010,101 @@
       "reservationNote": "平日 8:30〜16:30、土曜 8:30〜11:30（土曜午後・日・祝・年始休）",
       "feeNote": "1世帯月90kg以下無料（超過・基本料金は10kgにつき220円税込）"
     }
+  },
+  {
+    "slug": "shibukawa",
+    "name": "渋川市",
+    "prefecture": "群馬県",
+    "populationNote": "渋川地区広域圏清掃センター自己搬入10kgあたり220円（運転免許証提示要）",
+    "officialWastePortal": "https://www.city.shibukawa.lg.jp/kurashi/gomi/",
+    "department": "渋川市 環境課（生活環境係）",
+    "phone": "0279-22-2114",
+    "selfDropoff": {
+      "available": true,
+      "facilityName": "渋川地区広域圏清掃センター",
+      "addressNote": "群馬県渋川市行幸田3153-2（電話：0279-23-0460）",
+      "reservationNote": "平日 8:30〜12:00, 13:00〜16:30（土日・年末年始休／運転免許証等の提示要）",
+      "feeNote": "10kgあたり220円（税込）"
+    }
+  },
+  {
+    "slug": "fujioka",
+    "name": "藤岡市",
+    "prefecture": "群馬県",
+    "populationNote": "藤岡市清掃センター（三本木）自己搬入1,000kgまで無料（祝午前は事前予約制）",
+    "officialWastePortal": "https://www.city.fujioka.gunma.jp/kurashi_tetsuzuki/gomi_recycle/",
+    "department": "藤岡市 森林環境部 清掃センター",
+    "phone": "0274-23-8305",
+    "selfDropoff": {
+      "available": true,
+      "facilityName": "藤岡市清掃センター（三本木）",
+      "addressNote": "群馬県藤岡市三本木575番地1（※鬼石資源化センターは受入終了）",
+      "reservationNote": "平日 9:00〜11:30, 13:00〜16:00／祝日午前（事前予約制）／本人確認書類提示要",
+      "feeNote": "一般家庭ごみ 1,000kgまで無料（1,000kg超過分は1kgあたり20円＋税）"
+    }
+  },
+  {
+    "slug": "tomioka",
+    "name": "富岡市",
+    "prefecture": "群馬県",
+    "populationNote": "富岡市清掃センター自己搬入 月190kg以下無料（200kg以上は全量10kg 200円）",
+    "officialWastePortal": "https://www.city.tomioka.lg.jp/www/genre/1000100000051/",
+    "department": "富岡市 環境政策課（清掃センター内）",
+    "phone": "0274-62-2823",
+    "selfDropoff": {
+      "available": true,
+      "facilityName": "富岡市清掃センター",
+      "addressNote": "群馬県富岡市上高尾187-1",
+      "reservationNote": "平日 8:30〜11:30, 13:00〜16:30／祝日午前／第3日曜（本人・同居家族のみ・免許証原本要）",
+      "feeNote": "月190kg以下無料（200kg以上になると当月全量10kgにつき200円）"
+    }
+  },
+  {
+    "slug": "annaka",
+    "name": "安中市",
+    "prefecture": "群馬県",
+    "populationNote": "碓氷川クリーンセンター自己搬入1回50kgまで無料（50kg超は10kg 165円）",
+    "officialWastePortal": "https://www.city.annaka.lg.jp/soshiki/13/",
+    "department": "安中市 環境政策課（代表）",
+    "phone": "027-382-1111",
+    "selfDropoff": {
+      "available": true,
+      "facilityName": "碓氷川クリーンセンター",
+      "addressNote": "群馬県安中市原市65番地（電話：027-381-0747）",
+      "reservationNote": "平日（祝含む）8:30〜11:30, 13:00〜16:30（原則1日午前1回・午後1回まで・免許証提示要）",
+      "feeNote": "家庭ごみ 1回50kgまで無料、50kg超過分は10kgにつき165円（税込）"
+    }
+  },
+  {
+    "slug": "midori",
+    "name": "みどり市",
+    "prefecture": "群馬県",
+    "populationNote": "桐生市清掃センターへ自己搬入100kg以内10kg 120円（毎月最終日曜も受付）",
+    "officialWastePortal": "https://www.city.midori.gunma.jp/kurashi/1001500/",
+    "department": "みどり市役所（代表・SDGs推進課等）",
+    "phone": "0277-76-2111",
+    "selfDropoff": {
+      "available": true,
+      "facilityName": "桐生市清掃センター（桐生市へ事務委託）",
+      "addressNote": "群馬県桐生市新里町野461番地（電話：0277-74-1010）",
+      "reservationNote": "平日（祝除く）＋毎月最終日曜（12月除く）8:30〜16:45",
+      "feeNote": "100kg以内は10kgあたり120円（100kg超は全量10kgあたり200円）"
+    }
+  },
+  {
+    "slug": "numata",
+    "name": "沼田市",
+    "prefecture": "群馬県",
+    "populationNote": "沼田市清掃工場（利根町区域は尾瀬クリーンセンター）へ自己搬入可",
+    "officialWastePortal": "https://www.city.numata.gunma.jp/kurashi/gomi/",
+    "department": "沼田市 環境課（廃棄物係）",
+    "phone": "0278-23-2111",
+    "selfDropoff": {
+      "available": true,
+      "facilityName": "沼田市清掃工場／尾瀬クリーンセンター（利根町区域）",
+      "addressNote": "清掃工場：沼田市白岩町226番地（0278-23-1009）",
+      "reservationNote": "平日 9:00〜12:00, 13:00〜16:00（土日祝休／祝日・年末年始は施設へ要確認）",
+      "feeNote": "処理手数料・持込条件の詳細は環境課廃棄物係（内線3073）へ要確認"
+    }
   }
 ]
