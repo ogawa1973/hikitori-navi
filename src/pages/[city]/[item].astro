@@ -57,6 +57,14 @@ const subCtaMap: Record<string, { title: string; key: string }> = {
     title: '金庫の中身を整理して出た貴金属・アクセサリーがある場合',
     key: 'jewelry_kaitori',
   },
+  'small-appliances': {
+    title: 'ゲーム機本体・ソフトも一緒に整理して手放したい場合',
+    key: 'game_kaitori',
+  },
+  'pc-small-appliances': {
+    title: 'パソコン周辺と一緒に古いゲーム機・ソフトを処分したい場合',
+    key: 'game_kaitori',
+  },
 };
 const subCtaMeta = subCtaMap[item.slug];
 const subCtaConfig = subCtaMeta ? affiliateLinks[subCtaMeta.key] : undefined;
