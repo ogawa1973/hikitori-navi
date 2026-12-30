@@ -6919,14 +6919,15 @@
     "municipalitySlug": "setagaya",
     "itemSlug": "pc-small-appliances",
     "isCollectible": true,
-    "statusLabel": "30cm未満不燃／施設BOX・リネット連携あり",
+    "statusLabel": "リネット連携（PC含む1箱無料）／施設回収BOX可",
     "officialSummary": "30cm未満の小型家電（対象12品目）は不燃ごみや区内施設の回収BOXへ。PCは連携の宅配回収（リネットジャパン）利用可。",
     "exceptions": [
-      "30cm超は粗大ごみ（03-5715-1133）"
+      "リネットジャパン連携：PC本体を含む1箱（140cm・20kg以内）の宅配回収が無料",
+      "区役所・総合支所・まちづくりセンター等の回収BOXも無料利用可（30cm未満小型家電）"
     ],
-    "lastCheckedAt": "2026-12-27",
+    "lastCheckedAt": "2026-12-31",
     "id": "setagaya-pc-small-appliances",
-    "officialNote": ""
+    "officialNote": "世田谷区はリネットジャパンと協定締結しており、PC本体を含む段ボール1箱（3辺140cm・20kg以内）の宅配回収が無料です。区役所・総合支所等の回収BOXも利用できます。"
   },
   {
     "municipalitySlug": "setagaya",
@@ -6975,27 +6976,29 @@
     "municipalitySlug": "setagaya",
     "itemSlug": "spring-mattress",
     "isCollectible": true,
-    "statusLabel": "粗大ごみ（30cm超・事前申込制）",
+    "statusLabel": "粗大ごみ（スプリング入り1,300円／ノンコイル400円）",
     "officialSummary": "粗大ごみ受付センター（03-5715-1133／ネット）へ事前申込のうえ有料収集または持ち込み。",
     "exceptions": [
-      "月〜土 8:00〜19:00受付"
+      "収集手数料目安：スプリング入り1,300円（サイズ問わず）／ノンコイル・セミダブル以下400円",
+      "船橋粗大ごみ中継所への自己搬入時は半額程度（要事前予約）"
     ],
-    "lastCheckedAt": "2026-12-27",
+    "lastCheckedAt": "2026-12-31",
     "id": "setagaya-spring-mattress",
-    "officialNote": ""
+    "officialNote": "世田谷区粗大ごみ受付センターへの事前申込制です。スプリング入りのベッドマットはサイズを問わず1,300円目安です。"
   },
   {
     "municipalitySlug": "setagaya",
     "itemSlug": "small-appliances",
     "isCollectible": true,
-    "statusLabel": "30cm未満は不燃／施設BOX可／30cm超は粗大",
+    "statusLabel": "30cm未満は不燃・回収BOX／30cm超は粗大ごみ（持込半額）",
     "officialSummary": "一辺30cm未満は「不燃ごみ」または区内施設の「使用済小型電子機器回収ボックス」へ。30cm超は粗大ごみ。",
     "exceptions": [
-      "世田谷区は30cm基準なので注意"
+      "30cm未満：不燃ごみ、または区役所・総合支所等の小型家電回収BOX",
+      "30cm超：粗大ごみ（船橋粗大ごみ中継所への自己搬入で収集手数料の半額程度）"
     ],
-    "lastCheckedAt": "2026-12-27",
+    "lastCheckedAt": "2026-12-31",
     "id": "setagaya-small-appliances",
-    "officialNote": ""
+    "officialNote": "世田谷区役所・総合支所・まちづくりセンター等に小型家電回収BOXを設置しています。30cm超は世田谷区粗大ごみ受付センターへ申込（船橋粗大ごみ中継所への持ち込みは半額程度）。"
   },
   {
     "municipalitySlug": "setagaya",
@@ -7027,27 +7030,29 @@
     "municipalitySlug": "setagaya",
     "itemSlug": "bicycle",
     "isCollectible": true,
-    "statusLabel": "粗大ごみ（事前申込制・有料）",
+    "statusLabel": "粗大ごみ（16インチ以下400円／超900円・持込半額）",
     "officialSummary": "一辺30cmを超えるため「粗大ごみ」となります。世田谷区粗大ごみ受付センター（03-5715-1133）へ事前予約。",
     "exceptions": [
-      "防犯登録抹消と電動バッテリー取り外しを推奨"
+      "収集手数料目安：16インチ以下400円／16インチ超900円",
+      "船橋粗大ごみ中継所への持ち込み時は半額程度／防犯登録抹消必須"
     ],
-    "lastCheckedAt": "2026-12-27",
+    "lastCheckedAt": "2026-12-31",
     "id": "setagaya-bicycle",
-    "officialNote": ""
+    "officialNote": "防犯登録の抹消と電動アシスト車のバッテリー取り外しを行ったうえで、世田谷区粗大ごみ受付センターへ申し込んでください。"
   },
   {
     "municipalitySlug": "setagaya",
     "itemSlug": "futon-carpet",
     "isCollectible": true,
-    "statusLabel": "粗大ごみ（事前申込制・有料）",
+    "statusLabel": "粗大ごみ（布団400円／敷物300〜600円・持込半額）",
     "officialSummary": "布団や毛布などの寝具類は「粗大ごみ」となります。粗大ごみ受付センターへ事前に申し込んで処分します。",
     "exceptions": [
-      "インターネット申込も24時間対応"
+      "収集手数料目安：布団（掛け・敷き）1枚400円／敷物2畳以下300円・2畳超600円",
+      "船橋粗大ごみ中継所への持ち込みで手数料が半額程度に減額"
     ],
-    "lastCheckedAt": "2026-12-27",
+    "lastCheckedAt": "2026-12-31",
     "id": "setagaya-futon-carpet",
-    "officialNote": ""
+    "officialNote": "世田谷区粗大ごみ受付センターへ事前申込が必要です。船橋粗大ごみ中継所への自己搬入では手数料が収集時の半額程度になります。"
   },
   {
     "municipalitySlug": "setagaya",
@@ -7131,14 +7136,15 @@
     "municipalitySlug": "ota",
     "itemSlug": "pc-small-appliances",
     "isCollectible": true,
-    "statusLabel": "30cm未満不燃／小型家電10品目BOX可",
+    "statusLabel": "PCは区収集不可（リネット1箱無料）／小型10品目はBOX可",
     "officialSummary": "30cm未満の小型家電は「不燃ごみ」、対象10品目は区施設の小型家電回収ボックスへ。PCはメーカー・宅配回収へ。",
     "exceptions": [
-      "大田区粗大ごみ受付センター：0570-037-530"
+      "リネットジャパン連携：PC本体を含む1箱（140cm・20kg以内）の宅配回収が無料",
+      "区役所・特別出張所・図書館等の回収BOXは10品目（30×15cm以内、PC本体不可）"
     ],
-    "lastCheckedAt": "2026-12-27",
+    "lastCheckedAt": "2026-12-31",
     "id": "ota-pc-small-appliances",
-    "officialNote": ""
+    "officialNote": "大田区はリネットジャパンと連携しており、PC本体含む1箱（3辺140cm・20kg以下）が無料です。小型家電10品目（30×15cm以内）は区施設の回収BOXへ出せます（PC本体はBOX不可）。"
   },
   {
     "municipalitySlug": "ota",
@@ -7186,27 +7192,29 @@
     "municipalitySlug": "ota",
     "itemSlug": "spring-mattress",
     "isCollectible": true,
-    "statusLabel": "粗大ごみ（30cm以上・0570-037-530予約）",
+    "statusLabel": "粗大ごみ（30cm以上・0570-037-530／京浜島持込減免）",
     "officialSummary": "おおむね30cm以上は「粗大ごみ」。大田区粗大ごみ受付センター（0570-037-530／ネット）へ事前申込（有料）。",
     "exceptions": [
-      "日曜・年末年始除く8:00〜19:00"
+      "玄関先までの自力搬出が必要（屋内搬出不可）",
+      "京浜島への自己搬入（電話予約のみ）で手数料が減額または免除"
     ],
-    "lastCheckedAt": "2026-12-27",
+    "lastCheckedAt": "2026-12-31",
     "id": "ota-spring-mattress",
-    "officialNote": ""
+    "officialNote": "大田区粗大ごみ受付センター（0570-037-530）へ事前申込。京浜島への自己搬入は電話受付のみ（3日前まで・年度内4回/1回10個まで）で減免対象となります。"
   },
   {
     "municipalitySlug": "ota",
     "itemSlug": "small-appliances",
     "isCollectible": true,
-    "statusLabel": "30cm未満は不燃／対象10品目は回収BOX／以上は粗大",
+    "statusLabel": "30cm未満不燃・10品目BOX／以上は粗大（京浜島持込減免）",
     "officialSummary": "30cm未満の小型金属・家電は「不燃ごみ」、携帯・デジカメ等10品目は区施設回収BOXへ。30cm以上は粗大ごみ。",
     "exceptions": [
-      "大田区も30cm基準"
+      "30cm未満：不燃ごみ、または区内施設の小型家電10品目BOX（30×15cm・要電池外し）",
+      "30cm以上：粗大ごみ（京浜島持込は電話のみ・3日前まで・年度内4回/1回10個まで減免）"
     ],
-    "lastCheckedAt": "2026-12-27",
+    "lastCheckedAt": "2026-12-31",
     "id": "ota-small-appliances",
-    "officialNote": ""
+    "officialNote": "区役所・特別出張所・図書館等に小型家電10品目回収BOX（30×15cm）を設置。30cm以上は0570-037-530へ申込（京浜島への電話予約持ち込みで減額または免除）。"
   },
   {
     "municipalitySlug": "ota",
@@ -7226,40 +7234,44 @@
     "municipalitySlug": "ota",
     "itemSlug": "mobile-battery",
     "isCollectible": false,
-    "statusLabel": "通常集積所不可（協力店BOX・区回収窓口へ）",
+    "statusLabel": "区施設の「小型充電式電池BOX」へ（膨張品も回収対象）",
     "officialSummary": "リチウムイオン電池・モバイルバッテリーは火災事故防止のため集積所不可。家電量販店等の協力店BOXや区の回収窓口へ。",
     "exceptions": [
-      "端子を絶縁して持ち込む"
+      "電気を使い切り端子部分をビニールテープで絶縁して専用回収BOXへ",
+      "膨張・破損した小型充電式電池や電池が膨張した小型家電もBOX回収対象",
+      "通常の不燃ごみ・可燃ごみには排出不可"
     ],
-    "lastCheckedAt": "2026-12-27",
+    "lastCheckedAt": "2026-12-31",
     "id": "ota-mobile-battery",
-    "officialNote": ""
+    "officialNote": "区役所・特別出張所・図書館等の専用「小型充電式電池回収ボックス」へ端子をビニールテープで絶縁して入れます。膨張・破損した電池や膨張した小型家電も回収対象です。"
   },
   {
     "municipalitySlug": "ota",
     "itemSlug": "bicycle",
     "isCollectible": true,
-    "statusLabel": "粗大ごみ（0570-037-530・バッテリー外す）",
+    "statusLabel": "粗大ごみ（0570-037-530・バッテリー外す／京浜島減免）",
     "officialSummary": "「粗大ごみ」（事前申込制・有料）。電動自転車のバッテリーは必ず外して自転車販売店等へ。チャイルドシート付きのまま排出可。",
     "exceptions": [
-      "防犯登録抹消手続きを推奨"
+      "電動アシスト車のバッテリーは必ず外して小型充電式電池BOX等へ",
+      "京浜島への自己搬入（電話予約のみ・3日前まで）で手数料減免対象"
     ],
-    "lastCheckedAt": "2026-12-27",
+    "lastCheckedAt": "2026-12-31",
     "id": "ota-bicycle",
-    "officialNote": ""
+    "officialNote": "防犯登録の抹消と電動アシスト車のバッテリー取り外し（充電式電池BOXまたはJBRC協力店へ）が必要です。京浜島への自己搬入（電話予約のみ）で手数料減免あり。"
   },
   {
     "municipalitySlug": "ota",
     "itemSlug": "futon-carpet",
     "isCollectible": true,
-    "statusLabel": "粗大ごみ（30cm以上・事前申込制）",
+    "statusLabel": "粗大ごみ（30cm以上・京浜島持込で減額/免除）",
     "officialSummary": "寝具類は「粗大ごみ」扱い。大田区粗大ごみ受付センター（0570-037-530／ネット）へ事前に申し込みます。",
     "exceptions": [
-      "24時間ネット受付あり"
+      "30cm以上は有料粗大ごみ（事前申込制）",
+      "京浜島自己搬入（電話予約のみ・3日前まで）で手数料が減額または免除"
     ],
-    "lastCheckedAt": "2026-12-27",
+    "lastCheckedAt": "2026-12-31",
     "id": "ota-futon-carpet",
-    "officialNote": ""
+    "officialNote": "大田区粗大ごみ受付センター（0570-037-530）へ事前申込。京浜島への自己搬入は電話のみ（3日前まで、月〜土13〜16時・日9〜12時/13〜16時、年度内4回・1回10個まで）で減額または免除されます。"
   },
   {
     "municipalitySlug": "ota",
@@ -9464,14 +9476,16 @@
     "municipalitySlug": "nerima",
     "itemSlug": "pc-small-appliances",
     "isCollectible": true,
-    "statusLabel": "施設BOX・拠点回収／不燃(30cm角以下)",
-    "officialSummary": "対象品目は区立施設等の回収ボックスや拠点回収を利用可。対象外・30cm角以下は不燃ごみ、以上は粗大ごみ。",
+    "statusLabel": "PC本体は区収集・BOX不可（メーカー/3R回収）／小型13品目はBOX",
+    "officialSummary": "練馬区では家庭用パソコン本体・ディスプレイは区収集・回収BOXともに出せないため、メーカーまたはパソコン3R推進協会（03-5282-7685）へ依頼します。小型家電13品目（12×25cm以内）は区内16か所のBOXで回収可能です。",
     "exceptions": [
-      "PCはメーカー・宅配回収等をご利用ください"
+      "PC本体・ディスプレイは区収集・回収BOX不可（メーカーまたはパソコン3R推進協会 03-5282-7685）",
+      "スマホ・デジカメ等の小型家電13品目（12×25cm以内）は区内16か所の回収BOXで無料回収",
+      "周辺機器は30cm角以下不燃・30cm角超は粗大ごみ"
     ],
-    "lastCheckedAt": "2026-12-27",
+    "lastCheckedAt": "2026-12-31",
     "id": "nerima-pc-small-appliances",
-    "officialNote": ""
+    "officialNote": "キーボード等の周辺機器は30cm角以下なら不燃ごみ、30cm角超は粗大ごみとして排出できます。"
   },
   {
     "municipalitySlug": "nerima",
@@ -9520,27 +9534,30 @@
     "municipalitySlug": "nerima",
     "itemSlug": "spring-mattress",
     "isCollectible": true,
-    "statusLabel": "粗大ごみ（30cm角超・事前申込制）",
+    "statusLabel": "粗大ごみ（シングル1,300円・ダブル2,300円目安）",
     "officialSummary": "おおむね30cm角を超えるものは「粗大ごみ」（有料・事前申込制）となります。",
     "exceptions": [
-      "ネット・電話で事前予約"
+      "収集手数料目安：シングル1,300円／ダブル等2,300円",
+      "資源循環センターへの持ち込み時は手数料体系が異なる（要事前確認）"
     ],
-    "lastCheckedAt": "2026-12-27",
+    "lastCheckedAt": "2026-12-31",
     "id": "nerima-spring-mattress",
-    "officialNote": ""
+    "officialNote": "練馬区粗大ごみ受付センター（電話・インターネット）で事前申込が必要です。サイズにより手数料が異なります。"
   },
   {
     "municipalitySlug": "nerima",
     "itemSlug": "small-appliances",
     "isCollectible": true,
-    "statusLabel": "30cm角以下は不燃／拠点回収／超は粗大ごみ",
+    "statusLabel": "30cm角以下は不燃・回収BOX(16か所)／超は粗大ごみ",
     "officialSummary": "対象品目は区立施設の回収BOXへ。30cm角以下は「不燃ごみ」、30cm角を超えるものは「粗大ごみ」となります。",
     "exceptions": [
-      "電池類は外して別分別"
+      "30cm角以下は不燃ごみ、または区内16か所の小型家電回収BOX（12×25cm・13品目）",
+      "30cm角超は有料粗大ごみ（資源循環センターへの持ち込みは手数料減額あり）",
+      "膨張した充電式電池を含む製品はBOXに入れず清掃事務所・リサイクルセンターへ相談"
     ],
-    "lastCheckedAt": "2026-12-27",
+    "lastCheckedAt": "2026-12-31",
     "id": "nerima-small-appliances",
-    "officialNote": ""
+    "officialNote": "区役所本庁舎・リサイクルセンター・図書館等16か所の回収BOX（投入口12×25cm・対象13品目）が無料利用できます。30cm角を超える家電は練馬区粗大ごみ受付センターへ事前申込が必要です。"
   },
   {
     "municipalitySlug": "nerima",
@@ -9572,27 +9589,29 @@
     "municipalitySlug": "nerima",
     "itemSlug": "bicycle",
     "isCollectible": true,
-    "statusLabel": "粗大ごみ（30cm角超・事前申込制・有料）",
+    "statusLabel": "粗大ごみ（16インチ未満200円／以上500円・防犯抹消要）",
     "officialSummary": "「粗大ごみ」（有料・申込制）となります。粗大ごみ受付センターへ事前申込。",
     "exceptions": [
-      "防犯登録抹消と電動バッテリー取り外しを推奨"
+      "収集手数料目安：16インチ未満200円／16インチ以上500円",
+      "排出前に防犯登録の抹消手続き、電動車はバッテリー取り外しが必要"
     ],
-    "lastCheckedAt": "2026-12-27",
+    "lastCheckedAt": "2026-12-31",
     "id": "nerima-bicycle",
-    "officialNote": ""
+    "officialNote": "練馬区粗大ごみ受付センターへ事前申込が必要です。電動アシスト車のバッテリーは取り外して別処分してください。"
   },
   {
     "municipalitySlug": "nerima",
     "itemSlug": "futon-carpet",
     "isCollectible": true,
-    "statusLabel": "粗大ごみ（30cm角超・事前申込制・有料）",
+    "statusLabel": "粗大ごみ（布団200円／30cm角超・事前申込制）",
     "officialSummary": "布団は「粗大ごみ」（有料・申込制）となります。粗大ごみ受付センターへ事前申込。",
     "exceptions": [
-      "30cm角超が基準"
+      "布団（羽毛布団・座布団など）の収集手数料目安：200円",
+      "30cm角以下に収まるものは不燃・可燃の指定区分を確認／超は粗大ごみ"
     ],
-    "lastCheckedAt": "2026-12-27",
+    "lastCheckedAt": "2026-12-31",
     "id": "nerima-futon-carpet",
-    "officialNote": ""
+    "officialNote": "練馬区粗大ごみ受付センターへの事前申込制です。資源循環センターへの自己搬入では収集手数料と異なる減額体系が適用されます。"
   },
   {
     "municipalitySlug": "nerima",
