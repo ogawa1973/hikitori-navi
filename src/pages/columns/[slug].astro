@@ -29,7 +29,7 @@ const jsonLd = [
     headline: col.title,
     description: col.description,
     datePublished: col.publishedAt,
-    dateModified: col.publishedAt,
+    dateModified: col.updatedAt || col.publishedAt,
     mainEntityOfPage: `${siteOrigin}/columns/${col.slug}/`,
     author: { '@type': 'Organization', name: '手放すナビ編集部' },
     publisher: { '@type': 'Organization', name: '手放すナビ' },
@@ -90,7 +90,11 @@ const subCtaHeading =
   <article class="card">
     <div class="freshness-bar">
       <span class="badge badge-neutral">{col.category}</span>
-      <span>公開・確認日：{col.publishedAt}</span>
+      {col.updatedAt ? (
+        <span>最終更新：{col.updatedAt}（公開：{col.publishedAt}）</span>
+      ) : (
+        <span>公開・確認日：{col.publishedAt}</span>
+      )}
       <span>読了目安：約{col.readMinutes}分</span>
     </div>
 

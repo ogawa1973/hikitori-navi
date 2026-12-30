@@ -100,6 +100,7 @@ export interface ColumnArticle {
   title: string;
   description: string;
   publishedAt: string;
+  updatedAt?: string;
   category: string;
   readMinutes: number;
   relatedItems: string[];
