@@ -157,7 +157,7 @@ const jsonLd = [
 
 <BaseLayout
   title={`${city.name}の${titleItemName}の捨て方【${rule.statusLabel}】`}
-  description={`${city.name}で「${item.name}」は自治体収集できる？（判定：${rule.statusLabel}）${rule.officialSummary}${localProviders.length > 0 ? ` 持ち込み先${localProviders.length}件・費用目安・民間回収ルートも比較解説。` : ' 例外条件や持ち込み先・民間回収ルートも比較解説。'}`}
+  description={`${city.name}で「${item.name}」は自治体収集できる？【${rule.statusLabel}】${localProviders.length > 0 ? `持ち込み先${localProviders.length}件・費用目安・特例を比較。` : '費用目安・特例・民間回収ルートを比較。'}${rule.officialSummary}`}
   canonicalPath={`/${city.slug}/${item.slug}/`}
   noindex={noindex}
   jsonLd={jsonLd}
