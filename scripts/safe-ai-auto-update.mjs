@@ -145,6 +145,10 @@ async function main() {
     );
   }
 
+  if (changed) {
+    fs.writeFileSync(snapshotsPath, `${JSON.stringify(snapshots, null, 2)}\n`, 'utf8');
+  }
+
   // Gemini への根拠テキストは変更検知自治体＋1都6県からローテーション抽出した最大20件に絞る
   const changedSlugSet = new Set(changedCities.map((c) => c.slug));
   const prioritized = officialTexts.filter((o) => changedSlugSet.has(o.slug));
@@ -205,14 +209,15 @@ ${promptOfficialTexts.map((o) => `## ${o.prefecture} ${o.city} (${o.url})\n${o.t
 - 本文合計は必ず 2,000文字以上（sections を4〜5個、比較表を1つ以上含む）。
 - 架空の体験談・架空の店舗価格・断定的な虚偽情報は厳禁（確認できない細部は「要事前確認」「目安」とするか null 厳守）。`;
 
-  const draft = await callGemini(draftPrompt, { temperature: 0.3, jsonMode: true });
+  try {
+    const draft = await callGemini(draftPrompt, { temperature: 0.3, jsonMode: true });
 
-  if (draft.shouldCreate && draft.article) {
-    const totalChars = JSON.stringify(draft.article.sections).length;
-    const isDupSlug = columns.some((c) => c.slug === draft.article.slug);
+    if (draft.shouldCreate && draft.article) {
+      const totalChars = JSON.stringify(draft.article.sections).length;
+      const isDupSlug = columns.some((c) => c.slug === draft.article.slug);
 
-    // 3. 別AIによるファクトチェック（検品）
-    const factCheckPrompt = `あなたは厳格なファクトチェッカーです。以下の新規コラム案を、ガイドラインおよび公式根拠テキストと照合して検品してください。
+      // 3. 別AIによるファクトチェック（検品）
+      const factCheckPrompt = `あなたは厳格なファクトチェッカーです。以下の新規コラム案を、ガイドラインおよび公式根拠テキストと照合して検品してください。
 
 【SEO・品質ガイドライン】
 ${seoGuidelines}
@@ -232,35 +237,39 @@ ${JSON.stringify(draft.article, null, 2)}
   "issues": ["問題点があれば具体的に列挙。問題なければ空配列"]
 }`;
 
-    const check = await callGemini(factCheckPrompt, { temperature: 0.0, jsonMode: true });
+      const check = await callGemini(factCheckPrompt, { temperature: 0.0, jsonMode: true });
 
-    if (!check.passed || isDupSlug || totalChars < 1500) {
-      const reason = [
-        isDupSlug ? `Duplicate slug: ${draft.article.slug}` : '',
-        totalChars < 1500 ? `Too short (${totalChars} chars)` : '',
-        ...(check.issues || []),
-      ]
-        .filter(Boolean)
-        .join('\n- ');
+      if (!check.passed || isDupSlug || totalChars < 1500) {
+        const reason = [
+          isDupSlug ? `Duplicate slug: ${draft.article.slug}` : '',
+          totalChars < 1500 ? `Too short (${totalChars} chars)` : '',
+          ...(check.issues || []),
+        ]
+          .filter(Boolean)
+          .join('\n- ');
 
-      await createGitHubIssue(
-        `[Safe AI Auto Update] コラム公開を保留しました (${draft.article.slug})`,
-        `ファクトチェックまたは品質基準を満たさなかったため、公開を保留しました。\n\n### 検出された問題\n- ${reason}`
-      );
-      console.warn('Fact-check failed; article withheld:', reason);
+        await createGitHubIssue(
+          `[Safe AI Auto Update] コラム公開を保留しました (${draft.article.slug})`,
+          `ファクトチェックまたは品質基準を満たさなかったため、公開を保留しました。\n\n### 検出された問題\n- ${reason}`
+        );
+        console.warn('Fact-check failed; article withheld:', reason);
+      } else {
+        columns.push(draft.article);
+        fs.writeFileSync(columnsPath, `${JSON.stringify(columns, null, 2)}\n`, 'utf8');
+        changed = true;
+        console.log('Added verified column:', draft.article.slug);
+      }
     } else {
-      columns.push(draft.article);
-      fs.writeFileSync(columnsPath, `${JSON.stringify(columns, null, 2)}\n`, 'utf8');
-      changed = true;
-      console.log('Added verified column:', draft.article.slug);
+      console.log('Column creation skipped:', draft.skipReason || 'No new topic');
     }
-  } else {
-    console.log('Column creation skipped:', draft.skipReason || 'No new topic');
+  } catch (aiErr) {
+    console.warn('Column generation skipped due to Gemini error:', aiErr);
+    await createGitHubIssue(
+      '[Safe AI Auto Update] コラム自動生成をスキップしました',
+      `公式スナップショット監視は完了しましたが、Gemini の応答解析に失敗したため今回のコラム生成をスキップしました。\n\n\`\`\`\n${String(aiErr?.stack || aiErr)}\n\`\`\``
+    );
   }
 
-  if (changed) {
-    fs.writeFileSync(snapshotsPath, `${JSON.stringify(snapshots, null, 2)}\n`, 'utf8');
-  }
   setOutput('changed', changed ? 'true' : 'false');
 }
 

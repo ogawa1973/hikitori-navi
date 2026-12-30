@@ -56,6 +56,7 @@ async function requestGenerateContent(apiKey, model, prompt, { temperature, json
     contents: [{ role: 'user', parts: [{ text: prompt }] }],
     generationConfig: {
       temperature,
+      maxOutputTokens: 8192,
       ...(jsonMode ? { responseMimeType: 'application/json' } : {}),
     },
   };
@@ -65,6 +66,20 @@ async function requestGenerateContent(apiKey, model, prompt, { temperature, json
     body: JSON.stringify(body),
     signal: AbortSignal.timeout(60000),
   });
+}
+
+function parseJsonSafe(raw) {
+  const cleaned = raw.replace(/^```json\s*/i, '').replace(/```$/i, '').trim();
+  try {
+    return JSON.parse(cleaned);
+  } catch {
+    const first = cleaned.indexOf('{');
+    const last = cleaned.lastIndexOf('}');
+    if (first !== -1 && last > first) {
+      return JSON.parse(cleaned.slice(first, last + 1));
+    }
+    throw new SyntaxError('Malformed JSON response from Gemini');
+  }
 }
 
 export async function callGemini(
@@ -116,8 +131,20 @@ export async function callGemini(
         const data = await res.json();
         const raw = data.candidates?.[0]?.content?.parts?.[0]?.text ?? '';
         if (!jsonMode) return raw;
-        const cleaned = raw.replace(/^```json\s*/i, '').replace(/```$/i, '').trim();
-        return JSON.parse(cleaned);
+        try {
+          return parseJsonSafe(raw);
+        } catch (parseErr) {
+          lastError = parseErr instanceof Error ? parseErr : new Error(String(parseErr));
+          if (attempt < maxAttempts) {
+            const waitMs = attempt * 3000;
+            console.warn(`[Gemini] Invalid JSON from ${candidate} (attempt ${attempt}/${maxAttempts}). Retrying in ${waitMs}ms...`);
+            await sleep(waitMs);
+            continue;
+          }
+          console.warn(`[Gemini] Invalid JSON from ${candidate} after ${maxAttempts} attempts. Trying fallback model...`);
+          shouldTryNextModel = true;
+          break;
+        }
       }
 
       const errText = await res.text();
