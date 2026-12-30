@@ -37,11 +37,20 @@ const cityIdx = Math.max(0, municipalities.findIndex((m) => m.slug === city.slug
 const itemIdx = Math.max(0, items.findIndex((i) => i.slug === item.slug));
 const startOffset = (cityIdx + itemIdx) % otherPool.length;
 const rotatedPool = [...otherPool.slice(startOffset), ...otherPool.slice(0, startOffset)];
+const prevItem = items[(itemIdx - 1 + items.length) % items.length];
+const nextItem = items[(itemIdx + 1) % items.length];
 const sameCategoryItems = rotatedPool.filter((i) => i.category === item.category);
 const otherItems = [
   ...sameCategoryItems.slice(0, 2),
   ...rotatedPool.filter((i) => i.category !== item.category),
 ].slice(0, 3);
+const relatedItemLinks = [
+  ...new Map(
+    [prevItem, nextItem, ...otherItems]
+      .filter((i) => i && i.slug !== item.slug)
+      .map((i) => [i.slug, i])
+  ).values(),
+].slice(0, 5);
 const ctaConfig = affiliateLinks[item.monetizationType];
 const subCtaMap: Record<string, { title: string; key: string }> = {
   'fireproof-safe': {
@@ -68,6 +77,19 @@ const showReuseTip = [
 
 const siteOrigin = Astro.site?.toString().replace(/\/$/, '') ?? '';
 const titleItemName = item.name.length > 18 ? item.shortName : item.name;
+const faqExText =
+  rule.exceptions.length > 0 ? ` 条件・例外：${rule.exceptions.join('／')}。` : '';
+const faqNoteText = rule.officialNote ? ` ${rule.officialNote}` : '';
+const faqAnswer1 = `${rule.statusLabel}。${rule.officialSummary}${faqExText}${faqNoteText}`;
+const faqSelfDropoffText =
+  rule.isCollectible && city.selfDropoff?.available
+    ? `自己搬入先として${city.selfDropoff.facilityName}（${city.selfDropoff.feeNote}）も案内されています。`
+    : '';
+const faqAnswer2 =
+  localProviders.length > 0
+    ? `${localProviders.map((p) => p.name).join('、')}などの窓口・店舗や、専門の回収・買取業者を利用できます。${faqSelfDropoffText}自治体の担当窓口は${city.department}（${city.phone}）です。`
+    : `${item.typicalAction}が主な処分ルートとなります。${faqSelfDropoffText}不明点は${city.name}の担当窓口（${city.department}・${city.phone}）へご確認ください。`;
+
 const jsonLd = [
   {
     '@context': 'https://schema.org',
@@ -87,7 +109,7 @@ const jsonLd = [
         name: `${city.name}で「${item.name}」は自治体のごみ収集に出せますか？`,
         acceptedAnswer: {
           '@type': 'Answer',
-          text: `${rule.statusLabel}。${rule.officialSummary}`,
+          text: faqAnswer1,
         },
       },
       {
@@ -95,10 +117,7 @@ const jsonLd = [
         name: `${city.name}で「${item.name}」を持ち込める・依頼できる先はありますか？`,
         acceptedAnswer: {
           '@type': 'Answer',
-          text:
-            localProviders.length > 0
-              ? `${localProviders.map((p) => p.name).join('、')}などの窓口・店舗や、専門の回収・買取業者を利用できます。`
-              : `${item.typicalAction}が主な処分ルートとなります。`,
+          text: faqAnswer2,
         },
       },
     ],
@@ -421,22 +440,18 @@ const jsonLd = [
       <h2>よくある質問（{city.name} × {item.shortName}）</h2>
       <div class="faq-item">
         <div class="faq-q">Q. {city.name}で「{item.name}」は自治体のごみ収集に出せますか？</div>
-        <p class="faq-a">A. {rule.statusLabel}。{rule.officialSummary}</p>
+        <p class="faq-a">A. {faqAnswer1}</p>
       </div>
       <div class="faq-item">
         <div class="faq-q">Q. {city.name}で「{item.name}」を持ち込める・依頼できる先はありますか？</div>
-        <p class="faq-a">
-          A. {localProviders.length > 0
-            ? `${localProviders.map((p) => p.name).join('、')}などの窓口・店舗や、専門の回収・買取業者を利用できます。`
-            : `${item.typicalAction}が主な処分ルートとなります。`}
-        </p>
+        <p class="faq-a">A. {faqAnswer2}</p>
       </div>
     </section>
 
     <section class="card">
       <h2>{city.name}の他の特殊ゴミ・一覧</h2>
       <ul class="exception-list">
-        {otherItems.map((i) => (
+        {relatedItemLinks.map((i) => (
           <li>
             <a href={`/${city.slug}/${i.slug}/`}>{city.name}の{i.shortName}処分方法</a>
           </li>

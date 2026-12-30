@@ -1,0 +1,24 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+---
+
+<BaseLayout
+  title="ページが見つかりません（404）"
+  description="お探しのページは移動または削除された可能性があります。手放すナビのトップページや一覧から目的の自治体・品目をお探しください。"
+  canonicalPath="/404/"
+  noindex={true}
+>
+  <section class="card" style="text-align: center; padding: 36px 20px;">
+    <span class="badge badge-neutral">404 Not Found</span>
+    <h1 style="margin-top: 12px;">お探しのページが見つかりません</h1>
+    <p style="color: var(--text-muted); max-width: 560px; margin: 0 auto 20px;">
+      URLが変更されたか、ページが削除された可能性があります。以下の主要ページから自治体別の処分ルールをお探しください。
+    </p>
+    <div style="display: flex; flex-wrap: wrap; gap: 10px; justify-content: center;">
+      <a href="/" class="quick-btn" style="text-decoration: none;">トップページへ戻る</a>
+      <a href="/cities/" class="cta-button" style="background: var(--surface); color: var(--primary); border: 1px solid var(--border); box-shadow: none;">自治体一覧を見る</a>
+      <a href="/items/" class="cta-button" style="background: var(--surface); color: var(--primary); border: 1px solid var(--border); box-shadow: none;">品目別一覧を見る</a>
+      <a href="/columns/" class="cta-button" style="background: var(--surface); color: var(--primary); border: 1px solid var(--border); box-shadow: none;">お役立ちコラム</a>
+    </div>
+  </section>
+</BaseLayout>

@@ -208,6 +208,11 @@ const clientMunicipalities = municipalities.map((m) => ({
 
         <button type="submit" class="quick-btn">ルールを見る</button>
       </form>
+      <noscript>
+        <p class="meta-note" style="margin: 10px 0 0;">
+          JavaScriptが無効な場合は、<a href="/cities/">全{municipalities.length}自治体一覧</a>または<a href="/items/">全{items.length}品目一覧</a>から直接お選びください。
+        </p>
+      </noscript>
     </div>
   </section>
 
@@ -237,16 +242,43 @@ const clientMunicipalities = municipalities.map((m) => ({
   </section>
 
   <section class="card">
-    <h2 style="margin-bottom: 12px;">🗂️ 一覧ページから探す</h2>
+    <h2 style="margin-bottom: 12px;">🗂️ 一覧ページ・主要自治体から探す</h2>
     <div class="column-list">
       <a href="/cities/" class="column-list-item">
-        <span class="column-list-title">🏙️ 自治体一覧から探す（東京{tokyoList.length}・神奈川{kanagawaList.length}・埼玉{saitamaList.length}・千葉{chibaList.length}自治体）</span>
+        <span class="column-list-title">🏙️ 自治体一覧から探す（関東1都6県・全{municipalities.length}自治体）</span>
         <span class="column-list-arrow" aria-hidden="true">→</span>
       </a>
       <a href="/items/" class="column-list-item">
         <span class="column-list-title">📦 品目別一覧から探す（全{items.length}品目）</span>
         <span class="column-list-arrow" aria-hidden="true">→</span>
       </a>
+    </div>
+    <div style="margin-top: 14px;">
+      <p class="meta-note" style="margin: 0 0 8px;">主要自治体（関東1都6県）へ直接移動：</p>
+      <div style="display: flex; flex-wrap: wrap; gap: 8px;">
+        {[
+          { slug: 'yokohama', label: '横浜市' },
+          { slug: 'kawasaki', label: '川崎市' },
+          { slug: 'sagamihara', label: '相模原市' },
+          { slug: 'fujisawa', label: '藤沢市' },
+          { slug: 'setagaya', label: '世田谷区' },
+          { slug: 'nerima', label: '練馬区' },
+          { slug: 'ota', label: '大田区' },
+          { slug: 'hachioji', label: '八王子市' },
+          { slug: 'saitama', label: 'さいたま市' },
+          { slug: 'kawaguchi', label: '川口市' },
+          { slug: 'chiba', label: '千葉市' },
+          { slug: 'funabashi', label: '船橋市' },
+          { slug: 'mito', label: '水戸市' },
+          { slug: 'utsunomiya', label: '宇都宮市' },
+          { slug: 'maebashi', label: '前橋市' },
+          { slug: 'takasaki', label: '高崎市' },
+        ].map((c) => (
+          <a href={`/${c.slug}/`} class="badge badge-neutral" style="padding: 5px 10px;">
+            {c.label}
+          </a>
+        ))}
+      </div>
     </div>
   </section>
 
@@ -445,32 +477,12 @@ const clientMunicipalities = municipalities.map((m) => ({
     });
 
     input?.addEventListener('keydown', (e) => {
-      if (e.key === 'Tab' && !e.shiftKey) {
-        const current = input.value.trim();
-        if (!current) {
-          e.preventDefault();
-          input.value = '土';
-          renderResults(input.value);
-          return;
-        }
-        const selectedCitySlug = quickCity?.value || '';
-        const terms = current.toLowerCase().split(/[\s\u3000]+/).filter(Boolean);
-        const topMatch = (searchIndex ?? []).find(
-          (entry) =>
-            (!selectedCitySlug || entry.municipalitySlug === selectedCitySlug) &&
-            terms.every((t) => entry.searchText.includes(t))
-        );
-        if (topMatch && topMatch.itemName && topMatch.itemName !== current) {
-          e.preventDefault();
-          input.value = topMatch.itemName;
-          renderResults(input.value);
-          return;
-        }
-      }
       if (e.key === 'Enter') {
         e.preventDefault();
         if (quickCity?.value && selectedKeywordSlug) {
           window.location.href = buildTargetUrl(quickCity.value, selectedKeywordSlug);
+        } else if (quickCity?.value) {
+          window.location.href = `/${quickCity.value}/`;
         }
       }
     });
@@ -479,6 +491,10 @@ const clientMunicipalities = municipalities.map((m) => ({
       e.preventDefault();
       if (quickCity?.value && selectedKeywordSlug) {
         window.location.href = buildTargetUrl(quickCity.value, selectedKeywordSlug);
+        return;
+      }
+      if (quickCity?.value) {
+        window.location.href = `/${quickCity.value}/`;
         return;
       }
       input?.focus();

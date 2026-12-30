@@ -6,10 +6,20 @@ interface Props {
   description: string;
   canonicalPath?: string;
   noindex?: boolean;
+  ogType?: 'website' | 'article';
+  publishedTime?: string;
   jsonLd?: Record<string, unknown> | Record<string, unknown>[];
 }
 
-const { title, description, canonicalPath = '/', noindex = false, jsonLd } = Astro.props;
+const {
+  title,
+  description,
+  canonicalPath = '/',
+  noindex = false,
+  ogType = 'website',
+  publishedTime,
+  jsonLd,
+} = Astro.props;
 const siteName = '手放すナビ（引取りガイド）';
 const shortSiteName = '手放すナビ';
 const fullTitle = title === siteName ? title : `${title} | ${shortSiteName}`;
@@ -39,12 +49,15 @@ const siteJsonLd =
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0f766e" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="apple-touch-icon" href="/favicon.svg" />
     <title>{fullTitle}</title>
     <meta name="description" content={description} />
     {noindex && <meta name="robots" content="noindex,follow" />}
     <link rel="canonical" href={new URL(canonicalPath, Astro.site)} />
-    <meta property="og:type" content="website" />
+    <meta property="og:type" content={ogType} />
+    {publishedTime && <meta property="article:published_time" content={publishedTime} />}
     <meta property="og:site_name" content={siteName} />
     <meta property="og:title" content={fullTitle} />
     <meta property="og:description" content={description} />
@@ -212,6 +225,20 @@ const siteJsonLd =
         document.querySelectorAll('[data-cta-slot], [data-ad-slot-name]').forEach(function (el) {
           io.observe(el);
         });
+
+        var mobileMenu = document.querySelector('details.mobile-menu');
+        if (mobileMenu) {
+          mobileMenu.querySelectorAll('.mobile-menu-panel a').forEach(function (a) {
+            a.addEventListener('click', function () {
+              mobileMenu.removeAttribute('open');
+            });
+          });
+          document.addEventListener('keydown', function (e) {
+            if (e.key === 'Escape' && mobileMenu.hasAttribute('open')) {
+              mobileMenu.removeAttribute('open');
+            }
+          });
+        }
       })();
     </script>
   </body>
