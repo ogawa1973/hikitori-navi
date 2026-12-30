@@ -40,19 +40,19 @@ const relatedItemObjs = col.relatedItems.map(getItemBySlug).filter(Boolean);
 const relatedCityObjs = col.relatedCities.map(getMunicipalityBySlug).filter(Boolean);
 const ctaItem = relatedItemObjs.find((it) => it && affiliateLinks[it.monetizationType]?.url);
 const ctaConfig = ctaItem ? affiliateLinks[ctaItem.monetizationType] : undefined;
-const subCtaConfig =
+const subCtaConfigs =
   col.slug === 'piano-bike-appraisal-before-disposal' ||
   col.slug === 'fireproof-safe-disposal-cost-guide' ||
   col.slug === 'sell-before-disposal-guide'
-    ? affiliateLinks.jewelry_kaitori
+    ? [affiliateLinks.jewelry_kaitori].filter(Boolean)
     : col.slug === 'pc-small-appliances-renet-guide'
-      ? affiliateLinks.game_kaitori
+      ? [affiliateLinks.game_kaitori].filter(Boolean)
       : col.slug === 'fuyohin-vs-self-disposal' ||
           col.slug === 'large-furniture-disposal-comparison'
-        ? affiliateLinks.poimitsu_ikkatu
+        ? [affiliateLinks.poimitsu_ikkatu].filter(Boolean)
         : col.slug === 'self-dropoff-comparison-kanto-guide'
-          ? affiliateLinks.flets_hikari
-          : undefined;
+          ? [affiliateLinks.flets_hikari, affiliateLinks.au_hikari].filter(Boolean)
+          : [];
 const subCtaHeading =
   col.slug === 'pc-small-appliances-renet-guide'
     ? '古いゲーム機・ソフトもまとめて整理したい場合の宅配買取'
@@ -179,31 +179,37 @@ const subCtaHeading =
     </section>
   )}
 
-  {subCtaConfig?.url && (
+  {subCtaConfigs.length > 0 && (
     <section class="cta-card">
       <div class="pr-note">PR・広告枠（関連サービスの案内を含みます）</div>
       <h2 style="border-left-color: var(--accent); margin-bottom: 8px;">{subCtaHeading}</h2>
-      <p style="margin: 0 0 8px;">{subCtaConfig.note}</p>
-      <a
-        href={subCtaConfig.url}
-        class="cta-button"
-        data-cta-slot="column_sub_cta"
-        target="_blank"
-        rel="nofollow sponsored noopener noreferrer"
-      >
-        {subCtaConfig.buttonLabel} ↗
-      </a>
-      {subCtaConfig.trackingPixelUrl && (
-        <img
-          width="1"
-          height="1"
-          src={subCtaConfig.trackingPixelUrl}
-          alt=""
-          loading="lazy"
-          decoding="async"
-          style="border:0;width:1px;height:1px;display:inline-block;"
-        />
-      )}
+      <p style="margin: 0 0 8px;">{subCtaConfigs[0].note}</p>
+      <div style="display: flex; flex-wrap: wrap; gap: 10px;">
+        {subCtaConfigs.map((cfg) => (
+          <>
+            <a
+              href={cfg.url}
+              class="cta-button"
+              data-cta-slot="column_sub_cta"
+              target="_blank"
+              rel="nofollow sponsored noopener noreferrer"
+            >
+              {cfg.buttonLabel} ↗
+            </a>
+            {cfg.trackingPixelUrl && (
+              <img
+                width="1"
+                height="1"
+                src={cfg.trackingPixelUrl}
+                alt=""
+                loading="lazy"
+                decoding="async"
+                style="border:0;width:1px;height:1px;display:inline-block;"
+              />
+            )}
+          </>
+        ))}
+      </div>
     </section>
   )}
 
