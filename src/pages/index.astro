@@ -228,33 +228,28 @@ const clientMunicipalities = municipalities.map((m) => ({
           </button>
         ))}
       </div>
+      <details class="item-finder-details">
+        <summary class="item-finder-summary">
+          📋 検索で見つからないとき：<strong id="finder-city-name">世田谷区</strong>の全{items.length}品目（具体例つき）から選ぶ
+        </summary>
+        <div class="item-finder-grid" style="margin-top: 10px;">
+          {items.map((it) => (
+            <a
+              href={`/items/${it.slug}/`}
+              class="item-finder-card"
+              data-item-jump={it.slug}
+            >
+              <span class="item-finder-title">{itemIcons[it.slug] ?? '📦'} {it.shortName}</span>
+              <span class="item-finder-examples">{it.keywords.slice(0, 5).join('・')}</span>
+            </a>
+          ))}
+        </div>
+      </details>
       <noscript>
         <p class="meta-note" style="margin: 10px 0 0;">
           JavaScriptが無効な場合は、<a href="/cities/">全{municipalities.length}自治体一覧</a>または<a href="/items/">全{items.length}品目一覧</a>から直接お選びください。
         </p>
       </noscript>
-    </div>
-  </section>
-
-  <section class="card">
-    <div style="display:flex; justify-content:space-between; align-items:center; gap:10px; margin-bottom:10px; flex-wrap:wrap;">
-      <h2 style="margin:0;">📦 手放したい品目・具体例から探す（全{items.length}品目）</h2>
-      <a href="/items/" style="font-size:0.86rem; font-weight:700; white-space:nowrap;">関東全域比較一覧 →</a>
-    </div>
-    <p class="meta-note" style="margin: 0 0 12px;">
-      品目名が見つからないときは、下の具体例から近いものを選んで選択中の自治体のルールをすぐ確認できます。
-    </p>
-    <div class="item-finder-grid">
-      {items.map((it) => (
-        <a
-          href={`/items/${it.slug}/`}
-          class="item-finder-card"
-          data-item-jump={it.slug}
-        >
-          <span class="item-finder-title">{itemIcons[it.slug] ?? '📦'} {it.shortName}</span>
-          <span class="item-finder-examples">{it.keywords.slice(0, 5).join('・')}</span>
-        </a>
-      ))}
     </div>
   </section>
 
@@ -413,6 +408,8 @@ const clientMunicipalities = municipalities.map((m) => ({
       const selectedOption = quickCity.options[quickCity.selectedIndex];
       const cityName = selectedOption ? selectedOption.textContent : '選択中の自治体';
       input.placeholder = `${cityName}で品目検索（例：テレビ、電子レンジ、土）`;
+      const finderCityEl = document.getElementById('finder-city-name');
+      if (finderCityEl) finderCityEl.textContent = cityName;
       if (input.value.trim()) {
         renderResults(input.value);
       }
