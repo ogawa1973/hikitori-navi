@@ -7356,14 +7356,15 @@
     "municipalitySlug": "shinagawa",
     "itemSlug": "pc-small-appliances",
     "isCollectible": true,
-    "statusLabel": "30cm未満は陶器・ガラス・金属ごみ／拠点回収あり",
+    "statusLabel": "リネット連携（PC含む1箱無料）／30cm未満は陶器・金属ごみ",
     "officialSummary": "小型家電は「陶器・ガラス・金属ごみ」または区施設の拠点回収へ。PCはメーカー・宅配回収等をご利用ください。",
     "exceptions": [
-      "品川区粗大ごみ受付センター：03-6733-5374"
+      "リネットジャパン連携：PC本体を含む1箱の宅配回収が無料",
+      "30cm未満の小型家電は陶器・ガラス・金属ごみ、または区施設の拠点回収へ"
     ],
-    "lastCheckedAt": "2026-12-27",
+    "lastCheckedAt": "2026-12-31",
     "id": "shinagawa-pc-small-appliances",
-    "officialNote": ""
+    "officialNote": "品川区はリネットジャパンと連携しており、PC本体を含む1箱の宅配回収が無料です（周辺機器・小型家電も同梱可）。30cm未満の小型家電は陶器・ガラス・金属ごみでも出せます。"
   },
   {
     "municipalitySlug": "shinagawa",
@@ -7412,27 +7413,29 @@
     "municipalitySlug": "shinagawa",
     "itemSlug": "spring-mattress",
     "isCollectible": true,
-    "statusLabel": "粗大ごみ（30cm以上・03-6733-5374予約）",
+    "statusLabel": "粗大ごみ（ベッドマット1,200円目安／10cm未満400円・持込半額）",
     "officialSummary": "おおむね30cm以上は「粗大ごみ」。品川区粗大ごみ受付センター（03-6733-5374／ネット）へ事前申込。",
     "exceptions": [
-      "月〜土 8:00〜19:00受付"
+      "スプリング入り・厚さ10cm以上：収集1,200円目安（10cm未満ウレタン等は収集400円/持込200円）",
+      "資源化センター（八潮1-4-1）への日曜直接持込で手数料がおおむね半額"
     ],
-    "lastCheckedAt": "2026-12-27",
+    "lastCheckedAt": "2026-12-31",
     "id": "shinagawa-spring-mattress",
-    "officialNote": ""
+    "officialNote": "スプリング入りや厚さ10cm以上のベッドマットは1,200円目安（厚さ10cm未満のウレタン等は収集400円/持込200円）。品川区資源化センター（八潮1-4-1）への日曜持込で概ね半額になります。"
   },
   {
     "municipalitySlug": "shinagawa",
     "itemSlug": "small-appliances",
     "isCollectible": true,
-    "statusLabel": "陶器・ガラス・金属ごみ／拠点回収／30cm以上粗大",
+    "statusLabel": "30cm未満は陶器・ガラス・金属ごみ／30cm超は粗大(持込半額)",
     "officialSummary": "30cm未満の小型家電は「陶器・ガラス・金属ごみ」または区施設の拠点回収へ。30cm以上は粗大ごみ。",
     "exceptions": [
-      "電池内蔵品は「充電池」分別ルールに注意"
+      "30cm未満：陶器・ガラス・金属ごみ、または拠点回収",
+      "30cm以上：粗大ごみ（八潮の資源化センターへの日曜持込で概ね半額）"
     ],
-    "lastCheckedAt": "2026-12-27",
+    "lastCheckedAt": "2026-12-31",
     "id": "shinagawa-small-appliances",
-    "officialNote": ""
+    "officialNote": "品川区資源化センター（八潮1-4-1）への日曜直接持ち込みは手数料が戸別収集のおおむね半額になります。ネット申込時はクレジットカード決済にも対応しています。"
   },
   {
     "municipalitySlug": "shinagawa",
@@ -7451,40 +7454,43 @@
     "municipalitySlug": "shinagawa",
     "itemSlug": "mobile-battery",
     "isCollectible": true,
-    "statusLabel": "他のごみと別袋で「充電池」表記し排出可",
+    "statusLabel": "月2回「陶器・ガラス・金属ごみ」別袋「充電池」表示（膨張品可）",
     "officialSummary": "品川区ではモバイルバッテリー・充電池類は他の燃やすごみ等と別の袋に入れ、「充電池」と表記して出すことができます。",
     "exceptions": [
-      "端子絶縁のうえ専用分別で排出"
+      "端子絶縁＋別透明袋に「充電池」表示で月2回の陶器・ガラス・金属ごみの日へ（膨張品も可）",
+      "区施設回収ボックスやJBRC協力店ボックスも利用可能"
     ],
-    "lastCheckedAt": "2026-12-27",
+    "lastCheckedAt": "2026-12-31",
     "id": "shinagawa-mobile-battery",
-    "officialNote": ""
+    "officialNote": "燃やす・プラスチックごみへの混入は厳禁です。端子をテープ等で絶縁し、月2回の「陶器・ガラス・金属ごみ」の日に他のごみと別の透明・半透明袋へ「充電池」と表示して出せます（膨張品も各戸収集対象）。"
   },
   {
     "municipalitySlug": "shinagawa",
     "itemSlug": "bicycle",
     "isCollectible": true,
-    "statusLabel": "粗大ごみ（03-6733-5374・事前申込制）",
+    "statusLabel": "粗大ごみ（収集700円／八潮資源化センター日曜持込400円）",
     "officialSummary": "おおむね30cmを超えるため「粗大ごみ」となります。品川区粗大ごみ受付センター（03-6733-5374）へ事前予約。",
     "exceptions": [
-      "防犯登録抹消と電動バッテリー取り外しを推奨"
+      "手数料目安（16インチ以上等）：戸別収集700円／資源化センター日曜持込400円",
+      "ネット申込はクレジットカード決済対応／防犯登録抹消必須"
     ],
-    "lastCheckedAt": "2026-12-27",
+    "lastCheckedAt": "2026-12-31",
     "id": "shinagawa-bicycle",
-    "officialNote": ""
+    "officialNote": "品川区粗大ごみ受付センター（03-6733-5374）へ事前申込。八潮1-4-1の資源化センターへの日曜持ち込みなら400円で処分可能です。防犯登録抹消と電動車バッテリー外しを行ってください。"
   },
   {
     "municipalitySlug": "shinagawa",
     "itemSlug": "futon-carpet",
     "isCollectible": true,
-    "statusLabel": "粗大ごみ（30cm以上・事前申込制）",
+    "statusLabel": "粗大ごみ（布団収集400円／八潮持込200円）",
     "officialSummary": "布団・マットレス等の寝具類は「粗大ごみ」として品川区粗大ごみ受付センター（03-6733-5374）へ申し込みます。",
     "exceptions": [
-      "24時間ネット受付あり"
+      "布団手数料目安：戸別収集400円／資源化センター（八潮）日曜持込200円",
+      "ネット申込ならクレジットカード決済対応（受付番号を書いた紙を貼付）"
     ],
-    "lastCheckedAt": "2026-12-27",
+    "lastCheckedAt": "2026-12-31",
     "id": "shinagawa-futon-carpet",
-    "officialNote": ""
+    "officialNote": "品川区粗大ごみ受付センター（03-6733-5374／ネットはクレカ決済可）へ事前申込。八潮1-4-1の資源化センターへの日曜持込なら収集の半額（布団200円）になります。"
   },
   {
     "municipalitySlug": "shinagawa",
@@ -7568,14 +7574,15 @@
     "municipalitySlug": "meguro",
     "itemSlug": "pc-small-appliances",
     "isCollectible": true,
-    "statusLabel": "30cm未満不燃／施設BOX・リネット連携あり",
+    "statusLabel": "リネット連携（PC含む1箱無料）／30cm未満不燃・BOX可",
     "officialSummary": "30cm未満の小型家電は「燃やさないごみ」、特定品目は区施設の回収BOXへ。PCはリネットジャパンによる宅配回収も利用可。",
     "exceptions": [
-      "清掃リサイクル課：03-5722-9572"
+      "リネットジャパン連携：PC本体を含む1箱目が無料（モバイルバッテリー単体は送付不可）",
+      "30cm未満小型家電は燃やさないごみ、または特定品目の回収BOXへ"
     ],
-    "lastCheckedAt": "2026-12-27",
+    "lastCheckedAt": "2026-12-31",
     "id": "meguro-pc-small-appliances",
-    "officialNote": ""
+    "officialNote": "目黒区はリネットジャパンと連携しており、PC本体を含む1箱目が無料です（モバイルバッテリーや電池単体は送付不可）。小型家電は区施設BOXまたは30cm未満不燃ごみへ出せます。"
   },
   {
     "municipalitySlug": "meguro",
@@ -7624,27 +7631,29 @@
     "municipalitySlug": "meguro",
     "itemSlug": "spring-mattress",
     "isCollectible": true,
-    "statusLabel": "粗大ごみ（30cm以上・03-5715-0053予約）",
+    "statusLabel": "粗大ごみ（厚さ10cm以上1,300円目安／自己搬入不可）",
     "officialSummary": "おおむね一辺30cm以上は「粗大ごみ」。目黒区粗大ごみ受付センター（03-5715-0053／ネット）へ事前申込（有料）。",
     "exceptions": [
-      "月〜土 8:00〜19:00受付"
+      "厚さ10cm以上のベッドマット（分割式含む）：1,300円目安",
+      "自己搬入は不可のため戸別収集（処理券貼付）のみ対応"
     ],
-    "lastCheckedAt": "2026-12-27",
+    "lastCheckedAt": "2026-12-31",
     "id": "meguro-spring-mattress",
-    "officialNote": ""
+    "officialNote": "目黒区粗大ごみ受付センター（03-5715-0053）へ事前申込。分割式の厚マットレスを含む厚さ10cm以上のベッドマットは1,300円目安です（自己搬入不可）。"
   },
   {
     "municipalitySlug": "meguro",
     "itemSlug": "small-appliances",
     "isCollectible": true,
-    "statusLabel": "30cm未満は燃やさないごみ／特定品目は回収BOX",
+    "statusLabel": "30cm未満は燃やさないごみ・回収BOX／以上は粗大(持込不可)",
     "officialSummary": "最大辺30cm未満は「燃やさないごみ」、携帯や小型電子機器は区施設回収BOXへ。30cm以上は粗大ごみ。",
     "exceptions": [
-      "リネットジャパン宅配回収も利用可"
+      "30cm未満：燃やさないごみ、または特定品目の回収ボックス",
+      "30cm以上：戸別収集の有料粗大ごみ（区の施設への自己搬入は不可）"
     ],
-    "lastCheckedAt": "2026-12-27",
+    "lastCheckedAt": "2026-12-31",
     "id": "meguro-small-appliances",
-    "officialNote": ""
+    "officialNote": "目黒区では粗大ごみの自己搬入（持ち込み）は行っていません。30cm以上は目黒区粗大ごみ受付センター（03-5715-0053）へ戸別収集を申し込んでください。"
   },
   {
     "municipalitySlug": "meguro",
@@ -7663,40 +7672,43 @@
     "municipalitySlug": "meguro",
     "itemSlug": "mobile-battery",
     "isCollectible": false,
-    "statusLabel": "集積所不可・区内10施設の回収BOXへ（絶縁必須）",
+    "statusLabel": "区内10施設の回収BOX（絶縁必須）／膨張品は窓口持込",
     "officialSummary": "集積所不可。端子をセロハンテープ等で絶縁し、区内10か所（総合庁舎・地区サービス事務所・住区センター等）の回収BOXへ。",
     "exceptions": [
-      "破損・膨張品は回収BOXに入れず清掃リサイクル課または清掃事務所へ直接持込"
+      "正常品：端子絶縁して区内10か所の「小型充電式電池等回収ボックス」またはJBRC協力店へ",
+      "膨張・変形・液漏れ品：BOXに入れず清掃リサイクル課（本館6階）または清掃事務所へ直接持込"
     ],
-    "lastCheckedAt": "2026-12-27",
+    "lastCheckedAt": "2026-12-31",
     "id": "meguro-mobile-battery",
-    "officialNote": ""
+    "officialNote": "正常品は端子をテープで絶縁して総合庁舎・清掃事務所・住区センターなど区内10か所の回収ボックス（またはJBRC協力店）へ。膨張・変形・液漏れ品は清掃リサイクル課（総合庁舎本館6階）または清掃事務所へ直接持ち込んでください。"
   },
   {
     "municipalitySlug": "meguro",
     "itemSlug": "bicycle",
     "isCollectible": true,
-    "statusLabel": "粗大ごみ（03-5715-0053・事前申込制）",
+    "statusLabel": "粗大ごみ（16インチ超800円目安／自己搬入不可）",
     "officialSummary": "おおむね一辺30cm以上のため「粗大ごみ」となります。目黒区粗大ごみ受付センター（03-5715-0053）へ事前申込。",
     "exceptions": [
-      "防犯登録抹消と電動バッテリー取り外しを推奨"
+      "収集手数料目安：16インチ超・大人用三輪車800円（電動アシスト車除く）",
+      "自己搬入不可（戸別収集のみ）／防犯登録抹消が必要"
     ],
-    "lastCheckedAt": "2026-12-27",
+    "lastCheckedAt": "2026-12-31",
     "id": "meguro-bicycle",
-    "officialNote": ""
+    "officialNote": "目黒区粗大ごみ受付センター（03-5715-0053）へ事前申込（自己搬入不可）。電動アシスト車は対象外となる場合やバッテリー取り外しが必要なため申込時にご確認ください。"
   },
   {
     "municipalitySlug": "meguro",
     "itemSlug": "futon-carpet",
     "isCollectible": true,
-    "statusLabel": "粗大ごみ（30cm以上・03-5715-0053予約）",
+    "statusLabel": "粗大ごみ（布団2枚まで400円／自己搬入不可）",
     "officialSummary": "布団・毛布等は「粗大ごみ」となります。目黒区粗大ごみ受付センターへインターネットまたは電話で申し込みます。",
     "exceptions": [
-      "月〜土 8:00〜19:00受付"
+      "布団手数料目安：敷き・掛け問わず2枚まで400円",
+      "目黒区では粗大ごみの自己搬入（持ち込み）は不可（戸別収集のみ）"
     ],
-    "lastCheckedAt": "2026-12-27",
+    "lastCheckedAt": "2026-12-31",
     "id": "meguro-futon-carpet",
-    "officialNote": ""
+    "officialNote": "目黒区粗大ごみ受付センター（03-5715-0053）へ事前申込（A券200円・B券300円を組み合わせて貼付）。粗大ごみの自己搬入（持ち込み）は実施していません。"
   },
   {
     "municipalitySlug": "meguro",
@@ -7780,14 +7792,15 @@
     "municipalitySlug": "shibuya",
     "itemSlug": "pc-small-appliances",
     "isCollectible": true,
-    "statusLabel": "30cm角未満不燃／黄色い回収BOX（13×28cm）可",
+    "statusLabel": "リネット連携（PC含む1箱無料）／黄色い回収BOX(13×28cm)",
     "officialSummary": "概ね30cm角未満は「不燃ごみ」、対象小型家電は区役所・区民施設の黄色い回収BOX（13×28cm）へ。PCはメーカー・宅配回収へ。",
     "exceptions": [
-      "渋谷区清掃事務所：03-5467-4300"
+      "リネットジャパン連携：PC本体を含む1箱（140cm・20kg以内）の宅配回収が無料",
+      "黄色い回収ボックス（13×28cm）または30cm角未満不燃ごみでも小型家電を排出可"
     ],
-    "lastCheckedAt": "2026-12-27",
+    "lastCheckedAt": "2026-12-31",
     "id": "shibuya-pc-small-appliances",
-    "officialNote": ""
+    "officialNote": "渋谷区はリネットジャパンと連携しており、PC本体を含む1箱（3辺140cm・20kg以内）の宅配回収が無料です。周辺機器や小型家電も同梱できます。"
   },
   {
     "municipalitySlug": "shibuya",
@@ -7836,27 +7849,29 @@
     "municipalitySlug": "shibuya",
     "itemSlug": "spring-mattress",
     "isCollectible": true,
-    "statusLabel": "粗大ごみ（30cm超・03-6834-4777予約）",
+    "statusLabel": "粗大ごみ（厚手・スプリング入り1,300円／薄手400円目安）",
     "officialSummary": "一辺30cmを超える寝具・家具は「粗大ごみ」（有料・事前申込制）。粗大ごみ受付センター（03-6834-4777）へ予約。",
     "exceptions": [
-      "月〜土（祝日含む）9:00〜17:00受付"
+      "手数料目安：スプリング入り等厚手ベッドマット1,300円／薄手・折りたたみ400円",
+      "自己搬入制度は基本なし（戸別収集・事前申込制）"
     ],
-    "lastCheckedAt": "2026-12-27",
+    "lastCheckedAt": "2026-12-31",
     "id": "shibuya-spring-mattress",
-    "officialNote": ""
+    "officialNote": "渋谷区粗大ごみ受付センター（03-6834-4777）へ事前申込。薄い・折りたためるマットレスは400円、スプリング入り等の厚手ベッドマットは1,300円目安です。"
   },
   {
     "municipalitySlug": "shibuya",
     "itemSlug": "small-appliances",
     "isCollectible": true,
-    "statusLabel": "30cm角未満は不燃／黄色いBOX／以上は粗大",
+    "statusLabel": "30cm角未満不燃・黄色いBOX／超は粗大（自己搬入不可）",
     "officialSummary": "概ね30cm角未満は「不燃ごみ」、携帯・デジカメ等は区施設等の黄色い回収BOX（13×28cm）へ。30cm角以上は粗大ごみ。",
     "exceptions": [
-      "電池・充電池は外す"
+      "30cm角未満：不燃ごみ、または黄色い小型家電回収ボックス（13×28cm）",
+      "30cm超：有料粗大ごみ（一般住民向けの自己搬入制度は原則なし）"
     ],
-    "lastCheckedAt": "2026-12-27",
+    "lastCheckedAt": "2026-12-31",
     "id": "shibuya-small-appliances",
-    "officialNote": ""
+    "officialNote": "30cm角未満は不燃ごみ、または黄色い小型家電回収ボックス（13×28cm）へ。30cm超は渋谷区粗大ごみ受付センター（03-6834-4777／LINE・ネット申込可）へ（自己搬入制度は基本なし）。"
   },
   {
     "municipalitySlug": "shibuya",
@@ -7876,40 +7891,44 @@
     "municipalitySlug": "shibuya",
     "itemSlug": "mobile-battery",
     "isCollectible": false,
-    "statusLabel": "集積所不可（絶縁してJBRC協力店・区回収へ）",
+    "statusLabel": "清掃事務所・本町リサイクルセンター等へ持込（膨張品も可）",
     "officialSummary": "モバイルバッテリー・小型充電式電池は集積所に出せません。電極にテープを貼って絶縁し、家電量販店等のJBRC協力店BOXまたは区回収へ。",
     "exceptions": [
-      "燃やす・不燃ごみへの混入厳禁"
+      "端子絶縁のうえ清掃事務所（本館1F・宇田川分室）・本町リサイクルセンター・各社会教育館へ持込可",
+      "破損・変形・膨張したモバイルバッテリーも上記区拠点窓口で回収対応",
+      "通常の可燃・不燃・黄色い小型家電回収BOXへの投入不可"
     ],
-    "lastCheckedAt": "2026-12-27",
+    "lastCheckedAt": "2026-12-31",
     "id": "shibuya-mobile-battery",
-    "officialNote": ""
+    "officialNote": "通常の収集・黄色い小型家電回収ボックスには入れられません。端子をテープ等で絶縁し、JBRC協力店または渋谷区清掃事務所・宇田川分室・本町リサイクルセンター・各社会教育館窓口へ持ち込んでください（破損・膨張品も対応）。"
   },
   {
     "municipalitySlug": "shibuya",
     "itemSlug": "bicycle",
     "isCollectible": true,
-    "statusLabel": "粗大ごみ（有料）／乗れる自転車は指定場所で無料引取あり",
+    "statusLabel": "粗大ごみ（16インチ未満400円・以上900円）／無料引取あり",
     "officialSummary": "「粗大ごみ」（03-6834-4777）で有料処分可能。さらに渋谷区では、まだ乗ることができる自転車に限り区内指定場所での無料引き取りも実施しています。",
     "exceptions": [
-      "防犯登録抹消手続きを推奨"
+      "粗大ごみ目安：16インチ未満400円／16インチ以上900円（ネット・LINE申込可）",
+      "乗れる自転車は区指定場所での無料引取事業あり（防犯登録抹消必須）"
     ],
-    "lastCheckedAt": "2026-12-27",
+    "lastCheckedAt": "2026-12-31",
     "id": "shibuya-bicycle",
-    "officialNote": ""
+    "officialNote": "粗大ごみ収集（16インチ未満400円・16インチ以上900円目安）のほか、乗れる状態の自転車は指定場所で無料引取（リユース）を行っています。防犯登録抹消が必要です。"
   },
   {
     "municipalitySlug": "shibuya",
     "itemSlug": "futon-carpet",
     "isCollectible": true,
-    "statusLabel": "粗大ごみ（30cm超・03-6834-4777予約）",
+    "statusLabel": "粗大ごみ（布団400円／03-6834-4777・LINE予約可）",
     "officialSummary": "一辺30cmを超える布団は「粗大ごみ」（有料）。渋谷区粗大ごみ受付センター（03-6834-4777）へ申し込んで処分します。",
     "exceptions": [
-      "月〜土（祝日含む）9:00〜17:00"
+      "布団手数料目安：400円（ネット・LINEから24時間申込可）",
+      "一般住民向けの自己搬入制度は基本なし（戸別収集のみ）"
     ],
-    "lastCheckedAt": "2026-12-27",
+    "lastCheckedAt": "2026-12-31",
     "id": "shibuya-futon-carpet",
-    "officialNote": ""
+    "officialNote": "渋谷区粗大ごみ受付センター（03-6834-4777／インターネット・LINE予約可）へ事前申込。自己搬入制度は基本的にないため戸別収集をご利用ください。"
   },
   {
     "municipalitySlug": "shibuya",
@@ -10974,14 +10993,15 @@
     "municipalitySlug": "koto",
     "itemSlug": "pc-small-appliances",
     "isCollectible": true,
-    "statusLabel": "回収BOX（15×25cm以下）／30cm未満不燃（PCは専門ルート）",
+    "statusLabel": "リネット連携（PC含む1箱無料）／15×25cm回収BOX可",
     "officialSummary": "投入口（15×25cm以下）に入る対象小型家電は区役所・出張所・図書館等の回収BOXへ。30cm未満は不燃、PCはメーカー・宅配へ。",
     "exceptions": [
-      "清掃リサイクル課：03-3647-9181"
+      "リネットジャパン連携：PC本体を含む1箱の宅配回収が無料（周辺機器・小型家電同梱可）",
+      "15×25cm以下の小型家電は区施設の回収BOX（無料）、30cm未満は燃やさないごみ"
     ],
-    "lastCheckedAt": "2026-12-27",
+    "lastCheckedAt": "2026-12-31",
     "id": "koto-pc-small-appliances",
-    "officialNote": ""
+    "officialNote": "江東区はリネットジャパンと連携しており、PC本体を含む段ボール1箱の宅配回収が無料です。15×25cm以下の小型家電は区施設の回収BOXへ出せます。"
   },
   {
     "municipalitySlug": "koto",
@@ -11030,27 +11050,29 @@
     "municipalitySlug": "koto",
     "itemSlug": "spring-mattress",
     "isCollectible": true,
-    "statusLabel": "粗大ごみ（30cm超・事前申込制）",
+    "statusLabel": "粗大ごみ（布団用マット400円／厚手は申込確認・持込不可）",
     "officialSummary": "おおむね一辺30cmを超える家具・寝具は「粗大ごみ」（有料・事前申込制）となります。",
     "exceptions": [
-      "ネット・電話で事前予約"
+      "布団用マットレス目安：400円（スプリング入り等は事前申込時に手数料確認）",
+      "一般粗大ごみの自己搬入（持ち込み）は受け付けていない"
     ],
-    "lastCheckedAt": "2026-12-27",
+    "lastCheckedAt": "2026-12-31",
     "id": "koto-spring-mattress",
-    "officialNote": ""
+    "officialNote": "布団用マットレスは400円（A券2枚）目安、スプリング入り等のベッドマットはサイズ・種類により手数料が異なります。自己搬入は不可のため戸別収集を事前申込してください。"
   },
   {
     "municipalitySlug": "koto",
     "itemSlug": "small-appliances",
     "isCollectible": true,
-    "statusLabel": "回収BOX（15×25cm以下）／30cm未満は不燃／超は粗大",
+    "statusLabel": "回収BOX(15×25cm)／30cm未満不燃／超は粗大(持込不可)",
     "officialSummary": "携帯・デジカメ・リモコン等（15×25cm以下）は区役所・出張所・図書館の回収BOXへ。30cm未満は不燃、30cm超は粗大ごみ。",
     "exceptions": [
-      "電池は外して分別"
+      "15×25cm以下：区施設の小型家電回収ボックス（無料）",
+      "30cm未満：燃やさないごみ／30cm超：有料粗大ごみ（自己搬入は原則不可）"
     ],
-    "lastCheckedAt": "2026-12-27",
+    "lastCheckedAt": "2026-12-31",
     "id": "koto-small-appliances",
-    "officialNote": ""
+    "officialNote": "区施設等の小型家電回収ボックス（15×25cm以下）が無料利用できます。30cm超は粗大ごみ受付センターへ事前申込が必要です（一般粗大ごみの自己搬入は原則不可）。"
   },
   {
     "municipalitySlug": "koto",
@@ -11069,40 +11091,43 @@
     "municipalitySlug": "koto",
     "itemSlug": "mobile-battery",
     "isCollectible": true,
-    "statusLabel": "端子絶縁し「燃やさないごみ」または区施設持込/拠点回収",
+    "statusLabel": "15×25cm回収BOX・清掃事務所持込（膨張品「膨張電池」表記）",
     "officialSummary": "電極をセロハンテープ等で絶縁して「燃やさないごみ」の日へ出すか、清掃事務所等への持込・拠点回収を利用。膨張品は単体袋で「膨張電池」明記。",
     "exceptions": [
-      "膨張品は単体で袋に入れ「膨張電池」と明記"
+      "15×25cm以下のモバイルバッテリーは区施設の小型家電回収BOXへ",
+      "膨張している場合は単体で袋に入れ「膨張電池」と表示するか清掃事務所・清掃リサイクル課へ持込"
     ],
-    "lastCheckedAt": "2026-12-27",
+    "lastCheckedAt": "2026-12-31",
     "id": "koto-mobile-battery",
-    "officialNote": ""
+    "officialNote": "火災事故防止のため通常の燃やす・燃やさないごみには出せません。小型家電回収BOX（15×25cm以下）を利用し、膨張品は単体で袋へ「膨張電池」と表示するか清掃事務所・清掃リサイクル課へ持ち込みます。"
   },
   {
     "municipalitySlug": "koto",
     "itemSlug": "bicycle",
     "isCollectible": true,
-    "statusLabel": "粗大ごみ（30cm超・事前申込制・有料）",
+    "statusLabel": "粗大ごみ（16インチ未満400円／以上900円・リユース持込事業あり）",
     "officialSummary": "おおむね一辺30cmを超えるため「粗大ごみ」となります。粗大ごみ受付へ申し込んで処分します。",
     "exceptions": [
-      "防犯登録抹消と電動バッテリー取り外しを推奨"
+      "手数料目安：16インチ未満400円／16インチ以上900円（電動車のバッテリーは外す）",
+      "一般粗大ごみの自己搬入は不可（例外としてリユース目的の自転車持ち込み事業あり）"
     ],
-    "lastCheckedAt": "2026-12-27",
+    "lastCheckedAt": "2026-12-31",
     "id": "koto-bicycle",
-    "officialNote": ""
+    "officialNote": "16インチ未満400円（A券2枚）、16インチ以上900円（B券3枚）。電動アシスト車のバッテリーはできる限り取り外してください。区のリユース自転車持ち込み事業（条件・要申込）が実施されることもあります。"
   },
   {
     "municipalitySlug": "koto",
     "itemSlug": "futon-carpet",
     "isCollectible": true,
-    "statusLabel": "粗大ごみ（規定サイズ超・事前申込制）",
+    "statusLabel": "粗大ごみ（布団400円／45L袋に入っても粗大・持込不可）",
     "officialSummary": "折りたたむ等しても規定サイズを超える布団は「粗大ごみ」（有料・事前申込制）となります。",
     "exceptions": [
-      "事前予約制"
+      "布団手数料目安：400円（A券200円×2枚）／45L袋に入っても粗大ごみ扱い",
+      "江東区では一般粗大ごみの自己搬入（持ち込み）は不可"
     ],
-    "lastCheckedAt": "2026-12-27",
+    "lastCheckedAt": "2026-12-31",
     "id": "koto-futon-carpet",
-    "officialNote": ""
+    "officialNote": "45Lの透明・半透明袋に入るサイズであっても布団は粗大ごみ（400円：A券2枚）となります。一般粗大ごみの自己搬入は不可のため戸別収集を申し込んでください。"
   },
   {
     "municipalitySlug": "koto",
