@@ -13,8 +13,8 @@
   },
   "kaitori": {
     "buttonLabel": "電話一本で無料査定・廃車手続き代行【カーネクスト】",
-    "url": "https://px.a8.net/svt/ejp?a8mat=4BJ0PI+BX9JXU+32YG+HV7V6",
-    "trackingPixelUrl": "https://www16.a8.net/0.gif?a8mat=4BJ0PI+BX9JXU+32YG+HV7V6",
+    "url": "https://px.a8.net/svt/ejp?a8mat=4BJ3UC+G3W7ZM+32YG+64JTE",
+    "trackingPixelUrl": "https://www18.a8.net/0.gif?a8mat=4BJ3UC+G3W7ZM+32YG+64JTE",
     "note": "古い車・不動車・車検切れの車をそのまま手放したい場合は、廃車手続きや引き取り費用がかからない無料査定で価値を確認するのも一つの方法です。"
   },
   "renet": {
@@ -75,5 +75,11 @@
     "url": "https://px.a8.net/svt/ejp?a8mat=4BJ3UC+GBMUUQ+5W1M+NTJWY",
     "trackingPixelUrl": "https://www11.a8.net/0.gif?a8mat=4BJ3UC+GBMUUQ+5W1M+NTJWY",
     "note": "小型家電やモバイルバッテリーの整理にあわせて、不要になったスマートフォン・タブレットがある場合は、データ初期化のうえ送料無料の宅配買取で査定を試すこともできます。"
+  },
+  "figure_kaitori": {
+    "buttonLabel": "WEB買取専門の宅配買取【フィギュア買取ネット】",
+    "url": "https://px.a8.net/svt/ejp?a8mat=4BJ3UC+G4HNLE+2P0S+BWVTE",
+    "trackingPixelUrl": "https://www11.a8.net/0.gif?a8mat=4BJ3UC+G4HNLE+2P0S+BWVTE",
+    "note": "部屋や押入れの整理で不要になったフィギュア・ホビー・関連グッズがある場合は、処分前にWEB専門の宅配買取で査定してみるのも一つの方法です。"
   }
 }

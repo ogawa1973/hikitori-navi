@@ -41,10 +41,11 @@ const relatedCityObjs = col.relatedCities.map(getMunicipalityBySlug).filter(Bool
 const ctaItem = relatedItemObjs.find((it) => it && affiliateLinks[it.monetizationType]?.url);
 const ctaConfig = ctaItem ? affiliateLinks[ctaItem.monetizationType] : undefined;
 const subCtaConfigs =
-  col.slug === 'piano-bike-appraisal-before-disposal' ||
-  col.slug === 'fireproof-safe-disposal-cost-guide' ||
   col.slug === 'sell-before-disposal-guide'
-    ? [affiliateLinks.jewelry_kaitori].filter(Boolean)
+    ? [affiliateLinks.jewelry_kaitori, affiliateLinks.figure_kaitori].filter(Boolean)
+    : col.slug === 'piano-bike-appraisal-before-disposal' ||
+        col.slug === 'fireproof-safe-disposal-cost-guide'
+      ? [affiliateLinks.jewelry_kaitori].filter(Boolean)
     : col.slug === 'pc-small-appliances-renet-guide'
       ? [affiliateLinks.smartphone_kaitori, affiliateLinks.game_kaitori].filter(Boolean)
       : col.slug === 'mobile-battery-disposal-tokyo-kanagawa'
