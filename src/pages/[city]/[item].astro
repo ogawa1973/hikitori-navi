@@ -65,6 +65,18 @@ const subCtaMap: Record<string, { title: string; key: string }> = {
     title: 'パソコン周辺と一緒に古いゲーム機・ソフトを処分したい場合',
     key: 'game_kaitori',
   },
+  'large-furniture': {
+    title: '引越し・部屋片付けで大量の不用品をまとめて比較したい場合',
+    key: 'poimitsu_ikkatu',
+  },
+  'spring-mattress': {
+    title: 'マットレス以外にも部屋ごとまとめて片付けたい場合',
+    key: 'poimitsu_ikkatu',
+  },
+  'futon-carpet': {
+    title: '大量の寝具・家具をまとめて片付け見積もりしたい場合',
+    key: 'poimitsu_ikkatu',
+  },
 };
 const subCtaMeta = subCtaMap[item.slug];
 const subCtaConfig = subCtaMeta ? affiliateLinks[subCtaMeta.key] : undefined;

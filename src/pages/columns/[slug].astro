@@ -47,11 +47,17 @@ const subCtaConfig =
     ? affiliateLinks.jewelry_kaitori
     : col.slug === 'pc-small-appliances-renet-guide'
       ? affiliateLinks.game_kaitori
-      : undefined;
+      : col.slug === 'fuyohin-vs-self-disposal' ||
+          col.slug === 'large-furniture-disposal-comparison'
+        ? affiliateLinks.poimitsu_ikkatu
+        : undefined;
 const subCtaHeading =
   col.slug === 'pc-small-appliances-renet-guide'
     ? '古いゲーム機・ソフトもまとめて整理したい場合の宅配買取'
-    : '片付け・整理で出たアクセサリー・貴金属の査定も確認';
+    : col.slug === 'fuyohin-vs-self-disposal' ||
+        col.slug === 'large-furniture-disposal-comparison'
+      ? '大量の不用品・片付けを複数社で相見積もりしたい場合'
+      : '片付け・整理で出たアクセサリー・貴金属の査定も確認';
 ---
 
 <BaseLayout
