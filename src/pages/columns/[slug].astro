@@ -51,7 +51,8 @@ const subCtaConfigs =
       : col.slug === 'mobile-battery-disposal-tokyo-kanagawa'
         ? [affiliateLinks.smartphone_kaitori].filter(Boolean)
         : col.slug === 'fuyohin-vs-self-disposal' ||
-            col.slug === 'large-furniture-disposal-comparison'
+            col.slug === 'large-furniture-disposal-comparison' ||
+            col.slug === 'moving-house-cleanup-disposal-priority'
           ? [affiliateLinks.poimitsu_ikkatu].filter(Boolean)
           : col.slug === 'self-dropoff-comparison-kanto-guide'
             ? [affiliateLinks.flets_hikari, affiliateLinks.au_hikari, affiliateLinks.softbank_hikari].filter(Boolean)
@@ -62,7 +63,8 @@ const subCtaHeading =
     : col.slug === 'mobile-battery-disposal-tokyo-kanagawa'
       ? '買い替えで不要になったスマホ・タブレットの宅配買取'
       : col.slug === 'fuyohin-vs-self-disposal' ||
-          col.slug === 'large-furniture-disposal-comparison'
+          col.slug === 'large-furniture-disposal-comparison' ||
+          col.slug === 'moving-house-cleanup-disposal-priority'
         ? '大量の不用品・片付けを複数社で相見積もりしたい場合'
         : col.slug === 'self-dropoff-comparison-kanto-guide'
           ? '引越し・住み替えの片付けとあわせてネット回線を見直す場合'
