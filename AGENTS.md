@@ -63,3 +63,4 @@ $env:ASTRO_TELEMETRY_DISABLED="1"; npm run build
 
 - 同じファイルを同時に編集しないでください。1タスクごとに作業担当ツールを分け、区切りごとに `git status` と `git commit` で状態を同期してください。
 - 大量のJSON（`municipality_item_rules.json` 等）を更新する際は、変更前後の件数・JSON構文エラーがないかをスクリプトおよび `npm run build` で検証してください。
+- 多数自治体をまとめて調査する場合は、5〜6自治体ずつのバッチに分割して並列リサーチ（読み取り・Web検索のみ）を行い、ファイル編集はメインエージェント側で一括統合してください（詳細は [SEO_GUIDELINES.md](./SEO_GUIDELINES.md) 参照）。
