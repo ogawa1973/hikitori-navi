@@ -66,10 +66,34 @@ const formspreeEndpoint = 'https://formspree.io/f/moewyjqa';
     </div>
   </article>
 
+  <section id="ad-inquiry" class="card" style="margin-top: 20px;">
+    <h2>広告掲載・地域提携・取材のご相談</h2>
+    <p style="margin-top: 0;">
+      関東1都6県（全316自治体）で「特殊ゴミの捨て方・持ち込み先・回収や買取ルート」を調べている引っ越し・片付け・買い替え検討層に向けて、地域密着の店舗・専門事業者様の情報掲載やバナー・PR枠のご相談を受け付けております。
+    </p>
+    <ul class="exception-list">
+      <li><strong>PR表記・リンク属性の徹底</strong>：有料掲載枠・PR記事には「PR」「広告」表記および <code>rel="nofollow sponsored"</code> を必ず付与します。</li>
+      <li><strong>法令・許可確認</strong>：家庭ごみの回収・運搬を扱う事業者様は、自治体の「一般廃棄物収集運搬業」許可（または古物商等の適法な買取体制）の確認を必須としています。</li>
+      <li><strong>UX優先の掲載位置</strong>：ファーストビューを覆う大型広告は扱わず、記事中盤〜末尾・一覧下部などの控えめな枠のみをご案内しています。</li>
+    </ul>
+    <p class="meta-note" style="margin-bottom: 0;">
+      ご希望の方は、上記フォームのお問い合わせ種別で「広告掲載・提携について」を選択のうえ、対象エリア・サービス内容をお送りください。
+    </p>
+  </section>
+
   <script define:vars={{ formspreeEndpoint }}>
     const form = document.getElementById('contact-form');
     const submitBtn = document.getElementById('contact-submit');
     const feedback = document.getElementById('contact-feedback');
+    const typeSelect = document.getElementById('contact-type');
+
+    if (
+      typeSelect instanceof HTMLSelectElement &&
+      (window.location.hash === '#ad-inquiry' ||
+        new URLSearchParams(window.location.search).get('type') === 'ad')
+    ) {
+      typeSelect.value = '広告掲載・提携について';
+    }
 
     form?.addEventListener('submit', async (e) => {
       e.preventDefault();
