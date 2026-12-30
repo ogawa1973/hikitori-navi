@@ -2344,16 +2344,15 @@
     "municipalitySlug": "yokohama",
     "itemSlug": "small-appliances",
     "isCollectible": true,
-    "statusLabel": "50cm未満は燃やす等／回収BOX可",
-    "officialSummary": "金属30cm未満は「小さな金属類」、木・プラ50cm未満は「燃やすごみ」等。回収BOX（30×15cm）も利用可。50cm以上は粗大ごみ。",
+    "statusLabel": "50cm未満は燃やす等／回収BOX（30cm未満）／以上は粗大",
+    "officialSummary": "一番長い辺が30cm未満（投入口30×15cm）の対象小型家電は区役所・イオン等の回収BOXへ。50cm未満の金属等以外は「燃やすごみ」等（品目分別確認）、以上は粗大ごみ。",
     "exceptions": [
-      "30cm×15cm以内の小型家電は区役所等の回収ボックスが無料",
-      "電子レンジなど大型（金属30cm以上等）は粗大ごみ（事前申込制）",
-      "内蔵電池が外せないものは他の燃やすごみと別袋で排出"
+      "市庁舎・各区総合庁舎・イオン・イトーヨーカドー・アピタ等に小型家電回収BOXあり（電池類外す）",
+      "粗大ごみ（金属製品30cm以上等）はストックヤード4か所への持込も収集と同額"
     ],
-    "lastCheckedAt": "2026-12-27",
+    "lastCheckedAt": "2026-12-31",
     "id": "yokohama-small-appliances",
-    "officialNote": ""
+    "officialNote": "横浜市では区総合庁舎や商業施設（イオン・イトーヨーカドー・アピタ等）に小型家電回収ボックス（30×15cm）が設置されています。電池類は外して投函してください。"
   },
   {
     "municipalitySlug": "kawasaki",
@@ -2374,16 +2373,15 @@
     "municipalitySlug": "sagamihara",
     "itemSlug": "small-appliances",
     "isCollectible": true,
-    "statusLabel": "30cm未満は回収BOX等／以上は粗大",
-    "officialSummary": "電気製品は一番長い辺が30cm以上は「粗大ごみ」。30cm未満の小型家電は回収ボックスや金物類等で出せます。",
+    "statusLabel": "回収BOX（黄色・30×15cm）／30cm以上の電気製品は粗大ごみ",
+    "officialSummary": "30cm未満（投入口30×15cm）の小型家電は市役所・区合同庁舎・イオン・ノジマ等市内約24か所の黄色い回収BOXへ（無料）。電気製品は30cm以上で粗大ごみ（直接持込可）。",
     "exceptions": [
-      "電気製品は30cm以上が粗大ごみ（一般製品は50cm以上）",
-      "使用済小型家電回収ボックスを公共施設等に設置",
-      "直接持ち込み（北部・南部粗大ごみ受入施設等）も可能"
+      "市内約24か所の黄色い小型家電回収ボックス（30×15cm・PC/電球/蛍光管除く）は無料",
+      "電気製品は30cm以上から粗大ごみ（戸別収集・自己搬入可）"
     ],
-    "lastCheckedAt": "2026-12-27",
+    "lastCheckedAt": "2026-12-31",
     "id": "sagamihara-small-appliances",
-    "officialNote": ""
+    "officialNote": "相模原市では市役所や区合同庁舎、イオン・ノジマ等の店舗に設置された黄色い小型家電回収ボックス（30×15cm）を無料で利用できます。"
   },
   {
     "municipalitySlug": "fujisawa",
@@ -2627,16 +2625,15 @@
     "municipalitySlug": "yokohama",
     "itemSlug": "batteries-spray-fluorescent",
     "isCollectible": true,
-    "statusLabel": "乾電池・スプレー(穴不要)／蛍光灯は不燃",
-    "officialSummary": "乾電池は「電池類」、スプレー缶は穴あけ不要で「スプレー缶」の透明袋、蛍光灯は包んで「燃えないごみ」へ。",
+    "statusLabel": "乾電池・蛍光灯は「燃えないごみ」／スプレー(穴不要)は「燃やす」同日別袋",
+    "officialSummary": "乾電池・充電式電池（絶縁）と蛍光灯・LED（包み＋品名表示）は週2回の「燃えないごみ」へ。スプレー缶は穴あけ不要で使い切り、プラキャップを外して「燃やすごみ」と同じ日に透明別袋で排出。",
     "exceptions": [
-      "スプレー缶は穴をあけずに使い切って透明袋で別出し",
-      "乾電池は端子を絶縁して透明袋へ",
-      "蛍光灯は50cm以上でも包んで品名表示すれば「燃えないごみ」で収集可"
+      "スプレー缶：穴あけ不要・使い切り、燃やすごみと同日に透明・半透明の別袋で排出",
+      "乾電池・充電式電池：端子絶縁＋別袋で「燃えないごみ」／蛍光灯：包み＋「蛍光灯」「電球」表示"
     ],
-    "lastCheckedAt": "2026-12-27",
+    "lastCheckedAt": "2026-12-31",
     "id": "yokohama-batteries-spray-fluorescent",
-    "officialNote": ""
+    "officialNote": "横浜市はスプレー缶の穴あけ不要で「燃やすごみ」と同じ日に透明・半透明の別袋で出せます。乾電池・蛍光灯は週2回の「燃えないごみ」です（膨張充電池は資源循環局事務所へ持込）。"
   },
   {
     "municipalitySlug": "kawasaki",
@@ -2657,16 +2654,15 @@
     "municipalitySlug": "sagamihara",
     "itemSlug": "batteries-spray-fluorescent",
     "isCollectible": true,
-    "statusLabel": "乾電池は有害ごみ／スプレー(穴不要)は缶類",
-    "officialSummary": "乾電池は透明袋で「有害ごみ」、スプレー缶は穴あけ不要で「資源（かん類）」と別袋・貼り紙で出せます。",
+    "statusLabel": "乾電池・蛍光管は「有害ごみ」等／スプレー缶(穴不要)は別袋「スプレー缶」貼付",
+    "officialSummary": "乾電池・水銀体温計・蛍光管（割れ品・LED・白熱灯は燃やすしかないごみ）は「ペットボトル・有害ごみ」等の日へ。スプレー缶は穴あけ不要で使い切り、他のかん類と別袋に「スプレー缶」と貼付。",
     "exceptions": [
-      "スプレー缶は穴あけ不要・使い切って「スプレー缶」と貼り紙してかん類の日へ",
-      "ボタン電池等は端子を絶縁して有害ごみへ",
-      "蛍光灯の扱いは市「シゲンジャーSearch」で最新区分を確認"
+      "スプレー缶：穴あけ不要・使い切り他のかん類と別袋に「スプレー缶」と書いた紙を貼る",
+      "蛍光管：箱・透明袋で排出（割れたもの・LED・白熱灯は「燃やすしかないごみ」）"
     ],
-    "lastCheckedAt": "2026-12-27",
+    "lastCheckedAt": "2026-12-31",
     "id": "sagamihara-batteries-spray-fluorescent",
-    "officialNote": ""
+    "officialNote": "相模原市ではスプレー缶の穴あけは不要ですが、他のかん類とは別の透明・半透明袋に入れ「スプレー缶」と書いた紙を貼って出します。割れた蛍光管やLEDは「燃やすしかないごみ」です。"
   },
   {
     "municipalitySlug": "fujisawa",
@@ -2938,15 +2934,15 @@
     "municipalitySlug": "sagamihara",
     "itemSlug": "mobile-battery",
     "isCollectible": true,
-    "statusLabel": "「有害ごみ」で収集可／膨張品は施設3拠点",
-    "officialSummary": "正常なものは端子を絶縁して週1回「ペットボトル・有害ごみ」の日へ。破損・膨張品はリサイクルスクエア等3施設へ持込。",
+    "statusLabel": "「有害ごみ」収集可／膨張品は施設3拠点（清掃工場等）へ持込",
+    "officialSummary": "モバイルバッテリー・小型充電式電池は「ペットボトル・有害ごみ」の日等に分別排出可（詳細は市案内確認）。膨張・変形品は収集に出さず、市内3か所の指定拠点施設へ持ち込み。",
     "exceptions": [
-      "破損・膨張バッテリーは橋本台・麻溝台リサイクルスクエア、津久井クリーンセンターへ直接持込",
-      "端子部分は必ず透明テープで絶縁する"
+      "通常の小型充電式電池は「有害ごみ」またはJBRC協力店BOXへ",
+      "膨張・破損品は収集車火災防止のため市内3拠点施設へ直接持ち込み"
     ],
-    "lastCheckedAt": "2026-12-27",
+    "lastCheckedAt": "2026-12-31",
     "id": "sagamihara-mobile-battery",
-    "officialNote": ""
+    "officialNote": "相模原市では通常のモバイルバッテリーは有害ごみ等で出せますが、膨張・変形したものは火災防止のため市内の指定拠点施設（3か所）へ持ち込む必要があります。"
   },
   {
     "municipalitySlug": "fujisawa",
@@ -3172,16 +3168,15 @@
     "municipalitySlug": "yokohama",
     "itemSlug": "bicycle",
     "isCollectible": true,
-    "statusLabel": "粗大ごみ（事前申込・有料）",
-    "officialSummary": "金属30cm以上の基準を超えるため「粗大ごみ」（有料・事前申込制）として収集または自己搬入で処分します。",
+    "statusLabel": "粗大ごみ（収集・自己搬入とも500円／電動バッテリー外す）",
+    "officialSummary": "横浜市粗大ごみ受付センター（0570-200-530／045-330-3953／ネット・LINE電子決済可）へ事前申込。大人用・子ども用・電動問わず500円（収集・ストックヤード持込同額・電動バッテリー外す）。",
     "exceptions": [
-      "粗大ごみ受付センター（ネット・電話）へ事前予約",
-      "電動アシスト自転車のバッテリーは取り外して電池類等へ",
-      "処分前に防犯登録の抹消手続きを推奨"
+      "手数料：500円（戸別収集・市内4か所ストックヤード持込とも同額）",
+      "電動自転車のバッテリーは必ず取り外す（防犯登録抹消推奨）"
     ],
-    "lastCheckedAt": "2026-12-27",
+    "lastCheckedAt": "2026-12-31",
     "id": "yokohama-bicycle",
-    "officialNote": ""
+    "officialNote": "横浜市の自転車手数料は車種・サイズを問わず一律500円（戸別収集・自己搬入とも同額）です。電動アシスト自転車は必ずバッテリーを取り外してください。"
   },
   {
     "municipalitySlug": "kawasaki",
@@ -3200,15 +3195,15 @@
     "municipalitySlug": "sagamihara",
     "itemSlug": "bicycle",
     "isCollectible": true,
-    "statusLabel": "粗大ごみ（戸別収集・直接持込可）",
-    "officialSummary": "50cm以上のため「粗大ごみ」扱い。事前申込の戸別収集（シール貼付）または市内3か所の受入施設へ直接持ち込めます。",
+    "statusLabel": "粗大ごみ（800円目安※2027年1月〜860円改定予定・直接持込可）",
+    "officialSummary": "相模原市粗大ごみ受付事務所（042-774-9933／ネット）へ事前申込。大人・子ども用とも800円目安（※2027年1月以降860円へ改定予定）。直接持ち込みも可。",
     "exceptions": [
-      "直接持ち込み（北部・南部粗大ごみ受入施設、津久井クリーンセンター）は予約不要",
-      "リユース拠点「ジモティースポット相模原」の活用も可"
+      "現行800円目安（※令和9年/2027年1月1日以降申込分より860円へ手数料改定予定）",
+      "ジモティースポット相模原等での無料リユースや清掃施設への直接持込も利用可"
     ],
-    "lastCheckedAt": "2026-12-27",
+    "lastCheckedAt": "2026-12-31",
     "id": "sagamihara-bicycle",
-    "officialNote": ""
+    "officialNote": "相模原市の自転車手数料は現行800円目安ですが、令和9年（2027年）1月1日以降の申込分から860円へ改定予定です。まだ乗れる場合はジモティースポット相模原等も案内されています。"
   },
   {
     "municipalitySlug": "fujisawa",
@@ -3426,14 +3421,15 @@
     "municipalitySlug": "yokohama",
     "itemSlug": "futon-carpet",
     "isCollectible": true,
-    "statusLabel": "粗大ごみ（事前申込・有料）",
-    "officialSummary": "サイズが大きいため「粗大ごみ」に該当します。粗大ごみ受付センターへ事前申込のうえ収集または自己搬入で処分します。",
+    "statusLabel": "粗大ごみ（2枚まで1組200円）※長辺50cm未満に折れば燃やすごみ可",
+    "officialSummary": "布団は2枚まで1組として粗大ごみ手数料200円（種類・大きさ不問）。なお、折りたたむなどして一番長い辺が50cm未満に小さくできる場合は「燃やすごみ」として出すことも可能です。",
     "exceptions": [
-      "シーツやカバー、きれいな毛布は古布等の資源回収を確認"
+      "粗大ごみ：掛け・敷き問わず2枚まで1組で200円（ネット申込・電子決済可）",
+      "一番長い辺が50cm未満にたためる場合は「燃やすごみ」で排出可"
     ],
-    "lastCheckedAt": "2026-12-27",
+    "lastCheckedAt": "2026-12-31",
     "id": "yokohama-futon-carpet",
-    "officialNote": ""
+    "officialNote": "横浜市の布団は粗大ごみなら2枚まで1組200円と割安で、さらに長辺50cm未満に折りたためる場合は通常の「燃やすごみ」でも出せます。"
   },
   {
     "municipalitySlug": "kawasaki",
@@ -3454,14 +3450,15 @@
     "municipalitySlug": "sagamihara",
     "itemSlug": "futon-carpet",
     "isCollectible": true,
-    "statusLabel": "粗大ごみ（羽毛布団含む・直接持込可）",
-    "officialSummary": "大きさや種類（羽毛布団等）にかかわらず「粗大ごみ」対象。戸別収集または市内3か所の受入施設へ直接持ち込めます。",
+    "statusLabel": "粗大ごみ（2枚まで1点400円※2027年1月〜430円改定予定・持込可）",
+    "officialSummary": "布団類（電気毛布含む）は2枚までで1点扱い・現行400円目安（※2027年1月以降430円へ改定予定）。戸別収集のほか清掃施設への直接持ち込みも可能です。",
     "exceptions": [
-      "ジモティースポット相模原等のリユース拠点も活用可能"
+      "2枚までで1点（現行400円目安／2027年1月以降430円へ改定予定）",
+      "直接持ち込み可（要事前確認）"
     ],
-    "lastCheckedAt": "2026-12-27",
+    "lastCheckedAt": "2026-12-31",
     "id": "sagamihara-futon-carpet",
-    "officialNote": ""
+    "officialNote": "相模原市の布団類は2枚まで1点で現行400円目安（令和9年/2027年1月1日以降申込分より430円へ改定予定）です。"
   },
   {
     "municipalitySlug": "fujisawa",
@@ -3675,14 +3672,15 @@
     "municipalitySlug": "yokohama",
     "itemSlug": "home-appliances-4",
     "isCollectible": false,
-    "statusLabel": "市で収集不可（家電リサイクル法）",
-    "officialSummary": "市では収集しません。購入・買替店舗への引き取り依頼、横浜家電リサイクル推進協議会等、または指定引取場所（都筑区・瀬谷区・鶴見区等）へ持込。",
+    "statusLabel": "市で収集不可（家電リサイクル法・横浜家電リサイクル推進協議会等）",
+    "officialSummary": "エアコン・テレビ・冷蔵庫・洗濯機は家電リサイクル法対象のため市収集不可。買い替え店・購入店への引取依頼、または横浜家電リサイクル推進協議会（0120-014-353等）や指定引取場所を利用。",
     "exceptions": [
-      "郵便局で家電リサイクル券を購入して指定引取場所へ自己搬入すれば運搬費不要"
+      "市内の指定引取場所へ自己搬入する場合は郵便局で家電リサイクル券を購入",
+      "収集・運搬を依頼する場合は購入店または横浜家電リサイクル推進協議会等の協力業者へ"
     ],
-    "lastCheckedAt": "2026-12-27",
+    "lastCheckedAt": "2026-12-31",
     "id": "yokohama-home-appliances-4",
-    "officialNote": ""
+    "officialNote": "横浜市の家電4品目は市では収集しないため、買い替え店舗・購入店、指定引取場所への自己搬入、または横浜家電リサイクル推進協議会等の案内ルートをご利用ください。"
   },
   {
     "municipalitySlug": "kawasaki",
@@ -3701,14 +3699,15 @@
     "municipalitySlug": "sagamihara",
     "itemSlug": "home-appliances-4",
     "isCollectible": false,
-    "statusLabel": "市で収集不可（家電リサイクル法）",
-    "officialSummary": "市では収集・処理できません。購入・買替店舗へ依頼するか、市の引き取り協力店、または指定引取場所（中央区上溝等）へ持ち込みます。",
+    "statusLabel": "市で収集不可（家電リサイクル法・販売店または指定引取場所へ）",
+    "officialSummary": "テレビ・エアコン・冷蔵庫・洗濯機は家電リサイクル法対象のため市収集不可。買い替え店・購入店への依頼、または郵便局でリサイクル券購入のうえ市内外の指定引取場所へ自己搬入。",
     "exceptions": [
-      "リサイクル料金＋収集運搬費（持込時はリサイクル料金のみ）"
+      "購入店・買い替え店が不明または遠方の場合は市の許可業者・指定引取場所案内を確認",
+      "ジモティースポット相模原等でまだ使える家電のリユースも推奨"
     ],
-    "lastCheckedAt": "2026-12-27",
+    "lastCheckedAt": "2026-12-31",
     "id": "sagamihara-home-appliances-4",
-    "officialNote": ""
+    "officialNote": "相模原市の家電4品目は市では収集しないため、販売店への引取依頼や指定引取場所への持ち込み（要リサイクル券）をご利用ください。"
   },
   {
     "municipalitySlug": "fujisawa",
@@ -11503,14 +11502,15 @@
     "municipalitySlug": "katsushika",
     "itemSlug": "pc-small-appliances",
     "isCollectible": true,
-    "statusLabel": "30cm以下は燃やさないごみ／区施設拠点回収可",
-    "officialSummary": "30cm以下の小型家電は「燃やさないごみ」または区施設等での拠点回収へ。PCはメーカー・宅配回収等をご利用ください。",
+    "statusLabel": "リネット連携（PC含む1箱無料）／30cm以下は燃やさないごみ・拠点回収",
+    "officialSummary": "パソコンは葛飾区連携のリネットジャパン宅配回収（PC含む1箱無料）またはメーカー回収へ。30cm以下の小型家電は「燃やさないごみ」や区施設の拠点回収BOXも利用可。",
     "exceptions": [
-      "葛飾区粗大ごみ受付センター：0570-099-799"
+      "リネットジャパン連携：PC本体を含む1箱（3辺140cm・20kg以内）の宅配回収が無料",
+      "30cm以下の小型家電は「燃やさないごみ」または区施設等の拠点回収ボックスへ"
     ],
-    "lastCheckedAt": "2026-12-27",
+    "lastCheckedAt": "2026-12-31",
     "id": "katsushika-pc-small-appliances",
-    "officialNote": ""
+    "officialNote": "葛飾区はリネットジャパンと連携しており、パソコン本体を含む1箱の宅配回収が無料です。周辺機器や小型家電も同梱できます。"
   },
   {
     "municipalitySlug": "katsushika",
@@ -11559,27 +11559,29 @@
     "municipalitySlug": "katsushika",
     "itemSlug": "spring-mattress",
     "isCollectible": true,
-    "statusLabel": "粗大ごみ（30cm超・0570-099-799予約）",
-    "officialSummary": "一辺30cmを超える家具・寝具は「粗大ごみ」。受付センター（0570-099-799／ネット）へ事前申込。",
+    "statusLabel": "粗大ごみ（収集1,300円／東水元・奥戸持込700円・ノンコイル持込無料）",
+    "officialSummary": "30cm超は「粗大ごみ」（0570-099-799／ネット）。スプリング入りベッドマットは収集1,300円→持込ステーション（東水元・奥戸等）へ事前予約持込で700円。ノンコイル（収集300円）は持込無料。",
     "exceptions": [
-      "有料粗大ごみ処理券を貼付"
+      "持込ステーション（東水元・奥戸等）への自己搬入で減額：300円品は無料／1,300円品は700円",
+      "持込は要事前予約・1世帯年度内30点まで"
     ],
-    "lastCheckedAt": "2026-12-27",
+    "lastCheckedAt": "2026-12-31",
     "id": "katsushika-spring-mattress",
-    "officialNote": ""
+    "officialNote": "葛飾区は東水元・奥戸などの持込ステーションへの自己搬入で手数料がおおむね半額（300円品目は無料）になります。ベッドマットは収集1,300円→持込700円、スプリングなしマットレスは収集300円→持込無料です。"
   },
   {
     "municipalitySlug": "katsushika",
     "itemSlug": "small-appliances",
     "isCollectible": true,
-    "statusLabel": "30cm以下は「燃やさないごみ」・拠点回収／超は粗大",
-    "officialSummary": "一辺30cm以下の小型家電は「燃やさないごみ」または区施設等の拠点回収へ。30cmを超えるものは「粗大ごみ」となります。",
+    "statusLabel": "30cm以下「燃やさないごみ」・拠点BOX／超は粗大(持込半額・300円品無料)",
+    "officialSummary": "30cm以下は「燃やさないごみ」または区施設の拠点回収BOXへ。30cm超は粗大ごみ（持込ステーションへの事前予約持込でおおむね半額・300円品目は無料）。",
     "exceptions": [
-      "葛飾区も30cm基準"
+      "リネットジャパン（PC同梱で1箱無料、または有料）での宅配回収も利用可",
+      "30cm超は持込ステーション（年度内30点まで）への持ち込みで減額"
     ],
-    "lastCheckedAt": "2026-12-27",
+    "lastCheckedAt": "2026-12-31",
     "id": "katsushika-small-appliances",
-    "officialNote": ""
+    "officialNote": "葛飾区では30cm以下の小型家電を「燃やさないごみ」や区施設の回収BOXに出せるほか、30cm超は持込ステーションへの自己搬入で手数料が半額程度になります。"
   },
   {
     "municipalitySlug": "katsushika",
@@ -11598,40 +11600,43 @@
     "municipalitySlug": "katsushika",
     "itemSlug": "mobile-battery",
     "isCollectible": true,
-    "statusLabel": "電器店回収または絶縁＋「電池」表記別袋で不燃ごみ可",
-    "officialSummary": "基本は電器店等の店頭回収を利用。リサイクルマークなしや膨張品は端子を養生テープ等で絶縁し、袋に「電池」「バッテリー」と記載して燃やさないごみへ。",
+    "statusLabel": "正常品はJBRC BOX・区施設BOX／膨張・不明品は「電池」表記で不燃ごみ",
+    "officialSummary": "破損・膨張がないJBRC対象品は端子絶縁しJBRC協力店または区役所等の回収BOXへ。膨張・破損品やマーク・メーカー不明品は透明・半透明袋に「電池」「バッテリー」と書き「燃やさないごみ」の日へ。",
     "exceptions": [
-      "必ず絶縁・明記して出す"
+      "正常品（JBRCマークあり）：端子絶縁し分解せずJBRC協力店BOXまたは区施設回収BOXへ",
+      "膨張・破損品・不明品：BOX不可。透明袋に「電池」等と明記し燃やさないごみの日へ（30cm超は粗大等）"
     ],
-    "lastCheckedAt": "2026-12-27",
+    "lastCheckedAt": "2026-12-31",
     "id": "katsushika-mobile-battery",
-    "officialNote": ""
+    "officialNote": "葛飾区では正常なモバイルバッテリーはJBRC協力店や区役所等の回収ボックスへ、膨張・破損品やメーカー不明品は透明・半透明袋に「電池」「バッテリー」と明記して燃やさないごみの日に出すルールです。"
   },
   {
     "municipalitySlug": "katsushika",
     "itemSlug": "bicycle",
     "isCollectible": true,
-    "statusLabel": "粗大ごみ（30cm超・0570-099-799予約）",
-    "officialSummary": "一辺30cmを超えるため「粗大ごみ」となります。粗大ごみ受付センター（0570-099-799／ネット）へ事前申込。",
+    "statusLabel": "粗大ごみ（収集900円目安／持込ステーション自己搬入で半額程度）",
+    "officialSummary": "葛飾区粗大ごみ受付センター（0570-099-799／ネット）へ事前申込。16インチ以上は900円目安（サイズにより確認）。東水元・奥戸等の持込ステーションへの直接持ち込みで半額程度に減額。",
     "exceptions": [
-      "防犯登録抹消と電動バッテリー取り外しを推奨"
+      "持込ステーション（東水元・奥戸等）への事前予約持込で手数料がおおむね半額（年度内30点まで）",
+      "電動自転車のバッテリー取り外しや防犯登録抹消は事前確認"
     ],
-    "lastCheckedAt": "2026-12-27",
+    "lastCheckedAt": "2026-12-31",
     "id": "katsushika-bicycle",
-    "officialNote": ""
+    "officialNote": "葛飾区の自転車（収集900円目安）は、持込ステーション（東水元・奥戸等）へ事前予約のうえ直接持ち込むと手数料がおおむね半額になります。"
   },
   {
     "municipalitySlug": "katsushika",
     "itemSlug": "futon-carpet",
     "isCollectible": true,
-    "statusLabel": "粗大ごみ（30cm超・0570-099-799予約）",
-    "officialSummary": "一辺30cmを超える布団は「粗大ごみ」となります。葛飾区粗大ごみ受付センターへ事前申込をして処分します。",
+    "statusLabel": "粗大ごみ（布団収集300円／持込ステーション自己搬入なら無料）",
+    "officialSummary": "布団（マットレス・毛布除く）は収集300円（B券1枚）ですが、東水元・奥戸等の持込ステーションへ事前予約のうえ直接持ち込むと「無料」（処理券不要・年度内30点まで）になります。",
     "exceptions": [
-      "インターネット受付も可能"
+      "収集手数料300円の品目（布団等）は持込ステーションへの直接持ち込みで無料",
+      "事前予約制（1世帯年度内30点まで）"
     ],
-    "lastCheckedAt": "2026-12-27",
+    "lastCheckedAt": "2026-12-31",
     "id": "katsushika-futon-carpet",
-    "officialNote": ""
+    "officialNote": "葛飾区では収集手数料300円の品目（布団など）を持込ステーションへ直接持ち込むと無料になります。"
   },
   {
     "municipalitySlug": "katsushika",
@@ -11935,14 +11940,15 @@
     "municipalitySlug": "hachioji",
     "itemSlug": "pc-small-appliances",
     "isCollectible": false,
-    "statusLabel": "パソコンは市収集不可（メーカー・宅配回収へ）",
-    "officialSummary": "家庭用パソコン（本体・ノート・液晶モニター）は資源有効利用促進法により八王子市の通常ごみでは収集できません。メーカー回収または国の認定宅配回収（リネットジャパン等）をご利用ください。",
+    "statusLabel": "リネット連携あり／市収集不可（メーカー・宅配回収へ）",
+    "officialSummary": "パソコンは市で収集しないため、八王子市連携のリネットジャパン宅配回収またはメーカー回収（パソコン3R推進協会）をご利用ください。",
     "exceptions": [
-      "小型家電回収ボックスに収まる端末は条件付きで投入可能な場合あり（データ消去必須）"
+      "リネットジャパンと連携協定締結（宅配回収、キャンペーン等により1箱無料等の条件あり）",
+      "小型家電は有害ごみ・不燃等や回収ルートも確認"
     ],
-    "lastCheckedAt": "2026-12-27",
+    "lastCheckedAt": "2026-12-31",
     "id": "hachioji-pc-small-appliances",
-    "officialNote": ""
+    "officialNote": "八王子市はリネットジャパンと連携協定を締結しており、自宅から宅配便でパソコン・小型家電を回収してもらえます。"
   },
   {
     "municipalitySlug": "hachioji",
@@ -11987,83 +11993,85 @@
     "municipalitySlug": "hachioji",
     "itemSlug": "spring-mattress",
     "isCollectible": true,
-    "statusLabel": "粗大ごみ収集可（スプリング有無で要確認）",
-    "officialSummary": "マットレスは八王子市の「粗大ごみ」（指定袋に入らないもの・5kg以上のもの（事前予約制・有料））の対象となる場合がありますが、スプリング入りは手数料が異なる／解体不可の場合があるため事前確認が必要です。",
+    "statusLabel": "粗大ごみ（収集予約・ネット決済可／持込10kg350円＋加算1,900円）",
+    "officialSummary": "八王子市粗大ごみコールセンター（0570-550-530／ネット電子決済可）へ事前予約。戸吹・館クリーンセンターへの直接持ち込み可（要予約・10kgにつき350円＋スプリングマットレス1枚1,900円加算）。",
     "exceptions": [
-      "買替時の家具店引取サービス（ニトリ等）も比較推奨"
+      "クリーンセンター（戸吹・館）持込：要予約・10kg350円＋スプリングマットレス1枚につき1,900円加算",
+      "ウレタン製等のノンコイル品は通常重量料金（10kg350円）または収集処理券（1P=100円）"
     ],
-    "lastCheckedAt": "2026-12-27",
+    "lastCheckedAt": "2026-12-31",
     "id": "hachioji-spring-mattress",
-    "officialNote": ""
+    "officialNote": "八王子市は戸吹・館クリーンセンターへの自己搬入（要予約・10kgあたり350円）が可能ですが、スプリングマットレスを持ち込む場合は重量料金に加えて1枚につき1,900円が加算されます。"
   },
   {
     "municipalitySlug": "hachioji",
     "itemSlug": "small-appliances",
     "isCollectible": true,
-    "statusLabel": "小型家電・不燃/回収BOXで処分可",
-    "officialSummary": "八王子市では、電池を外せば黄色指定袋（不燃ごみ）。電池が外せないものは「有害ごみ」（透明袋）へ。",
+    "statusLabel": "小型家電・不燃／電池内蔵品は「有害ごみ」可／超は粗大（持込可）",
+    "officialSummary": "40L指定袋に入る小型家電は不燃ごみ等へ（電池が外せないハンディファン等は本体ごと「有害ごみ」）。5kg以上・袋に入らないものは粗大ごみ（戸吹・館クリーンセンター持込10kg350円）。",
     "exceptions": [
-      "内蔵バッテリー（リチウムイオン電池等）は発火防止のため可能な限り取り外す",
-      "サイズ基準を超えるものは粗大ごみ扱い"
+      "電池が外せない小型家電（ハンディファン・電子たばこ等）は本体ごと「有害ごみ」で排出可",
+      "リネットジャパンの宅配回収も利用可能"
     ],
-    "lastCheckedAt": "2026-12-27",
+    "lastCheckedAt": "2026-12-31",
     "id": "hachioji-small-appliances",
-    "officialNote": ""
+    "officialNote": "八王子市では電池が取り外せない小型家電も本体ごと「有害ごみ」として出せます。大型の家電は戸吹・館クリーンセンターへの持ち込み（10kg350円・要予約）も可能です。"
   },
   {
     "municipalitySlug": "hachioji",
     "itemSlug": "batteries-spray-fluorescent",
     "isCollectible": true,
-    "statusLabel": "有害ごみ・資源等で別出し収集可",
-    "officialSummary": "八王子市では、乾電池（絶縁）・スプレー缶（穴あけ不要）・蛍光管は透明袋で「有害ごみ」へ。",
+    "statusLabel": "「有害ごみ」（透明袋・朝8:30までびん容器の横へ／コンテナ不可）",
+    "officialSummary": "乾電池・蛍光管・スプレー缶・ライター等は「有害ごみ」。透明・半透明の袋に入れ、収集日当日の朝8時30分までにびん容器の横へ出します（コンテナ投入不可）。",
     "exceptions": [
-      "乾電池はプラス・マイナス極をテープで絶縁推奨",
-      "スプレー缶は必ず中身を使い切る"
+      "透明・半透明袋に入れてびん容器の横へ（コンテナには入れない）",
+      "可燃・不燃ごみへの混入厳禁"
     ],
-    "lastCheckedAt": "2026-12-27",
+    "lastCheckedAt": "2026-12-31",
     "id": "hachioji-batteries-spray-fluorescent",
-    "officialNote": ""
+    "officialNote": "八王子市では乾電池・蛍光管・スプレー缶・ライター・モバイルバッテリーをまとめて「有害ごみ」として、透明・半透明袋でびん容器の横に排出します。"
   },
   {
     "municipalitySlug": "hachioji",
     "itemSlug": "mobile-battery",
     "isCollectible": true,
-    "statusLabel": "有害ごみ・拠点BOX等で回収可",
-    "officialSummary": "八王子市では、「有害ごみ」として透明袋で集積所出し可（JBRC協力店も利用可）。不燃袋への混入厳禁。",
+    "statusLabel": "JBRC協力店BOXまたは絶縁し透明袋で「有害ごみ」（膨張品も絶縁し有害ごみ）",
+    "officialSummary": "モバイルバッテリー・小型充電式電池はJBRC協力店BOXへ。出せない場合や膨張・破損・変形品は回収BOXに入れず、必ず端子をビニールテープ等で絶縁して透明袋で「有害ごみ」の日へ。",
     "exceptions": [
-      "他の可燃・不燃ごみ袋に混ぜると収集車火災の原因になるため厳禁",
-      "膨張・破損した電池は役場窓口へ事前相談"
+      "JBRC協力店BOX、または端子絶縁＋透明・半透明袋で「有害ごみ」（朝8:30までびん容器の横）",
+      "膨張・破損・変形品はBOXに入れず、必ず端子を絶縁して「有害ごみ」の日へ"
     ],
-    "lastCheckedAt": "2026-12-27",
+    "lastCheckedAt": "2026-12-31",
     "id": "hachioji-mobile-battery",
-    "officialNote": ""
+    "officialNote": "八王子市ではモバイルバッテリー（膨張・破損品含む）を端子絶縁のうえ透明・半透明袋に入れて「有害ごみ」の日に出せます（電池が外せない小型家電も本体ごと有害ごみ可）。"
   },
   {
     "municipalitySlug": "hachioji",
     "itemSlug": "bicycle",
     "isCollectible": true,
-    "statusLabel": "粗大ごみで処分可（事前手続き要）",
-    "officialSummary": "八王子市では、粗大ごみ（事前予約制・有料）。防犯登録の抹消、電動自転車はバッテリーを外して「有害ごみ」へ。状態が良いものは自転車買取店やリユースも検討できます。",
+    "statusLabel": "粗大ごみ（18インチ以下300円／19インチ以上500円／持込10kg350円）",
+    "officialSummary": "八王子市粗大ごみコールセンター（0570-550-530／ネット電子決済可）へ事前予約。収集は18インチ以下300円・19インチ以上500円目安。戸吹・館クリーンセンター持込は10kgにつき350円（要予約）。",
     "exceptions": [
-      "引き渡し前に防犯登録の抹消手続きが必要",
-      "電動アシスト自転車のバッテリーは取り外して別処分"
+      "戸別収集：18インチ以下300円（3P）／19インチ以上500円（5P）",
+      "クリーンセンター持込（要予約・処理券不要）：総重量10kgにつき350円"
     ],
-    "lastCheckedAt": "2026-12-27",
+    "lastCheckedAt": "2026-12-31",
     "id": "hachioji-bicycle",
-    "officialNote": ""
+    "officialNote": "八王子市の自転車は収集なら300〜500円（1ポイント＝100円）、戸吹・館クリーンセンターへの自己搬入なら10kgあたり350円（要予約）で処分できます。"
   },
   {
     "municipalitySlug": "hachioji",
     "itemSlug": "futon-carpet",
     "isCollectible": true,
-    "statusLabel": "粗大ごみ等で処分可",
-    "officialSummary": "八王子市では、粗大ごみ（事前予約・有料）。ただし5kg未満で青色可燃指定袋に入って口が結べれば可燃ごみ可。",
+    "statusLabel": "粗大ごみ（布団1枚200円／持込10kg350円）",
+    "officialSummary": "布団は戸別収集で1枚200円（2ポイント）目安。戸吹・館クリーンセンターへの直接持ち込み（要予約）では総重量10kgにつき350円で処分可能です。",
     "exceptions": [
-      "濡れると重くなり収集不可となる場合があるため晴天時・ひも縛りで排出"
+      "戸別収集：布団1枚200円（ネット申込時はオンライン決済も可）",
+      "クリーンセンター持込（要予約）：10kgにつき350円"
     ],
-    "lastCheckedAt": "2026-12-27",
+    "lastCheckedAt": "2026-12-31",
     "id": "hachioji-futon-carpet",
-    "officialNote": ""
+    "officialNote": "八王子市の布団は戸別収集1枚200円（2ポイント）目安、または戸吹・館クリーンセンターへの自己搬入（10kgあたり350円・要予約）で処分できます。"
   },
   {
     "municipalitySlug": "hachioji",
@@ -13646,14 +13654,15 @@
     "municipalitySlug": "machida",
     "itemSlug": "pc-small-appliances",
     "isCollectible": false,
-    "statusLabel": "パソコンは市収集不可（メーカー・宅配回収へ）",
-    "officialSummary": "家庭用パソコン（本体・ノート・液晶モニター）は資源有効利用促進法により町田市の通常ごみでは収集できません。メーカー回収または国の認定宅配回収（リネットジャパン等）をご利用ください。",
+    "statusLabel": "リネット連携あり／市収集不可（メーカー・宅配回収へ）",
+    "officialSummary": "パソコンは市で収集しないため、町田市連携のリネットジャパン宅配回収またはメーカー回収をご利用ください。小型家電は回収BOXやバイオエネルギーセンター持込等も確認。",
     "exceptions": [
-      "小型家電回収ボックスに収まる端末は条件付きで投入可能な場合あり（データ消去必須）"
+      "リネットジャパンの宅配回収（PC・小型家電）を利用可能",
+      "自己搬入先：町田市バイオエネルギーセンター（要予約・10kg250円・現金のみ）"
     ],
-    "lastCheckedAt": "2026-12-27",
+    "lastCheckedAt": "2026-12-31",
     "id": "machida-pc-small-appliances",
-    "officialNote": ""
+    "officialNote": "町田市ではパソコン本体は市収集対象外のため、リネットジャパン等の宅配回収またはメーカー回収をご利用ください。"
   },
   {
     "municipalitySlug": "machida",
@@ -13698,28 +13707,29 @@
     "municipalitySlug": "machida",
     "itemSlug": "spring-mattress",
     "isCollectible": true,
-    "statusLabel": "粗大ごみ収集可（スプリング有無で要確認）",
-    "officialSummary": "マットレスは町田市の「粗大ごみ」（一辺30cmを超えるもの（事前予約制・有料））の対象となる場合がありますが、スプリング入りは手数料が異なる／解体不可の場合があるため事前確認が必要です。",
+    "statusLabel": "粗大ごみ（ノンコイル400円／スプリング800〜1,200円／持込10kg250円）",
+    "officialSummary": "まちだエコライフ推進公社（042-797-1651／ネット）へ事前予約。収集はスプリングなし400円、あり（シングル等800円・ダブル1,200円）目安。バイオエネルギーセンター持込は10kg250円（要予約）。",
     "exceptions": [
-      "買替時の家具店引取サービス（ニトリ等）も比較推奨"
+      "戸別収集：スプリングなし400円／シングル・セミダブル800円／ダブル1,200円目安（※2027年1月以降一部改定あり要確認）",
+      "バイオエネルギーセンター自己搬入（要予約・月〜土）：10kgあたり250円（現金のみ）"
     ],
-    "lastCheckedAt": "2026-12-27",
+    "lastCheckedAt": "2026-12-31",
     "id": "machida-spring-mattress",
-    "officialNote": ""
+    "officialNote": "町田市は町田市バイオエネルギーセンターへの自己搬入（要予約・10kgあたり250円・現金のみ）が可能です。なお2027年1月以降一部品目で手数料改定があるため申込時にご確認ください。"
   },
   {
     "municipalitySlug": "machida",
     "itemSlug": "small-appliances",
     "isCollectible": true,
-    "statusLabel": "小型家電・不燃/回収BOXで処分可",
-    "officialSummary": "町田市では、30×30×15cm（10kg以下）の小型家電回収BOXまたはリサイクル広場へ。",
+    "statusLabel": "40L袋は燃やせない等／回収BOX／超は粗大（持込10kg250円）",
+    "officialSummary": "40L指定袋に入る（10kg以下）小型家電は通常分別や小型家電回収BOXへ。入らないものや10kg超は粗大ごみ（収集400円〜またはバイオエネルギーセンター持込10kg250円）。",
     "exceptions": [
-      "内蔵バッテリー（リチウムイオン電池等）は発火防止のため可能な限り取り外す",
-      "サイズ基準を超えるものは粗大ごみ扱い"
+      "バイオエネルギーセンターへの自己搬入（要予約・月〜土 8:30〜11:30/13:00〜16:00）：10kg250円",
+      "リネットジャパンの宅配回収も利用可能"
     ],
-    "lastCheckedAt": "2026-12-27",
+    "lastCheckedAt": "2026-12-31",
     "id": "machida-small-appliances",
-    "officialNote": ""
+    "officialNote": "町田市では40L指定袋に入り10kg以下なら通常収集、超える場合は粗大ごみ収集または町田市バイオエネルギーセンターへの自己搬入（10kg250円・現金のみ）を利用できます。"
   },
   {
     "municipalitySlug": "machida",
@@ -13739,42 +13749,43 @@
     "municipalitySlug": "machida",
     "itemSlug": "mobile-battery",
     "isCollectible": true,
-    "statusLabel": "有害ごみ・拠点BOX等で回収可",
-    "officialSummary": "町田市では、JBRC協力店BOXまたは公共施設窓口等へ（小型家電回収BOXへの投入は火災原因のため厳禁）。",
+    "statusLabel": "絶縁し月1回「有害ごみ（電池）」専用かごへ／JBRC協力店BOX",
+    "officialSummary": "モバイルバッテリーは電極をビニールテープでしっかり絶縁し、月1回の「有害ごみ（電池）」の日に集積所の専用かご・容器へ。JBRC協力店BOXも可（※ポータブル電源は対象外）。",
     "exceptions": [
-      "他の可燃・不燃ごみ袋に混ぜると収集車火災の原因になるため厳禁",
-      "膨張・破損した電池は役場窓口へ事前相談"
+      "電極をビニールテープで絶縁し月1回「有害ごみ（電池）」専用かご・容器へ",
+      "ポータブル電源・バッテリーは対象外（小型家電回収BOXサイズまたはリサイクル広場持込等を要確認）"
     ],
-    "lastCheckedAt": "2026-12-27",
+    "lastCheckedAt": "2026-12-31",
     "id": "machida-mobile-battery",
-    "officialNote": ""
+    "officialNote": "町田市ではモバイルバッテリーを端子絶縁のうえ月1回の「有害ごみ（電池）」専用かごに出せます。ポータブル電源は対象外のため別途案内をご確認ください。"
   },
   {
     "municipalitySlug": "machida",
     "itemSlug": "bicycle",
     "isCollectible": true,
-    "statusLabel": "粗大ごみで処分可（事前手続き要）",
-    "officialSummary": "町田市では、粗大ごみ（事前予約制・有料）。状態が良いものは自転車買取店やリユースも検討できます。",
+    "statusLabel": "粗大ごみ（24インチ未満400円／以上800円／持込10kg250円）",
+    "officialSummary": "まちだエコライフ推進公社（042-797-1651／ネット）へ事前予約。24インチ未満・折りたたみ400円、24インチ以上・電動本体800円目安（バッテリーは外し絶縁して有害ごみ）。持込は10kg250円。",
     "exceptions": [
-      "引き渡し前に防犯登録の抹消手続きが必要",
-      "電動アシスト自転車のバッテリーは取り外して別処分"
+      "戸別収集：24インチ未満・折りたたみ400円／24インチ以上・電動本体800円目安",
+      "電動自転車のバッテリーは外して絶縁し「有害ごみ」へ／バイオエネルギーセンター持込は10kg250円"
     ],
-    "lastCheckedAt": "2026-12-27",
+    "lastCheckedAt": "2026-12-31",
     "id": "machida-bicycle",
-    "officialNote": ""
+    "officialNote": "町田市の自転車は24インチ未満400円・以上800円目安（電動自転車のバッテリーは外して絶縁し有害ごみ）です。バイオエネルギーセンターへの自己搬入（10kg250円）も選べます。"
   },
   {
     "municipalitySlug": "machida",
     "itemSlug": "futon-carpet",
     "isCollectible": true,
-    "statusLabel": "粗大ごみ等で処分可",
-    "officialSummary": "町田市では、30cm超は粗大ごみ。ただし40Lの市指定可燃袋に入って口が結べれば「燃やせるごみ」可。",
+    "statusLabel": "粗大ごみ（3枚まで400円／持込10kg250円）※60cm以下切断可",
+    "officialSummary": "布団は3枚ごとに400円目安（羽毛ふとん除く布団類は60cm以下に切って指定袋に入れれば「燃やせるごみ」可・原則1日10枚まで）。羽毛ふとんは切らずに粗大ごみまたは持込（10kg250円）へ。",
     "exceptions": [
-      "濡れると重くなり収集不可となる場合があるため晴天時・ひも縛りで排出"
+      "戸別収集：3枚ごとに400円目安／バイオエネルギーセンター持込：10kg250円",
+      "羽毛ふとん以外は60cm以下に切断＋指定袋で燃やせるごみ可（羽毛は飛散防止のため切断不可）"
     ],
-    "lastCheckedAt": "2026-12-27",
+    "lastCheckedAt": "2026-12-31",
     "id": "machida-futon-carpet",
-    "officialNote": ""
+    "officialNote": "町田市では羽毛ふとん以外の布団を60cm以下に切って指定袋に入れれば「燃やせるごみ」として出せます（原則1日10枚まで）。切らずに出す場合は粗大ごみ（3枚400円目安）または持込（10kg250円）を利用してください。"
   },
   {
     "municipalitySlug": "machida",
