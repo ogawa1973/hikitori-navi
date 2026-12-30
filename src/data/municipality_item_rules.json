@@ -8205,14 +8205,15 @@
     "municipalitySlug": "suginami",
     "itemSlug": "pc-small-appliances",
     "isCollectible": true,
-    "statusLabel": "30cm未満不燃／対象15品目拠点回収あり",
+    "statusLabel": "リネット連携（PC含む1箱無料）／15品目拠点回収あり",
     "officialSummary": "対象15品目は区立施設等の拠点回収へ。30cm未満は「不燃ごみ」、30cm超は粗大ごみ。PCはメーカー・宅配回収へ。",
     "exceptions": [
-      "杉並区粗大ごみ受付センター：03-5296-5300"
+      "リネットジャパン連携：PC本体を含む1箱（140cm・20kg以内）の宅配回収が無料",
+      "対象15品目（30cm未満）は区役所・清掃事務所・地域区民センター等で拠点回収"
     ],
-    "lastCheckedAt": "2026-12-27",
+    "lastCheckedAt": "2026-12-31",
     "id": "suginami-pc-small-appliances",
-    "officialNote": ""
+    "officialNote": "杉並区はリネットジャパンと連携しており、PC本体を含む段ボール1箱（3辺140cm・20kg以内）の佐川急便宅配回収が無料です。対象15品目の区施設回収BOXも利用できます。"
   },
   {
     "municipalitySlug": "suginami",
@@ -8261,27 +8262,29 @@
     "municipalitySlug": "suginami",
     "itemSlug": "spring-mattress",
     "isCollectible": true,
-    "statusLabel": "粗大ごみ（30cm超・03-5296-5300予約）",
+    "statusLabel": "粗大ごみ（収集1,300〜2,300円／堀ノ内持込一律400円）",
     "officialSummary": "最大辺おおむね30cmを超えるものは「粗大ごみ」（有料・事前申込制）。ネット・電話・LINE等で予約。",
     "exceptions": [
-      "月〜土 8:00〜19:00受付"
+      "収集目安：シングル・セミダブル1,300円／ダブル・クイーン・キング2,300円",
+      "堀ノ内中継所への日曜自己搬入（電話/FAX予約）なら1点一律400円（処理券事前貼付）"
     ],
-    "lastCheckedAt": "2026-12-27",
+    "lastCheckedAt": "2026-12-31",
     "id": "suginami-spring-mattress",
-    "officialNote": ""
+    "officialNote": "シングル・セミダブル1,300円、ダブル以上2,300円目安。堀ノ内中継所への日曜自己搬入（電話/FAX予約のみ・1回5点まで）なら一律400円/点で処分可能です。"
   },
   {
     "municipalitySlug": "suginami",
     "itemSlug": "small-appliances",
     "isCollectible": true,
-    "statusLabel": "30cm未満は不燃／拠点回収（15品目）／30cm超は粗大",
+    "statusLabel": "30cm未満不燃・15品目拠点回収／超は粗大（堀ノ内持込400円）",
     "officialSummary": "対象15品目は区立施設等の拠点回収、30cm未満は「不燃ごみ」、30cm超は「粗大ごみ」となります。",
     "exceptions": [
-      "杉並区も30cm基準"
+      "30cm未満：不燃ごみ、または区施設の拠点回収（対象15品目・無料）",
+      "30cm超：粗大ごみ（堀ノ内中継所への日曜持込は電話/FAX予約で一律400円・5点まで）"
     ],
-    "lastCheckedAt": "2026-12-27",
+    "lastCheckedAt": "2026-12-31",
     "id": "suginami-small-appliances",
-    "officialNote": ""
+    "officialNote": "区役所・清掃事務所・地域区民センター等の回収BOX（15品目・30cm未満）で無料回収。30cm超は粗大ごみ（堀ノ内中継所への日曜持込は電話/FAX予約で一律400円/点・1回5点まで）。"
   },
   {
     "municipalitySlug": "suginami",
@@ -8313,27 +8316,29 @@
     "municipalitySlug": "suginami",
     "itemSlug": "bicycle",
     "isCollectible": true,
-    "statusLabel": "粗大ごみ（03-5296-5300・LINE/ネット予約可）",
+    "statusLabel": "粗大ごみ（400〜1,300円／堀ノ内持込一律400円）",
     "officialSummary": "最大辺30cmを超えるため「粗大ごみ」（有料）。電動アシスト自転車はバッテリーを外すか電動専用区分で申込。",
     "exceptions": [
-      "防犯登録抹消手続きを推奨"
+      "収集目安：16インチ以下400円／16インチ超900円／電動アシスト1,300円",
+      "堀ノ内中継所への日曜持込（電話/FAX予約）は一律400円／バッテリー取り外し必須"
     ],
-    "lastCheckedAt": "2026-12-27",
+    "lastCheckedAt": "2026-12-31",
     "id": "suginami-bicycle",
-    "officialNote": ""
+    "officialNote": "収集は16インチ以下400円・16インチ超900円・電動アシスト1,300円目安（ネット申込で電子決済可）。堀ノ内中継所への日曜持ち込み（電話/FAX予約）なら一律400円。電池・バッテリーは外してください。"
   },
   {
     "municipalitySlug": "suginami",
     "itemSlug": "futon-carpet",
     "isCollectible": true,
-    "statusLabel": "粗大ごみ（30cm超・03-5296-5300予約）",
+    "statusLabel": "粗大ごみ（布団収集400円／堀ノ内中継所日曜持込一律400円）",
     "officialSummary": "羽毛布団・敷布団などの寝具類は「粗大ごみ」となります。粗大ごみ受付センターへ申し込んで処分します。",
     "exceptions": [
-      "LINE・インターネット受付あり"
+      "収集手数料目安：布団1枚400円（ネット申込はPayPay・クレカ等の電子決済可）",
+      "堀ノ内中継所（日曜）持ち込みは電話/FAX予約制・一律400円/点・5点まで（処理券事前貼付）"
     ],
-    "lastCheckedAt": "2026-12-27",
+    "lastCheckedAt": "2026-12-31",
     "id": "suginami-futon-carpet",
-    "officialNote": ""
+    "officialNote": "杉並区粗大ごみ受付センター（03-5296-5300／ネット・LINE等電子決済対応）へ申込。堀ノ内中継所（日曜9〜16時）への持ち込みは電話・FAX予約制で一律400円/点（1回5点まで、現金不可）。"
   },
   {
     "municipalitySlug": "suginami",
@@ -11181,14 +11186,15 @@
     "municipalitySlug": "adachi",
     "itemSlug": "pc-small-appliances",
     "isCollectible": true,
-    "statusLabel": "30cm以下小型家電は不燃／30cm超は粗大（PCは専門ルート）",
+    "statusLabel": "PCはリネット1箱無料／30cm以下小型家電は不燃",
     "officialSummary": "炊飯器・アイロン・ドライヤー・電話機等は「不燃ごみ」、30cm超は粗大ごみ。PCはメーカー・宅配回収等をご利用ください。",
     "exceptions": [
-      "リネットジャパン等の宅配回収も活用可"
+      "リネットジャパン連携：PC本体を含む1箱の宅配回収が無料（CRTモニター除く）",
+      "30cm以下は不燃ごみ、30cm超（PC除く）は粗大ごみ（指定場所持込は無料）"
     ],
-    "lastCheckedAt": "2026-12-27",
+    "lastCheckedAt": "2026-12-31",
     "id": "adachi-pc-small-appliances",
-    "officialNote": ""
+    "officialNote": "足立区はリネットジャパンと連携しており、PC本体を含む段ボール1箱（小型家電同梱可）の佐川急便による宅配回収が無料です（ブラウン管モニター除く）。"
   },
   {
     "municipalitySlug": "adachi",
@@ -11237,27 +11243,29 @@
     "municipalitySlug": "adachi",
     "itemSlug": "spring-mattress",
     "isCollectible": true,
-    "statusLabel": "粗大ごみ（30cm超・事前申込制）",
+    "statusLabel": "粗大ごみ（収集800〜1,200円目安／指定場所持込は無料）",
     "officialSummary": "おおむね一辺30cmを超える家具・寝具は「粗大ごみ」（有料・事前申込制）となります。",
     "exceptions": [
-      "ネット・電話で事前予約"
+      "戸別収集目安：800円〜1,200円（材質・サイズにより異なる）",
+      "事前予約のうえ区の指定場所へ自己搬入する場合は無料"
     ],
-    "lastCheckedAt": "2026-12-27",
+    "lastCheckedAt": "2026-12-31",
     "id": "adachi-spring-mattress",
-    "officialNote": ""
+    "officialNote": "材質やサイズにより手数料が異なります（6畳未満800円・6畳以上1,200円目安）。事前予約のうえ指定場所へ持ち込む場合は無料になります。"
   },
   {
     "municipalitySlug": "adachi",
     "itemSlug": "small-appliances",
     "isCollectible": true,
-    "statusLabel": "30cm以下は「燃やさないごみ」／30cm超は粗大ごみ",
+    "statusLabel": "30cm以下は不燃／30cm超は粗大（指定場所持込は無料）",
     "officialSummary": "炊飯器・アイロン・ドライヤー・電話機などは「燃やさないごみ」、一辺30cmを超える大型品は「粗大ごみ」となります。",
     "exceptions": [
-      "充電式電池は外してJBRC協力店等へ"
+      "一辺30cm以下は「燃やさないごみ」",
+      "30cm超は粗大ごみ（戸別収集は有料／事前予約の指定場所持ち込みは無料）"
     ],
-    "lastCheckedAt": "2026-12-27",
+    "lastCheckedAt": "2026-12-31",
     "id": "adachi-small-appliances",
-    "officialNote": ""
+    "officialNote": "30cmを超える家電は粗大ごみ（事前予約制）ですが、区の指定場所へ事前予約のうえ自己搬入する場合は手数料無料になります。"
   },
   {
     "municipalitySlug": "adachi",
@@ -11276,40 +11284,43 @@
     "municipalitySlug": "adachi",
     "itemSlug": "mobile-battery",
     "isCollectible": false,
-    "statusLabel": "ごみ収集不可（JBRC協力店BOXまたは区回収ルートへ）",
+    "statusLabel": "ごみ収集絶対不可（区内JBRC協力店約17か所・区回収拠点へ）",
     "officialSummary": "モバイルバッテリーや充電式電池は通常ごみ収集に出せません。JBRC回収協力店の「リサイクルボックス」等をご利用ください。",
     "exceptions": [
-      "端子を絶縁して持ち込む"
+      "燃やすごみ・不燃ごみ・プラスチックごみへの排出厳禁",
+      "取り外せる電池はJBRC回収協力店（区内家電量販店等約17か所）や区回収拠点へ"
     ],
-    "lastCheckedAt": "2026-12-27",
+    "lastCheckedAt": "2026-12-31",
     "id": "adachi-mobile-battery",
-    "officialNote": ""
+    "officialNote": "収集車・処理施設での火災原因となるため燃やす・不燃・プラスチックごみには絶対に出せません。端子を絶縁し、区内JBRC協力店（約17か所）や区の案内する回収拠点へ出してください。"
   },
   {
     "municipalitySlug": "adachi",
     "itemSlug": "bicycle",
     "isCollectible": true,
-    "statusLabel": "粗大ごみ（電動除く）／不用自転車の無料引取り施設あり",
+    "statusLabel": "移送所・自転車駐車場で無料引取り可／粗大持込も無料",
     "officialSummary": "通常の自転車は「粗大ごみ」（有料）。また足立区では不用自転車の無料引取りを行っている施設もあります。",
     "exceptions": [
-      "電動アシスト自転車や防犯登録抹消は区自転車係・受付へ確認"
+      "移送所（竹の塚・中央本町）・各自転車駐車場で不用自転車を無料引取り（防犯登録できる車体）",
+      "粗大ごみの事前予約持込も無料（防犯登録抹消が必要）"
     ],
-    "lastCheckedAt": "2026-12-27",
+    "lastCheckedAt": "2026-12-31",
     "id": "adachi-bicycle",
-    "officialNote": ""
+    "officialNote": "防犯登録ができる自転車は、竹の塚移送所・中央本町移送所・各自転車駐車場（五反野北、竹の塚東など）で無料引き取りを行っています。粗大ごみの指定場所持込も無料です。"
   },
   {
     "municipalitySlug": "adachi",
     "itemSlug": "futon-carpet",
     "isCollectible": true,
-    "statusLabel": "粗大ごみ（30cm超・事前申込制・有料）",
+    "statusLabel": "粗大ごみ（布団収集400円目安／指定場所持込は無料）",
     "officialSummary": "羽毛布団・敷布団等おおむね一辺30cmを超えるものは「粗大ごみ」（有料）となります。",
     "exceptions": [
-      "事前申込制"
+      "戸別収集手数料目安：布団類400円（30cm超は粗大ごみ）",
+      "事前予約のうえ指定場所への自己搬入で無料"
     ],
-    "lastCheckedAt": "2026-12-27",
+    "lastCheckedAt": "2026-12-31",
     "id": "adachi-futon-carpet",
-    "officialNote": ""
+    "officialNote": "粗大ごみ受付センターへ事前予約のうえ、区の指定場所へ自分で持ち込む場合は手数料無料です（戸別収集は処理券購入で400円目安）。"
   },
   {
     "municipalitySlug": "adachi",
@@ -11605,14 +11616,15 @@
     "municipalitySlug": "edogawa",
     "itemSlug": "pc-small-appliances",
     "isCollectible": true,
-    "statusLabel": "30cm未満は燃やさないごみ（月2回）／PCは専門ルート",
+    "statusLabel": "PCはリネット1箱無料／30cm未満小型家電は不燃月2回",
     "officialSummary": "一辺30cm未満の小型家電は「燃やさないごみ」（月2回）へ。PCはメーカー回収や宅配回収等をご利用ください。",
     "exceptions": [
-      "江戸川区粗大ごみ受付センター：03-6744-5700"
+      "リネットジャパン連携：PC本体を含む1箱の宅配回収が無料（周辺機器・小型家電も同梱可）",
+      "30cm未満の小型家電は月2回の「燃やさないごみ」でも排出可能"
     ],
-    "lastCheckedAt": "2026-12-27",
+    "lastCheckedAt": "2026-12-31",
     "id": "edogawa-pc-small-appliances",
-    "officialNote": ""
+    "officialNote": "江戸川区はリネットジャパンと連携しており、パソコン本体を含む1箱の宅配回収が無料です。30cm未満の小型家電は月2回の燃やさないごみでも出せます。"
   },
   {
     "municipalitySlug": "edogawa",
@@ -11661,27 +11673,29 @@
     "municipalitySlug": "edogawa",
     "itemSlug": "spring-mattress",
     "isCollectible": true,
-    "statusLabel": "粗大ごみ（30cm以上・03-6744-5700予約／持込可）",
+    "statusLabel": "粗大ごみ（バネあり収集1,300円・持込900円／なし400円）",
     "officialSummary": "一辺30cm以上は「粗大ごみ」（有料・事前申込制）。南部粗大ごみ持込施設等への持ち込みも可能です。",
     "exceptions": [
-      "ネット24時間申込対応"
+      "スプリング・コイルあり：収集1,300円／持ち込み900円（なし：収集400円／持込200円）",
+      "持ち込みは事前申込制（1回10点・年度内3回まで）"
     ],
-    "lastCheckedAt": "2026-12-27",
+    "lastCheckedAt": "2026-12-31",
     "id": "edogawa-spring-mattress",
-    "officialNote": ""
+    "officialNote": "江戸川区粗大ごみ受付センター（03-6744-5700）へ事前申込。持ち込みは年度内3回・1回10点までで戸別収集より減額されます。"
   },
   {
     "municipalitySlug": "edogawa",
     "itemSlug": "small-appliances",
     "isCollectible": true,
-    "statusLabel": "一辺30cm未満は「燃やさないごみ」（月2回）／以上は粗大",
+    "statusLabel": "30cm未満は月2回「燃やさないごみ」／以上は粗大（持込減額）",
     "officialSummary": "一辺30cm未満の小型家電は月2回の「燃やさないごみ」で排出できます。30cm以上は「粗大ごみ」となります。",
     "exceptions": [
-      "電池は絶縁して別袋「電池」表記で出す"
+      "おおむね30cm未満：月2回の「燃やさないごみ」",
+      "30cm以上：粗大ごみ（持込は年度内3回・1回10点までで戸別収集より減額）"
     ],
-    "lastCheckedAt": "2026-12-27",
+    "lastCheckedAt": "2026-12-31",
     "id": "edogawa-small-appliances",
-    "officialNote": ""
+    "officialNote": "30cm未満は月2回の「燃やさないごみ」、30cm以上は江戸川区粗大ごみ受付センター（03-6744-5700）へ申込。事前申込制の自己搬入（年度内3回・1回10点まで）は戸別収集より手数料が安くなります。"
   },
   {
     "municipalitySlug": "edogawa",
@@ -11700,40 +11714,43 @@
     "municipalitySlug": "edogawa",
     "itemSlug": "mobile-battery",
     "isCollectible": true,
-    "statusLabel": "2026年4月〜絶縁＋「電池」表記別袋で不燃ごみ可（膨張品も可）",
+    "statusLabel": "絶縁＋「電池」別袋で不燃ごみ可（膨張品も可／窓口持込も可）",
     "officialSummary": "2026年4月からの新ルールにより、端子を絶縁して他と別の袋に「電池」と表記すれば月2回「燃やさないごみ」で出せます（膨張・変形品も可）。",
     "exceptions": [
-      "JBRC協力店BOXも引き続き利用可能"
+      "端子絶縁のうえ別透明袋に「電池」表示で不燃ごみ排出可（膨張・変形品も対象）",
+      "清掃事務所・清掃課窓口への持ち込みやJBRC協力店BOXも利用可能"
     ],
-    "lastCheckedAt": "2026-12-27",
+    "lastCheckedAt": "2026-12-31",
     "id": "edogawa-mobile-battery",
-    "officialNote": ""
+    "officialNote": "端子をセロハンテープ等で絶縁し、他の燃やさないごみと別の透明袋へ「電池」と表示して排出できます（清掃事務所・清掃課窓口持込やJBRC協力店BOXも利用可）。"
   },
   {
     "municipalitySlug": "edogawa",
     "itemSlug": "bicycle",
     "isCollectible": true,
-    "statusLabel": "粗大ごみ（03-6744-5700・南部施設持込可）",
+    "statusLabel": "粗大ごみ（収集900円・持込400円／電動1,300円・持込900円）",
     "officialSummary": "一辺30cm以上のため「粗大ごみ」（有料・事前申込制）。南部粗大ごみ持込施設等への直接持ち込みも可能です。",
     "exceptions": [
-      "防犯登録抹消と電動バッテリー取り外しを推奨"
+      "大人用（電動除く）：収集900円／持込400円（電動車：収集1,300円／持込900円）",
+      "防犯登録抹消および電動車のバッテリー取り外しが必要"
     ],
-    "lastCheckedAt": "2026-12-27",
+    "lastCheckedAt": "2026-12-31",
     "id": "edogawa-bicycle",
-    "officialNote": ""
+    "officialNote": "江戸川区粗大ごみ受付センター（03-6744-5700）へ事前申込。幼児用自転車は収集400円・持込200円。電動アシスト車のバッテリーは取り外して分別してください。"
   },
   {
     "municipalitySlug": "edogawa",
     "itemSlug": "futon-carpet",
     "isCollectible": true,
-    "statusLabel": "粗大ごみ（03-6744-5700・事前申込制）",
+    "statusLabel": "粗大ごみ（布団収集400円／持込200円・年度内3回まで）",
     "officialSummary": "布団は「粗大ごみ」（有料・事前申込制）となります。粗大ごみ受付センター（03-6744-5700／ネット）へ申し込みます。",
     "exceptions": [
-      "24時間ネット受付あり"
+      "布団手数料目安：戸別収集400円／持ち込み200円",
+      "持ち込みは事前申込制・1回10点まで・年度内3回までの制限あり"
     ],
-    "lastCheckedAt": "2026-12-27",
+    "lastCheckedAt": "2026-12-31",
     "id": "edogawa-futon-carpet",
-    "officialNote": ""
+    "officialNote": "江戸川区粗大ごみ受付センター（03-6744-5700）へ事前申込が必要です。事前申込制の持ち込み（1回10点・年度内3回まで）は手数料が安くなります。"
   },
   {
     "municipalitySlug": "edogawa",
