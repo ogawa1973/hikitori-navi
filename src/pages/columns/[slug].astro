@@ -42,7 +42,7 @@ const ctaItem = relatedItemObjs.find((it) => it && affiliateLinks[it.monetizatio
 const ctaConfig = ctaItem ? affiliateLinks[ctaItem.monetizationType] : undefined;
 const subCtaConfigs =
   col.slug === 'sell-before-disposal-guide'
-    ? [affiliateLinks.jewelry_kaitori, affiliateLinks.figure_kaitori].filter(Boolean)
+    ? [affiliateLinks.jewelry_kaitori, affiliateLinks.figure_kaitori, affiliateLinks.book_academy].filter(Boolean)
     : col.slug === 'piano-bike-appraisal-before-disposal' ||
         col.slug === 'fireproof-safe-disposal-cost-guide'
       ? [affiliateLinks.jewelry_kaitori].filter(Boolean)
