@@ -120,12 +120,9 @@ const clientMunicipalities = municipalities.map((m) => ({
       <div>
         <span class="badge badge-neutral">東京{tokyoList.length} ＋ 神奈川{kanagawaList.length} ＋ 埼玉{saitamaList.length} ＋ 千葉{chibaList.length} ＋ 茨城{ibarakiList.length} ＋ 栃木{tochigiList.length} ＋ 群馬{gunmaList.length}（全{municipalities.length}自治体）</span>
         <h1 style="margin-top: 8px;">「自治体で捨てられる？」手放すナビ</h1>
-        <p style="margin-bottom: 12px; color: var(--text-muted);">
+        <p style="margin-bottom: 0; color: var(--text-muted);">
           関東1都6県・全{municipalities.length}自治体の公式ごみ分別ルールと、持ち込み先・売却・専門回収などの処分ルートを比較できます。
         </p>
-        <div style="display: flex; flex-wrap: wrap; gap: 8px;">
-          <a href="/diagnosis/" class="btn btn-primary" style="font-size: 0.9rem; padding: 9px 14px;">🧭 3問でわかる「最適処分ルート診断」 →</a>
-        </div>
       </div>
       <div class="hero-visual">
         <img
@@ -212,11 +209,52 @@ const clientMunicipalities = municipalities.map((m) => ({
 
         <button type="submit" class="quick-btn">ルールを見る</button>
       </form>
+      <div class="quick-chips" aria-label="よく探される品目">
+        <span class="meta-note" style="font-weight:700; margin-right:2px;">よく探される品目：</span>
+        {[
+          { label: '📺 テレビ・冷蔵庫', q: 'テレビ' },
+          { label: '🛏️ マットレス', q: 'マットレス' },
+          { label: '🔋 モバイルバッテリー', q: 'モバイルバッテリー' },
+          { label: '🚲 自転車', q: '自転車' },
+          { label: '🪴 園芸用の土', q: '土' },
+          { label: '🛋️ ソファ・椅子', q: 'ソファ' },
+          { label: '🍳 フライパン・鍋', q: 'フライパン' },
+          { label: '☂️ 傘・衣装ケース', q: '傘' },
+          { label: '💻 パソコン', q: 'パソコン' },
+          { label: '🧯 消火器', q: '消火器' },
+        ].map((chip) => (
+          <button type="button" class="quick-chip-btn" data-quick-chip={chip.q}>
+            {chip.label}
+          </button>
+        ))}
+      </div>
       <noscript>
         <p class="meta-note" style="margin: 10px 0 0;">
           JavaScriptが無効な場合は、<a href="/cities/">全{municipalities.length}自治体一覧</a>または<a href="/items/">全{items.length}品目一覧</a>から直接お選びください。
         </p>
       </noscript>
+    </div>
+  </section>
+
+  <section class="card">
+    <div style="display:flex; justify-content:space-between; align-items:center; gap:10px; margin-bottom:10px; flex-wrap:wrap;">
+      <h2 style="margin:0;">📦 手放したい品目・具体例から探す（全{items.length}品目）</h2>
+      <a href="/items/" style="font-size:0.86rem; font-weight:700; white-space:nowrap;">関東全域比較一覧 →</a>
+    </div>
+    <p class="meta-note" style="margin: 0 0 12px;">
+      品目名が見つからないときは、下の具体例から近いものを選んで選択中の自治体のルールをすぐ確認できます。
+    </p>
+    <div class="item-finder-grid">
+      {items.map((it) => (
+        <a
+          href={`/items/${it.slug}/`}
+          class="item-finder-card"
+          data-item-jump={it.slug}
+        >
+          <span class="item-finder-title">{itemIcons[it.slug] ?? '📦'} {it.shortName}</span>
+          <span class="item-finder-examples">{it.keywords.slice(0, 5).join('・')}</span>
+        </a>
+      ))}
     </div>
   </section>
 
@@ -426,11 +464,14 @@ const clientMunicipalities = municipalities.map((m) => ({
         selectedKeywordSlug = '';
         const selectedCity = municipalities.find((c) => c.slug === selectedCitySlug);
         const cityName = selectedCity?.name || '選択中の自治体';
+        const cityListLink = selectedCitySlug
+          ? `<a href="/${escapeHtml(selectedCitySlug)}/" style="font-weight:700; display:inline-block; margin-top:4px; margin-right:12px;">${escapeHtml(cityName)}の全23品目一覧を見る →</a>`
+          : '';
         const portalLink = selectedCity?.officialWastePortal
           ? `<a href="${escapeHtml(selectedCity.officialWastePortal)}" target="_blank" rel="noopener noreferrer" style="font-weight:700; display:inline-block; margin-top:4px;">${escapeHtml(cityName)}の公式ごみ分別ページで「${escapeHtml(query.trim())}」を調べる ↗</a>`
           : '';
         resultsEl.innerHTML =
-          `<div class="search-result-item" style="display:block;"><div class="meta-note">${escapeHtml(cityName)}の23品目ガイドに該当が見つかりませんでした。</div>${portalLink}</div>`;
+          `<div class="search-result-item" style="display:block;"><div class="meta-note">${escapeHtml(cityName)}の23品目ガイドに該当が見つかりませんでした（例：「家具」「家電」「日用品」「調理器具」などでも検索できます）。</div><div>${cityListLink}${portalLink}</div></div>`;
         resultsEl.classList.add('is-open');
         return;
       }
@@ -478,6 +519,27 @@ const clientMunicipalities = municipalities.map((m) => ({
 
     input?.addEventListener('input', (e) => {
       renderResults(e.target.value);
+    });
+
+    document.querySelectorAll('[data-quick-chip]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const q = btn.getAttribute('data-quick-chip') || '';
+        if (!input) return;
+        input.value = q;
+        input.focus();
+        renderResults(q);
+      });
+    });
+
+    document.querySelectorAll('[data-item-jump]').forEach((link) => {
+      link.addEventListener('click', (e) => {
+        const itemSlug = link.getAttribute('data-item-jump');
+        const citySlug = quickCity?.value;
+        if (itemSlug && citySlug) {
+          e.preventDefault();
+          window.location.href = buildTargetUrl(citySlug, itemSlug);
+        }
+      });
     });
 
     input?.addEventListener('keydown', (e) => {
