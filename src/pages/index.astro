@@ -120,9 +120,12 @@ const clientMunicipalities = municipalities.map((m) => ({
       <div>
         <span class="badge badge-neutral">東京{tokyoList.length} ＋ 神奈川{kanagawaList.length} ＋ 埼玉{saitamaList.length} ＋ 千葉{chibaList.length} ＋ 茨城{ibarakiList.length} ＋ 栃木{tochigiList.length} ＋ 群馬{gunmaList.length}（全{municipalities.length}自治体）</span>
         <h1 style="margin-top: 8px;">「自治体で捨てられる？」手放すナビ</h1>
-        <p style="margin-bottom: 0; color: var(--text-muted);">
+        <p style="margin-bottom: 12px; color: var(--text-muted);">
           関東1都6県・全{municipalities.length}自治体の公式ごみ分別ルールと、持ち込み先・売却・専門回収などの処分ルートを比較できます。
         </p>
+        <div style="display: flex; flex-wrap: wrap; gap: 8px;">
+          <a href="/diagnosis/" class="btn btn-primary" style="font-size: 0.9rem; padding: 9px 14px;">🧭 3問でわかる「最適処分ルート診断」 →</a>
+        </div>
       </div>
       <div class="hero-visual">
         <img

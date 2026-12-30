@@ -1,0 +1,436 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { items, municipalities } from '../lib/data';
+import { prefectureSlugs } from '../lib/searchIndex';
+
+const prefectures = Object.keys(prefectureSlugs);
+const cityData = municipalities.map((m) => ({
+  slug: m.slug,
+  name: m.name,
+  pref: m.prefecture,
+  hasSelfDropoff: Boolean(m.selfDropoff?.available),
+}));
+const itemData = items.map((i) => ({
+  slug: i.slug,
+  name: i.name,
+  shortName: i.shortName,
+  categoryLabel: i.categoryLabel,
+  monetizationType: i.monetizationType,
+}));
+
+const sellableItems = [
+  'piano',
+  'motorcycle',
+  'bicycle',
+  'pc-small-appliances',
+  'small-appliances',
+  'large-furniture',
+  'spring-mattress',
+  'home-appliances-4',
+  'tires',
+  'suitcase',
+  'childseat-stroller',
+  'stove-heater-konro',
+  'daily-goods',
+];
+
+const siteOrigin = Astro.site?.toString().replace(/\/$/, '') ?? '';
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'トップ', item: `${siteOrigin}/` },
+    { '@type': 'ListItem', position: 2, name: '最適処分ルート診断', item: `${siteOrigin}/diagnosis/` },
+  ],
+};
+---
+
+<BaseLayout
+  title="3問でわかる最適処分ルート診断（関東1都6県・316自治体対応）"
+  description="自治体・品目・状態と希望の3つを選ぶだけで、自治体収集・自己搬入・店舗持ち込み・売却・専門回収のうち最もお得で確実な処分ルートを診断します。"
+  canonicalPath="/diagnosis/"
+  jsonLd={jsonLd}
+>
+  <nav class="breadcrumbs" aria-label="パンくずリスト">
+    <a href="/">トップ</a>
+    <span>›</span>
+    <span>最適処分ルート診断</span>
+  </nav>
+
+  <section class="card">
+    <span class="badge badge-neutral">無料・登録不要・316自治体対応</span>
+    <h1 style="margin-top: 8px; margin-bottom: 8px;">3問でわかる「最適処分ルート診断」</h1>
+    <p style="color: var(--text-muted); margin-bottom: 0;">
+      お住まいの自治体・手放したい品目・状態や搬出条件を選ぶと、公式ルールを踏まえた「一番損しない手放し方」を提案します。
+    </p>
+  </section>
+
+  <section class="card" id="diagnosis-form">
+    <div class="diag-step">
+      <div class="diag-step-head">
+        <span class="diag-num">Q1</span>
+        <h2>自治体と品目を選んでください</h2>
+      </div>
+      <div class="diag-grid-3">
+        <div>
+          <label for="diag-pref" class="diag-label">都県</label>
+          <select id="diag-pref" class="diag-select">
+            {prefectures.map((p) => (
+              <option value={p}>{p}</option>
+            ))}
+          </select>
+        </div>
+        <div>
+          <label for="diag-city" class="diag-label">市区町村</label>
+          <select id="diag-city" class="diag-select"></select>
+        </div>
+        <div>
+          <label for="diag-item" class="diag-label">手放したい品目</label>
+          <select id="diag-item" class="diag-select">
+            {itemData.map((it) => (
+              <option value={it.slug}>{it.name}</option>
+            ))}
+          </select>
+        </div>
+      </div>
+    </div>
+
+    <div class="diag-step">
+      <div class="diag-step-head">
+        <span class="diag-num">Q2</span>
+        <h2>品物の状態に一番近いものは？</h2>
+      </div>
+      <div class="diag-radio-grid">
+        <label class="diag-option">
+          <input type="radio" name="diag-condition" value="usable" />
+          <span>
+            <strong>まだ使える・年式が新しい</strong>
+            <small>動作に問題がない／目立つ破損がない</small>
+          </span>
+        </label>
+        <label class="diag-option">
+          <input type="radio" name="diag-condition" value="broken" checked />
+          <span>
+            <strong>壊れている・古い・処分したい</strong>
+            <small>故障・汚れ・使い切りたい</small>
+          </span>
+        </label>
+        <label class="diag-option">
+          <input type="radio" name="diag-condition" value="special" />
+          <span>
+            <strong>危険物・中身あり・特殊品</strong>
+            <small>膨張電池・土・消火器・灯油・鍵なし金庫など</small>
+          </span>
+        </label>
+      </div>
+    </div>
+
+    <div class="diag-step" style="margin-bottom: 18px;">
+      <div class="diag-step-head">
+        <span class="diag-num">Q3</span>
+        <h2>ご希望の進め方は？</h2>
+      </div>
+      <div class="diag-radio-grid">
+        <label class="diag-option">
+          <input type="radio" name="diag-priority" value="cheap" checked />
+          <span>
+            <strong>とにかく安く済ませたい</strong>
+            <small>日程に余裕あり／自分で外へ運び出せる</small>
+          </span>
+        </label>
+        <label class="diag-option">
+          <input type="radio" name="diag-priority" value="carry" />
+          <span>
+            <strong>自力で運べない・急いでいる</strong>
+            <small>重くて搬出できない／退去日まで時間がない</small>
+          </span>
+        </label>
+        <label class="diag-option">
+          <input type="radio" name="diag-priority" value="bulk" />
+          <span>
+            <strong>他の不用品もまとめて片付けたい</strong>
+            <small>引越し・大掃除・実家の整理で複数点ある</small>
+          </span>
+        </label>
+      </div>
+    </div>
+
+    <button type="button" id="diag-run-btn" class="btn btn-primary" style="width: 100%; justify-content: center; font-size: 1rem; padding: 14px 20px;">
+      診断結果を見る →
+    </button>
+  </section>
+
+  <section class="card" id="diag-result" style="display: none; border: 2px solid var(--primary);" aria-live="polite">
+    <div id="diag-result-body"></div>
+  </section>
+</BaseLayout>
+
+<style>
+  .diag-step {
+    margin-bottom: 24px;
+  }
+  .diag-step-head {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 12px;
+  }
+  .diag-step-head h2 {
+    margin: 0;
+    font-size: 1.05rem;
+  }
+  .diag-num {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 34px;
+    height: 28px;
+    padding: 0 8px;
+    border-radius: 6px;
+    background: var(--primary);
+    color: #fff;
+    font-weight: 800;
+    font-size: 0.85rem;
+  }
+  .diag-grid-3 {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 12px;
+  }
+  .diag-label {
+    display: block;
+    font-size: 0.85rem;
+    font-weight: 700;
+    margin-bottom: 4px;
+    color: var(--text-muted);
+  }
+  .diag-select {
+    width: 100%;
+    min-height: 44px;
+    padding: 10px 12px;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    background: var(--surface);
+    color: var(--text);
+    font-size: 16px;
+  }
+  .diag-radio-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 10px;
+  }
+  .diag-option {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    padding: 12px;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    background: var(--surface);
+    cursor: pointer;
+    min-height: 44px;
+  }
+  .diag-option:has(input:checked) {
+    border-color: var(--primary);
+    background: var(--primary-light);
+  }
+  .diag-option input {
+    margin-top: 4px;
+    accent-color: var(--primary);
+  }
+  .diag-option strong {
+    display: block;
+    font-size: 0.92rem;
+    line-height: 1.4;
+  }
+  .diag-option small {
+    display: block;
+    font-size: 0.8rem;
+    color: var(--text-muted);
+    line-height: 1.4;
+    margin-top: 2px;
+  }
+  @media (max-width: 780px) {
+    .diag-grid-3,
+    .diag-radio-grid {
+      grid-template-columns: 1fr;
+    }
+  }
+</style>
+
+<script define:vars={{ cityData, itemData, prefectureSlugs, sellableItems }}>
+  (function () {
+    const prefSel = document.getElementById('diag-pref');
+    const citySel = document.getElementById('diag-city');
+    const itemSel = document.getElementById('diag-item');
+    const runBtn = document.getElementById('diag-run-btn');
+    const resultBox = document.getElementById('diag-result');
+    const resultBody = document.getElementById('diag-result-body');
+
+    const indexCache = {};
+
+    function populateCities() {
+      const pref = prefSel.value;
+      const list = cityData.filter((c) => c.pref === pref);
+      citySel.innerHTML = list
+        .map((c) => `<option value="${c.slug}">${c.name}</option>`)
+        .join('');
+    }
+
+    prefSel.addEventListener('change', populateCities);
+    populateCities();
+
+    function escapeHtml(str) {
+      return String(str)
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;');
+    }
+
+    async function loadPrefIndex(pref) {
+      if (indexCache[pref]) return indexCache[pref];
+      const prefSlug = prefectureSlugs[pref];
+      const res = await fetch(`/search-index/${prefSlug}.json`);
+      if (!res.ok) throw new Error('検索データの読み込みに失敗しました');
+      const data = await res.json();
+      indexCache[pref] = data;
+      return data;
+    }
+
+    runBtn.addEventListener('click', async () => {
+      const pref = prefSel.value;
+      const citySlug = citySel.value;
+      const itemSlug = itemSel.value;
+      const condition = document.querySelector('input[name="diag-condition"]:checked')?.value || 'broken';
+      const priority = document.querySelector('input[name="diag-priority"]:checked')?.value || 'cheap';
+
+      const cityObj = cityData.find((c) => c.slug === citySlug);
+      const itemObj = itemData.find((i) => i.slug === itemSlug);
+      if (!cityObj || !itemObj) return;
+
+      runBtn.disabled = true;
+      runBtn.textContent = '診断中...';
+
+      try {
+        const entries = await loadPrefIndex(pref);
+        const match = entries.find(
+          (e) => e.municipalitySlug === citySlug && e.itemSlug === itemSlug
+        );
+
+        const isCollectible = match ? match.isCollectible : false;
+        const statusText = match ? match.status : '公式ルールを確認';
+        const detailUrl = match ? match.url : `/${citySlug}/${itemSlug}/`;
+        const canSell = condition === 'usable' && sellableItems.includes(itemSlug);
+
+        let badgeLabel = '';
+        let headline = '';
+        let reason = '';
+        let steps = [];
+        let extraColumn = null;
+
+        if (canSell && priority !== 'bulk') {
+          badgeLabel = '💰 まずは「売却・無料査定」が最優先';
+          headline = `捨てる前に「買取・リユース」で0円〜プラス処分を狙えます`;
+          reason = `${itemObj.name}は状態が良ければ処分費を払わずに売れる可能性があります。値段がつかない場合のみ、${cityObj.name}の公式ルート（${statusText}）へ切り替えるのが最も損しない手順です。`;
+          steps = [
+            `査定・買取（出張買取や宅配買取）で値段がつくか確認する`,
+            `買取不可の場合は ${cityObj.name} の公式ルール（${statusText}）で手放す`,
+            `売却前にデータ消去・防犯登録抹消等の事前準備を確認する`,
+          ];
+          extraColumn = { url: '/columns/sell-before-disposal-guide/', label: '売れる不用品一覧と判断基準を読む' };
+        } else if (priority === 'bulk') {
+          badgeLabel = '📦 「自治体予約＋一括見積もり」の併用が最適';
+          headline = `複数品目は「売れる物・自治体粗大ごみ・一括回収」の仕分けが最安`;
+          reason = `引越しや片付けで複数点ある場合、すべて業者に頼むと割高になりやすいため、${cityObj.name}で出せる品目（${statusText}）を先に確保し、残りを相見積もりでまとめるのが効率的です。`;
+          steps = [
+            `${cityObj.name} の粗大ごみ予約・自己搬入枠の空きを先に確認する`,
+            `自治体収集不可の品目・運び出せない大型品だけ許可業者へ相見積もり`,
+            `まだ使える家電・家具・本類は事前に買取査定へ回す`,
+          ];
+          extraColumn = { url: '/columns/moving-house-cleanup-disposal-priority/', label: '大量片付けの処分優先順位ガイドを読む' };
+        } else if (itemSlug === 'pc-small-appliances') {
+          badgeLabel = '💻 「リネットジャパン宅配回収」またはメーカー回収が基本';
+          headline = `PC本体を含むなら宅配回収（1箱無料連携の自治体多数）が手軽で安全`;
+          reason = `家庭用パソコンは原則として自治体のごみ収集に出せません（${cityObj.name}：${statusText}）。連携自治体の宅配無料回収やメーカーリサイクル、回収ボックス対象範囲を確認しましょう。`;
+          steps = [
+            `${cityObj.name} がリネットジャパン連携で1箱無料対象か詳細ページで確認する`,
+            `初期化・データ消去を行い、周辺機器も同梱できるかチェックする`,
+            `対象外の小物は自治体の小型家電回収ボックス・分別区分を確認する`,
+          ];
+          extraColumn = { url: '/columns/pc-small-appliances-renet-guide/', label: 'パソコン・小型家電の安全処分ガイドを読む' };
+        } else if (isCollectible && priority === 'cheap') {
+          if (cityObj.hasSelfDropoff) {
+            badgeLabel = '🏛️ 「自治体の自己搬入（持ち込み）」または戸別収集が最安';
+            headline = `${cityObj.name}では自治体収集可。車があれば持ち込みで半額・割安になる可能性`;
+            reason = `${cityObj.name}の公式判定は「${statusText}」です。日程に余裕があり自力で運べるなら、自己搬入（持ち込み）または自治体の戸別収集が最も費用を抑えられます。`;
+            steps = [
+              `詳細ページで ${cityObj.name} の手数料目安と自己搬入の予約条件を確認する`,
+              `オンライン決済（PayPay/クレカ）対応か、処理券の事前購入が必要か確認する`,
+              `収集日または予約日時に合わせて指定場所・施設へ搬出する`,
+            ];
+            extraColumn = { url: '/columns/self-dropoff-comparison-kanto-guide/', label: '関東の自己搬入（持ち込み）比較ガイドを読む' };
+          } else {
+            badgeLabel = '🏛️ 「自治体の戸別収集・資源/拠点回収」が最安';
+            headline = `${cityObj.name}の公式回収ルート（${statusText}）が最も安く確実です`;
+            reason = `民間業者へ依頼する前に、まずは ${cityObj.name} の公式回収（無料拠点回収・有害ごみ・粗大ごみ等）を利用することで処分費を最小限に抑えられます。`;
+            steps = [
+              `詳細ページで ${cityObj.name} の分別区分・手数料・出し方を確認する`,
+              `指定袋・処理券・オンライン決済の要否を確認して申し込む`,
+              `例外条件（サイズ上限・絶縁処理など）を満たして排出する`,
+            ];
+            extraColumn = { url: '/columns/sodaigomi-ticket-online-payment-guide/', label: '処理券の買い方・オンライン決済ガイドを読む' };
+          }
+        } else if (!isCollectible) {
+          badgeLabel = '🏪 「店舗持ち込み・専門窓口・許可業者」ルートが必須';
+          headline = `${cityObj.name}では原則収集不可のため、民間の受け皿・購入店を利用します`;
+          reason = `${cityObj.name}の公式判定は「${statusText}」です。通常のごみ集積所や粗大ごみに出すと取り残し・火災事故の原因になるため、購入店・ホームセンター・専門窓口へ依頼してください。`;
+          steps = [
+            `詳細ページで ${cityObj.name} 周辺の持ち込み先・特例回収の有無を確認する`,
+            `ホームセンター・販売店へ持ち込む場合は「同種購入条件・レシート要否」を事前確認する`,
+            `搬出困難や大量の場合は一般廃棄物収集運搬許可業者へ相談する`,
+          ];
+          extraColumn = { url: '/columns/homecenter-kanagawa-guide/', label: 'ホームセンター持ち込み条件ガイドを読む' };
+        } else {
+          badgeLabel = '🚚 「買い替え引取」または「許可業者の訪問回収」が現実的';
+          headline = `自力搬出が難しい・急ぐ場合は訪問引取・許可業者を比較しましょう`;
+          reason = `${cityObj.name}では「${statusText}」ですが、屋内からの運び出しや急ぎの回収には自治体収集が間に合わない場合があります。買い替え時の店舗引取や許可業者の見積もりを比較してください。`;
+          steps = [
+            `まずは買い替え予定の店舗で「旧品引き取り」が可能か確認する`,
+            `自治体の高齢者等「運び出し支援」や自己搬入が間に合うかも確認する`,
+            `民間に依頼する場合は「一般廃棄物収集運搬許可」の有無と事前見積もりを確認する`,
+          ];
+          extraColumn = { url: '/columns/fuyohin-vs-self-disposal/', label: '不用品回収業者 vs 自治体の費用比較を読む' };
+        }
+
+        resultBody.innerHTML = `
+          <div style="display:flex; flex-wrap:wrap; gap:8px; align-items:center; margin-bottom:10px;">
+            <span class="badge ${isCollectible ? 'badge-ok' : 'badge-ng'}">${escapeHtml(cityObj.name)}の公式判定：${escapeHtml(statusText)}</span>
+            <span class="badge badge-neutral">${escapeHtml(badgeLabel)}</span>
+          </div>
+          <h2 style="margin: 0 0 8px; font-size: 1.2rem;">${escapeHtml(headline)}</h2>
+          <p style="margin: 0 0 14px; color: var(--text-muted);">${escapeHtml(reason)}</p>
+          <div style="background: var(--bg); border: 1px solid var(--border); border-radius: 8px; padding: 12px 14px; margin-bottom: 16px;">
+            <strong style="display:block; margin-bottom:6px; font-size:0.95rem;">おすすめの進め方（3ステップ）</strong>
+            <ol style="margin: 0; padding-left: 20px;">
+              ${steps.map((s) => `<li style="margin-bottom:4px;">${escapeHtml(s)}</li>`).join('')}
+            </ol>
+          </div>
+          <div style="display:flex; flex-wrap:wrap; gap:10px;">
+            <a href="${escapeHtml(detailUrl)}" class="btn btn-primary">${escapeHtml(cityObj.name)}「${escapeHtml(itemObj.shortName)}」の詳細ルール・持ち込み先を見る →</a>
+            <a href="/${escapeHtml(citySlug)}/" class="btn btn-outline">${escapeHtml(cityObj.name)}の全23品目一覧</a>
+            ${extraColumn ? `<a href="${escapeHtml(extraColumn.url)}" class="btn btn-outline">${escapeHtml(extraColumn.label)}</a>` : ''}
+          </div>
+        `;
+        resultBox.style.display = 'block';
+        resultBox.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+      } catch (err) {
+        resultBody.innerHTML = `<p style="color: var(--danger); margin:0;">診断データの読み込みに失敗しました。時間をおいて再度お試しください。</p>`;
+        resultBox.style.display = 'block';
+      } finally {
+        runBtn.disabled = false;
+        runBtn.textContent = '診断結果を見る →';
+      }
+    });
+  })();
+</script>
