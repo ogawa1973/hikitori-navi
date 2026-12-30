@@ -140,6 +140,11 @@ h1 {
   margin: 0 0 12px;
 }
 
+article h1 {
+  font-size: clamp(1.15rem, 2.2vw, 1.45rem);
+  line-height: 1.35;
+}
+
 h2 {
   font-size: 1.2rem;
   margin: 0 0 14px;

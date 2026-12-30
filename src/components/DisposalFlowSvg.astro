@@ -3,9 +3,28 @@ interface Props {
   cityName: string;
   itemName: string;
   isCollectible: boolean;
+  hasSelfDropoff?: boolean;
 }
 
-const { cityName, itemName, isCollectible } = Astro.props;
+const { cityName, itemName, isCollectible, hasSelfDropoff = false } = Astro.props;
+
+const step2Title = isCollectible
+  ? hasSelfDropoff
+    ? '【自治体】清掃施設へ持込'
+    : '【自治体BOX / 民間店舗】'
+  : '【民間】店舗・認定窓口';
+
+const step2Sub = isCollectible
+  ? hasSelfDropoff
+    ? '自己搬入で手数料を減額'
+    : '回収BOX・協力店を確認'
+  : '販売店・ホームセンター';
+
+const step2Note = isCollectible
+  ? hasSelfDropoff
+    ? '要予約・車での搬入条件を確認'
+    : '設置場所・対象サイズを確認'
+  : '車・購入条件・上限を確認';
 ---
 
 <figure class="flow-figure">
@@ -20,18 +39,18 @@ const { cityName, itemName, isCollectible } = Astro.props;
 
     <!-- Step 1 -->
     <rect x="20" y="34" width="210" height="142" rx="12" fill="#ffffff" stroke={isCollectible ? '#16a34a' : '#dc2626'} stroke-width="2" />
-    <rect x="34" y="46" width="84" height="22" rx="11" fill={isCollectible ? '#f0fdf4' : '#fef2f2'} />
-    <text x="76" y="61" text-anchor="middle" font-size="11" font-weight="700" fill={isCollectible ? '#15803d' : '#b91c1c'}>
-      STEP 1 確認
+    <rect x="34" y="46" width="108" height="22" rx="11" fill={isCollectible ? '#f0fdf4' : '#fef2f2'} />
+    <text x="88" y="61" text-anchor="middle" font-size="11" font-weight="700" fill={isCollectible ? '#15803d' : '#b91c1c'}>
+      STEP 1 自治体収集
     </text>
-    <text x="125" y="92" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a">
-      {cityName}の収集
+    <text x="125" y="92" text-anchor="middle" font-size="13.5" font-weight="700" fill="#0f172a">
+      【自治体】{cityName}
     </text>
-    <text x="125" y="116" text-anchor="middle" font-size="13" font-weight="700" fill={isCollectible ? '#15803d' : '#b91c1c'}>
-      {isCollectible ? '条件付きで可' : '原則 収集不可'}
+    <text x="125" y="116" text-anchor="middle" font-size="12.5" font-weight="700" fill={isCollectible ? '#15803d' : '#b91c1c'}>
+      {isCollectible ? '条件付きで収集可' : '原則 収集不可'}
     </text>
     <text x="125" y="144" text-anchor="middle" font-size="11" fill="#475569">
-      {isCollectible ? 'サイズ・搬入条件を確認' : '民間・店舗ルートへ'}
+      {isCollectible ? '戸別収集・予約・処理券を確認' : '自治体で出せないため次へ'}
     </text>
 
     <!-- Arrow 1 -->
@@ -40,18 +59,18 @@ const { cityName, itemName, isCollectible } = Astro.props;
 
     <!-- Step 2 -->
     <rect x="284" y="34" width="210" height="142" rx="12" fill="#ffffff" stroke="#0f766e" stroke-width="2" />
-    <rect x="298" y="46" width="96" height="22" rx="11" fill="#f0fdfa" />
-    <text x="346" y="61" text-anchor="middle" font-size="11" font-weight="700" fill="#0f766e">
+    <rect x="298" y="46" width="104" height="22" rx="11" fill="#f0fdfa" />
+    <text x="350" y="61" text-anchor="middle" font-size="11" font-weight="700" fill="#0f766e">
       STEP 2 自力持込
     </text>
-    <text x="389" y="92" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a">
-      店舗・認定窓口
+    <text x="389" y="92" text-anchor="middle" font-size="13.5" font-weight="700" fill="#0f172a">
+      {step2Title}
     </text>
     <text x="389" y="116" text-anchor="middle" font-size="12.5" font-weight="700" fill="#0f766e">
-      費用を最安に抑える
+      {step2Sub}
     </text>
     <text x="389" y="144" text-anchor="middle" font-size="11" fill="#475569">
-      車・購入条件・上限を確認
+      {step2Note}
     </text>
 
     <!-- Arrow 2 -->
@@ -60,18 +79,18 @@ const { cityName, itemName, isCollectible } = Astro.props;
 
     <!-- Step 3 -->
     <rect x="548" y="34" width="192" height="142" rx="12" fill="#fffbeb" stroke="#d97706" stroke-width="2" />
-    <rect x="562" y="46" width="96" height="22" rx="11" fill="#fef3c7" />
-    <text x="610" y="61" text-anchor="middle" font-size="11" font-weight="700" fill="#b45309">
-      STEP 3 依頼
+    <rect x="562" y="46" width="104" height="22" rx="11" fill="#fef3c7" />
+    <text x="614" y="61" text-anchor="middle" font-size="11" font-weight="700" fill="#b45309">
+      STEP 3 民間へ依頼
     </text>
-    <text x="644" y="92" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a">
-      回収・買取・宅配
+    <text x="644" y="92" text-anchor="middle" font-size="13.5" font-weight="700" fill="#0f172a">
+      【民間】宅配・買取・業者
     </text>
     <text x="644" y="116" text-anchor="middle" font-size="12.5" font-weight="700" fill="#b45309">
       運べない・大量なら
     </text>
     <text x="644" y="144" text-anchor="middle" font-size="11" fill="#475569">
-      事前見積・無料査定を比較
+      無料査定・相見積を比較
     </text>
   </svg>
 
@@ -86,15 +105,15 @@ const { cityName, itemName, isCollectible } = Astro.props;
 
     <!-- Step 1 -->
     <rect x="18" y="18" width="324" height="96" rx="12" fill="#ffffff" stroke={isCollectible ? '#16a34a' : '#dc2626'} stroke-width="2" />
-    <rect x="32" y="30" width="94" height="24" rx="12" fill={isCollectible ? '#f0fdf4' : '#fef2f2'} />
-    <text x="79" y="46" text-anchor="middle" font-size="12" font-weight="700" fill={isCollectible ? '#15803d' : '#b91c1c'}>
-      STEP 1 確認
+    <rect x="32" y="30" width="118" height="24" rx="12" fill={isCollectible ? '#f0fdf4' : '#fef2f2'} />
+    <text x="91" y="46" text-anchor="middle" font-size="12" font-weight="700" fill={isCollectible ? '#15803d' : '#b91c1c'}>
+      STEP 1 自治体収集
     </text>
     <text x="32" y="76" font-size="15" font-weight="700" fill="#0f172a">
-      {cityName}の収集：{isCollectible ? '条件付きで可' : '原則 収集不可'}
+      【自治体】{cityName}：{isCollectible ? '条件付きで可' : '原則 収集不可'}
     </text>
     <text x="32" y="99" font-size="13" fill="#475569">
-      {isCollectible ? 'サイズ・搬入条件を先に確認' : '自治体で出せないため民間・店舗ルートへ'}
+      {isCollectible ? '戸別収集・予約・処理券を先に確認' : '自治体で出せないため民間ルートへ'}
     </text>
 
     <!-- Down Arrow 1 -->
@@ -103,15 +122,15 @@ const { cityName, itemName, isCollectible } = Astro.props;
 
     <!-- Step 2 -->
     <rect x="18" y="150" width="324" height="96" rx="12" fill="#ffffff" stroke="#0f766e" stroke-width="2" />
-    <rect x="32" y="162" width="108" height="24" rx="12" fill="#f0fdfa" />
-    <text x="86" y="178" text-anchor="middle" font-size="12" font-weight="700" fill="#0f766e">
+    <rect x="32" y="162" width="112" height="24" rx="12" fill="#f0fdfa" />
+    <text x="88" y="178" text-anchor="middle" font-size="12" font-weight="700" fill="#0f766e">
       STEP 2 自力持込
     </text>
     <text x="32" y="208" font-size="15" font-weight="700" fill="#0f172a">
-      店舗・認定窓口（費用を最安に抑える）
+      {step2Title}（{step2Sub}）
     </text>
     <text x="32" y="231" font-size="13" fill="#475569">
-      車での運搬可否・購入条件・上限を確認
+      {step2Note}
     </text>
 
     <!-- Down Arrow 2 -->
@@ -120,15 +139,15 @@ const { cityName, itemName, isCollectible } = Astro.props;
 
     <!-- Step 3 -->
     <rect x="18" y="282" width="324" height="96" rx="12" fill="#fffbeb" stroke="#d97706" stroke-width="2" />
-    <rect x="32" y="294" width="96" height="24" rx="12" fill="#fef3c7" />
-    <text x="80" y="310" text-anchor="middle" font-size="12" font-weight="700" fill="#b45309">
-      STEP 3 依頼
+    <rect x="32" y="294" width="112" height="24" rx="12" fill="#fef3c7" />
+    <text x="88" y="310" text-anchor="middle" font-size="12" font-weight="700" fill="#b45309">
+      STEP 3 民間へ依頼
     </text>
     <text x="32" y="340" font-size="15" font-weight="700" fill="#0f172a">
-      回収・買取・宅配（運べない・大量なら）
+      【民間】宅配・買取・許可業者
     </text>
     <text x="32" y="363" font-size="13" fill="#475569">
-      事前見積・無料査定を比較して選ぶ
+      運べない・大量なら無料査定・相見積を比較
     </text>
   </svg>
 

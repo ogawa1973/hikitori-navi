@@ -176,7 +176,7 @@ const jsonLd = [
       <span>最終確認日：{rule.lastCheckedAt}（自治体公式情報ベース）</span>
     </div>
 
-    <h1>{city.name}で「{item.name}」を処分・捨てる方法</h1>
+    <h1>{city.name}で「{titleItemName}」を捨てる方法</h1>
 
     <div id="search-query-banner" class="search-query-banner" hidden></div>
 
@@ -218,6 +218,7 @@ const jsonLd = [
       cityName={city.name}
       itemName={item.shortName}
       isCollectible={rule.isCollectible}
+      hasSelfDropoff={Boolean(city.selfDropoff?.available)}
     />
 
     <section class="card">
