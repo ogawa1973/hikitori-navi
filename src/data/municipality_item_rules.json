@@ -2359,16 +2359,16 @@
     "municipalitySlug": "kawasaki",
     "itemSlug": "small-appliances",
     "isCollectible": true,
-    "statusLabel": "金属30cm未満は小物金属／以上は粗大",
-    "officialSummary": "最長辺30cm未満の金属を含む家電は「小物金属」、30cm以上（木・プラは50cm以上）は粗大ごみとなります。",
+    "statusLabel": "30cm未満は小物金属無料／30〜50cm 300円・以上600円",
+    "officialSummary": "川崎市では金属を含む最長辺30cm未満の家電は「小物金属」（無料）で出せます。電子レンジや掃除機など30cm以上50cm未満は300円、50cm以上は600円の粗大ごみ（要予約）です。",
     "exceptions": [
-      "30cm未満の小型家電は月2回の「小物金属」の日に排出",
-      "充電式電池内蔵の小型家電は「充電池」等の貼り紙をして小物金属へ",
-      "電子レンジ等の大型家電は粗大ごみ受付センターへ予約"
+      "最長辺30cm未満：月2回の「小物金属」で無料収集（充電池内蔵は貼紙）",
+      "30cm以上50cm未満（金属含む）：粗大ごみ300円／50cm以上：600円",
+      "ネット申込はPayPay・クレカ決済可（紙の処理券はコンビニ等で販売）"
     ],
-    "lastCheckedAt": "2026-12-27",
+    "lastCheckedAt": "2026-12-31",
     "id": "kawasaki-small-appliances",
-    "officialNote": ""
+    "officialNote": "粗大ごみ受付センターはネット予約でクレカ・PayPay決済可（郵便局での処理券販売は終了、コンビニ等で購入）。充電池内蔵の30cm未満品は「充電池」貼紙で小物金属へ。"
   },
   {
     "municipalitySlug": "sagamihara",
@@ -3439,14 +3439,16 @@
     "municipalitySlug": "kawasaki",
     "itemSlug": "futon-carpet",
     "isCollectible": true,
-    "statusLabel": "粗大ごみ（最長辺50cm以上）",
-    "officialSummary": "最長辺が50cm以上の布団・カーペットは「粗大ごみ」となり、粗大ごみ受付センターへの事前申込が必要です。",
+    "statusLabel": "粗大ごみ（布団5枚まで600円／カーペット600〜1,200円）",
+    "officialSummary": "川崎市では布団・座布団等は合わせて5枚までを1束として粗大ごみ600円、カーペットは50cm以上180cm未満が600円・180cm以上が1,200円です（50cm未満は普通ごみ）。毛布は資源集団回収・拠点回収対象です。",
     "exceptions": [
-      "50cm未満に小さく裁断した場合の扱いは市案内を確認"
+      "布団・座布団・クッション・非スプリングマットは5枚まで1束で600円",
+      "カーペットは50cm未満なら普通ごみ／50〜180cm未満600円／180cm以上1,200円",
+      "毛布は粗大ごみではなく資源集団回収・拠点回収の対象"
     ],
-    "lastCheckedAt": "2026-12-27",
+    "lastCheckedAt": "2026-12-31",
     "id": "kawasaki-futon-carpet",
-    "officialNote": ""
+    "officialNote": "粗大ごみは事前予約制で、収集日朝8時までに指定場所へ出します。郵便局での処理券販売は終了しているためコンビニ等またはネット決済をご利用ください。"
   },
   {
     "municipalitySlug": "sagamihara",
@@ -9821,14 +9823,15 @@
     "municipalitySlug": "itabashi",
     "itemSlug": "gardening-soil",
     "isCollectible": false,
-    "statusLabel": "区収集不可（処理困難物）",
-    "officialSummary": "土・砂は区で収集できません。専門の処理業者や販売店へご相談ください。",
+    "statusLabel": "区収集不可（排出禁止物・少量の鉢土も不可）",
+    "officialSummary": "板橋区では土・砂・石（園芸用土）は「排出禁止物」に指定されており、プランター等の少量であっても可燃・不燃・粗大ごみのいずれにも出せません。",
     "exceptions": [
-      "板橋東清掃事務所：03-3969-3721 / 西：03-3936-7441"
+      "プラ鉢やプランターに入った少量の土でも集積所への排出禁止",
+      "購入店舗への相談、または板橋東・西清掃事務所で専門業者の案内あり"
     ],
-    "lastCheckedAt": "2026-12-27",
+    "lastCheckedAt": "2026-12-31",
     "id": "itabashi-gardening-soil",
-    "officialNote": ""
+    "officialNote": "購入店への引き取り相談、または板橋東・西清掃事務所へ相談して土を扱う専門処理業者の紹介を受けてください。"
   },
   {
     "municipalitySlug": "itabashi",
@@ -9860,14 +9863,15 @@
     "municipalitySlug": "itabashi",
     "itemSlug": "tires",
     "isCollectible": false,
-    "statusLabel": "区収集不可（処理困難物）",
-    "officialSummary": "自動車・オートバイ用タイヤは区で収集できません。購入店やカー用品店・専門業者へご相談ください。",
+    "statusLabel": "区収集不可（排出禁止物・販売店等へ依頼）",
+    "officialSummary": "板橋区では自動車・バイク用タイヤは「排出禁止物」のため、区のごみ収集・粗大ごみでは処理できません。",
     "exceptions": [
-      "溝残りなら買取査定も選択肢"
+      "区での収集・処理は一切不可（排出禁止物）",
+      "タイヤ販売店・カー用品店・ガソリンスタンド等へ引取依頼"
     ],
-    "lastCheckedAt": "2026-12-27",
+    "lastCheckedAt": "2026-12-31",
     "id": "itabashi-tires",
-    "officialNote": ""
+    "officialNote": "タイヤ販売店、ガソリンスタンド、カー用品店、または専門の処理業者へ引き取りを依頼してください。"
   },
   {
     "municipalitySlug": "itabashi",
@@ -9886,14 +9890,15 @@
     "municipalitySlug": "itabashi",
     "itemSlug": "pc-small-appliances",
     "isCollectible": true,
-    "statusLabel": "30cm未満不燃／区施設回収BOX可",
-    "officialSummary": "30cm未満の小型家電は「不燃ごみ」（月2回）または区役所・区民事務所の回収ボックスへ。PCはメーカー・宅配へ。",
+    "statusLabel": "PCは区収集不可（リネット1箱無料）／小型家電BOX可",
+    "officialSummary": "板橋区ではパソコン本体・ディスプレイは区で収集できませんが、連携先のリネットジャパン宅配回収ならPC含む1箱が無料です。区役所・エコポリスセンター等の回収BOXは30cm未満の小型家電専用（PC不可）です。",
     "exceptions": [
-      "板橋区粗大ごみ受付センター：03-6747-9353"
+      "リネットジャパン連携：PC本体を含む1箱分の宅配回収が無料",
+      "区役所・清掃事務所・エコポリスセンター等の回収BOXは30cm未満小型家電用（PC本体不可）"
     ],
-    "lastCheckedAt": "2026-12-27",
+    "lastCheckedAt": "2026-12-31",
     "id": "itabashi-pc-small-appliances",
-    "officialNote": ""
+    "officialNote": "自作PCやメーカー不明品はパソコン3R推進協会、周辺機器もリネットジャパンで同梱回収可能です。区施設ボックスにパソコン本体は投入できません。"
   },
   {
     "municipalitySlug": "itabashi",
@@ -9955,14 +9960,15 @@
     "municipalitySlug": "itabashi",
     "itemSlug": "small-appliances",
     "isCollectible": true,
-    "statusLabel": "30cm未満は不燃（月2回）／回収BOX／以上は粗大",
-    "officialSummary": "30cm未満の小型家電は「不燃ごみ」（月2回）または区役所等の小型家電回収ボックスへ。30cm以上は粗大ごみ。",
+    "statusLabel": "30cm未満は不燃・回収BOX／30cm以上は粗大ごみ",
+    "officialSummary": "板橋区ではおおむね30cm未満の小型家電は「不燃ごみ」（月2回）または区施設の小家電回収BOXへ出せます。電子レンジなど30cm以上の家電は有料・事前申込制の「粗大ごみ」です。",
     "exceptions": [
-      "電池は外して分別"
+      "おおむね30cm未満：地域の不燃ごみ、または区施設の小家電回収BOX（無料）",
+      "おおむね30cm以上：板橋区粗大ごみ受付センターへ要事前申込"
     ],
-    "lastCheckedAt": "2026-12-27",
+    "lastCheckedAt": "2026-12-31",
     "id": "itabashi-small-appliances",
-    "officialNote": ""
+    "officialNote": "粗大ごみは板橋区粗大ごみ受付センターへ事前申込が必要です。小型家電回収BOXは区役所・清掃事務所・エコポリスセンター等に設置されています。"
   },
   {
     "municipalitySlug": "itabashi",
@@ -45929,36 +45935,43 @@
     "id": "chiba__stove-heater-konro",
     "municipalitySlug": "chiba",
     "itemSlug": "stove-heater-konro",
-    "lastCheckedAt": "2026-12-28",
+    "lastCheckedAt": "2026-12-31",
     "isCollectible": true,
-    "statusLabel": "千葉市の粗大ごみ・分別ルールで収集可",
-    "officialSummary": "千葉市では「石油ストーブ・ファンヒーター・ガスコンロ」を自治体の粗大ごみ（戸別収集・地区収集または処理施設への自己搬入）等の公式ルールに従って処分できます。",
+    "statusLabel": "粗大ごみ（ストーブ390円／ファンヒーター390〜780円）",
+    "officialSummary": "千葉市では石油ストーブ（390円）、石油ファンヒーター（15kg未満390円・25kg未満780円）は灯油と乾電池を完全に抜いたうえで「粗大ごみ」（要事前申込）として収集されます。",
     "exceptions": [
-      "石油ストーブ・ファンヒーターは必ず灯油と乾電池を完全に抜いて出してください。"
+      "石油ストーブ390円／石油ファンヒーター15kg未満390円・25kg未満780円",
+      "灯油・電池の抜き取り必須（残存していると収集不可）"
     ],
-    "officialNote": "詳細な手数料・搬入条件は千葉市公式ページ（043-302-5374（粗大ごみ受付センター））で要事前確認。"
+    "officialNote": "必ず灯油・乾電池を取り除いてから出してください。詳細は千葉市粗大ごみ受付センター（043-302-5374）をご確認ください。"
   },
   {
     "id": "chiba__large-furniture",
     "municipalitySlug": "chiba",
     "itemSlug": "large-furniture",
-    "lastCheckedAt": "2026-12-28",
+    "lastCheckedAt": "2026-12-31",
     "isCollectible": true,
-    "statusLabel": "千葉市の粗大ごみ・分別ルールで収集可",
-    "officialSummary": "千葉市では「ソファ・タンス・ベッドフレーム（大型家具）」を自治体の粗大ごみ（戸別収集・地区収集または処理施設への自己搬入）等の公式ルールに従って処分できます。",
-    "exceptions": [],
-    "officialNote": "詳細な手数料・搬入条件は千葉市公式ページ（043-302-5374（粗大ごみ受付センター））で要事前確認。"
+    "statusLabel": "粗大ごみ（780〜1,560円／コイル入りソファ不可）",
+    "officialSummary": "千葉市ではソファ（1人掛780円・2人掛以上1,560円）やタンス（押入れタンス780円・90cm超1,560円）は粗大ごみで収集されますが、コイルスプリング入りソファは適正処理困難物のため収集不可です。",
+    "exceptions": [
+      "コイルスプリング入りソファは市収集不可（適正処理困難物）",
+      "1人掛ソファ・押入れタンス780円／2人掛以上ソファ・90cm超タンス1,560円"
+    ],
+    "officialNote": "サイズ・種類で手数料が異なります。コイルスプリング・ポケットコイル入りソファは購入店や専門業者へご相談ください。"
   },
   {
     "id": "chiba__suitcase",
     "municipalitySlug": "chiba",
     "itemSlug": "suitcase",
-    "lastCheckedAt": "2026-12-28",
+    "lastCheckedAt": "2026-12-31",
     "isCollectible": true,
-    "statusLabel": "千葉市の粗大ごみ・分別ルールで収集可",
-    "officialSummary": "千葉市では「スーツケース・キャリーバッグ」を自治体の粗大ごみ（戸別収集・地区収集または処理施設への自己搬入）等の公式ルールに従って処分できます。",
-    "exceptions": [],
-    "officialNote": "詳細な手数料・搬入条件は千葉市公式ページ（043-302-5374（粗大ごみ受付センター））で要事前確認。"
+    "statusLabel": "粗大ごみ（手数料390円・ネット/LINE予約可）",
+    "officialSummary": "千葉市ではスーツケース・キャリーバッグ類は「粗大ごみ」（処理手数料390円・要事前申込）として収集されます。中身を空にして申し込んでください。",
+    "exceptions": [
+      "処理手数料390円（戸別収集・自己搬入共通、中は空にして排出）",
+      "インターネット・LINE受付ならキャッシュレス決済に対応"
+    ],
+    "officialNote": "電話・インターネット・LINEで事前申込可能（ネット・LINE受付はクレジットカードやPayPay決済対応、電話は390円納付券貼付）。詳細は千葉市粗大ごみ受付センター（043-302-5374）へ。"
   },
   {
     "id": "chiba__kerosene-paint-oil",
