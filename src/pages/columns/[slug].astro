@@ -46,22 +46,26 @@ const subCtaConfigs =
   col.slug === 'sell-before-disposal-guide'
     ? [affiliateLinks.jewelry_kaitori].filter(Boolean)
     : col.slug === 'pc-small-appliances-renet-guide'
-      ? [affiliateLinks.game_kaitori].filter(Boolean)
-      : col.slug === 'fuyohin-vs-self-disposal' ||
-          col.slug === 'large-furniture-disposal-comparison'
-        ? [affiliateLinks.poimitsu_ikkatu].filter(Boolean)
-        : col.slug === 'self-dropoff-comparison-kanto-guide'
-          ? [affiliateLinks.flets_hikari, affiliateLinks.au_hikari, affiliateLinks.softbank_hikari].filter(Boolean)
-          : [];
+      ? [affiliateLinks.smartphone_kaitori, affiliateLinks.game_kaitori].filter(Boolean)
+      : col.slug === 'mobile-battery-disposal-tokyo-kanagawa'
+        ? [affiliateLinks.smartphone_kaitori].filter(Boolean)
+        : col.slug === 'fuyohin-vs-self-disposal' ||
+            col.slug === 'large-furniture-disposal-comparison'
+          ? [affiliateLinks.poimitsu_ikkatu].filter(Boolean)
+          : col.slug === 'self-dropoff-comparison-kanto-guide'
+            ? [affiliateLinks.flets_hikari, affiliateLinks.au_hikari, affiliateLinks.softbank_hikari].filter(Boolean)
+            : [];
 const subCtaHeading =
   col.slug === 'pc-small-appliances-renet-guide'
-    ? '古いゲーム機・ソフトもまとめて整理したい場合の宅配買取'
-    : col.slug === 'fuyohin-vs-self-disposal' ||
-        col.slug === 'large-furniture-disposal-comparison'
-      ? '大量の不用品・片付けを複数社で相見積もりしたい場合'
-      : col.slug === 'self-dropoff-comparison-kanto-guide'
-        ? '引越し・住み替えの片付けとあわせてネット回線を見直す場合'
-        : '片付け・整理で出たアクセサリー・貴金属の査定も確認';
+    ? '古いスマホ・タブレット・ゲーム機もまとめて整理したい場合の宅配買取'
+    : col.slug === 'mobile-battery-disposal-tokyo-kanagawa'
+      ? '買い替えで不要になったスマホ・タブレットの宅配買取'
+      : col.slug === 'fuyohin-vs-self-disposal' ||
+          col.slug === 'large-furniture-disposal-comparison'
+        ? '大量の不用品・片付けを複数社で相見積もりしたい場合'
+        : col.slug === 'self-dropoff-comparison-kanto-guide'
+          ? '引越し・住み替えの片付けとあわせてネット回線を見直す場合'
+          : '片付け・整理で出たアクセサリー・貴金属の査定も確認';
 ---
 
 <BaseLayout
