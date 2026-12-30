@@ -2908,9 +2908,9 @@
       "必ず電極にテープを貼って絶縁してからBOXへ投入",
       "家電量販店などのJBRCリサイクル協力店も利用可"
     ],
-    "lastCheckedAt": "2026-12-27",
+    "lastCheckedAt": "2026-12-31",
     "id": "yokosuka-mobile-battery",
-    "officialNote": ""
+    "officialNote": "正常品（リサイクルマーク付）は端子絶縁して市役所本庁舎・各行政センター・アイクル・エコミル等の小型充電式電池リサイクルBOXまたはJBRC協力店へ。膨張・破損品は回収BOX不可のため、廃棄物対策課（市役所分館5階）・エコミル・アイクル・久里浜収集事務所・日の出事務所へ直接持ち込み（予約不要・無料）が必要です。"
   },
   {
     "municipalitySlug": "hiratsuka",
@@ -3046,9 +3046,9 @@
     "exceptions": [
       "端子をテープで絶縁してから回収ボックスへ投入"
     ],
-    "lastCheckedAt": "2026-12-27",
+    "lastCheckedAt": "2026-12-31",
     "id": "isehara-mobile-battery",
-    "officialNote": ""
+    "officialNote": "端子をテープで絶縁し、市役所・市立公民館・環境美化センター等の小型家電回収ボックス・拠点回収へ出せます。破損・膨張したモバイルバッテリーは回収ボックスへ入れず、環境美化センターへ直接持ち込む必要があります。"
   },
   {
     "municipalitySlug": "ayase",
@@ -3418,9 +3418,9 @@
     "exceptions": [
       "古着・古布の資源回収には布団を出せない"
     ],
-    "lastCheckedAt": "2026-12-27",
+    "lastCheckedAt": "2026-12-31",
     "id": "yokosuka-futon-carpet",
-    "officialNote": ""
+    "officialNote": "布団・枕等の寝具類は集団資源回収の対象外で「粗大ごみ」（電話・ネット・横須賀市LINE公式アカウントで申込、または処理施設「エコミル」へ自己搬入）。カーペットは最長辺50cm未満なら「燃せるごみ」、おおむね50cm以上は粗大ごみ等（エコミル自己搬入可）です。"
   },
   {
     "municipalitySlug": "hiratsuka",
@@ -3548,9 +3548,9 @@
     "exceptions": [
       "紐で縛って1点にまとめる"
     ],
-    "lastCheckedAt": "2026-12-27",
+    "lastCheckedAt": "2026-12-31",
     "id": "isehara-futon-carpet",
-    "officialNote": ""
+    "officialNote": "布団・こたつ布団は2枚まで1点、電気毛布・カーペット・ホットカーペットは1点扱いの粗大ごみ（500円証紙貼付、電話または伊勢原市公式LINEで予約・環境美化センター自己搬入可）です。なおカーペットは50cm未満に裁断すれば「燃やすごみ」、通常の毛布は洗って「衣類・古布」で出せます。"
   },
   {
     "municipalitySlug": "ayase",
@@ -8380,9 +8380,9 @@
     "exceptions": [
       "割れた蛍光灯や電球は「陶器・ガラス・金属ごみ」へ"
     ],
-    "lastCheckedAt": "2026-12-27",
+    "lastCheckedAt": "2026-12-31",
     "id": "nakano-batteries-spray-fluorescent",
-    "officialNote": ""
+    "officialNote": "アルカリ・マンガン乾電池やリチウム一次電池（CR/BR）・コイン型は区立施設の「使用済み乾電池回収箱」へ中身だけ投入します（ボタン電池SR/LR/PR・二次電池除く）。蛍光管は区立施設回収BOXまたは月2回「陶器・ガラス・金属ごみ」（割れたもの・LED・白熱球も同ごみ）、スプレー缶は穴あけ不要で使い切り、別袋に中身表記して「陶器・ガラス・金属ごみ」へ出します。"
   },
   {
     "municipalitySlug": "nakano",
@@ -8419,9 +8419,9 @@
     "exceptions": [
       "24時間ネット受付あり"
     ],
-    "lastCheckedAt": "2026-12-27",
+    "lastCheckedAt": "2026-12-31",
     "id": "nakano-futon-carpet",
-    "officialNote": ""
+    "officialNote": "一辺30cmを超える布団類は事前申込制の「粗大ごみ」（中野区粗大ごみ受付センターへ電話・ネット申込）となり、布団類の手数料目安は1点400円です（時期・サイズ等により異なるため申込時に要確認）。"
   },
   {
     "municipalitySlug": "nakano",
@@ -12767,9 +12767,9 @@
       "内蔵バッテリー（リチウムイオン電池等）は発火防止のため可能な限り取り外す",
       "サイズ基準を超えるものは粗大ごみ扱い"
     ],
-    "lastCheckedAt": "2026-12-27",
+    "lastCheckedAt": "2026-12-31",
     "id": "fuchu-small-appliances",
-    "officialNote": ""
+    "officialNote": "最大辺30cm未満の一般小型家電は「燃やさないごみ」、30cm以上は「粗大ごみ」です。電池が外せない30cm未満の充電式小型家電（電気カミソリ・ハンディファン等）は「リチウムイオン電池」の日にカゴや透明袋で排出します。"
   },
   {
     "municipalitySlug": "fuchu",
@@ -12822,9 +12822,9 @@
     "exceptions": [
       "濡れると重くなり収集不可となる場合があるため晴天時・ひも縛りで排出"
     ],
-    "lastCheckedAt": "2026-12-27",
+    "lastCheckedAt": "2026-12-31",
     "id": "fuchu-futon-carpet",
-    "officialNote": ""
+    "officialNote": "最大辺40cm以上の布団・毛布・ベッドパッドや敷物は「粗大ごみ」（コールセンター 03-6424-4645 またはネット事前申込制＋処理券）です。カーペットの手数料目安は3畳未満200円／3畳以上6畳未満500円／6畳以上1,000円（ジョイントカーペットは40cm未満かつ重ねても40cm未満なら燃やさないごみ可の場合あり）。"
   },
   {
     "municipalitySlug": "fuchu",
@@ -45821,12 +45821,12 @@
     "id": "funabashi__gardening-soil",
     "municipalitySlug": "funabashi",
     "itemSlug": "gardening-soil",
-    "lastCheckedAt": "2026-12-28",
+    "lastCheckedAt": "2026-12-31",
     "isCollectible": false,
     "statusLabel": "自治体では収集・持込不可（処理困難物）",
     "officialSummary": "船橋市では「園芸用の土・砂」は処理困難物に指定されており、集積所への排出や清掃施設への持ち込みはできません。購入店（ホームセンター等）の引き取りや専門業者をご検討ください。",
     "exceptions": [],
-    "officialNote": "船橋市公式サイトのごみ分別案内をご確認ください。"
+    "officialNote": "「土・砂・石」は市で収集・処理できない処理困難物のため、ごみ収集ステーションには出せません。購入店・メーカーや一般廃棄物処理業者等へご相談ください。"
   },
   {
     "id": "funabashi__home-appliances-4",
@@ -46069,12 +46069,12 @@
     "id": "funabashi__daily-goods",
     "municipalitySlug": "funabashi",
     "itemSlug": "daily-goods",
-    "lastCheckedAt": "2026-12-28",
+    "lastCheckedAt": "2026-12-31",
     "isCollectible": true,
     "statusLabel": "船橋市の粗大ごみ・分別ルールで収集可",
     "officialSummary": "船橋市では「傘・衣装ケース・照明器具・鏡」を自治体の粗大ごみ（戸別収集・地区収集または処理施設への自己搬入）等の公式ルールに従って処分できます。",
     "exceptions": [],
-    "officialNote": "詳細な手数料・搬入条件は船橋市公式ページ（047-457-4153（粗大ごみ受付センター））で要事前確認。"
+    "officialNote": "傘は「不燃ごみ」の指定袋からはみ出してもよい例外品目（収集日朝8:30までにステーションへ）です。衣装ケースは木・プラ製で長辺50cm以内かつ可燃ごみ指定袋に入れば可燃ごみ、金属製で不燃袋に入れば不燃ごみ、それ以外は粗大ごみ（2個まで370円等の設定あり）となります。"
   },
   {
     "id": "matsudo__gardening-soil",
@@ -48176,23 +48176,23 @@
     "id": "noda__batteries-spray-fluorescent",
     "municipalitySlug": "noda",
     "itemSlug": "batteries-spray-fluorescent",
-    "lastCheckedAt": "2026-12-28",
+    "lastCheckedAt": "2026-12-31",
     "isCollectible": true,
     "statusLabel": "野田市の粗大ごみ・分別ルールで収集可",
     "officialSummary": "野田市では「乾電池・スプレー缶・蛍光灯」を自治体の粗大ごみ（戸別収集・地区収集または処理施設への自己搬入）等の公式ルールに従って処分できます。",
     "exceptions": [],
-    "officialNote": "詳細な手数料・搬入条件は野田市公式ページ（04-7138-1001）で要事前確認。"
+    "officialNote": "乾電池・蛍光管（白熱球は不燃ごみ）は市役所（杜のひろば内）・清掃工場・リサイクルセンター・公民館・ごみ減量協力店等の回収箱へ袋から出して入れます。充電式電池は端子絶縁して協力店回収箱または市役所5階清掃計画課・清掃工場等へ。スプレー缶は穴あけ不要で使い切り、「スプレー缶専用の回収袋」で資源回収へ出します。"
   },
   {
     "id": "noda__small-appliances",
     "municipalitySlug": "noda",
     "itemSlug": "small-appliances",
-    "lastCheckedAt": "2026-12-28",
+    "lastCheckedAt": "2026-12-31",
     "isCollectible": true,
     "statusLabel": "野田市の粗大ごみ・分別ルールで収集可",
     "officialSummary": "野田市では「小型・中型家電（電子レンジ・炊飯器・掃除機など）」を自治体の粗大ごみ（戸別収集・地区収集または処理施設への自己搬入）等の公式ルールに従って処分できます。",
     "exceptions": [],
-    "officialNote": "詳細な手数料・搬入条件は野田市公式ページ（04-7138-1001）で要事前確認。"
+    "officialNote": "携帯電話等は市役所5階清掃計画課・関宿支所の回収ボックス（平日）、野田市再資源化事業協同組合（西三ケ尾）の持込回収、リネットジャパン宅配回収のほか、1辺40cm未満等のサイズに応じて不燃ごみ／不燃粗大ごみで出せます（電池が外せない製品は窓口相談）。"
   },
   {
     "id": "noda__bicycle",
