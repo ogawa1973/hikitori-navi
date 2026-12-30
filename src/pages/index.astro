@@ -68,11 +68,12 @@ const groupedColumns = [
       ...g,
       items: g.slugs
         .map((slug) => columns.find((c) => c.slug === slug))
-        .filter((c): c is NonNullable<typeof c> => Boolean(c)),
+        .filter((c): c is NonNullable<typeof c> => Boolean(c))
+        .slice(0, 2),
     }))
     .filter((g) => g.items.length > 0),
   ...(ungroupedCols.length > 0
-    ? [{ title: '📘 その他の処分ガイド', subtitle: '特定品目の詳しい解説', slugs: ungroupedCols.map((c) => c.slug), items: ungroupedCols }]
+    ? [{ title: '📘 その他の処分ガイド', subtitle: '特定品目の詳しい解説', slugs: ungroupedCols.map((c) => c.slug), items: ungroupedCols.slice(0, 2) }]
     : []),
 ];
 
