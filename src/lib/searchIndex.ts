@@ -1,6 +1,6 @@
 import { items, municipalities, rules } from './data';
 
-const hiraganaReadings: Record<string, string[]> = {
+export const hiraganaReadings: Record<string, string[]> = {
   'gardening-soil': ['つち', 'すな', 'じゃり', 'うえきばち', 'ばいようど', 'ざんど', 'ぷらんたーのつち', 'かんようしょくぶつ'],
   'home-appliances-4': ['てれび', 'れいぞうこ', 'れいとうこ', 'せんたくき', 'かんそうき', 'えあこん', 'くーらー', 'わいんせらー', 'しつがいき'],
   'batteries-spray-fluorescent': ['かんでんち', 'でんち', 'すぷれーかん', 'けいこうとう', 'でんきゅう', 'ぼたんでんち', 'かせっとぼんべ', 'がすかん', 'らいたー'],

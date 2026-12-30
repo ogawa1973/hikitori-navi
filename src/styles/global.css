@@ -1582,25 +1582,24 @@ th {
   background: var(--primary-light);
 }
 
-.item-finder-details {
-  margin-top: 12px;
-  border-top: 1px dashed var(--border);
-  padding-top: 10px;
+.item-finder-wrap {
+  margin-top: 14px;
+  border-top: 1px solid var(--border);
+  padding-top: 12px;
 }
 
-.item-finder-summary {
-  cursor: pointer;
-  font-size: 0.86rem;
-  color: var(--primary-dark);
-  font-weight: 600;
-  list-style: none;
-  display: inline-flex;
+.item-finder-head {
+  display: flex;
+  flex-wrap: wrap;
   align-items: center;
-  gap: 6px;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 10px;
 }
 
-.item-finder-summary::-webkit-details-marker {
-  display: none;
+.item-finder-heading {
+  font-size: 0.9rem;
+  color: var(--text);
 }
 
 .item-finder-grid {
@@ -1641,25 +1640,24 @@ th {
 }
 
 @media (max-width: 780px) {
-  .item-finder-details {
-  margin-top: 12px;
-  border-top: 1px dashed var(--border);
-  padding-top: 10px;
+  .item-finder-wrap {
+  margin-top: 14px;
+  border-top: 1px solid var(--border);
+  padding-top: 12px;
 }
 
-.item-finder-summary {
-  cursor: pointer;
-  font-size: 0.86rem;
-  color: var(--primary-dark);
-  font-weight: 600;
-  list-style: none;
-  display: inline-flex;
+.item-finder-head {
+  display: flex;
+  flex-wrap: wrap;
   align-items: center;
-  gap: 6px;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 10px;
 }
 
-.item-finder-summary::-webkit-details-marker {
-  display: none;
+.item-finder-heading {
+  font-size: 0.9rem;
+  color: var(--text);
 }
 
 .item-finder-grid {
@@ -1668,25 +1666,24 @@ th {
 }
 
 @media (max-width: 640px) {
-  .item-finder-details {
-  margin-top: 12px;
-  border-top: 1px dashed var(--border);
-  padding-top: 10px;
+  .item-finder-wrap {
+  margin-top: 14px;
+  border-top: 1px solid var(--border);
+  padding-top: 12px;
 }
 
-.item-finder-summary {
-  cursor: pointer;
-  font-size: 0.86rem;
-  color: var(--primary-dark);
-  font-weight: 600;
-  list-style: none;
-  display: inline-flex;
+.item-finder-head {
+  display: flex;
+  flex-wrap: wrap;
   align-items: center;
-  gap: 6px;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 10px;
 }
 
-.item-finder-summary::-webkit-details-marker {
-  display: none;
+.item-finder-heading {
+  font-size: 0.9rem;
+  color: var(--text);
 }
 
 .item-finder-grid {

@@ -1,6 +1,7 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 import { items, municipalities, columns } from '../lib/data';
+import { hiraganaReadings } from '../lib/searchIndex';
 
 const kanagawaList = municipalities.filter((m) => m.prefecture === '神奈川県');
 const tokyoList = municipalities.filter((m) => m.prefecture === '東京都');
@@ -137,31 +138,7 @@ const clientMunicipalities = municipalities.map((m) => ({
       </div>
     </div>
 
-    <div class="step-strip" aria-label="手放すナビの使い方" style="margin-top: 16px; margin-bottom: 16px;">
-      <div class="step-box">
-        <div class="step-icon" aria-hidden="true">🏛️</div>
-        <div>
-          <h3 style="margin-bottom: 2px;">1. 自治体の例外を確認</h3>
-          <p class="meta-note" style="margin: 0;">市ごとの「少量・直接搬入なら可」などの特例を見逃さずにチェック。</p>
-        </div>
-      </div>
-      <div class="step-box">
-        <div class="step-icon" aria-hidden="true">🏪</div>
-        <div>
-          <h3 style="margin-bottom: 2px;">2. 持ち込み先の条件比較</h3>
-          <p class="meta-note" style="margin: 0;">ホームセンターや認定窓口の費用・レシート要否・上限を一覧で比較。</p>
-        </div>
-      </div>
-      <div class="step-box">
-        <div class="step-icon" aria-hidden="true">🚚</div>
-        <div>
-          <h3 style="margin-bottom: 2px;">3. 最適な出口を選択</h3>
-          <p class="meta-note" style="margin: 0;">運べない・大量にある場合の宅配回収・専門買取・回収ルートを案内。</p>
-        </div>
-      </div>
-    </div>
-
-    <div id="cities" class="search-panel">
+    <div id="cities" class="search-panel" style="margin-top: 14px;">
       <div class="pref-tabs" style="margin-top: 0; margin-bottom: 10px;" role="tablist" aria-label="対象都県を選択">
         <button type="button" class="pref-tab is-active" data-pref-switch="東京都" aria-selected="true">
           東京都
@@ -198,53 +175,49 @@ const clientMunicipalities = municipalities.map((m) => ({
             id="guide-search"
             type="search"
             class="search-input"
-            placeholder="世田谷区で品目検索（例：テレビ、電子レンジ、土）"
+            placeholder="世田谷区で品目を絞り込む（例：テレビ、椅子、傘、土）"
             autocomplete="off"
           />
-          <p class="meta-note" style="margin: 6px 0 0; font-size: 0.78rem;">
-            ※「フライパン」「テレビ」「ドライヤー」「傘」「布団」など具体的な品名でも探せます
-          </p>
-          <div id="search-results" class="search-results" aria-live="polite"></div>
         </div>
 
-        <button type="submit" class="quick-btn">ルールを見る</button>
+        <button type="submit" class="quick-btn">23品目一覧</button>
       </form>
-      <div class="quick-chips" aria-label="よく探される品目">
-        <span class="meta-note" style="font-weight:700; margin-right:2px;">よく探される品目：</span>
-        {[
-          { label: '📺 テレビ・冷蔵庫', q: 'テレビ' },
-          { label: '🛏️ マットレス', q: 'マットレス' },
-          { label: '🔋 モバイルバッテリー', q: 'モバイルバッテリー' },
-          { label: '🚲 自転車', q: '自転車' },
-          { label: '🪴 園芸用の土', q: '土' },
-          { label: '🛋️ ソファ・椅子', q: 'ソファ' },
-          { label: '🍳 フライパン・鍋', q: 'フライパン' },
-          { label: '☂️ 傘・衣装ケース', q: '傘' },
-          { label: '💻 パソコン', q: 'パソコン' },
-          { label: '🧯 消火器', q: '消火器' },
-        ].map((chip) => (
-          <button type="button" class="quick-chip-btn" data-quick-chip={chip.q}>
-            {chip.label}
+
+      <div class="item-finder-wrap">
+        <div class="item-finder-head">
+          <span class="item-finder-heading">
+            📦 <strong id="finder-city-name">世田谷区</strong>の手放したい品目を選ぶ（<span id="finder-count">{items.length}</span>/{items.length}品目）
+          </span>
+          <button type="button" id="finder-reset-btn" class="quick-chip-btn" style="display:none; min-height:28px; font-size:0.75rem;">
+            絞り込み解除 ✕
           </button>
-        ))}
-      </div>
-      <details class="item-finder-details">
-        <summary class="item-finder-summary">
-          📋 検索で見つからないとき：<strong id="finder-city-name">世田谷区</strong>の全{items.length}品目（具体例つき）から選ぶ
-        </summary>
-        <div class="item-finder-grid" style="margin-top: 10px;">
-          {items.map((it) => (
-            <a
-              href={`/items/${it.slug}/`}
-              class="item-finder-card"
-              data-item-jump={it.slug}
-            >
-              <span class="item-finder-title">{itemIcons[it.slug] ?? '📦'} {it.shortName}</span>
-              <span class="item-finder-examples">{it.keywords.slice(0, 5).join('・')}</span>
-            </a>
-          ))}
         </div>
-      </details>
+        <div id="item-finder-grid" class="item-finder-grid">
+          {items.map((it) => {
+            const searchWords = [
+              it.name,
+              it.shortName,
+              ...it.keywords,
+              ...(hiraganaReadings[it.slug] ?? []),
+            ]
+              .join(' ')
+              .toLowerCase()
+              .replace(/[\u30a1-\u30f6]/g, (ch) => String.fromCharCode(ch.charCodeAt(0) - 0x60));
+            return (
+              <a
+                href={`/items/${it.slug}/`}
+                class="item-finder-card"
+                data-item-jump={it.slug}
+                data-search-text={searchWords}
+              >
+                <span class="item-finder-title">{itemIcons[it.slug] ?? '📦'} {it.shortName}</span>
+                <span class="item-finder-examples">{it.keywords.slice(0, 5).join('・')}</span>
+              </a>
+            );
+          })}
+        </div>
+        <div id="item-empty-fallback" class="search-result-item" style="display:none; margin-top:10px; border:1px solid var(--border); border-radius:8px; padding:12px;"></div>
+      </div>
       <noscript>
         <p class="meta-note" style="margin: 10px 0 0;">
           JavaScriptが無効な場合は、<a href="/cities/">全{municipalities.length}自治体一覧</a>または<a href="/items/">全{items.length}品目一覧</a>から直接お選びください。
@@ -278,94 +251,14 @@ const clientMunicipalities = municipalities.map((m) => ({
     </div>
   </section>
 
-  <section class="card">
-    <h2 style="margin-bottom: 12px;">🗂️ 一覧ページ・主要自治体から探す</h2>
-    <div class="column-list">
-      <a href="/cities/" class="column-list-item">
-        <span class="column-list-title">🏙️ 自治体一覧から探す（関東1都6県・全{municipalities.length}自治体）</span>
-        <span class="column-list-arrow" aria-hidden="true">→</span>
-      </a>
-      <a href="/items/" class="column-list-item">
-        <span class="column-list-title">📦 品目別一覧から探す（全{items.length}品目）</span>
-        <span class="column-list-arrow" aria-hidden="true">→</span>
-      </a>
-    </div>
-    <div style="margin-top: 14px;">
-      <p class="meta-note" style="margin: 0 0 8px;">主要自治体（関東1都6県）へ直接移動：</p>
-      <div style="display: flex; flex-wrap: wrap; gap: 8px;">
-        {[
-          { slug: 'yokohama', label: '横浜市' },
-          { slug: 'kawasaki', label: '川崎市' },
-          { slug: 'sagamihara', label: '相模原市' },
-          { slug: 'fujisawa', label: '藤沢市' },
-          { slug: 'setagaya', label: '世田谷区' },
-          { slug: 'nerima', label: '練馬区' },
-          { slug: 'ota', label: '大田区' },
-          { slug: 'hachioji', label: '八王子市' },
-          { slug: 'saitama', label: 'さいたま市' },
-          { slug: 'kawaguchi', label: '川口市' },
-          { slug: 'chiba', label: '千葉市' },
-          { slug: 'funabashi', label: '船橋市' },
-          { slug: 'mito', label: '水戸市' },
-          { slug: 'utsunomiya', label: '宇都宮市' },
-          { slug: 'maebashi', label: '前橋市' },
-          { slug: 'takasaki', label: '高崎市' },
-        ].map((c) => (
-          <a href={`/${c.slug}/`} class="badge badge-neutral" style="padding: 5px 10px;">
-            {c.label}
-          </a>
-        ))}
-      </div>
-    </div>
-  </section>
-
-  <script define:vars={{ municipalities: clientMunicipalities, itemIcons }}>
+  <script define:vars={{ municipalities: clientMunicipalities }}>
     const input = document.getElementById('guide-search');
-    const resultsEl = document.getElementById('search-results');
     const quickForm = document.getElementById('quick-jump-form');
     const quickCity = document.getElementById('quick-city');
-
-    let selectedKeywordSlug = '';
-    let searchIndex = null;
-    let searchIndexPromise = null;
-    const prefSlugByName = {
-      東京都: 'tokyo',
-      神奈川県: 'kanagawa',
-      埼玉県: 'saitama',
-      千葉県: 'chiba',
-      茨城県: 'ibaraki',
-      栃木県: 'tochigi',
-      群馬県: 'gunma',
-    };
-    let currentPrefSlug = 'tokyo';
-
-    function ensureSearchIndex() {
-      if (searchIndex) return Promise.resolve(searchIndex);
-      if (!searchIndexPromise) {
-        const prefSlug = currentPrefSlug;
-        searchIndexPromise = fetch(`/search-index/${prefSlug}.json`)
-          .then((res) => {
-            if (!res.ok) throw new Error('search-index fetch failed');
-            return res.json();
-          })
-          .then((data) => {
-            if (prefSlug === currentPrefSlug) searchIndex = data;
-            return data;
-          })
-          .catch(() => {
-            if (prefSlug === currentPrefSlug) searchIndexPromise = null;
-            return null;
-          });
-      }
-      return searchIndexPromise;
-    }
-
-    function renderSearchLoading() {
-      if (!resultsEl) return;
-      resultsEl.innerHTML =
-        '<div class="search-result-item" style="display:block;"><div class="meta-note">検索データを読み込み中です…</div></div>';
-      resultsEl.classList.add('is-open');
-    }
+    const finderCountEl = document.getElementById('finder-count');
+    const finderResetBtn = document.getElementById('finder-reset-btn');
+    const emptyFallbackEl = document.getElementById('item-empty-fallback');
+    const itemCards = Array.from(document.querySelectorAll('[data-item-jump]'));
 
     function escapeHtml(str) {
       return String(str)
@@ -383,9 +276,6 @@ const clientMunicipalities = municipalities.map((m) => ({
     }
 
     function switchPrefecture(pref) {
-      currentPrefSlug = prefSlugByName[pref] ?? 'tokyo';
-      searchIndex = null;
-      searchIndexPromise = null;
       document.querySelectorAll('[data-pref-switch]').forEach((btn) => {
         const active = btn.getAttribute('data-pref-switch') === pref;
         btn.classList.toggle('is-active', active);
@@ -407,12 +297,19 @@ const clientMunicipalities = municipalities.map((m) => ({
       if (!input || !quickCity) return;
       const selectedOption = quickCity.options[quickCity.selectedIndex];
       const cityName = selectedOption ? selectedOption.textContent : '選択中の自治体';
-      input.placeholder = `${cityName}で品目検索（例：テレビ、電子レンジ、土）`;
+      const citySlug = quickCity.value;
+      input.placeholder = `${cityName}で品目を絞り込む（例：テレビ、椅子、傘、土）`;
       const finderCityEl = document.getElementById('finder-city-name');
       if (finderCityEl) finderCityEl.textContent = cityName;
-      if (input.value.trim()) {
-        renderResults(input.value);
-      }
+
+      itemCards.forEach((card) => {
+        const itemSlug = card.getAttribute('data-item-jump');
+        if (itemSlug && citySlug) {
+          card.setAttribute('href', buildTargetUrl(citySlug, itemSlug));
+        }
+      });
+
+      filterItemCards(input.value);
     }
 
     quickCity?.addEventListener('change', updateSearchContext);
@@ -430,137 +327,77 @@ const clientMunicipalities = municipalities.map((m) => ({
         .replace(/[\u30a1-\u30f6]/g, (ch) => String.fromCharCode(ch.charCodeAt(0) - 0x60));
     }
 
-    function renderResults(query) {
-      if (!searchIndex) {
-        if (normalizeQuery(query).trim()) {
-          renderSearchLoading();
-          ensureSearchIndex().then(() => {
-            if (input?.value.trim()) renderResults(input.value);
-          });
-        }
-        return;
-      }
-      const terms = normalizeQuery(query).trim().split(/[\s\u3000]+/).filter(Boolean);
-      if (terms.length === 0) {
-        selectedKeywordSlug = '';
-        resultsEl.innerHTML = '';
-        resultsEl.classList.remove('is-open');
-        return;
-      }
+    function filterItemCards(query) {
+      const raw = query.trim();
+      const terms = normalizeQuery(raw).split(/[\s\u3000]+/).filter(Boolean);
+      let visibleCount = 0;
 
-      const selectedCitySlug = quickCity?.value || '';
-      const matches = searchIndex
-        .filter(
-          (entry) =>
-            (!selectedCitySlug || entry.municipalitySlug === selectedCitySlug) &&
-            terms.every((t) => entry.searchText.includes(t))
-        )
-        .slice(0, 6);
-
-      if (matches.length === 0) {
-        selectedKeywordSlug = '';
-        const selectedCity = municipalities.find((c) => c.slug === selectedCitySlug);
-        const cityName = selectedCity?.name || '選択中の自治体';
-        const cityListLink = selectedCitySlug
-          ? `<a href="/${escapeHtml(selectedCitySlug)}/" style="font-weight:700; display:inline-block; margin-top:4px; margin-right:12px;">${escapeHtml(cityName)}の全23品目一覧を見る →</a>`
-          : '';
-        const portalLink = selectedCity?.officialWastePortal
-          ? `<a href="${escapeHtml(selectedCity.officialWastePortal)}" target="_blank" rel="noopener noreferrer" style="font-weight:700; display:inline-block; margin-top:4px;">${escapeHtml(cityName)}の公式ごみ分別ページで「${escapeHtml(query.trim())}」を調べる ↗</a>`
-          : '';
-        resultsEl.innerHTML =
-          `<div class="search-result-item" style="display:block;"><div class="meta-note">${escapeHtml(cityName)}の23品目ガイドに該当が見つかりませんでした（例：「家具」「家電」「日用品」「調理器具」などでも検索できます）。</div><div>${cityListLink}${portalLink}</div></div>`;
-        resultsEl.classList.add('is-open');
-        return;
-      }
-
-      if (!matches.some((m) => m.itemSlug === selectedKeywordSlug)) {
-        selectedKeywordSlug = matches[0].itemSlug;
-      }
-
-      resultsEl.innerHTML = matches
-        .map((m) => {
-          const isSelected = m.itemSlug === selectedKeywordSlug;
-          return `
-            <button
-              type="button"
-              class="search-result-item search-candidate-btn ${isSelected ? 'is-selected' : ''}"
-              data-candidate-slug="${m.itemSlug}"
-            >
-              <span class="search-candidate-main">
-                <span>${itemIcons[m.itemSlug] ?? '📦'} <strong>${escapeHtml(m.itemName)}</strong></span>
-                <span class="search-candidate-status">${escapeHtml(m.status)}</span>
-              </span>
-              <span class="candidate-check">${isSelected ? '選択中 ✓' : '選ぶ'}</span>
-            </button>`;
-        })
-        .join('');
-      resultsEl.classList.add('is-open');
-
-      resultsEl.querySelectorAll('[data-candidate-slug]').forEach((btn) => {
-        btn.addEventListener('click', () => {
-          const slug = btn.getAttribute('data-candidate-slug') || '';
-          selectedKeywordSlug = slug;
-          resultsEl.querySelectorAll('[data-candidate-slug]').forEach((other) => {
-            const active = other === btn;
-            other.classList.toggle('is-selected', active);
-            const label = other.querySelector('.candidate-check');
-            if (label) label.textContent = active ? '選択中 ✓' : '選ぶ';
-          });
-        });
+      itemCards.forEach((card) => {
+        const text = card.getAttribute('data-search-text') || '';
+        const matched = terms.length === 0 || terms.every((t) => text.includes(t));
+        card.style.display = matched ? '' : 'none';
+        if (matched) visibleCount++;
       });
+
+      if (finderCountEl) finderCountEl.textContent = String(visibleCount);
+      if (finderResetBtn) finderResetBtn.style.display = terms.length > 0 ? 'inline-flex' : 'none';
+
+      if (emptyFallbackEl) {
+        if (visibleCount === 0) {
+          const selectedCitySlug = quickCity?.value || '';
+          const selectedCity = municipalities.find((c) => c.slug === selectedCitySlug);
+          const cityName = selectedCity?.name || '選択中の自治体';
+          const cityListLink = selectedCitySlug
+            ? `<a href="/${escapeHtml(selectedCitySlug)}/" style="font-weight:700; display:inline-block; margin-top:6px; margin-right:12px;">${escapeHtml(cityName)}の全23品目一覧を見る →</a>`
+            : '';
+          const portalLink = selectedCity?.officialWastePortal
+            ? `<a href="${escapeHtml(selectedCity.officialWastePortal)}" target="_blank" rel="noopener noreferrer" style="font-weight:700; display:inline-block; margin-top:6px;">${escapeHtml(cityName)}の公式ごみ分別ページで「${escapeHtml(raw)}」を調べる ↗</a>`
+            : '';
+          emptyFallbackEl.innerHTML = `<div class="meta-note">「${escapeHtml(raw)}」に一致する品目が見つかりませんでした。</div><div>${cityListLink}${portalLink}</div>`;
+          emptyFallbackEl.style.display = 'block';
+        } else {
+          emptyFallbackEl.style.display = 'none';
+        }
+      }
     }
 
-    input?.addEventListener('focus', () => {
-      ensureSearchIndex();
-    });
-
     input?.addEventListener('input', (e) => {
-      renderResults(e.target.value);
+      filterItemCards(e.target.value);
     });
 
-    document.querySelectorAll('[data-quick-chip]').forEach((btn) => {
-      btn.addEventListener('click', () => {
-        const q = btn.getAttribute('data-quick-chip') || '';
-        if (!input) return;
-        input.value = q;
-        input.focus();
-        renderResults(q);
-      });
-    });
-
-    document.querySelectorAll('[data-item-jump]').forEach((link) => {
-      link.addEventListener('click', (e) => {
-        const itemSlug = link.getAttribute('data-item-jump');
-        const citySlug = quickCity?.value;
-        if (itemSlug && citySlug) {
-          e.preventDefault();
-          window.location.href = buildTargetUrl(citySlug, itemSlug);
-        }
-      });
+    finderResetBtn?.addEventListener('click', () => {
+      if (!input) return;
+      input.value = '';
+      filterItemCards('');
+      input.focus();
     });
 
     input?.addEventListener('keydown', (e) => {
       if (e.key === 'Enter') {
         e.preventDefault();
-        if (quickCity?.value && selectedKeywordSlug) {
-          window.location.href = buildTargetUrl(quickCity.value, selectedKeywordSlug);
-        } else if (quickCity?.value) {
-          window.location.href = `/${quickCity.value}/`;
+        const visibleCards = itemCards.filter((c) => c.style.display !== 'none');
+        if (visibleCards.length === 1 && quickCity?.value) {
+          const slug = visibleCards[0].getAttribute('data-item-jump');
+          if (slug) window.location.href = buildTargetUrl(quickCity.value, slug);
         }
       }
     });
 
     quickForm?.addEventListener('submit', (e) => {
       e.preventDefault();
-      if (quickCity?.value && selectedKeywordSlug) {
-        window.location.href = buildTargetUrl(quickCity.value, selectedKeywordSlug);
-        return;
+      const visibleCards = itemCards.filter((c) => c.style.display !== 'none');
+      if (visibleCards.length === 1 && quickCity?.value) {
+        const slug = visibleCards[0].getAttribute('data-item-jump');
+        if (slug) {
+          window.location.href = buildTargetUrl(quickCity.value, slug);
+          return;
+        }
       }
       if (quickCity?.value) {
         window.location.href = `/${quickCity.value}/`;
-        return;
       }
-      input?.focus();
     });
+
+    updateSearchContext();
   </script>
 </BaseLayout>
