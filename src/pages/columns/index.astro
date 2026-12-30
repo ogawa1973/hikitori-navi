@@ -6,6 +6,8 @@ const categoryGroups = [
   {
     id: 'electronics',
     label: '家電・パソコン・電池・暖房器具',
+    subtitle: '無料回収・リサイクル料金を抑えるコツ',
+    dotColor: '#0f766e',
     slugs: [
       'home-appliances-4-recycle-cost-guide',
       'pc-small-appliances-renet-guide',
@@ -16,6 +18,8 @@ const categoryGroups = [
   {
     id: 'bulky-special',
     label: '大型・特殊ゴミ（家具・寝具・金庫・消火器等）',
+    subtitle: '自治体で迷いやすい大物・危険物のルール',
+    dotColor: '#d97706',
     slugs: [
       'large-furniture-disposal-comparison',
       'spring-mattress-disposal-kanagawa-guide',
@@ -28,6 +32,8 @@ const categoryGroups = [
   {
     id: 'daily-car',
     label: '日用品・旅行・ベビー・車関連',
+    subtitle: 'サイズ基準やリユース・安全確認のポイント',
+    dotColor: '#0284c7',
     slugs: [
       'kitchen-metal-pan-knife-disposal-guide',
       'daily-goods-umbrella-storage-disposal-guide',
@@ -39,6 +45,8 @@ const categoryGroups = [
   {
     id: 'comparison-appraisal',
     label: '持ち込み・業者比較・買取',
+    subtitle: '損しない処分ルート選びと節約術',
+    dotColor: '#15803d',
     slugs: [
       'sell-before-disposal-guide',
       'self-dropoff-comparison-kanto-guide',
@@ -96,15 +104,68 @@ const jsonLd = {
     <p style="margin-bottom: 14px; color: var(--text-muted);">
       自治体ごとのルールに加えて、カテゴリ別に{columns.length}本の実践ガイドをまとめています。
     </p>
-    <div class="pref-tabs" style="margin-bottom: 0;" role="tablist" aria-label="コラムカテゴリで絞り込み">
-      <button type="button" class="pref-tab is-active" data-col-filter="all" aria-selected="true">
-        すべて（{columns.length}）
+    <div class="filter-dropdown" id="column-filter-dropdown">
+      <button
+        type="button"
+        class="filter-dropdown-trigger"
+        id="column-filter-trigger"
+        aria-haspopup="listbox"
+        aria-expanded="false"
+      >
+        <span class="filter-dropdown-dot" id="column-filter-dot" style="background: #0f766e;"></span>
+        <span class="filter-dropdown-text">
+          <span class="filter-dropdown-kicker">テーマで絞り込み</span>
+          <span class="filter-dropdown-value" id="column-filter-value">すべて表示</span>
+        </span>
+        <span class="filter-dropdown-count" id="column-filter-count">{columns.length}本</span>
+        <span class="filter-dropdown-chevron" aria-hidden="true">
+          <svg viewBox="0 0 20 20" width="16" height="16" fill="none">
+            <path d="M6 8l4 4 4-4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </span>
       </button>
-      {groupedSections.map((group) => (
-        <button type="button" class="pref-tab" data-col-filter={group.id} aria-selected="false">
-          {group.label}（{group.items.length}）
+
+      <div class="filter-dropdown-menu" id="column-filter-menu" role="listbox" aria-label="テーマで絞り込み" hidden>
+        <button
+          type="button"
+          class="filter-dropdown-option is-active"
+          role="option"
+          aria-selected="true"
+          data-col-filter="all"
+          data-label="すべて表示"
+          data-count={`${columns.length}本`}
+          data-dot="#0f766e"
+        >
+          <span class="filter-dropdown-dot" style="background: #0f766e;"></span>
+          <span class="filter-dropdown-option-main">
+            <span class="filter-dropdown-option-title">すべて表示</span>
+            <span class="filter-dropdown-option-sub">全カテゴリの記事を表示</span>
+          </span>
+          <span class="filter-dropdown-count">{columns.length}本</span>
+          <span class="filter-dropdown-check" aria-hidden="true">✓</span>
         </button>
-      ))}
+
+        {groupedSections.map((group) => (
+          <button
+            type="button"
+            class="filter-dropdown-option"
+            role="option"
+            aria-selected="false"
+            data-col-filter={group.id}
+            data-label={group.label}
+            data-count={`${group.items.length}本`}
+            data-dot={group.dotColor ?? '#0f766e'}
+          >
+            <span class="filter-dropdown-dot" style={`background: ${group.dotColor ?? '#0f766e'};`}></span>
+            <span class="filter-dropdown-option-main">
+              <span class="filter-dropdown-option-title">{group.label}</span>
+              {group.subtitle && <span class="filter-dropdown-option-sub">{group.subtitle}</span>}
+            </span>
+            <span class="filter-dropdown-count">{group.items.length}本</span>
+            <span class="filter-dropdown-check" aria-hidden="true">✓</span>
+          </button>
+        ))}
+      </div>
     </div>
   </section>
 
@@ -127,22 +188,61 @@ const jsonLd = {
   ))}
 
   <script>
-    const filterButtons = document.querySelectorAll('[data-col-filter]');
+    const dropdown = document.getElementById('column-filter-dropdown');
+    const trigger = document.getElementById('column-filter-trigger');
+    const menu = document.getElementById('column-filter-menu');
+    const valueEl = document.getElementById('column-filter-value');
+    const countEl = document.getElementById('column-filter-count');
+    const dotEl = document.getElementById('column-filter-dot');
+    const options = document.querySelectorAll('[data-col-filter]');
     const sections = document.querySelectorAll('[data-col-section]');
 
-    filterButtons.forEach((btn) => {
+    function setOpen(open) {
+      if (!menu || !trigger) return;
+      menu.hidden = !open;
+      dropdown?.classList.toggle('is-open', open);
+      trigger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    }
+
+    trigger?.addEventListener('click', () => {
+      const isOpen = trigger.getAttribute('aria-expanded') === 'true';
+      setOpen(!isOpen);
+    });
+
+    options.forEach((btn) => {
       btn.addEventListener('click', () => {
-        const target = btn.getAttribute('data-col-filter');
-        filterButtons.forEach((b) => {
+        const target = btn.getAttribute('data-col-filter') || 'all';
+        const label = btn.getAttribute('data-label') || 'すべて表示';
+        const count = btn.getAttribute('data-count') || '';
+        const dot = btn.getAttribute('data-dot') || '#0f766e';
+
+        if (valueEl) valueEl.textContent = label;
+        if (countEl) countEl.textContent = count;
+        if (dotEl) dotEl.style.background = dot;
+
+        options.forEach((b) => {
           const active = b === btn;
           b.classList.toggle('is-active', active);
           b.setAttribute('aria-selected', active ? 'true' : 'false');
         });
+
         sections.forEach((sec) => {
           const show = target === 'all' || sec.getAttribute('data-col-section') === target;
           sec.classList.toggle('is-hidden', !show);
         });
+
+        setOpen(false);
       });
+    });
+
+    document.addEventListener('click', (e) => {
+      if (dropdown && e.target instanceof Node && !dropdown.contains(e.target)) {
+        setOpen(false);
+      }
+    });
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') setOpen(false);
     });
   </script>
 </BaseLayout>
