@@ -180,13 +180,6 @@ const jsonLd = [
 
     <div id="search-query-banner" class="search-query-banner" hidden></div>
 
-    <div class={`conclusion-box ${rule.isCollectible ? 'is-collectible' : 'is-uncollectible'}`}>
-      <div class="conclusion-title">
-        結論：{rule.statusLabel}
-      </div>
-      <p style="margin: 0;">{rule.officialSummary}</p>
-    </div>
-
     {item.keywords.length > 0 && (
       <div class="keyword-chips-wrap" aria-label="このページの対象製品例">
         <span class="keyword-chips-label">対象製品の例：</span>
@@ -197,6 +190,13 @@ const jsonLd = [
         </div>
       </div>
     )}
+
+    <div class={`conclusion-box ${rule.isCollectible ? 'is-collectible' : 'is-uncollectible'}`}>
+      <div class="conclusion-title">
+        結論：{rule.statusLabel}
+      </div>
+      <p style="margin: 0;">{rule.officialSummary}</p>
+    </div>
 
     <DisposalFlowSvg
       cityName={city.name}
