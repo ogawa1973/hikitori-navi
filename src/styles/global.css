@@ -91,6 +91,7 @@ a:hover {
   font-size: 0.72rem;
   padding: 0;
   font-weight: 700;
+  white-space: nowrap;
 }
 
 .header-nav {
@@ -98,10 +99,12 @@ a:hover {
   gap: 16px;
   font-size: 0.875rem;
   font-weight: 600;
+  flex-shrink: 0;
 }
 
 .header-nav a {
   color: var(--text-muted);
+  white-space: nowrap;
 }
 
 .header-nav a:hover {
@@ -651,7 +654,7 @@ th {
 .hero-card {
   background: linear-gradient(135deg, #ffffff 0%, #f0fdfa 100%);
   border: 1px solid #ccfbf1;
-  padding: 18px 20px;
+  padding: 14px 20px 18px;
 }
 
 .hero-grid {
@@ -927,6 +930,12 @@ th {
   color: var(--text-muted);
   font-weight: 700;
   flex-shrink: 0;
+}
+
+@media (max-width: 960px) {
+  .brand-badge-detail {
+    display: none;
+  }
 }
 
 @media (max-width: 780px) {
@@ -1668,6 +1677,12 @@ th {
   -webkit-line-clamp: 4;
   -webkit-box-orient: vertical;
   overflow: hidden;
+}
+
+@media (max-width: 960px) {
+  .brand-badge-detail {
+    display: none;
+  }
 }
 
 @media (max-width: 780px) {
