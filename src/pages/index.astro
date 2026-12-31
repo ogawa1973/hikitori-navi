@@ -203,14 +203,16 @@ const clientMunicipalities = municipalities.map((m) => ({
                 data-item-jump={it.slug}
                 data-search-text={searchWords}
               >
-                <span class={`badge ${isCol ? 'badge-success' : 'badge-danger'}`} data-item-badge>
-                  {isCol ? '収集・受入可（条件あり）' : '収集不可'}
-                </span>
-                <span class="item-finder-title">{itemIcons[it.slug] ?? '📦'} {it.shortName}</span>
+                <div class="item-finder-card-head">
+                  <span class="item-finder-title">{itemIcons[it.slug] ?? '📦'} {it.shortName}</span>
+                  <span class={`badge ${isCol ? 'badge-success' : 'badge-danger'}`} data-item-badge>
+                    {isCol ? '収集可' : '収集不可'}
+                  </span>
+                </div>
                 <span class="item-finder-status" data-item-status style={isCol ? undefined : 'display:none;'}>
                   {defaultRule?.statusLabel ?? it.typicalAction}
                 </span>
-                <span class="item-finder-examples">例：{it.keywords.slice(0, 14).join('・')}</span>
+                <span class="item-finder-examples">例：{it.keywords.join('・')}</span>
               </a>
             );
           })}
@@ -300,7 +302,7 @@ const clientMunicipalities = municipalities.map((m) => ({
           const statusEl = card.querySelector('[data-item-status]');
           if (badgeEl) {
             badgeEl.className = `badge ${entry.isCollectible ? 'badge-success' : 'badge-danger'}`;
-            badgeEl.textContent = entry.isCollectible ? '収集・受入可（条件あり）' : '収集不可';
+            badgeEl.textContent = entry.isCollectible ? '収集可' : '収集不可';
           }
           if (statusEl) {
             statusEl.textContent = entry.status;

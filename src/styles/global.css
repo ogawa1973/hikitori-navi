@@ -1633,10 +1633,18 @@ th {
   text-decoration: none;
 }
 
+.item-finder-card-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
 .item-finder-card .badge {
-  align-self: flex-start;
+  flex-shrink: 0;
   font-size: 0.72rem;
   padding: 2px 8px;
+  white-space: nowrap;
 }
 
 .item-finder-title {
@@ -1644,6 +1652,7 @@ th {
   font-weight: 700;
   color: var(--text);
   line-height: 1.35;
+  min-width: 0;
 }
 
 .item-finder-status {
@@ -1657,7 +1666,7 @@ th {
   color: var(--text-muted);
   line-height: 1.45;
   display: -webkit-box;
-  -webkit-line-clamp: 3;
+  -webkit-line-clamp: 4;
   -webkit-box-orient: vertical;
   overflow: hidden;
 }
