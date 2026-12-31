@@ -168,6 +168,24 @@ const siteJsonLd =
         </p>
       </div>
     </footer>
+    <button type="button" id="back-to-top-btn" class="back-to-top-btn" aria-label="ページ上部へ戻る" hidden>
+      ↑ 上へ
+    </button>
+    <script is:inline>
+      (function () {
+        var topBtn = document.getElementById('back-to-top-btn');
+        if (topBtn) {
+          var syncTopBtn = function () {
+            topBtn.hidden = window.scrollY < 280;
+          };
+          window.addEventListener('scroll', syncTopBtn, { passive: true });
+          syncTopBtn();
+          topBtn.addEventListener('click', function () {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+          });
+        }
+      })();
+    </script>
     <script is:inline>
       (function () {
         document.addEventListener('click', function (e) {

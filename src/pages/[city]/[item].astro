@@ -551,21 +551,6 @@ const jsonLd = [
         <p class="faq-a">A. {faqAnswer2}</p>
       </div>
     </section>
-
-    <section class="card">
-      <h2>{city.name}の他の特殊ゴミ・一覧</h2>
-      <ul class="exception-list">
-        {relatedItemLinks.map((i) => (
-          <li>
-            <a href={`/${city.slug}/${i.slug}/`}>{city.name}の{i.shortName}処分方法</a>
-          </li>
-        ))}
-      </ul>
-      <div style="display: flex; flex-wrap: wrap; gap: 12px 20px; margin-top: 12px; font-size: 0.9rem;">
-        <a href={`/${city.slug}/`}>→ {city.name}の全品目一覧を見る</a>
-        <a href={`/items/${item.slug}/`}>→ 関東1都6県の「{item.shortName}」自治体一覧を見る</a>
-      </div>
-    </section>
   </article>
 </BaseLayout>
 
