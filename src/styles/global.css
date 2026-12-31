@@ -86,11 +86,10 @@ a:hover {
 }
 
 .brand-badge {
-  background: var(--primary);
-  color: #fff;
-  font-size: 0.7rem;
-  padding: 2px 7px;
-  border-radius: 4px;
+  background: transparent;
+  color: var(--danger);
+  font-size: 0.72rem;
+  padding: 0;
   font-weight: 700;
 }
 
@@ -946,7 +945,7 @@ th {
   }
   .brand-badge {
     font-size: 0.66rem;
-    padding: 2px 6px;
+    padding: 0;
     white-space: nowrap;
   }
   .mobile-menu-btn {
