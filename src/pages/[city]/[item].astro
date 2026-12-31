@@ -337,7 +337,7 @@ const jsonLd = [
                         ) : (
                           <span class="badge badge-neutral">有料</span>
                         )}
-                        <div style="margin-top: 4px; font-size: 0.84rem;">{cond?.feeNote}</div>
+                        <div class="dropoff-fee-note">{cond?.feeNote}</div>
                       </td>
                       <td data-label="レシート要否">{cond?.receiptRequired ? '必要（新規購入時）' : '原則不要'}</td>
                       <td data-label="条件・上限">{cond?.limitNote}</td>

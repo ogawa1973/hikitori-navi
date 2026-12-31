@@ -1292,6 +1292,9 @@ th {
   .stack-table {
     min-width: 0;
   }
+  .dropoff-fee-note {
+    white-space: normal;
+  }
   .stack-table thead {
     display: none;
   }
@@ -1397,6 +1400,12 @@ th {
 .mini-cta-link {
   font-weight: 700;
   color: #b45309;
+}
+
+.dropoff-fee-note {
+  margin-top: 4px;
+  font-size: 0.82rem;
+  white-space: nowrap;
 }
 
 /* Custom Filter Dropdown (columns/index) */
