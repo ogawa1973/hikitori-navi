@@ -304,12 +304,79 @@ const jsonLd = [
     </section>
 
     <section class="card">
-      <h2>{city.name}から利用できる持ち込み先・公式窓口</h2>
+      <div class="dropoff-card-head">
+        <h2>{city.name}から利用できる持ち込み先・公式窓口</h2>
+        {localProviders.length > 0 && (
+          <button
+            type="button"
+            id="dropoff-map-toggle"
+            class="map-toggle-btn"
+            aria-expanded="false"
+            aria-controls="dropoff-map-panel"
+          >
+            📍 マップで探す
+          </button>
+        )}
+      </div>
       {localProviders.length > 0 ? (
         <>
           <p style="margin-top: 0; color: var(--text-muted); font-size: 0.92rem;">
             自力で運べる場合は、購入店やホームセンター・認定窓口の利用が最も低コストです。お住まいの市区町村内に店舗がない場合や店舗ごとに実施状況が異なる場合があるため、持ち込み前に各社店舗検索ページ・サービスカウンターへご確認ください。
           </p>
+          <div id="dropoff-map-panel" class="dropoff-map-panel" hidden>
+            <div class="dropoff-map-head">
+              <div class="dropoff-map-title-wrap">
+                <span class="dropoff-map-badge">MAP</span>
+                <strong class="dropoff-map-title">{city.name}周辺の持ち込み先マップ</strong>
+                <span class="dropoff-map-hint">右の店舗をクリックすると地図を切り替えます</span>
+              </div>
+              <button type="button" id="dropoff-map-close" class="dropoff-map-close">
+                閉じる ✕
+              </button>
+            </div>
+            <div class="dropoff-map-body">
+              <div class="dropoff-map-frame-wrap">
+                <iframe
+                  id="dropoff-map-frame"
+                  class="dropoff-map-frame"
+                  title={`${city.name}周辺の持ち込み先マップ`}
+                  loading="lazy"
+                  referrerpolicy="no-referrer-when-downgrade"
+                  allowfullscreen
+                ></iframe>
+              </div>
+              <div class="dropoff-map-legend">
+                <div class="dropoff-map-legend-title">スポット凡例（クリックで地図切替）</div>
+                <div class="dropoff-map-legend-list">
+                  {localProviders.map((provider, idx) => {
+                    const cleanName = provider.name.replace(/（.*?）/g, '').trim();
+                    const query = `${city.prefecture}${city.name} ${cleanName}`;
+                    const gmapUrl = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(query)}`;
+                    return (
+                      <div class={`dropoff-map-spot ${idx === 0 ? 'is-active' : ''}`} data-map-query={query}>
+                        <button type="button" class="dropoff-map-spot-btn" data-map-select>
+                          <span class="dropoff-map-num">{idx + 1}</span>
+                          <span class="dropoff-map-spot-info">
+                            <span class="dropoff-map-spot-name">{provider.name}</span>
+                            <span class="dropoff-map-spot-cat">{provider.category}</span>
+                          </span>
+                        </button>
+                        <a
+                          href={gmapUrl}
+                          class="dropoff-map-ext"
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          aria-label={`${provider.name}をGoogleマップで開く`}
+                        >
+                          地図 ↗
+                        </a>
+                      </div>
+                    );
+                  })}
+                </div>
+              </div>
+            </div>
+          </div>
           <div class="table-wrap">
             <table class="stack-table">
               <thead>
@@ -530,6 +597,50 @@ const jsonLd = [
       if (kw && (kw.includes(nq) || nq.includes(kw))) {
         el.classList.add('is-matched');
       }
+    });
+  })();
+
+  (function () {
+    const toggleBtn = document.getElementById('dropoff-map-toggle');
+    const closeBtn = document.getElementById('dropoff-map-close');
+    const panel = document.getElementById('dropoff-map-panel');
+    const frame = document.getElementById('dropoff-map-frame');
+    if (!toggleBtn || !panel || !frame) return;
+
+    const spotRows = Array.from(panel.querySelectorAll('[data-map-query]'));
+
+    function loadMapQuery(query) {
+      if (!query) return;
+      frame.src = `https://maps.google.com/maps?q=${encodeURIComponent(query)}&z=13&output=embed`;
+    }
+
+    function setOpen(open) {
+      panel.hidden = !open;
+      toggleBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      toggleBtn.classList.toggle('is-active', open);
+      toggleBtn.textContent = open ? '📍 マップを閉じる' : '📍 マップで探す';
+      if (open && !frame.getAttribute('src') && spotRows.length > 0) {
+        const activeRow = spotRows.find((r) => r.classList.contains('is-active')) || spotRows[0];
+        loadMapQuery(activeRow.getAttribute('data-map-query'));
+      }
+    }
+
+    toggleBtn.addEventListener('click', () => {
+      setOpen(panel.hidden);
+    });
+
+    if (closeBtn) {
+      closeBtn.addEventListener('click', () => setOpen(false));
+    }
+
+    spotRows.forEach((row) => {
+      const selectBtn = row.querySelector('[data-map-select]');
+      if (!selectBtn) return;
+      selectBtn.addEventListener('click', () => {
+        spotRows.forEach((r) => r.classList.remove('is-active'));
+        row.classList.add('is-active');
+        loadMapQuery(row.getAttribute('data-map-query'));
+      });
     });
   })();
 </script>
