@@ -1,7 +1,7 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
-import { items, municipalities, columns } from '../lib/data';
-import { hiraganaReadings } from '../lib/searchIndex';
+import { items, municipalities, columns, getRule } from '../lib/data';
+import { hiraganaReadings, prefectureSlugs } from '../lib/searchIndex';
 
 const kanagawaList = municipalities.filter((m) => m.prefecture === '神奈川県');
 const tokyoList = municipalities.filter((m) => m.prefecture === '東京都');
@@ -103,6 +103,8 @@ const itemIcons: Record<string, string> = {
   'daily-goods': '☂️',
 };
 
+const defaultCity = tokyoList[0];
+
 const clientMunicipalities = municipalities.map((m) => ({
   slug: m.slug,
   name: m.name,
@@ -193,8 +195,11 @@ const clientMunicipalities = municipalities.map((m) => ({
             絞り込み解除 ✕
           </button>
         </div>
+        <div id="item-empty-fallback" class="search-result-item" style="display:none; margin-bottom:10px; border:1px solid var(--border); border-radius:8px; padding:12px;"></div>
         <div id="item-finder-grid" class="item-finder-grid">
           {items.map((it) => {
+            const defaultRule = defaultCity ? getRule(defaultCity.slug, it.slug) : undefined;
+            const isCol = defaultRule?.isCollectible ?? false;
             const searchWords = [
               it.name,
               it.shortName,
@@ -206,18 +211,21 @@ const clientMunicipalities = municipalities.map((m) => ({
               .replace(/[\u30a1-\u30f6]/g, (ch) => String.fromCharCode(ch.charCodeAt(0) - 0x60));
             return (
               <a
-                href={`/items/${it.slug}/`}
+                href={`/${defaultCity?.slug ?? 'setagaya'}/${it.slug}/`}
                 class="item-finder-card"
                 data-item-jump={it.slug}
                 data-search-text={searchWords}
               >
+                <span class={`badge ${isCol ? 'badge-success' : 'badge-danger'}`} data-item-badge>
+                  {isCol ? '収集・受入可（条件あり）' : '自治体では収集不可'}
+                </span>
                 <span class="item-finder-title">{itemIcons[it.slug] ?? '📦'} {it.shortName}</span>
-                <span class="item-finder-examples">{it.keywords.slice(0, 5).join('・')}</span>
+                <span class="item-finder-status" data-item-status>{defaultRule?.statusLabel ?? it.typicalAction}</span>
+                <span class="item-finder-examples">例：{it.keywords.slice(0, 4).join('・')}</span>
               </a>
             );
           })}
         </div>
-        <div id="item-empty-fallback" class="search-result-item" style="display:none; margin-top:10px; border:1px solid var(--border); border-radius:8px; padding:12px;"></div>
       </div>
       <noscript>
         <p class="meta-note" style="margin: 10px 0 0;">
@@ -252,7 +260,7 @@ const clientMunicipalities = municipalities.map((m) => ({
     </div>
   </section>
 
-  <script define:vars={{ municipalities: clientMunicipalities }}>
+  <script define:vars={{ municipalities: clientMunicipalities, prefectureSlugs }}>
     const input = document.getElementById('guide-search');
     const quickForm = document.getElementById('quick-jump-form');
     const quickCity = document.getElementById('quick-city');
@@ -260,6 +268,8 @@ const clientMunicipalities = municipalities.map((m) => ({
     const finderResetBtn = document.getElementById('finder-reset-btn');
     const emptyFallbackEl = document.getElementById('item-empty-fallback');
     const itemCards = Array.from(document.querySelectorAll('[data-item-jump]'));
+    const prefIndexCache = {};
+    let currentPrefName = '東京都';
 
     function escapeHtml(str) {
       return String(str)
@@ -276,7 +286,44 @@ const clientMunicipalities = municipalities.map((m) => ({
       return rawQuery ? `${base}?item_q=${encodeURIComponent(rawQuery)}` : base;
     }
 
+    async function loadPrefIndex(prefName) {
+      const prefSlug = prefectureSlugs[prefName] ?? 'tokyo';
+      if (prefIndexCache[prefSlug]) return prefIndexCache[prefSlug];
+      const res = await fetch(`/search-index/${prefSlug}.json`);
+      if (!res.ok) return [];
+      const data = await res.json();
+      prefIndexCache[prefSlug] = data;
+      return data;
+    }
+
+    async function syncCityRules(prefName, citySlug) {
+      try {
+        const entries = await loadPrefIndex(prefName);
+        if (quickCity?.value !== citySlug) return;
+        const byItem = new Map(
+          entries.filter((e) => e.municipalitySlug === citySlug).map((e) => [e.itemSlug, e])
+        );
+        itemCards.forEach((card) => {
+          const itemSlug = card.getAttribute('data-item-jump');
+          const entry = itemSlug ? byItem.get(itemSlug) : undefined;
+          if (!entry) return;
+          const badgeEl = card.querySelector('[data-item-badge]');
+          const statusEl = card.querySelector('[data-item-status]');
+          if (badgeEl) {
+            badgeEl.className = `badge ${entry.isCollectible ? 'badge-success' : 'badge-danger'}`;
+            badgeEl.textContent = entry.isCollectible ? '収集・受入可（条件あり）' : '自治体では収集不可';
+          }
+          if (statusEl) {
+            statusEl.textContent = entry.status;
+          }
+        });
+      } catch {
+        // Keep existing card status if fetch fails
+      }
+    }
+
     function switchPrefecture(pref) {
+      currentPrefName = pref;
       document.querySelectorAll('[data-pref-switch]').forEach((btn) => {
         const active = btn.getAttribute('data-pref-switch') === pref;
         btn.classList.toggle('is-active', active);
@@ -311,6 +358,7 @@ const clientMunicipalities = municipalities.map((m) => ({
       });
 
       filterItemCards(input.value);
+      if (citySlug) syncCityRules(currentPrefName, citySlug);
     }
 
     quickCity?.addEventListener('change', updateSearchContext);
@@ -331,20 +379,26 @@ const clientMunicipalities = municipalities.map((m) => ({
     function filterItemCards(query) {
       const raw = query.trim();
       const terms = normalizeQuery(raw).split(/[\s\u3000]+/).filter(Boolean);
-      let visibleCount = 0;
+      let matchedCount = 0;
 
       itemCards.forEach((card) => {
         const text = card.getAttribute('data-search-text') || '';
         const matched = terms.length === 0 || terms.every((t) => text.includes(t));
-        card.style.display = matched ? '' : 'none';
-        if (matched) visibleCount++;
+        card.dataset.matched = matched ? '1' : '0';
+        if (matched) matchedCount++;
       });
 
-      if (finderCountEl) finderCountEl.textContent = String(visibleCount);
+      // Keep all 23 cards visible when 0 matches so the user can still pick the closest item
+      const showAllFallback = terms.length > 0 && matchedCount === 0;
+      itemCards.forEach((card) => {
+        card.style.display = showAllFallback || card.dataset.matched === '1' ? '' : 'none';
+      });
+
+      if (finderCountEl) finderCountEl.textContent = String(showAllFallback ? itemCards.length : matchedCount);
       if (finderResetBtn) finderResetBtn.style.display = terms.length > 0 ? 'inline-flex' : 'none';
 
       if (emptyFallbackEl) {
-        if (visibleCount === 0) {
+        if (showAllFallback) {
           const selectedCitySlug = quickCity?.value || '';
           const selectedCity = municipalities.find((c) => c.slug === selectedCitySlug);
           const cityName = selectedCity?.name || '選択中の自治体';
@@ -354,7 +408,7 @@ const clientMunicipalities = municipalities.map((m) => ({
           const portalLink = selectedCity?.officialWastePortal
             ? `<a href="${escapeHtml(selectedCity.officialWastePortal)}" target="_blank" rel="noopener noreferrer" style="font-weight:700; display:inline-block; margin-top:6px;">${escapeHtml(cityName)}の公式ごみ分別ページで「${escapeHtml(raw)}」を調べる ↗</a>`
             : '';
-          emptyFallbackEl.innerHTML = `<div class="meta-note">「${escapeHtml(raw)}」に一致する品目が見つかりませんでした。</div><div>${cityListLink}${portalLink}</div>`;
+          emptyFallbackEl.innerHTML = `<div class="meta-note">「${escapeHtml(raw)}」に直接一致する品目が見つからないため、下の近い品目から選ぶか${escapeHtml(cityName)}公式ページをご確認ください。</div><div>${cityListLink}${portalLink}</div>`;
           emptyFallbackEl.style.display = 'block';
         } else {
           emptyFallbackEl.style.display = 'none';
