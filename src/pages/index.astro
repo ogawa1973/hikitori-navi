@@ -207,10 +207,7 @@ const clientMunicipalities = municipalities.map((m) => ({
                     {isCol ? '収集可' : '収集不可'}
                   </span>
                 </div>
-                <span class="item-finder-status" data-item-status style={isCol ? undefined : 'display:none;'}>
-                  {defaultRule?.statusLabel ?? it.typicalAction}
-                </span>
-                <span class="item-finder-examples">例：{it.keywords.join('・')}</span>
+                <span class="item-finder-examples">{it.keywords.join('・')}</span>
               </a>
             );
           })}
@@ -297,14 +294,9 @@ const clientMunicipalities = municipalities.map((m) => ({
           const entry = itemSlug ? byItem.get(itemSlug) : undefined;
           if (!entry) return;
           const badgeEl = card.querySelector('[data-item-badge]');
-          const statusEl = card.querySelector('[data-item-status]');
           if (badgeEl) {
             badgeEl.className = `badge ${entry.isCollectible ? 'badge-success' : 'badge-danger'}`;
             badgeEl.textContent = entry.isCollectible ? '収集可' : '収集不可';
-          }
-          if (statusEl) {
-            statusEl.textContent = entry.status;
-            statusEl.style.display = entry.isCollectible ? '' : 'none';
           }
         });
       } catch {
