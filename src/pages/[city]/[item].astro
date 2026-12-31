@@ -187,22 +187,6 @@ const jsonLd = [
       <p style="margin: 0;">{rule.officialSummary}</p>
     </div>
 
-    {ctaConfig?.url && (
-      <div class="mini-cta">
-        <span class="mini-cta-badge">PR</span>
-        <span class="mini-cta-text">運べない・急ぎで処分したい場合：</span>
-        <a
-          href={ctaConfig.url}
-          class="mini-cta-link"
-          data-cta-slot="conclusion_mini"
-          target="_blank"
-          rel="nofollow sponsored noopener noreferrer"
-        >
-          {ctaConfig.buttonLabel} ↗
-        </a>
-      </div>
-    )}
-
     {item.keywords.length > 0 && (
       <div class="keyword-chips-wrap" aria-label="このページの対象製品例">
         <span class="keyword-chips-label">対象製品の例：</span>
@@ -220,6 +204,22 @@ const jsonLd = [
       isCollectible={rule.isCollectible}
       hasSelfDropoff={Boolean(city.selfDropoff?.available)}
     />
+
+    {ctaConfig?.url && (
+      <div class="mini-cta">
+        <span class="mini-cta-badge">PR</span>
+        <span class="mini-cta-text">運べない・急ぎで処分したい場合：</span>
+        <a
+          href={ctaConfig.url}
+          class="mini-cta-link"
+          data-cta-slot="conclusion_mini"
+          target="_blank"
+          rel="nofollow sponsored noopener noreferrer"
+        >
+          {ctaConfig.buttonLabel} ↗
+        </a>
+      </div>
+    )}
 
     <section class="card">
       <h2>{city.name}の公式ルールと特例・注意点</h2>
