@@ -11,6 +11,16 @@ const ibarakiList = municipalities.filter((m) => m.prefecture === '茨城県');
 const tochigiList = municipalities.filter((m) => m.prefecture === '栃木県');
 const gunmaList = municipalities.filter((m) => m.prefecture === '群馬県');
 
+const prefectureOptions = [
+  { name: '東京都', count: tokyoList.length },
+  { name: '神奈川県', count: kanagawaList.length },
+  { name: '埼玉県', count: saitamaList.length },
+  { name: '千葉県', count: chibaList.length },
+  { name: '茨城県', count: ibarakiList.length },
+  { name: '栃木県', count: tochigiList.length },
+  { name: '群馬県', count: gunmaList.length },
+];
+
 const columnGroups = [
   {
     title: '⚡ 家電・パソコン・電池・暖房器具',
@@ -127,43 +137,90 @@ const clientMunicipalities = municipalities.map((m) => ({
       </p>
     </div>
 
-    <div id="cities" class="search-panel" style="margin-top: 14px;">
-      <div class="pref-tabs" style="margin-top: 0; margin-bottom: 10px;" role="tablist" aria-label="対象都県を選択">
-        <button type="button" class="pref-tab is-active" data-pref-switch="東京都" aria-selected="true">
-          東京都
-        </button>
-        <button type="button" class="pref-tab" data-pref-switch="神奈川県" aria-selected="false">
-          神奈川県
-        </button>
-        <button type="button" class="pref-tab" data-pref-switch="埼玉県" aria-selected="false">
-          埼玉県
-        </button>
-        <button type="button" class="pref-tab" data-pref-switch="千葉県" aria-selected="false">
-          千葉県
-        </button>
-        <button type="button" class="pref-tab" data-pref-switch="茨城県" aria-selected="false">
-          茨城県
-        </button>
-        <button type="button" class="pref-tab" data-pref-switch="栃木県" aria-selected="false">
-          栃木県
-        </button>
-        <button type="button" class="pref-tab" data-pref-switch="群馬県" aria-selected="false">
-          群馬県
-        </button>
-      </div>
+    <div id="cities" class="search-panel" style="margin-top: 10px;">
+      <form id="quick-jump-form" class="home-finder-controls">
+        <input type="hidden" id="quick-city" value={defaultCity?.slug ?? 'setagaya'} />
 
-      <form id="quick-jump-form" class="quick-jump" style="margin-top: 0;">
-        <select id="quick-city" class="quick-select" aria-label="自治体を選択">
-          {tokyoList.map((city) => (
-            <option value={city.slug}>{city.name}</option>
-          ))}
-        </select>
+        <div class="filter-dropdown" id="pref-dropdown" style="margin-top: 0;">
+          <button
+            type="button"
+            class="filter-dropdown-trigger"
+            id="pref-dropdown-trigger"
+            aria-expanded="false"
+            aria-haspopup="listbox"
+            aria-controls="pref-dropdown-menu"
+          >
+            <span class="filter-dropdown-dot" style="background: #0f766e;"></span>
+            <span class="filter-dropdown-text">
+              <span class="filter-dropdown-kicker">都道府県</span>
+              <span class="filter-dropdown-value" id="pref-dropdown-value">東京都</span>
+            </span>
+            <span class="filter-dropdown-count" id="pref-dropdown-count">{tokyoList.length}自治体</span>
+            <span class="filter-dropdown-chevron" aria-hidden="true">⌄</span>
+          </button>
+          <div class="filter-dropdown-menu" id="pref-dropdown-menu" role="listbox" hidden>
+            {prefectureOptions.map((p, idx) => (
+              <button
+                type="button"
+                class={`filter-dropdown-option ${idx === 0 ? 'is-active' : ''}`}
+                role="option"
+                aria-selected={idx === 0 ? 'true' : 'false'}
+                data-pref-option={p.name}
+                data-pref-count={`${p.count}自治体`}
+              >
+                <span class="filter-dropdown-dot" style="background: #0f766e;"></span>
+                <span class="filter-dropdown-option-main">
+                  <span class="filter-dropdown-option-title">{p.name}</span>
+                </span>
+                <span class="filter-dropdown-count">{p.count}自治体</span>
+                <span class="filter-dropdown-check" aria-hidden="true">✓</span>
+              </button>
+            ))}
+          </div>
+        </div>
+
+        <div class="filter-dropdown" id="city-dropdown" style="margin-top: 0;">
+          <button
+            type="button"
+            class="filter-dropdown-trigger"
+            id="city-dropdown-trigger"
+            aria-expanded="false"
+            aria-haspopup="listbox"
+            aria-controls="city-dropdown-menu"
+          >
+            <span class="filter-dropdown-dot" style="background: #0f766e;"></span>
+            <span class="filter-dropdown-text">
+              <span class="filter-dropdown-kicker">市区町村</span>
+              <span class="filter-dropdown-value" id="city-dropdown-value">{defaultCity?.name ?? '世田谷区'}</span>
+            </span>
+            <span class="filter-dropdown-count" id="city-dropdown-count">23品目</span>
+            <span class="filter-dropdown-chevron" aria-hidden="true">⌄</span>
+          </button>
+          <div class="filter-dropdown-menu" id="city-dropdown-menu" role="listbox" hidden>
+            {tokyoList.map((city, idx) => (
+              <button
+                type="button"
+                class={`filter-dropdown-option ${idx === 0 ? 'is-active' : ''}`}
+                role="option"
+                aria-selected={idx === 0 ? 'true' : 'false'}
+                data-city-option={city.slug}
+                data-city-name={city.name}
+              >
+                <span class="filter-dropdown-dot" style="background: #0f766e;"></span>
+                <span class="filter-dropdown-option-main">
+                  <span class="filter-dropdown-option-title">{city.name}</span>
+                </span>
+                <span class="filter-dropdown-check" aria-hidden="true">✓</span>
+              </button>
+            ))}
+          </div>
+        </div>
 
         <div id="mode-panel-keyword" class="search-input-wrap">
           <input
             id="guide-search"
             type="search"
-            class="search-input"
+            class="search-input home-search-input"
             placeholder="世田谷区で品目を絞り込む（例：テレビ、椅子、傘、土）"
             autocomplete="off"
           />
@@ -303,30 +360,110 @@ const clientMunicipalities = municipalities.map((m) => ({
       }
     }
 
+    const prefDropdown = document.getElementById('pref-dropdown');
+    const prefTrigger = document.getElementById('pref-dropdown-trigger');
+    const prefMenu = document.getElementById('pref-dropdown-menu');
+    const prefValueEl = document.getElementById('pref-dropdown-value');
+    const prefCountEl = document.getElementById('pref-dropdown-count');
+
+    const cityDropdown = document.getElementById('city-dropdown');
+    const cityTrigger = document.getElementById('city-dropdown-trigger');
+    const cityMenu = document.getElementById('city-dropdown-menu');
+    const cityValueEl = document.getElementById('city-dropdown-value');
+
+    function setDropdownOpen(dropdown, trigger, menu, open) {
+      if (!dropdown || !trigger || !menu) return;
+      dropdown.classList.toggle('is-open', open);
+      trigger.setAttribute('aria-expanded', open ? 'true' : 'false');
+      menu.hidden = !open;
+    }
+
+    function closeAllDropdowns() {
+      setDropdownOpen(prefDropdown, prefTrigger, prefMenu, false);
+      setDropdownOpen(cityDropdown, cityTrigger, cityMenu, false);
+    }
+
+    prefTrigger?.addEventListener('click', (e) => {
+      e.stopPropagation();
+      const willOpen = Boolean(prefMenu?.hidden);
+      closeAllDropdowns();
+      setDropdownOpen(prefDropdown, prefTrigger, prefMenu, willOpen);
+    });
+
+    cityTrigger?.addEventListener('click', (e) => {
+      e.stopPropagation();
+      const willOpen = Boolean(cityMenu?.hidden);
+      closeAllDropdowns();
+      setDropdownOpen(cityDropdown, cityTrigger, cityMenu, willOpen);
+    });
+
+    document.addEventListener('click', (e) => {
+      if (!prefDropdown?.contains(e.target) && !cityDropdown?.contains(e.target)) {
+        closeAllDropdowns();
+      }
+    });
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') closeAllDropdowns();
+    });
+
+    function selectCity(citySlug, cityName) {
+      if (quickCity) quickCity.value = citySlug;
+      if (cityValueEl) cityValueEl.textContent = cityName;
+      cityMenu?.querySelectorAll('[data-city-option]').forEach((btn) => {
+        const active = btn.getAttribute('data-city-option') === citySlug;
+        btn.classList.toggle('is-active', active);
+        btn.setAttribute('aria-selected', active ? 'true' : 'false');
+      });
+      closeAllDropdowns();
+      updateSearchContext();
+    }
+
+    function bindCityOptions() {
+      cityMenu?.querySelectorAll('[data-city-option]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const slug = btn.getAttribute('data-city-option');
+          const name = btn.getAttribute('data-city-name');
+          if (slug && name) selectCity(slug, name);
+        });
+      });
+    }
+
     function switchPrefecture(pref) {
       currentPrefName = pref;
-      document.querySelectorAll('[data-pref-switch]').forEach((btn) => {
-        const active = btn.getAttribute('data-pref-switch') === pref;
+      if (prefValueEl) prefValueEl.textContent = pref;
+      const filtered = municipalities.filter((m) => m.prefecture === pref);
+      if (prefCountEl) prefCountEl.textContent = `${filtered.length}自治体`;
+
+      prefMenu?.querySelectorAll('[data-pref-option]').forEach((btn) => {
+        const active = btn.getAttribute('data-pref-option') === pref;
         btn.classList.toggle('is-active', active);
         btn.setAttribute('aria-selected', active ? 'true' : 'false');
       });
 
-      const filtered = municipalities.filter((m) => m.prefecture === pref);
-      const optionsHtml = filtered
-        .map((c) => `<option value="${c.slug}">${c.name}</option>`)
-        .join('');
-
-      if (quickCity) {
-        quickCity.innerHTML = optionsHtml;
+      if (cityMenu) {
+        cityMenu.innerHTML = filtered
+          .map(
+            (c, idx) => `<button type="button" class="filter-dropdown-option ${idx === 0 ? 'is-active' : ''}" role="option" aria-selected="${idx === 0 ? 'true' : 'false'}" data-city-option="${escapeHtml(c.slug)}" data-city-name="${escapeHtml(c.name)}"><span class="filter-dropdown-dot" style="background: #0f766e;"></span><span class="filter-dropdown-option-main"><span class="filter-dropdown-option-title">${escapeHtml(c.name)}</span></span><span class="filter-dropdown-check" aria-hidden="true">✓</span></button>`
+          )
+          .join('');
+        bindCityOptions();
       }
-      updateSearchContext();
+
+      const firstCity = filtered[0];
+      if (firstCity) {
+        selectCity(firstCity.slug, firstCity.name);
+      } else {
+        closeAllDropdowns();
+        updateSearchContext();
+      }
     }
 
     function updateSearchContext() {
       if (!input || !quickCity) return;
-      const selectedOption = quickCity.options[quickCity.selectedIndex];
-      const cityName = selectedOption ? selectedOption.textContent : '選択中の自治体';
       const citySlug = quickCity.value;
+      const selectedCity = municipalities.find((c) => c.slug === citySlug);
+      const cityName = selectedCity ? selectedCity.name : '選択中の自治体';
       input.placeholder = `${cityName}で品目を絞り込む（例：テレビ、椅子、傘、土）`;
       const finderCityEl = document.getElementById('finder-city-name');
       if (finderCityEl) finderCityEl.textContent = cityName;
@@ -342,14 +479,14 @@ const clientMunicipalities = municipalities.map((m) => ({
       if (citySlug) syncCityRules(currentPrefName, citySlug);
     }
 
-    quickCity?.addEventListener('change', updateSearchContext);
-
-    document.querySelectorAll('[data-pref-switch]').forEach((btn) => {
+    prefMenu?.querySelectorAll('[data-pref-option]').forEach((btn) => {
       btn.addEventListener('click', () => {
-        const pref = btn.getAttribute('data-pref-switch');
+        const pref = btn.getAttribute('data-pref-option');
         if (pref) switchPrefecture(pref);
       });
     });
+
+    bindCityOptions();
 
     function normalizeQuery(str) {
       return str

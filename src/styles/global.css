@@ -1741,6 +1741,33 @@ th {
   box-shadow: 0 16px 36px rgba(15, 23, 42, 0.14);
   display: grid;
   gap: 4px;
+  max-height: 340px;
+  overflow-y: auto;
+}
+
+.home-finder-controls {
+  display: grid;
+  grid-template-columns: minmax(190px, 0.85fr) minmax(210px, 1fr) minmax(240px, 1.35fr);
+  gap: 10px;
+  align-items: stretch;
+}
+
+.home-finder-controls .search-input-wrap {
+  display: flex;
+}
+
+.home-search-input {
+  min-height: 58px;
+  border-radius: 14px;
+}
+
+@media (max-width: 780px) {
+  .home-finder-controls {
+    grid-template-columns: 1fr;
+  }
+  .home-search-input {
+    min-height: 48px;
+  }
 }
 
 .filter-dropdown-menu[hidden] {
