@@ -100,31 +100,60 @@ async function fetchSearchConsole(accessToken) {
 
 async function fetchGA4(accessToken) {
   if (!GA4_PROPERTY_ID) {
-    return { skipped: true, rows: [] };
+    return { skipped: true, rows: [], events: [] };
   }
   const endpoint = `https://analyticsdata.googleapis.com/v1beta/properties/${GA4_PROPERTY_ID}:runReport`;
-  const res = await fetch(endpoint, {
-    method: 'POST',
-    headers: {
-      Authorization: `Bearer ${accessToken}`,
-      'Content-Type': 'application/json',
-    },
-    body: JSON.stringify({
-      dateRanges: [{ startDate: '14daysAgo', endDate: 'today' }],
-      dimensions: [{ name: 'pagePath' }],
-      metrics: [
-        { name: 'screenPageViews' },
-        { name: 'activeUsers' },
-        { name: 'userEngagementDuration' },
-      ],
-      limit: 30,
+  const headers = {
+    Authorization: `Bearer ${accessToken}`,
+    'Content-Type': 'application/json',
+  };
+
+  const [pagesRes, eventsRes] = await Promise.all([
+    fetch(endpoint, {
+      method: 'POST',
+      headers,
+      body: JSON.stringify({
+        dateRanges: [{ startDate: '14daysAgo', endDate: 'today' }],
+        dimensions: [{ name: 'pagePath' }],
+        metrics: [
+          { name: 'screenPageViews' },
+          { name: 'activeUsers' },
+          { name: 'userEngagementDuration' },
+        ],
+        limit: 30,
+      }),
     }),
-  });
-  if (!res.ok) {
-    return { error: `GA4 ${res.status}: ${await res.text()}`, rows: [] };
+    fetch(endpoint, {
+      method: 'POST',
+      headers,
+      body: JSON.stringify({
+        dateRanges: [{ startDate: '14daysAgo', endDate: 'today' }],
+        dimensions: [{ name: 'eventName' }, { name: 'pagePath' }],
+        metrics: [{ name: 'eventCount' }],
+        dimensionFilter: {
+          filter: {
+            fieldName: 'eventName',
+            inListFilter: {
+              values: ['affiliate_cta_click', 'cta_impression', 'outbound_guide_click'],
+            },
+          },
+        },
+        orderBys: [{ metric: { metricName: 'eventCount' }, desc: true }],
+        limit: 50,
+      }),
+    }),
+  ]);
+
+  if (!pagesRes.ok) {
+    return { error: `GA4 ${pagesRes.status}: ${await pagesRes.text()}`, rows: [], events: [] };
   }
-  const json = await res.json();
-  return { rows: json.rows || [] };
+  const pagesJson = await pagesRes.json();
+  let events = [];
+  if (eventsRes.ok) {
+    const eventsJson = await eventsRes.json();
+    events = eventsJson.rows || [];
+  }
+  return { rows: pagesJson.rows || [], events };
 }
 
 async function generateAiReport(gsc, ga4) {
@@ -142,8 +171,9 @@ ${seoGuidelines}
 ページ別: ${JSON.stringify(gsc.byPage).slice(0, 4000)}
 クエリ別: ${JSON.stringify(gsc.byQuery).slice(0, 4000)}
 
-【GA4 データ (直近14日)】
-${JSON.stringify(ga4).slice(0, 4000)}
+【GA4 データ (直近14日：ページ別PV / CTAイベント)】
+ページ別PV: ${JSON.stringify(ga4.rows || []).slice(0, 2500)}
+CTAクリック・表示イベント (affiliate_cta_click / cta_impression / outbound_guide_click): ${JSON.stringify(ga4.events || []).slice(0, 2500)}
 
 出力フォーマット：
 1. 今週のサマリー（データがまだ少ない場合はその旨とインデックス状況）
