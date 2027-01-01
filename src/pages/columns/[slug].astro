@@ -42,33 +42,77 @@ const ctaItem = relatedItemObjs.find((it) => it && affiliateLinks[it.monetizatio
 const ctaConfig = ctaItem ? affiliateLinks[ctaItem.monetizationType] : undefined;
 const subCtaConfigs =
   col.slug === 'sell-before-disposal-guide'
-    ? [affiliateLinks.jewelry_kaitori, affiliateLinks.figure_kaitori, affiliateLinks.book_academy, affiliateLinks.medical_book_kaitori].filter(Boolean)
-    : col.slug === 'piano-bike-appraisal-before-disposal' ||
-        col.slug === 'fireproof-safe-disposal-cost-guide'
-      ? [affiliateLinks.jewelry_kaitori].filter(Boolean)
-    : col.slug === 'pc-small-appliances-renet-guide'
-      ? [affiliateLinks.smartphone_kaitori, affiliateLinks.game_kaitori].filter(Boolean)
-      : col.slug === 'mobile-battery-disposal-tokyo-kanagawa'
-        ? [affiliateLinks.smartphone_kaitori].filter(Boolean)
-        : col.slug === 'fuyohin-vs-self-disposal' ||
-            col.slug === 'large-furniture-disposal-comparison' ||
-            col.slug === 'moving-house-cleanup-disposal-priority'
-          ? [affiliateLinks.poimitsu_ikkatu].filter(Boolean)
-          : col.slug === 'self-dropoff-comparison-kanto-guide'
-            ? [affiliateLinks.flets_hikari, affiliateLinks.au_hikari, affiliateLinks.softbank_hikari].filter(Boolean)
-            : [];
+    ? [
+        affiliateLinks.bookoff_kaitori,
+        affiliateLinks.camera_kaitori,
+        affiliateLinks.pc_kaitori,
+        affiliateLinks.bike_kaitori,
+        affiliateLinks.jewelry_kaitori,
+        affiliateLinks.figure_kaitori,
+        affiliateLinks.book_academy,
+        affiliateLinks.medical_book_kaitori,
+      ].filter(Boolean)
+    : col.slug === 'piano-bike-appraisal-before-disposal'
+      ? [affiliateLinks.bike_kaitori].filter(Boolean)
+      : col.slug === 'fireproof-safe-disposal-cost-guide'
+        ? [affiliateLinks.jewelry_kaitori].filter(Boolean)
+        : col.slug === 'pc-small-appliances-renet-guide'
+          ? [
+              affiliateLinks.pc_kaitori,
+              affiliateLinks.renet,
+              affiliateLinks.smartphone_kaitori,
+              affiliateLinks.game_kaitori,
+            ].filter(Boolean)
+          : col.slug === 'small-appliances-disposal-comparison-guide' ||
+              col.slug === 'tokyo-23wards-small-appliances-dropoff-comparison'
+            ? [
+                affiliateLinks.camera_kaitori,
+                affiliateLinks.pc_kaitori,
+                affiliateLinks.smartphone_kaitori,
+              ].filter(Boolean)
+            : col.slug === 'mobile-battery-disposal-tokyo-kanagawa'
+              ? [affiliateLinks.smartphone_kaitori].filter(Boolean)
+              : col.slug === 'daily-goods-umbrella-storage-disposal-guide'
+                ? [affiliateLinks.bookoff_kaitori, affiliateLinks.figure_kaitori].filter(Boolean)
+                : col.slug === 'suitcase-carrybag-disposal-guide'
+                  ? [affiliateLinks.fuyohin, affiliateLinks.poimitsu_ikkatu].filter(Boolean)
+                  : col.slug === 'car-battery-tire-disposal-kanagawa-tokyo'
+                    ? [affiliateLinks.kaitori].filter(Boolean)
+                    : col.slug === 'moving-house-cleanup-disposal-priority'
+                      ? [affiliateLinks.poimitsu_ikkatu, affiliateLinks.bookoff_kaitori].filter(Boolean)
+                      : col.slug === 'fuyohin-vs-self-disposal' ||
+                          col.slug === 'large-furniture-disposal-comparison'
+                        ? [affiliateLinks.poimitsu_ikkatu].filter(Boolean)
+                        : col.slug === 'self-dropoff-comparison-kanto-guide'
+                          ? [
+                              affiliateLinks.flets_hikari,
+                              affiliateLinks.au_hikari,
+                              affiliateLinks.softbank_hikari,
+                            ].filter(Boolean)
+                          : [];
 const subCtaHeading =
-  col.slug === 'pc-small-appliances-renet-guide'
-    ? '古いスマホ・タブレット・ゲーム機もまとめて整理したい場合の宅配買取'
-    : col.slug === 'mobile-battery-disposal-tokyo-kanagawa'
-      ? '買い替えで不要になったスマホ・タブレットの宅配買取'
-      : col.slug === 'fuyohin-vs-self-disposal' ||
-          col.slug === 'large-furniture-disposal-comparison' ||
-          col.slug === 'moving-house-cleanup-disposal-priority'
-        ? '大量の不用品・片付けを複数社で相見積もりしたい場合'
-        : col.slug === 'self-dropoff-comparison-kanto-guide'
-          ? '引越し・住み替えの片付けとあわせてネット回線を見直す場合'
-          : '片付け・整理で出たアクセサリー・貴金属の査定も確認';
+  col.slug === 'piano-bike-appraisal-before-disposal'
+    ? '原付・バイクを処分費ゼロ〜買取で手放したい場合の無料出張査定'
+    : col.slug === 'pc-small-appliances-renet-guide'
+      ? '売れるPCの買取査定や、国認定の宅配回収・スマホ買取も比較'
+      : col.slug === 'small-appliances-disposal-comparison-guide' ||
+          col.slug === 'tokyo-23wards-small-appliances-dropoff-comparison'
+        ? 'カメラ・パソコン・スマホなど売れる小型家電の無料宅配査定'
+        : col.slug === 'daily-goods-umbrella-storage-disposal-guide'
+          ? '本・CD・DVD・ホビー類もまとめて整理したい場合の宅配買取'
+          : col.slug === 'suitcase-carrybag-disposal-guide'
+            ? '壊れて売れないスーツケースや他の不用品もまとめて処分したい場合'
+            : col.slug === 'car-battery-tire-disposal-kanagawa-tokyo'
+              ? '車の乗り換え・廃車もあわせて検討している場合の無料査定'
+              : col.slug === 'mobile-battery-disposal-tokyo-kanagawa'
+                ? '買い替えで不要になったスマホ・タブレットの宅配買取'
+                : col.slug === 'fuyohin-vs-self-disposal' ||
+                    col.slug === 'large-furniture-disposal-comparison' ||
+                    col.slug === 'moving-house-cleanup-disposal-priority'
+                  ? '大量の不用品・片付けを複数社で相見積もりしたい場合'
+                  : col.slug === 'self-dropoff-comparison-kanto-guide'
+                    ? '引越し・住み替えの片付けとあわせてネット回線を見直す場合'
+                    : '片付け・整理で出た不用品が売れるか無料で確認';
 ---
 
 <BaseLayout
