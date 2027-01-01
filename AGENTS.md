@@ -64,3 +64,17 @@ $env:ASTRO_TELEMETRY_DISABLED="1"; npm run build
 - 同じファイルを同時に編集しないでください。1タスクごとに作業担当ツールを分け、区切りごとに `git status` と `git commit` で状態を同期してください。
 - 大量のJSON（`municipality_item_rules.json` 等）を更新する際は、変更前後の件数・JSON構文エラーがないかをスクリプトおよび `npm run build` で検証してください。
 - 多数自治体をまとめて調査する場合は、5〜6自治体ずつのバッチに分割して並列リサーチ（読み取り・Web検索のみ）を行い、ファイル編集はメインエージェント側で一括統合してください（詳細は [SEO_GUIDELINES.md](./SEO_GUIDELINES.md) 参照）。
+
+---
+
+## 5. 自動化ワークフロー・分析基盤（GitHub Actions）
+
+- **週次 SEO・GA4 自動分析**（`.github/workflows/weekly-seo-analytics.yml` / `scripts/weekly-seo-analytics.mjs`）
+  - 毎週日曜 09:00 JST（および GitHub Actions からの手動実行 `workflow_dispatch`）で稼働します。
+  - **Google Search Console（`sc-domain:hikitori-navi.com`）** と **GA4（プロパティ ID: `GA4_PROPERTY_ID` / 測定 ID: `G-ZJWL75ER3D`）** から直近データを API 取得し、Gemini で分析した改善アクションレポートを **GitHub Issues** へ自動投稿します。
+  - 使用する GitHub Secrets：`GCP_SERVICE_ACCOUNT_JSON`、`GA4_PROPERTY_ID`、`GSC_SITE_URL`（任意・既定は `sc-domain:hikitori-navi.com`）、`GEMINI_API_KEY`。
+- **IndexNow 自動通知**（`.github/workflows/indexnow.yml` / `scripts/submit-indexnow.mjs`）
+  - `main` ブランチへのプッシュ時に変更 URL を IndexNow API へ自動送信します（詳細は [INDEXNOW.md](./INDEXNOW.md) 参照）。
+- **定期自動更新**（`.github/workflows/safe-ai-auto-update.yml` / `scripts/safe-ai-auto-update.mjs`）
+  - 品質・整合性チェック付きの自動更新パイプラインを実行します。
+- **ローカルでの GSC 一括取得（任意）**：`npm run gsc:fetch`（`scripts/fetch-gsc.mjs`、最大 25,000 行取得。認証鍵 `credentials/gcp-sa.json` および出力先 `analytics-reports/` は `.gitignore` 対象）。
