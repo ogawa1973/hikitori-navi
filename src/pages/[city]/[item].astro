@@ -85,6 +85,10 @@ const subCtaMap: Record<string, { title: string; keys: string[] }> = {
     title: '日用品・本・ホビー整理で不要になったフィギュア・ゲーム・専門書がある場合',
     keys: ['figure_kaitori', 'game_kaitori', 'book_academy', 'medical_book_kaitori'],
   },
+  'gardening-soil': {
+    title: '土と一緒にプランター・物置・庭周りの不用品もまとめて片付けたい場合',
+    keys: ['poimitsu_ikkatu'],
+  },
 };
 const subCtaMeta = subCtaMap[item.slug];
 const subCtaConfigs = subCtaMeta
@@ -120,6 +124,11 @@ const faqAnswer2 =
     ? `${localProviders.map((p) => p.name).join('、')}などの窓口・店舗や、専門の回収・買取業者を利用できます。${faqSelfDropoffText}自治体の担当窓口は${city.department}（${city.phone}）です。`
     : `${item.typicalAction}が主な処分ルートとなります。${faqSelfDropoffText}不明点は${city.name}の担当窓口（${city.department}・${city.phone}）へご確認ください。`;
 
+const faqAnswer3 =
+  item.slug === 'gardening-soil'
+    ? `ホームセンターの引き取りは原則「新しい土の購入（レシート提示）と同量まで」が条件となる店舗が多いため、買い替えずに処分のみ行う場合は、残土処分場・造園店への持ち込みや、土・砂利対応の不用品回収業者への見積もり依頼をご検討ください。空のプランターや植木鉢は土を落とせば${city.name}の分別ルールで出せる場合があります。`
+    : null;
+
 const jsonLd = [
   {
     '@context': 'https://schema.org',
@@ -150,6 +159,18 @@ const jsonLd = [
           text: faqAnswer2,
         },
       },
+      ...(faqAnswer3
+        ? [
+            {
+              '@type': 'Question',
+              name: `新しい土を買わずに、古い園芸用の土だけを処分したい場合はどうすればいいですか？`,
+              acceptedAnswer: {
+                '@type': 'Answer',
+                text: faqAnswer3,
+              },
+            },
+          ]
+        : []),
     ],
   },
 ];
@@ -550,6 +571,12 @@ const jsonLd = [
         <div class="faq-q">Q. {city.name}で「{item.name}」を持ち込める・依頼できる先はありますか？</div>
         <p class="faq-a">A. {faqAnswer2}</p>
       </div>
+      {faqAnswer3 && (
+        <div class="faq-item">
+          <div class="faq-q">Q. 新しい土を買わずに、古い園芸用の土だけを処分したい場合はどうすればいいですか？</div>
+          <p class="faq-a">A. {faqAnswer3}</p>
+        </div>
+      )}
     </section>
   </article>
 </BaseLayout>
