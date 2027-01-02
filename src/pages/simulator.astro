@@ -601,29 +601,45 @@ const jsonLd = {
       const sellDetailEl = document.getElementById('sim-sell-detail');
 
       let totalCount = 0;
+      let collectibleCount = 0;
       let nonCollectibleCount = 0;
       let sellableCount = 0;
+      const nonCollectibleNames = [];
       const sellableNames = [];
-      let muniMin = 0, muniMax = 0;
-      let dropoffMin = 0, dropoffMax = 0;
+      let muniEligibleMin = 0, muniEligibleMax = 0;
+      let muniOtherMin = 0, muniOtherMax = 0;
+      let dropoffEligibleMin = 0, dropoffEligibleMax = 0;
+      let dropoffOtherMin = 0, dropoffOtherMax = 0;
       let vendorItemsMin = 0, vendorItemsMax = 0;
 
       simItems.forEach((item) => {
         const q = qtyMap.get(item.id) || 0;
         if (q <= 0) return;
         totalCount += q;
-        if (!item.collectible) nonCollectibleCount += q;
+        if (item.collectible) {
+          collectibleCount += q;
+          muniEligibleMin += item.muniMin * q;
+          muniEligibleMax += item.muniMax * q;
+          dropoffEligibleMin += item.dropoffMin * q;
+          dropoffEligibleMax += item.dropoffMax * q;
+        } else {
+          nonCollectibleCount += q;
+          nonCollectibleNames.push(item.name);
+          muniOtherMin += item.muniMin * q;
+          muniOtherMax += item.muniMax * q;
+          dropoffOtherMin += item.dropoffMin * q;
+          dropoffOtherMax += item.dropoffMax * q;
+        }
         if (item.sellable) {
           sellableCount += q;
           sellableNames.push(item.name);
         }
-        muniMin += item.muniMin * q;
-        muniMax += item.muniMax * q;
-        dropoffMin += item.dropoffMin * q;
-        dropoffMax += item.dropoffMax * q;
         vendorItemsMin += item.vendorMin * q;
         vendorItemsMax += item.vendorMax * q;
       });
+
+      const muniMin = muniEligibleMin + muniOtherMin;
+      const muniMax = muniEligibleMax + muniOtherMax;
 
       if (totalCount === 0) {
         if (emptyMsg) emptyMsg.style.display = 'block';
@@ -644,34 +660,57 @@ const jsonLd = {
       const vendorMin = baseDispatchMin + Math.round(vendorItemsMin * 0.85) + stairsMin;
       const vendorMax = baseDispatchMax + Math.round(vendorItemsMax * 0.9) + stairsMax;
 
-      if (muniEl) muniEl.textContent = `${yen(muniMin)} 〜 ${yen(muniMax)}`;
-      if (dropoffEl) dropoffEl.textContent = `${yen(dropoffMin)} 〜 ${yen(dropoffMax)}`;
+      if (muniEl) {
+        muniEl.textContent = collectibleCount === 0
+          ? `別ルート ${yen(muniOtherMin)} 〜 ${yen(muniOtherMax)}`
+          : `${yen(muniMin)} 〜 ${yen(muniMax)}`;
+      }
+      if (dropoffEl) {
+        dropoffEl.textContent = collectibleCount === 0
+          ? '清掃施設へ持込不可'
+          : `持込分 ${yen(dropoffEligibleMin)} 〜 ${yen(dropoffEligibleMax)}`;
+      }
       if (vendorEl) vendorEl.textContent = `${yen(vendorMin)} 〜 ${yen(vendorMax)}`;
 
       if (muniNoteEl) {
-        muniNoteEl.textContent = nonCollectibleCount > 0
-          ? `うち${nonCollectibleCount}点は自治体収集不可（家電4品目・処理困難物等）のため専門窓口・販売店ルート分の概算を含みます。`
-          : `すべて自治体の粗大ごみ・小型家電・不燃ごみルート中心で手配できる目安です（指定場所までの自力搬出が必要）。`;
+        if (nonCollectibleCount === 0) {
+          muniNoteEl.textContent = `すべて自治体の粗大ごみ・小型家電・不燃ごみルート中心で手配できる目安です（指定場所までの自力搬出が必要）。`;
+        } else if (collectibleCount === 0) {
+          muniNoteEl.textContent = `すべて自治体収集対象外のため、販売店・専門窓口・メーカー回収での処分目安です。`;
+        } else {
+          muniNoteEl.textContent = `【内訳】自治体収集分 ${collectibleCount}点（${yen(muniEligibleMin)}〜${yen(muniEligibleMax)}）＋ 自治体不可 ${nonCollectibleCount}点・別窓口（${yen(muniOtherMin)}〜${yen(muniOtherMax)}：${nonCollectibleNames.join('・')}）`;
+        }
       }
       if (dropoffNoteEl) {
-        dropoffNoteEl.textContent = '自治体の清掃工場・資源回収センターへ車等で持ち込んだ場合の目安（無料〜重量課金）。自治体不可品目は別窓口分の概算を含みます。';
+        if (collectibleCount === 0) {
+          dropoffNoteEl.textContent = `選択品（${nonCollectibleNames.join('・')}）は原則として自治体の清掃施設へ持ち込めません。販売店・専門窓口（${yen(dropoffOtherMin)}〜${yen(dropoffOtherMax)}目安）への別手配が必要です。`;
+        } else if (nonCollectibleCount === 0) {
+          dropoffNoteEl.textContent = 'すべて自治体の清掃工場・資源回収センターへ車等で持ち込める目安です（無料〜重量課金・要事前確認）。';
+        } else {
+          dropoffNoteEl.textContent = `※うち ${nonCollectibleCount} 点（${nonCollectibleNames.join('・')}）は清掃施設へ持ち込めないため、別途専門窓口（${yen(dropoffOtherMin)}〜${yen(dropoffOtherMax)}目安）での手配が必要です。`;
+        }
       }
       if (vendorNoteEl) {
         vendorNoteEl.textContent = hasStairs
           ? '基本出張費＋品目別料金＋階段搬出費の目安。点数が多い場合は軽トラ積み放題パックのほうが安くなるケースがあります。'
-          : '基本出張費＋品目別料金の目安。部屋からの運び出しや自治体不可品目もまとめて1回で片付きます。';
+          : nonCollectibleCount > 0
+            ? '基本出張費＋品目別料金の目安。自治体で捨てられない品目もまとめて相談できます（危険物等は対応可否を事前見積りで要確認）。'
+            : '基本出張費＋品目別料金の目安。部屋からの運び出しもまとめて1回で片付きます。';
       }
 
       if (adviceEl) {
         const parts = [`合計 ${totalCount} 点を選択中：`];
+        if (collectibleCount > 0 && nonCollectibleCount > 0) {
+          parts.push(`「自治体に持ち込める品（${collectibleCount}点）」と「持ち込めない品（${nonCollectibleCount}点）」が混在しています。別々に手配する手間を省きたい場合は「C. 不用品回収の一括見積もり」も比較してみてください。`);
+        }
         if (preferSell && sellableCount > 0) {
           parts.push(`買取対象になりやすい品目が ${sellableCount} 点あるため、先に宅配買取・査定に出すと処分費を抑えられます。`);
         }
         if (totalCount <= 3 && nonCollectibleCount === 0 && !hasStairs) {
           parts.push('点数が少なく自治体収集で出せるため、「A. 自治体＋専門窓口」または「B. 自己搬入」が圧倒的に割安です。');
         } else if (hasStairs || totalCount >= 5 || nonCollectibleCount >= 2) {
-          parts.push('大型品・階段搬出・自治体不可品目が含まれるため、自力運搬が難しい場合は「C. 不用品回収の一括見積もり」で事前査定を比較するのが現実的です。');
-        } else {
+          parts.push('大型品・階段搬出・自治体不可品目が含まれるため、自力運搬が難しい場合は事前見積りで総額を比較するのが現実的です。');
+        } else if (nonCollectibleCount === 0) {
           parts.push('費用最安なら「A / B」、手間や日時指定を優先するなら「C」の相見積もりで比較してみてください。');
         }
         adviceEl.textContent = parts.join(' ');
