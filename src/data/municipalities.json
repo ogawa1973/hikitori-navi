@@ -45,7 +45,7 @@
     "name": "相模原市",
     "prefecture": "神奈川県",
     "populationNote": "政令指定都市（約72万人・3区）",
-    "officialWastePortal": "https://www.city.sagamihara.kanagawa.jp/kurashi/1026489/gomi/",
+    "officialWastePortal": "https://www.city.sagamihara.kanagawa.jp/kurashi/1026489/recycle/index.html",
     "department": "相模原市環境経済局資源循環部",
     "phone": "042-774-9933（粗大ごみ受付事務所）",
     "selfDropoff": {
@@ -65,7 +65,7 @@
     "name": "藤沢市",
     "prefecture": "神奈川県",
     "populationNote": "湘南エリア中核都市（約44万人）",
-    "officialWastePortal": "https://www.city.fujisawa.lg.jp/kankyo-j/kurashi/gomi/",
+    "officialWastePortal": "https://fujisawa-city.sakura.ne.jp/",
     "department": "藤沢市環境部環境事業センター",
     "phone": "0466-23-5301",
     "selfDropoff": {
@@ -113,7 +113,7 @@
     "name": "厚木市",
     "prefecture": "神奈川県",
     "populationNote": "施行時特例市（約22万人）",
-    "officialWastePortal": "https://www.city.atsugi.kanagawa.jp/soshiki/shigenjunkansuishinka/index.html",
+    "officialWastePortal": "https://www.city.atsugi.kanagawa.jp/mokutekibetsu/gomi/index.html",
     "department": "厚木市環境センター・資源循環推進課",
     "phone": "046-225-2790",
     "selfDropoff": {
@@ -129,7 +129,7 @@
     "name": "海老名市",
     "prefecture": "神奈川県",
     "populationNote": "県央エリア中核都市（約14万人）",
-    "officialWastePortal": "https://www.city.ebina.kanagawa.jp/kurashi/gomi/",
+    "officialWastePortal": "https://www.gomisaku.jp/0045/",
     "department": "海老名市資源対策課（美化センター）",
     "phone": "046-235-4922",
     "selfDropoff": {
@@ -145,7 +145,7 @@
     "name": "鎌倉市",
     "prefecture": "神奈川県",
     "populationNote": "湘南エリア中核都市（約17万人）",
-    "officialWastePortal": "https://www.city.kamakura.kanagawa.jp/gomi/",
+    "officialWastePortal": "https://www.city.kamakura.kanagawa.jp/kurashi/gomi/gomi/index.html",
     "department": "鎌倉市環境部ごみ対策課",
     "phone": "0467-61-3396",
     "selfDropoff": {
@@ -177,7 +177,7 @@
     "name": "大和市",
     "prefecture": "神奈川県",
     "populationNote": "施行時特例市（約24万人）",
-    "officialWastePortal": "https://www.city.yamato.lg.jp/gyosei/soshikikarasagasu/shigenjunkansuishinka/gomi/",
+    "officialWastePortal": "https://www.city.yamato.lg.jp/gyosei/useful_information/gominodashikata/index.html",
     "department": "大和市環境管理センター（資源循環推進課）",
     "phone": "046-269-1511",
     "selfDropoff": {
@@ -193,7 +193,7 @@
     "name": "小田原市",
     "prefecture": "神奈川県",
     "populationNote": "施行時特例市・県西中核（約18万人）",
-    "officialWastePortal": "https://www.city.odawara.kanagawa.jp/field/env/waste/",
+    "officialWastePortal": "https://www.city.odawara.kanagawa.jp/public-i/recycle/",
     "department": "小田原市環境政策課 / 環境事業センター",
     "phone": "0465-33-1471",
     "selfDropoff": {
@@ -209,7 +209,7 @@
     "name": "秦野市",
     "prefecture": "神奈川県",
     "populationNote": "丹沢エリア中核都市（約16万人）",
-    "officialWastePortal": "https://www.city.hadano.kanagawa.jp/www/genre/1000100000120/index.html",
+    "officialWastePortal": "https://www.city.hadano.kanagawa.jp/info-search/gomi/index.html",
     "department": "秦野市環境資源対策課",
     "phone": "0463-82-4401",
     "selfDropoff": {
@@ -241,7 +241,7 @@
     "name": "伊勢原市",
     "prefecture": "神奈川県",
     "populationNote": "県央・大山エリア（約10万人）",
-    "officialWastePortal": "https://www.city.isehara.kanagawa.jp/genre/kurashi/gomi/",
+    "officialWastePortal": "https://www.city.isehara.kanagawa.jp/categories/bunya/guide/gomi_recycle/",
     "department": "伊勢原市清掃リサイクル課（環境美化センター）",
     "phone": "0463-94-7502",
     "selfDropoff": {
@@ -257,7 +257,7 @@
     "name": "綾瀬市",
     "prefecture": "神奈川県",
     "populationNote": "県央エリア都市（約8.4万人）",
-    "officialWastePortal": "https://www.city.ayase.kanagawa.jp/soshiki/recycledesk/",
+    "officialWastePortal": "https://www.city.ayase.kanagawa.jp/lifescene/gomi/index.html",
     "department": "綾瀬市リサイクルプラザ（資源循環担当）",
     "phone": "0467-70-5667",
     "selfDropoff": {
@@ -273,7 +273,7 @@
     "name": "逗子市",
     "prefecture": "神奈川県",
     "populationNote": "湘南・三浦半島エリア（約5.6万人）",
-    "officialWastePortal": "https://www.city.zushi.kanagawa.jp/kurashi/gomi/",
+    "officialWastePortal": "https://www.city.zushi.kanagawa.jp/kurashi/gomirecycle/index.html",
     "department": "逗子市資源循環課 / 環境クリーンセンター",
     "phone": "046-872-8126",
     "selfDropoff": {
@@ -289,7 +289,7 @@
     "name": "三浦市",
     "prefecture": "神奈川県",
     "populationNote": "三浦半島最南端（約4万人）",
-    "officialWastePortal": "https://www.city.miura.kanagawa.jp/kurashi/gomi/",
+    "officialWastePortal": "https://www.city.miura.kanagawa.jp/lifescene/gomi_recycle/index.html",
     "department": "三浦市廃棄物対策課",
     "phone": "046-882-1111（内線291・299）",
     "selfDropoff": {
@@ -321,7 +321,7 @@
     "name": "大磯町",
     "prefecture": "神奈川県",
     "populationNote": "中郡・湘南エリア（美化センター直接搬入可）",
-    "officialWastePortal": "https://www.town.oiso.kanagawa.jp/kurashi/kankyo/gomi/",
+    "officialWastePortal": "https://www.town.oiso.kanagawa.jp/mokuteki/gomi/index.html",
     "department": "環境課 廃棄物係（大磯町美化センター）",
     "phone": "0463-72-4438",
     "selfDropoff": {
@@ -337,7 +337,7 @@
     "name": "二宮町",
     "prefecture": "神奈川県",
     "populationNote": "中郡・湘南西部エリア（寝具類・金属の別収集あり）",
-    "officialWastePortal": "https://www.town.ninomiya.kanagawa.jp/kurashi/gomi/",
+    "officialWastePortal": "https://www.town.ninomiya.kanagawa.jp/mirai_dukuri/0000001968.html",
     "department": "生活環境課 生活環境班",
     "phone": "0463-71-5879",
     "selfDropoff": {
@@ -353,7 +353,7 @@
     "name": "寒川町",
     "prefecture": "神奈川県",
     "populationNote": "高座郡・湘南中央エリア（可燃粗大ごみ区分あり）",
-    "officialWastePortal": "https://www.town.samukawa.kanagawa.jp/kurashi/gomi/",
+    "officialWastePortal": "https://www.town.samukawa.kanagawa.jp/kurashi_tetsuzuki/gomi_recycle/index.html",
     "department": "環境課 資源廃棄物担当",
     "phone": "0467-74-1111",
     "selfDropoff": {
@@ -369,7 +369,7 @@
     "name": "葉山町",
     "prefecture": "神奈川県",
     "populationNote": "三浦郡・湘南三浦エリア（クリーンセンター）",
-    "officialWastePortal": "https://www.town.hayama.lg.jp/soshiki/clean/",
+    "officialWastePortal": "https://www.town.hayama.lg.jp/Life_Sean/9/index.html",
     "department": "葉山町クリーンセンター",
     "phone": "046-876-1153",
     "selfDropoff": {
@@ -385,7 +385,7 @@
     "name": "愛川町",
     "prefecture": "神奈川県",
     "populationNote": "愛甲郡・県央エリア（美化プラントでタイヤ・バッテリー有料受入）",
-    "officialWastePortal": "https://www.town.aikawa.kanagawa.jp/kurashi/gomi_kankyo/",
+    "officialWastePortal": "https://www.town.aikawa.kanagawa.jp/gomi_search/index.html",
     "department": "環境課 廃棄物対策班（愛川町美化プラント）",
     "phone": "046-281-2258",
     "selfDropoff": {
@@ -417,7 +417,7 @@
     "name": "真鶴町",
     "prefecture": "神奈川県",
     "populationNote": "足柄下郡・県西沿岸エリア（湯河原美化センター共同処理）",
-    "officialWastePortal": "https://www.manazuru.kanagawa.jp/kurashi/gomi/",
+    "officialWastePortal": "https://www.town.manazuru.kanagawa.jp/material/files/group/31/250313.pdf",
     "department": "税務町民課 町民生活係",
     "phone": "0465-68-1131",
     "selfDropoff": {
@@ -449,7 +449,7 @@
     "name": "開成町",
     "prefecture": "神奈川県",
     "populationNote": "足柄上郡・県西エリア（30cm以上が粗大ごみ基準）",
-    "officialWastePortal": "https://www.town.kaisei.kanagawa.jp/kurashi/gomi/",
+    "officialWastePortal": "https://www.town.kaisei.kanagawa.jp/link/itemlist/82",
     "department": "開成町役場 環境課",
     "phone": "0465-84-0314",
     "selfDropoff": {
@@ -465,7 +465,7 @@
     "name": "大井町",
     "prefecture": "神奈川県",
     "populationNote": "足柄上郡・県西エリア（足柄東部清掃組合・有害ごみ特定場所）",
-    "officialWastePortal": "https://www.town.oi.kanagawa.jp/site/gomi/",
+    "officialWastePortal": "https://www.town.oi.kanagawa.jp/soshiki/9/recycledengonban.html",
     "department": "生活環境課 環境担当",
     "phone": "0465-85-5010",
     "selfDropoff": {
@@ -481,7 +481,7 @@
     "name": "中井町",
     "prefecture": "神奈川県",
     "populationNote": "足柄上郡・県西エリア（足柄東部清掃組合エリア）",
-    "officialWastePortal": "https://www.town.nakai.kanagawa.jp/kurashi/gomi_kankyo/",
+    "officialWastePortal": "https://www.town.nakai.kanagawa.jp/mokutekibetsudesagasu/gomi/1551.html",
     "department": "産業環境課 環境班",
     "phone": "0465-81-1115",
     "selfDropoff": {
@@ -497,7 +497,7 @@
     "name": "松田町",
     "prefecture": "神奈川県",
     "populationNote": "足柄上郡・県西エリア（タイヤ・バッテリー粗大ごみ特例あり）",
-    "officialWastePortal": "https://www.town.matsuda.kanagawa.jp/site/gomi/",
+    "officialWastePortal": "https://town.matsuda.kanagawa.jp/life/2/15/51/",
     "department": "環境上下水道課 環境公園係",
     "phone": "0465-83-1221",
     "selfDropoff": {
@@ -529,7 +529,7 @@
     "name": "清川村",
     "prefecture": "神奈川県",
     "populationNote": "愛甲郡・県央山間エリア（神奈川県唯一の村）",
-    "officialWastePortal": "https://www.town.kiyokawa.kanagawa.jp/soshiki/kankyo/",
+    "officialWastePortal": "https://www.town.kiyokawa.kanagawa.jp/scene/garbage/index.html",
     "department": "環境上下水道課 環境係",
     "phone": "046-288-3862",
     "selfDropoff": {
@@ -581,7 +581,7 @@
     "name": "品川区",
     "prefecture": "東京都",
     "populationNote": "特別区・人口約42万人（園芸用土の月2回拠点回収あり）",
-    "officialWastePortal": "https://www.city.shinagawa.tokyo.jp/PC/kankyo/kankyo-gomi/",
+    "officialWastePortal": "https://www.city.shinagawa.tokyo.jp/kurashi/gomi/1009407/1003963/1003918.html",
     "department": "品川区清掃事務所（品川区粗大ごみ受付センター）",
     "phone": "03-6733-5374",
     "selfDropoff": {
@@ -613,7 +613,7 @@
     "name": "渋谷区",
     "prefecture": "東京都",
     "populationNote": "特別区・人口約24万人（乗れる自転車の無料引き取りあり）",
-    "officialWastePortal": "https://www.city.shibuya.tokyo.jp/kurashi/gomi/",
+    "officialWastePortal": "https://www.city.shibuya.tokyo.jp/kurashi/",
     "department": "渋谷区清掃事務所（粗大ごみ受付センター）",
     "phone": "03-6834-4777",
     "selfDropoff": {
@@ -677,7 +677,7 @@
     "name": "港区",
     "prefecture": "東京都",
     "populationNote": "特別区・人口約26万人（指定袋に入る布団は可燃ごみ可）",
-    "officialWastePortal": "https://www.city.minato.tokyo.jp/kankyou/gomi/",
+    "officialWastePortal": "https://www.city.minato.tokyo.jp/jigyoukeikaku/kurashi/gomi/kate/index.html?utm_source=newsletter&amp;utm_medium=email&amp;utm_campaign=kurashiguide_gomirecycle",
     "department": "みなとリサイクル清掃事務所（粗大ごみ受付センター）",
     "phone": "03-6747-9253",
     "selfDropoff": {
@@ -693,7 +693,7 @@
     "name": "中央区",
     "prefecture": "東京都",
     "populationNote": "特別区・人口約18万人（土曜に園芸用土リサイクル拠点回収）",
-    "officialWastePortal": "https://www.city.chuo.lg.jp/a0038/kurashi/gomi/",
+    "officialWastePortal": "https://www.city.chuo.lg.jp/kurashi/gomi/index.html",
     "department": "中央清掃事務所（中央区粗大ごみ受付センター）",
     "phone": "03-6833-2525",
     "selfDropoff": {
@@ -725,7 +725,7 @@
     "name": "文京区",
     "prefecture": "東京都",
     "populationNote": "特別区・人口約24万人（蛍光灯は拠点回収／布団45L袋でも粗大）",
-    "officialWastePortal": "https://www.city.bunkyo.lg.jp/kurashi/gomi/",
+    "officialWastePortal": "https://www.city.bunkyo.lg.jp/b038/p000930.html",
     "department": "文京清掃事務所（粗大ごみ受付センター）",
     "phone": "03-5296-7000",
     "selfDropoff": {
@@ -773,7 +773,7 @@
     "name": "板橋区",
     "prefecture": "東京都",
     "populationNote": "特別区・人口約58万人（指定袋に入る布団は可燃ごみ可）",
-    "officialWastePortal": "https://www.city.itabashi.tokyo.jp/kurashi/gomi/",
+    "officialWastePortal": "https://www.city.itabashi.tokyo.jp/tetsuduki/gomi/index.html",
     "department": "板橋東・西清掃事務所（粗大ごみ受付センター）",
     "phone": "03-6747-9353",
     "selfDropoff": {
@@ -789,7 +789,7 @@
     "name": "北区",
     "prefecture": "東京都",
     "populationNote": "特別区・人口約35万人（小型家電は他の不燃と別袋）",
-    "officialWastePortal": "https://www.city.kita.tokyo.jp/kurashi/gomi/",
+    "officialWastePortal": "https://www.city.kita.lg.jp/living/bins/index.html",
     "department": "北区清掃事務所（粗大ごみ受付センター）",
     "phone": "03-6746-5533",
     "selfDropoff": {
@@ -805,7 +805,7 @@
     "name": "荒川区",
     "prefecture": "東京都",
     "populationNote": "特別区・人口約22万人（蛍光灯は施設拠点回収等）",
-    "officialWastePortal": "https://www.city.arakawa.tokyo.jp/kurashi/gomi/",
+    "officialWastePortal": "https://www.city.arakawa.tokyo.jp/portal/gomi/index.html",
     "department": "清掃リサイクル推進課（粗大ごみ受付センター）",
     "phone": "03-6420-3353",
     "selfDropoff": {
@@ -837,7 +837,7 @@
     "name": "墨田区",
     "prefecture": "東京都",
     "populationNote": "特別区・人口約28万人（蛍光灯ピックアップ／膨張電池は事務所手渡し）",
-    "officialWastePortal": "https://www.city.sumida.lg.jp/kurashi/gomi/",
+    "officialWastePortal": "https://www.city.sumida.lg.jp/kurashi/gomi_recycle/index.html",
     "department": "すみだ清掃事務所（粗大ごみ受付センター）",
     "phone": "03-6417-0074",
     "selfDropoff": {
@@ -869,7 +869,7 @@
     "name": "足立区",
     "prefecture": "東京都",
     "populationNote": "特別区・人口約69万人（足立清掃事務所で園芸土の無料持込可）",
-    "officialWastePortal": "https://www.city.adachi.tokyo.jp/kurashi/gomi/",
+    "officialWastePortal": "https://www.city.adachi.tokyo.jp/kurashi/kankyo/gomi/index.html",
     "department": "足立清掃事務所（清掃リサイクル課）",
     "phone": "03-3853-2141",
     "selfDropoff": {
@@ -901,7 +901,7 @@
     "name": "江戸川区",
     "prefecture": "東京都",
     "populationNote": "特別区・人口約69万人（2026年4月より充電池も「燃やさないごみ」可）",
-    "officialWastePortal": "https://www.city.edogawa.tokyo.jp/kurashi/gomi/",
+    "officialWastePortal": "https://www.city.edogawa.tokyo.jp/e025/kurashi/gomi_recycle/gomigenryo/tabekirisuisin/reshipi/r08/20261230.html",
     "department": "環境部清掃課（粗大ごみ受付センター）",
     "phone": "03-6744-5700",
     "selfDropoff": {
@@ -949,7 +949,7 @@
     "name": "武蔵野市",
     "prefecture": "東京都",
     "populationNote": "多摩地域・人口約15万人（赤色「危険・有害ごみ袋」あり）",
-    "officialWastePortal": "https://www.city.musashino.lg.jp/kurashi_tetsuzuki/gomi_recycle/index.html",
+    "officialWastePortal": "https://www.city.musashino.lg.jp/gomi_kankyo/gomi/index.html",
     "department": "ごみ総合対策課（粗大ごみ受付）",
     "phone": "0422-60-1844",
     "selfDropoff": {
@@ -981,7 +981,7 @@
     "name": "青梅市",
     "prefecture": "東京都",
     "populationNote": "多摩地域・人口約13万人（50cm以上が粗大ごみ／オレンジ不燃袋）",
-    "officialWastePortal": "https://www.city.ome.tokyo.jp/site/gomi-recycle/",
+    "officialWastePortal": "https://www.city.ome.tokyo.jp/soshiki/0/114888.html",
     "department": "清掃リサイクル課（青梅資源リサイクル事業協同組合）",
     "phone": "0428-33-9221",
     "selfDropoff": {
@@ -1013,7 +1013,7 @@
     "name": "昭島市",
     "prefecture": "東京都",
     "populationNote": "多摩地域・人口約11万人（30cm超粗大ごみ／小型家電BOX18か所）",
-    "officialWastePortal": "https://www.city.akishima.lg.jp/s052/010/index.html",
+    "officialWastePortal": "https://www.city.akishima.lg.jp/kurashi/gomi/1001538/1011328/1001554.html",
     "department": "環境部ごみ対策課",
     "phone": "042-544-5111",
     "selfDropoff": {
@@ -1029,7 +1029,7 @@
     "name": "調布市",
     "prefecture": "東京都",
     "populationNote": "多摩地域・人口約24万人（40cm以上が粗大ごみ／隔週有害ごみ）",
-    "officialWastePortal": "https://www.city.chofu.lg.jp/kurashi/gomi/index.html",
+    "officialWastePortal": "https://www.city.chofu.lg.jp/hayabikiindex/gomi/index.html",
     "department": "資源循環推進課（粗大ごみ受付センター）",
     "phone": "042-306-7731",
     "selfDropoff": {
@@ -1061,7 +1061,7 @@
     "name": "小金井市",
     "prefecture": "東京都",
     "populationNote": "多摩地域・人口約12万人（40cm以上が粗大ごみ）",
-    "officialWastePortal": "https://www.city.koganei.lg.jp/kurashi/479/gomi/index.html",
+    "officialWastePortal": "https://www.city.koganei.lg.jp/kurashi/446/index.html",
     "department": "ごみ対策課（粗大ごみ受付センター）",
     "phone": "042-387-9829",
     "selfDropoff": {
@@ -1077,7 +1077,7 @@
     "name": "小平市",
     "prefecture": "東京都",
     "populationNote": "多摩地域・人口約19万人（布団は「古布類」資源出し可）",
-    "officialWastePortal": "https://www.city.kodaira.lg.jp/kurashi/gomi/index.html",
+    "officialWastePortal": "https://www.city.kodaira.tokyo.jp/kurashi/index05001.html",
     "department": "資源循環課（リサイクルセンター）",
     "phone": "042-346-9535",
     "selfDropoff": {
@@ -1157,7 +1157,7 @@
     "name": "福生市",
     "prefecture": "東京都",
     "populationNote": "多摩地域・人口約5.6万人（50cm以上が粗大ごみ）",
-    "officialWastePortal": "https://www.city.fussa.tokyo.jp/life/environment/gomi/index.html",
+    "officialWastePortal": "https://www.city.fussa.tokyo.jp/life/recycle/index.html",
     "department": "環境課ごみ減量対策係",
     "phone": "042-551-1511",
     "selfDropoff": {
@@ -1173,7 +1173,7 @@
     "name": "狛江市",
     "prefecture": "東京都",
     "populationNote": "多摩地域・人口約8.4万人（品目名明記で有害ごみ出し）",
-    "officialWastePortal": "https://www.city.komae.tokyo.jp/index.cfm/44,0,348,2006,html",
+    "officialWastePortal": "https://www.city.komae.tokyo.jp/index.cfm/41,75320,323,html",
     "department": "環境部清掃課",
     "phone": "03-3488-5300",
     "selfDropoff": {
@@ -1189,7 +1189,7 @@
     "name": "東大和市",
     "prefecture": "東京都",
     "populationNote": "多摩地域・人口約8.4万人（50〜180cm粗大ごみ／40L袋布団可燃可）",
-    "officialWastePortal": "https://www.city.higashiyamato.lg.jp/kurashi/gomi/index.html",
+    "officialWastePortal": "https://www.city.higashiyamato.lg.jp/kurashi/gomirecycle/index.html",
     "department": "環境対策課（粗大ごみ受付）",
     "phone": "042-562-6500",
     "selfDropoff": {
@@ -1221,7 +1221,7 @@
     "name": "東久留米市",
     "prefecture": "東京都",
     "populationNote": "多摩地域・人口約11万人（30cm以上粗大ごみ／特定4品目有害ごみ）",
-    "officialWastePortal": "https://www.city.higashikurume.lg.jp/kurashi/gomi/index.html",
+    "officialWastePortal": "https://www.city.higashikurume.lg.jp/kurashi/kankyo/shigen/index.html",
     "department": "ごみ対策課（粗大ごみ受付）",
     "phone": "042-473-2118",
     "selfDropoff": {
@@ -1269,7 +1269,7 @@
     "name": "稲城市",
     "prefecture": "東京都",
     "populationNote": "多摩地域・人口約9.3万人（小型家電17品目は「稲城市」表記で月2回）",
-    "officialWastePortal": "https://www.city.inagi.lg.jp/kurashi/gomi/index.html",
+    "officialWastePortal": "https://www.city.inagi.tokyo.jp/kurashi/gomi/index.html",
     "department": "生活環境課（粗大ごみ受付）",
     "phone": "042-370-5505",
     "selfDropoff": {
@@ -1301,7 +1301,7 @@
     "name": "あきる野市",
     "prefecture": "東京都",
     "populationNote": "多摩地域・人口約7.9万人（小型家電17品目は「あきる野市」表記）",
-    "officialWastePortal": "https://www.city.akiruno.tokyo.jp/category/1-6-0-0-0-0-0-0-0-0.html",
+    "officialWastePortal": "https://www.city.akiruno.tokyo.jp/category/1-4-0-0-0-0-0-0-0-0.html",
     "department": "環境政策課",
     "phone": "042-558-1111",
     "selfDropoff": {
@@ -1317,7 +1317,7 @@
     "name": "西東京市",
     "prefecture": "東京都",
     "populationNote": "多摩地域・人口約20万人（30cm超粗大ごみ／小型家電カゴ出し）",
-    "officialWastePortal": "https://www.city.nishitokyo.lg.jp/kurashi/gomi_recycle/index.html",
+    "officialWastePortal": "https://www.city.nishitokyo.lg.jp/kurasi/gomi_recycle/shushu/index.html",
     "department": "ごみ減量推進課（粗大ごみ受付）",
     "phone": "042-421-5411",
     "selfDropoff": {
@@ -1333,7 +1333,7 @@
     "name": "瑞穂町",
     "prefecture": "東京都",
     "populationNote": "西多摩郡・人口約3.1万人（50cm以上粗大ごみ／みずほリサイクルプラザ）",
-    "officialWastePortal": "https://www.town.mizuho.tokyo.jp/kurashi/gomi/index.html",
+    "officialWastePortal": "https://www.town.mizuho.tokyo.jp/kurashi/005/index.html",
     "department": "環境課 ごみ対策係（みずほリサイクルプラザ）",
     "phone": "042-557-7706",
     "selfDropoff": {
@@ -1349,7 +1349,7 @@
     "name": "日の出町",
     "prefecture": "東京都",
     "populationNote": "西多摩郡・人口約1.7万人（指定17品目小型家電収集／地区別業者予約）",
-    "officialWastePortal": "https://www.town.hinode.tokyo.jp/category/2-1-0-0-0-0.html",
+    "officialWastePortal": "https://www.town.hinode.tokyo.jp/module/garbage.php",
     "department": "環境政策係（役場）",
     "phone": "042-588-5068",
     "selfDropoff": {
@@ -1365,7 +1365,7 @@
     "name": "檜原村",
     "prefecture": "東京都",
     "populationNote": "西多摩郡・人口約2千人（東京本土唯一の村／めるか檜原で粗大受付）",
-    "officialWastePortal": "https://www.vill.hinohara.tokyo.jp/category/2-1-0-0-0-0.html",
+    "officialWastePortal": "https://www.vill.hinohara.tokyo.jp/module/garbage.php",
     "department": "産業環境課 生活環境係（粗大受付：めるか檜原 042-519-9601）",
     "phone": "042-598-1011",
     "selfDropoff": {
@@ -1381,7 +1381,7 @@
     "name": "奥多摩町",
     "prefecture": "東京都",
     "populationNote": "西多摩郡・人口約4.5千人（奥多摩町クリーンセンター予約・直接搬入）",
-    "officialWastePortal": "https://www.town.okutama.tokyo.jp/kurashi/gomi_kankyo/index.html",
+    "officialWastePortal": "https://www.town.okutama.tokyo.jp/gyosei/2/seikatsu_kankyo/gomi_recycle/1/index.html",
     "department": "奥多摩町クリーンセンター（住民課）",
     "phone": "0428-83-2110",
     "selfDropoff": {
@@ -1397,7 +1397,7 @@
     "name": "大島町",
     "prefecture": "東京都",
     "populationNote": "伊豆諸島・大島（粗大ごみはリサイクルセンターへ直接搬入制）",
-    "officialWastePortal": "https://www.town.oshima.tokyo.jp/soshiki/suidou/gomi.html",
+    "officialWastePortal": "https://www.town.oshima.tokyo.jp/soshiki/suidou/gomi2025.html",
     "department": "水道環境課 生活環境係（大島リサイクルセンター 04992-2-0051）",
     "phone": "04992-2-1478",
     "selfDropoff": {
@@ -1413,7 +1413,7 @@
     "name": "利島村",
     "prefecture": "東京都",
     "populationNote": "伊豆諸島・利島（25種類以上の細分別／粗大ごみは前週金曜予約）",
-    "officialWastePortal": "https://www.toshimamura.org/kurashi/gomi/",
+    "officialWastePortal": "https://www.toshimamura.org/life/living/recycle.html",
     "department": "利島村役場 環境建設課",
     "phone": "04992-9-0014",
     "selfDropoff": {
@@ -1429,7 +1429,7 @@
     "name": "新島村",
     "prefecture": "東京都",
     "populationNote": "伊豆諸島・新島／式根島（有害ごみは清掃センター・支所回収箱へ）",
-    "officialWastePortal": "https://www.niijima.com/kurashi/gomi/",
+    "officialWastePortal": "https://www.niijima.com/kurashi/seikatsu/gomi/index.html",
     "department": "民生課 民生係（新島村清掃センター 04992-5-1187）",
     "phone": "04992-5-0243",
     "selfDropoff": {
@@ -1445,7 +1445,7 @@
     "name": "神津島村",
     "prefecture": "東京都",
     "populationNote": "伊豆諸島・神津島（スプレー缶穴あけ要／粗大は清掃センター持込）",
-    "officialWastePortal": "https://vill.kouzushima.tokyo.jp/life/gomi/",
+    "officialWastePortal": "https://www.vill.kouzushima.tokyo.jp/2016-0218/",
     "department": "環境衛生課",
     "phone": "04992-8-0011",
     "selfDropoff": {
@@ -1461,7 +1461,7 @@
     "name": "三宅村",
     "prefecture": "東京都",
     "populationNote": "伊豆諸島・三宅島（粗大ごみはクリーンセンターへ曜日別直接持込）",
-    "officialWastePortal": "https://www.miyake.tokyo.jp/kurashi/gomi/",
+    "officialWastePortal": "https://www.vill.miyake.tokyo.jp/kurashi/seikatsu_kankyou/kankyou_gomi_recycle/gomi.html",
     "department": "地域整備課 環境整備係（クリーンセンター 04994-2-0279）",
     "phone": "04994-5-0938",
     "selfDropoff": {
@@ -1477,7 +1477,7 @@
     "name": "御蔵島村",
     "prefecture": "東京都",
     "populationNote": "伊豆諸島・御蔵島（役場横ダストボックス随時受入／粗大は役場申請）",
-    "officialWastePortal": "https://www.mikurasima.tokyo.jp/kurashi/gomi/",
+    "officialWastePortal": "https://www.vill.mikurasima.tokyo.jp/section/jumin/gomi.html",
     "department": "御蔵島村役場（総務課）",
     "phone": "04994-8-2121",
     "selfDropoff": {
@@ -1493,7 +1493,7 @@
     "name": "八丈町",
     "prefecture": "東京都",
     "populationNote": "伊豆諸島・八丈島（南原処理場持込10kg/220円・戸別収集あり）",
-    "officialWastePortal": "https://www.town.hachijo.tokyo.jp/kakuka/juumin/gomi/",
+    "officialWastePortal": "https://www.town.hachijo.tokyo.jp/kurashi/seikatsukankyo/",
     "department": "住民課 環境係",
     "phone": "04996-2-1123",
     "selfDropoff": {
@@ -1509,7 +1509,7 @@
     "name": "青ヶ島村",
     "prefecture": "東京都",
     "populationNote": "伊豆諸島・青ヶ島（池之沢仮置場・粗大ごみ置場へ随時持ち込み）",
-    "officialWastePortal": "https://www.vill.aogashima.tokyo.jp/kurashi/gomi/",
+    "officialWastePortal": "https://www.vill.aogashima.tokyo.jp/life/recycle.html",
     "department": "青ヶ島村役場（総務課）",
     "phone": "04996-9-0111",
     "selfDropoff": {
@@ -1525,7 +1525,7 @@
     "name": "小笠原村",
     "prefecture": "東京都",
     "populationNote": "小笠原諸島・父島／母島（スプレー缶穴あけ要／父島第2水曜・母島年3回）",
-    "officialWastePortal": "https://www.vill.ogasawara.tokyo.jp/kurashi/gomi/",
+    "officialWastePortal": "https://www.vill.ogasawara.tokyo.jp/kankyo/gomi/",
     "department": "環境課（父島クリーンセンター 04998-2-2894／母島支所 04998-3-2111）",
     "phone": "04998-2-2270",
     "selfDropoff": {
@@ -1561,7 +1561,7 @@
     "name": "川口市",
     "prefecture": "埼玉県",
     "populationNote": "中核市・県南エリア（約60万人）",
-    "officialWastePortal": "https://www.city.kawaguchi.lg.jp/soshiki/01100/030/gomi_recycle/index.html",
+    "officialWastePortal": "https://www.city.kawaguchi.lg.jp/kurashi_tetsuzuki/gomi_risaikuru/2/index.html",
     "department": "川口市環境部収集業務課・資源循環課",
     "phone": "048-251-1111（粗大ごみ受付）／048-228-5370（資源循環課）",
     "selfDropoff": {
@@ -1657,7 +1657,7 @@
     "name": "上尾市",
     "prefecture": "埼玉県",
     "populationNote": "県央エリア中心都市（約23万人）",
-    "officialWastePortal": "https://www.city.ageo.lg.jp/site/gomi/",
+    "officialWastePortal": "https://www.city.ageo.lg.jp/page/433182.html",
     "department": "上尾市西貝塚環境センター",
     "phone": "048-781-9141",
     "selfDropoff": {
@@ -1689,7 +1689,7 @@
     "name": "新座市",
     "prefecture": "埼玉県",
     "populationNote": "県南西エリア（約16万人）",
-    "officialWastePortal": "https://www.city.niiza.lg.jp/life/3/13/",
+    "officialWastePortal": "https://www.city.niiza.lg.jp/life/17/104/527/",
     "department": "新座市粗大ごみ受付センター",
     "phone": "048-479-5300",
     "selfDropoff": {
@@ -1705,7 +1705,7 @@
     "name": "久喜市",
     "prefecture": "埼玉県",
     "populationNote": "県北東エリア（約15万人）",
-    "officialWastePortal": "https://www.city.kuki.lg.jp/kurashi/gomi_kankyo/",
+    "officialWastePortal": "https://www.city.kuki.lg.jp/machizukuri/gomi/bunbetsu/1007472.html",
     "department": "久喜市資源循環推進課・久喜宮代衛生組合",
     "phone": "0480-31-8286（粗大ごみ予約）／0480-85-1111（市代表）",
     "selfDropoff": {
@@ -1721,7 +1721,7 @@
     "name": "入間市",
     "prefecture": "埼玉県",
     "populationNote": "県南西エリア（約14万人）",
-    "officialWastePortal": "https://www.city.iruma.saitama.jp/soshiki/kankyo_keizai/sogo_clean_center/",
+    "officialWastePortal": "https://www.city.iruma.saitama.jp/gomi_search/index.html",
     "department": "入間市総合クリーンセンター",
     "phone": "04-2934-5546",
     "selfDropoff": {
@@ -1753,7 +1753,7 @@
     "name": "戸田市",
     "prefecture": "埼玉県",
     "populationNote": "県南エリア（約14万人）",
-    "officialWastePortal": "https://www.city.toda.saitama.jp/soshiki/221/",
+    "officialWastePortal": "https://www.city.toda.saitama.jp/life/1/4/",
     "department": "戸田市環境課",
     "phone": "048-441-1800（代表・環境課）",
     "selfDropoff": {
@@ -1769,7 +1769,7 @@
     "name": "深谷市",
     "prefecture": "埼玉県",
     "populationNote": "県北エリア（約14万人）",
-    "officialWastePortal": "https://www.city.fukaya.saitama.jp/soshiki/shiminseikatsu/kankyo/tanto/gomi/",
+    "officialWastePortal": "https://www.city.fukaya.saitama.jp/soshiki/kankyosuido/kankyoeisei/tanto/gomi/1550461601576.html",
     "department": "深谷市環境衛生課・深谷清掃センター",
     "phone": "048-578-7332（環境衛生課）／048-571-0799（深谷清掃センター）",
     "selfDropoff": {
@@ -1801,7 +1801,7 @@
     "name": "富士見市",
     "prefecture": "埼玉県",
     "populationNote": "県南西エリア（約11万人）",
-    "officialWastePortal": "https://www.city.fujimi.saitama.jp/kurashi/gomi/",
+    "officialWastePortal": "https://www.city.fujimi.saitama.jp/kurashi_tetsuzuki/gomi_recycle/index.html",
     "department": "富士見市粗大ごみ受付センター・富士見環境センター",
     "phone": "0570-001-530（粗大ごみ受付センター）",
     "selfDropoff": {
@@ -1817,7 +1817,7 @@
     "name": "三郷市",
     "prefecture": "埼玉県",
     "populationNote": "県東エリア（約14万人）",
-    "officialWastePortal": "https://www.city.misato.lg.jp/soshiki/shiminseikatsu/cleanlife/",
+    "officialWastePortal": "https://www.city.misato.lg.jp/service/gomi_search/index.html",
     "department": "三郷市役所クリーンライフ課",
     "phone": "048-930-7718（クリーンライフ課）／0120-80-5383（戸別収集予約）",
     "selfDropoff": {
@@ -1833,7 +1833,7 @@
     "name": "鴻巣市",
     "prefecture": "埼玉県",
     "populationNote": "県央エリア（約11万人）",
-    "officialWastePortal": "https://www.city.kounosu.saitama.jp/site/gomi/",
+    "officialWastePortal": "https://www.city.kounosu.saitama.jp/page/1174.html",
     "department": "鴻巣市役所環境課／鴻巣市リサイクル事業協同組合",
     "phone": "048-541-1321（市代表）／048-544-2111（粗大ごみ戸別）",
     "selfDropoff": {
@@ -1849,7 +1849,7 @@
     "name": "桶川市",
     "prefecture": "埼玉県",
     "populationNote": "県央エリア（約7.5万人）",
-    "officialWastePortal": "https://www.city.okegawa.lg.jp/kurashi/gomi/",
+    "officialWastePortal": "https://www.city.okegawa.lg.jp/jigyosha/gomi/index.html",
     "department": "桶川市環境センター",
     "phone": "048-728-1902",
     "selfDropoff": {
@@ -1865,7 +1865,7 @@
     "name": "北本市",
     "prefecture": "埼玉県",
     "populationNote": "県央エリア（約6.5万人）",
-    "officialWastePortal": "https://www.city.kitamoto.lg.jp/kurashi/gomi/",
+    "officialWastePortal": "https://www.city.kitamoto.lg.jp/mokutekikarasagasu/gomi/index.html",
     "department": "北本市環境課／北本リサイクル事業協同組合",
     "phone": "048-591-1111（市代表）／048-591-6724（粗大ごみ）",
     "selfDropoff": {
@@ -1881,7 +1881,7 @@
     "name": "加須市",
     "prefecture": "埼玉県",
     "populationNote": "利根エリア（約11万人）",
-    "officialWastePortal": "https://www.city.kazo.lg.jp/kurashi/gomi/",
+    "officialWastePortal": "https://www.city.kazo.lg.jp/soshiki/shigen/gominodashikata/15269.html",
     "department": "加須クリーンセンター・環境政策課",
     "phone": "0480-61-3671",
     "selfDropoff": {
@@ -1897,7 +1897,7 @@
     "name": "羽生市",
     "prefecture": "埼玉県",
     "populationNote": "利根エリア（約5.2万人）",
-    "officialWastePortal": "https://www.city.hanyu.lg.jp/docs/gomi/",
+    "officialWastePortal": "https://www.city.hanyu.lg.jp/docs/2014021800028/",
     "department": "羽生市環境課・羽生市清掃センター",
     "phone": "048-561-1121（環境課）／048-565-3979（清掃センター）",
     "selfDropoff": {
@@ -1945,7 +1945,7 @@
     "name": "白岡市",
     "prefecture": "埼玉県",
     "populationNote": "県東エリア（約5.2万人）",
-    "officialWastePortal": "https://www.city.shiraoka.lg.jp/kurashi/gomi/",
+    "officialWastePortal": "https://www.city.shiraoka.lg.jp/kurashi_information/gomi/index.html",
     "department": "蓮田白岡衛生組合（蓮田白岡環境センター）",
     "phone": "048-766-3738",
     "selfDropoff": {
@@ -1961,7 +1961,7 @@
     "name": "幸手市",
     "prefecture": "埼玉県",
     "populationNote": "県東エリア（約4.9万人）",
-    "officialWastePortal": "https://www.city.satte.lg.jp/soshiki/kankyo/",
+    "officialWastePortal": "https://www.city.satte.lg.jp/gomi_search/index.html",
     "department": "幸手市役所環境課",
     "phone": "0480-48-0331（環境課直通）／0480-43-1111（代表）",
     "selfDropoff": {
@@ -1977,7 +1977,7 @@
     "name": "東松山市",
     "prefecture": "埼玉県",
     "populationNote": "比企エリア中心都市（約9.1万人）",
-    "officialWastePortal": "https://www.city.higashimatsuyama.lg.jp/soshiki/shiminseikatsu/haikibutsutaisaku/",
+    "officialWastePortal": "https://www.city.higashimatsuyama.lg.jp/site/gomi-recycle/",
     "department": "東松山市廃棄物対策課・クリーンセンター",
     "phone": "0493-21-1401（廃棄物対策課）／0493-34-5550（クリーンセンター）",
     "selfDropoff": {
@@ -2025,7 +2025,7 @@
     "name": "飯能市",
     "prefecture": "埼玉県",
     "populationNote": "県西・奥武蔵エリア（約7.9万人）",
-    "officialWastePortal": "https://www.city.hanno.lg.jp/kurashi_tetsuzuki/gomi_recycle/",
+    "officialWastePortal": "https://www.city.hanno.lg.jp/lifescene/5554.html",
     "department": "飯能市クリーンセンター",
     "phone": "042-973-1010",
     "selfDropoff": {
@@ -2057,7 +2057,7 @@
     "name": "秩父市",
     "prefecture": "埼玉県",
     "populationNote": "秩父エリア中心都市（約5.7万人）",
-    "officialWastePortal": "https://www.city.chichibu.lg.jp/menu2014.html",
+    "officialWastePortal": "https://www.city.chichibu.lg.jp/1205.html",
     "department": "秩父市生活衛生課・秩父広域市町村圏組合",
     "phone": "0494-25-5202（生活衛生課）／0494-23-8921（環境衛生センター）",
     "selfDropoff": {
@@ -2073,7 +2073,7 @@
     "name": "本庄市",
     "prefecture": "埼玉県",
     "populationNote": "県北・児玉エリア（約7.8万人）",
-    "officialWastePortal": "https://www.city.honjo.lg.jp/soshiki/shiminseikatsu/kankyo/",
+    "officialWastePortal": "https://www.city.honjo.lg.jp/soshiki/keizaikankyo/kankyosuishin/tantoujouhou/gomi/1377052317386.html",
     "department": "本庄市環境推進課・小山川クリーンセンター",
     "phone": "0495-25-1111（市代表）／0495-22-8200（小山川クリーンセンター）",
     "selfDropoff": {
@@ -2137,7 +2137,7 @@
     "name": "八潮市",
     "prefecture": "埼玉県",
     "populationNote": "県東エリア（約9.4万人）",
-    "officialWastePortal": "https://www.city.yashio.lg.jp/kurashi/gomi/",
+    "officialWastePortal": "https://www.city.yashio.lg.jp/lifeevent/gomi.html",
     "department": "八潮市リサイクルプラザ・環境リサイクル課",
     "phone": "048-997-6696（リサイクルプラザ）／048-996-2111（代表）",
     "selfDropoff": {
@@ -2169,7 +2169,7 @@
     "name": "ふじみ野市",
     "prefecture": "埼玉県",
     "populationNote": "県南西エリア（約11万人）",
-    "officialWastePortal": "https://www.city.fujimino.saitama.jp/kurashi/gomi/",
+    "officialWastePortal": "https://www.city.fujimino.saitama.jp/kurashinojoho/gomi_recycle/1/01/10743.html",
     "department": "ふじみ野市・三芳町環境センター／環境課",
     "phone": "049-257-5374（環境センター）／049-262-9022（環境課）",
     "selfDropoff": {
@@ -2217,7 +2217,7 @@
     "name": "毛呂山町",
     "prefecture": "埼玉県",
     "populationNote": "入間郡・県西エリア（約3.4万人）",
-    "officialWastePortal": "https://www.town.moroyama.saitama.jp/kurashi/gomi/",
+    "officialWastePortal": "https://www.town.moroyama.saitama.jp/soshikikarasagasu/seikatsukankyoka/kankyoukakari/gominowakekatadasikata/index.html",
     "department": "毛呂山町生活環境課／埼玉西部環境保全組合",
     "phone": "049-276-3355（粗大ごみ受付）／049-295-2112（役場）",
     "selfDropoff": {
@@ -2233,7 +2233,7 @@
     "name": "越生町",
     "prefecture": "埼玉県",
     "populationNote": "入間郡・県西エリア（約1.1万人）",
-    "officialWastePortal": "https://www.town.ogose.saitama.jp/kurashi/gomi/",
+    "officialWastePortal": "https://www.town.ogose.saitama.jp/kurashi/kankyou/gomi/index.html",
     "department": "越生町役場／埼玉西部環境保全組合",
     "phone": "049-276-3355（粗大ごみ受付）／049-292-3121（役場代表）",
     "selfDropoff": {
@@ -2249,7 +2249,7 @@
     "name": "滑川町",
     "prefecture": "埼玉県",
     "populationNote": "比企郡・比企エリア（約2万人）",
-    "officialWastePortal": "https://www.town.namegawa.saitama.jp/kurashi/gomi/",
+    "officialWastePortal": "https://www.town.namegawa.saitama.jp/garbage_search/1319.html",
     "department": "滑川町環境課／小川地区衛生組合",
     "phone": "0493-56-6909（環境課）／0493-72-0441（小川地区衛生組合）",
     "selfDropoff": {
@@ -2281,7 +2281,7 @@
     "name": "小川町",
     "prefecture": "埼玉県",
     "populationNote": "比企郡・比企エリア（約2.8万人）",
-    "officialWastePortal": "https://www.town.ogawa.saitama.jp/category/2-4-0-0-0.html",
+    "officialWastePortal": "https://www.town.ogawa.saitama.jp/gyosei/jyuuyou/7571.html",
     "department": "小川町保健環境課／小川地区衛生組合",
     "phone": "0493-72-1221（役場）／0493-72-0441（小川地区衛生組合）",
     "selfDropoff": {
@@ -2297,7 +2297,7 @@
     "name": "川島町",
     "prefecture": "埼玉県",
     "populationNote": "比企郡・比企エリア（約1.9万人）",
-    "officialWastePortal": "https://www.town.kawajima.saitama.jp/kurashi/gomi/",
+    "officialWastePortal": "https://www.town.kawajima.saitama.jp/1023.htm",
     "department": "川島町環境センター",
     "phone": "049-297-5666",
     "selfDropoff": {
@@ -2313,7 +2313,7 @@
     "name": "吉見町",
     "prefecture": "埼玉県",
     "populationNote": "比企郡・比企エリア（約1.8万人）",
-    "officialWastePortal": "https://www.town.yoshimi.saitama.jp/kurashi_tetsuzuki/gomi_kankyo/",
+    "officialWastePortal": "https://www.town.yoshimi.saitama.jp/benri_service/how_to_garbage/index.html",
     "department": "吉見町環境課／埼玉中部環境保全組合",
     "phone": "0493-54-7811",
     "selfDropoff": {
@@ -2329,7 +2329,7 @@
     "name": "鳩山町",
     "prefecture": "埼玉県",
     "populationNote": "比企郡・比企エリア（約1.3万人）",
-    "officialWastePortal": "https://www.town.hatoyama.saitama.jp/kurashi/gomi/",
+    "officialWastePortal": "https://www.town.hatoyama.saitama.jp/kurashi/gomi_seikatsukankyo/gomi_recycle/",
     "department": "鳩山町産業環境課／埼玉西部環境保全組合",
     "phone": "049-296-5894（役場）／049-298-1600（クリーンセンター）",
     "selfDropoff": {
@@ -2345,7 +2345,7 @@
     "name": "ときがわ町",
     "prefecture": "埼玉県",
     "populationNote": "比企郡・比企エリア（約1万人）",
-    "officialWastePortal": "https://www.town.tokigawa.lg.jp/forms/info/info.aspx?info_id=10809",
+    "officialWastePortal": "https://www.town.tokigawa.lg.jp/menu/41",
     "department": "ときがわ町農林環境課／小川地区衛生組合",
     "phone": "0493-74-2111（代表）／0493-72-0441（小川地区衛生組合）",
     "selfDropoff": {
@@ -2361,7 +2361,7 @@
     "name": "東秩父村",
     "prefecture": "埼玉県",
     "populationNote": "秩父郡・埼玉県唯一の村（約2,500人）",
-    "officialWastePortal": "https://www.vill.higashichichibu.saitama.jp/site/gomi/",
+    "officialWastePortal": "https://www.vill.higashichichibu.saitama.jp/soshiki/05/gominodashikata.html",
     "department": "東秩父村保健衛生課／小川地区衛生組合",
     "phone": "0493-82-1221（役場）／0493-72-0441（小川地区衛生組合）",
     "selfDropoff": {
@@ -2377,7 +2377,7 @@
     "name": "横瀬町",
     "prefecture": "埼玉県",
     "populationNote": "秩父郡・秩父エリア（約7,800人）",
-    "officialWastePortal": "https://www.town.yokoze.saitama.jp/kurashi/gomi/",
+    "officialWastePortal": "https://www.town.yokoze.saitama.jp/kurashi_detail/gomi-recycle",
     "department": "横瀬町振興課・秩父広域市町村圏組合",
     "phone": "0494-25-0111（役場）／0494-23-8921（環境衛生センター）",
     "selfDropoff": {
@@ -2393,7 +2393,7 @@
     "name": "皆野町",
     "prefecture": "埼玉県",
     "populationNote": "秩父郡・秩父エリア（約9,000人）",
-    "officialWastePortal": "https://www.town.minano.saitama.jp/kurashi/gomi/",
+    "officialWastePortal": "https://www.town.minano.saitama.jp/life/gomi/",
     "department": "皆野町環境対策担当・秩父広域市町村圏組合",
     "phone": "0494-62-1230（役場）／0494-23-8921（環境衛生センター）",
     "selfDropoff": {
@@ -2409,7 +2409,7 @@
     "name": "長瀞町",
     "prefecture": "埼玉県",
     "populationNote": "秩父郡・秩父エリア（約6,500人）",
-    "officialWastePortal": "https://www.town.nagatoro.saitama.jp/kurashi/gomi/",
+    "officialWastePortal": "https://www.town.nagatoro.saitama.jp/life/",
     "department": "長瀞町町民課・秩父広域市町村圏組合",
     "phone": "0494-66-3111（役場）／0494-23-8921（環境衛生センター）",
     "selfDropoff": {
@@ -2441,7 +2441,7 @@
     "name": "美里町",
     "prefecture": "埼玉県",
     "populationNote": "児玉郡・県北エリア（約1.1万人）",
-    "officialWastePortal": "https://www.town.saitama-misato.lg.jp/kurashi_tetsuzuki/gomi_kankyo/",
+    "officialWastePortal": "https://www.town.saitama-misato.lg.jp/category/6-10-0-0-0-0-0-0-0-0.html",
     "department": "美里町役場／小山川クリーンセンター",
     "phone": "0495-76-1111（役場）／0495-22-8200（小山川クリーンセンター）",
     "selfDropoff": {
@@ -2457,7 +2457,7 @@
     "name": "神川町",
     "prefecture": "埼玉県",
     "populationNote": "児玉郡・県北エリア（約1.3万人）",
-    "officialWastePortal": "https://www.town.kamikawa.saitama.jp/kurashi/gomi/",
+    "officialWastePortal": "https://www.town.kamikawa.saitama.jp/soshiki/kensetsu/gomi_kankyou/4280.html",
     "department": "神川町役場／小山川クリーンセンター",
     "phone": "0495-77-2111（役場）／0495-22-8200（小山川クリーンセンター）",
     "selfDropoff": {
@@ -2473,7 +2473,7 @@
     "name": "上里町",
     "prefecture": "埼玉県",
     "populationNote": "児玉郡・県北エリア（約3万人）",
-    "officialWastePortal": "https://www.town.kamisato.saitama.jp/kurashi/gomi/",
+    "officialWastePortal": "https://www.town.kamisato.saitama.jp/1052.htm",
     "department": "上里町役場／小山川クリーンセンター",
     "phone": "0495-33-2111（役場）／0495-22-8200（小山川クリーンセンター）",
     "selfDropoff": {
@@ -2489,7 +2489,7 @@
     "name": "寄居町",
     "prefecture": "埼玉県",
     "populationNote": "大里郡・県北エリア（約3.2万人）",
-    "officialWastePortal": "https://www.town.yorii.saitama.jp/site/gomi/",
+    "officialWastePortal": "https://www.town.yorii.saitama.jp/soshiki/11/gomisyusyu.html",
     "department": "寄居町環境課／大里広域クリーンセンター等",
     "phone": "048-581-2121（役場代表）",
     "selfDropoff": {
@@ -2521,7 +2521,7 @@
     "name": "杉戸町",
     "prefecture": "埼玉県",
     "populationNote": "北葛飾郡・県東エリア（約4.3万人）",
-    "officialWastePortal": "https://www.town.sugito.lg.jp/site/gomi/",
+    "officialWastePortal": "https://www.town.sugito.lg.jp/life/1/5/",
     "department": "杉戸町環境課・杉戸町環境センター",
     "phone": "0480-38-0401",
     "selfDropoff": {
@@ -2537,7 +2537,7 @@
     "name": "松伏町",
     "prefecture": "埼玉県",
     "populationNote": "北葛飾郡・県東エリア（約2.8万人）",
-    "officialWastePortal": "https://www.town.matsubushi.lg.jp/www/genre/1000100000033/",
+    "officialWastePortal": "https://www.town.matsubushi.lg.jp/category/1-4-1-5-0-0-0-0-0-0.html",
     "department": "松伏町環境経済課／松伏町リサイクルセンター",
     "phone": "048-992-0531（リサイクルセンター予約）／048-991-1840（環境経済課）",
     "selfDropoff": {
@@ -2553,7 +2553,7 @@
     "name": "千葉市",
     "prefecture": "千葉県",
     "populationNote": "政令指定都市・県庁所在地（約98万人・6区）",
-    "officialWastePortal": "https://www.city.chiba.jp/kankyo/junkan/shushugyomu/gomi-katei.html",
+    "officialWastePortal": "https://www.city.chiba.jp/kankyo/junkan/shushugyomu/gomitop.html?korei",
     "department": "千葉市環境局資源循環部（粗大ごみ受付センター）",
     "phone": "043-302-5374（粗大ごみ受付センター）",
     "selfDropoff": {
@@ -2605,7 +2605,7 @@
     "name": "市川市",
     "prefecture": "千葉県",
     "populationNote": "東葛・湾岸エリア（約50万人）",
-    "officialWastePortal": "https://www.city.ichikawa.lg.jp/env04/",
+    "officialWastePortal": "https://www.city.ichikawa.lg.jp/page/2421.html",
     "department": "市川市清掃事業課（大型ごみ専用受付）",
     "phone": "047-712-6300（大型ごみ）／047-316-0023（持込予約）",
     "selfDropoff": {
@@ -2621,7 +2621,7 @@
     "name": "柏市",
     "prefecture": "千葉県",
     "populationNote": "中核市・東葛エリア（約43万人）",
-    "officialWastePortal": "https://www.city.kashiwa.lg.jp/kurashi/gomi/",
+    "officialWastePortal": "https://www.city.kashiwa.lg.jp/garbage_environment/index.html",
     "department": "柏市環境サービス課・クリーンセンターしらさぎ（沼南）",
     "phone": "04-7167-1139（環境サービス課）／04-7193-5389（しらさぎ）",
     "selfDropoff": {
@@ -2653,7 +2653,7 @@
     "name": "流山市",
     "prefecture": "千葉県",
     "populationNote": "東葛エリア（約21万人）",
-    "officialWastePortal": "https://www.city.nagareyama.chiba.jp/life/1000083/",
+    "officialWastePortal": "https://www.city.nagareyama.chiba.jp/life/1002401/index.html",
     "department": "流山市クリーンセンター",
     "phone": "04-7157-7411",
     "selfDropoff": {
@@ -2717,7 +2717,7 @@
     "name": "野田市",
     "prefecture": "千葉県",
     "populationNote": "東葛北部エリア（約15万人）",
-    "officialWastePortal": "https://www.city.noda.chiba.jp/kurashi/gomi/",
+    "officialWastePortal": "https://www.city.noda.chiba.jp/kurashi/kankyo/gomi/index.html",
     "department": "野田市清掃管理課",
     "phone": "04-7138-1001",
     "selfDropoff": {
@@ -2733,7 +2733,7 @@
     "name": "我孫子市",
     "prefecture": "千葉県",
     "populationNote": "東葛北部エリア（約13万人）",
-    "officialWastePortal": "https://www.city.abiko.chiba.jp/kurashi/gomi_kankyou/",
+    "officialWastePortal": "https://www.city.abiko.chiba.jp/kurashi/gomi_shigen/wakekata/shushubi/index.html",
     "department": "我孫子市クリーンセンター",
     "phone": "04-7181-5374（粗大ごみ専用）",
     "selfDropoff": {
@@ -2749,7 +2749,7 @@
     "name": "鎌ケ谷市",
     "prefecture": "千葉県",
     "populationNote": "東葛エリア（約11万人）",
-    "officialWastePortal": "https://www.city.kamagaya.chiba.jp/kurashi-tetsuzuki/gomi-recycle/",
+    "officialWastePortal": "https://www.city.kamagaya.chiba.jp/kurashi-tetsuzuki/gomi/index.html",
     "department": "柏・白井・鎌ケ谷環境衛生組合（クリーンセンターしらさぎ）",
     "phone": "047-443-5300",
     "selfDropoff": {
@@ -2781,7 +2781,7 @@
     "name": "成田市",
     "prefecture": "千葉県",
     "populationNote": "印旛エリア中心都市（約13万人）",
-    "officialWastePortal": "https://www.city.narita.chiba.jp/kurashi/page132700.html",
+    "officialWastePortal": "https://www.city.narita.chiba.jp/kurashi/index0150.html",
     "department": "成田市環境衛生課・成田富里いずみ清掃工場",
     "phone": "0476-20-1532",
     "selfDropoff": {
@@ -2813,7 +2813,7 @@
     "name": "八街市",
     "prefecture": "千葉県",
     "populationNote": "印旛エリア（約6.6万人）",
-    "officialWastePortal": "https://www.city.yachimata.lg.jp/site/gomi/",
+    "officialWastePortal": "https://www.city.yachimata.lg.jp/soshiki/22/316.html",
     "department": "八街市クリーンセンター",
     "phone": "043-443-6937",
     "selfDropoff": {
@@ -2829,7 +2829,7 @@
     "name": "印西市",
     "prefecture": "千葉県",
     "populationNote": "印旛・北総エリア（約11万人）",
-    "officialWastePortal": "https://www.city.inzai.lg.jp/0000000604.html",
+    "officialWastePortal": "https://www.city.inzai.lg.jp/category/1-4-0-0-0.html",
     "department": "印西市クリーン推進課・粗大ごみ収集事務所",
     "phone": "0476-80-8686（粗大ごみ）／0476-33-4504（クリーン推進課）",
     "selfDropoff": {
@@ -2877,7 +2877,7 @@
     "name": "木更津市",
     "prefecture": "千葉県",
     "populationNote": "君津・かずさエリア中心都市（約13.6万人）",
-    "officialWastePortal": "https://www.city.kisarazu.lg.jp/kurashi/gomi/",
+    "officialWastePortal": "https://www.city.kisarazu.lg.jp/kurashi/gomi_recycle/index.html",
     "department": "木更津市クリーンセンター",
     "phone": "0438-36-1133",
     "selfDropoff": {
@@ -2893,7 +2893,7 @@
     "name": "君津市",
     "prefecture": "千葉県",
     "populationNote": "君津・かずさエリア（約8万人）",
-    "officialWastePortal": "https://www.city.kimitsu.lg.jp/site/gomi/",
+    "officialWastePortal": "https://www.city.kimitsu.lg.jp/soshiki/3/96493.html",
     "department": "君津市清掃工場",
     "phone": "0439-52-5353",
     "selfDropoff": {
@@ -2909,7 +2909,7 @@
     "name": "富津市",
     "prefecture": "千葉県",
     "populationNote": "君津・内房エリア（約4.1万人）",
-    "officialWastePortal": "https://www.city.futtsu.lg.jp/category/2-1-0-0-0.html",
+    "officialWastePortal": "https://www.city.futtsu.lg.jp/0000001885.html",
     "department": "富津市環境センター",
     "phone": "0439-37-2020",
     "selfDropoff": {
@@ -2925,7 +2925,7 @@
     "name": "袖ケ浦市",
     "prefecture": "千葉県",
     "populationNote": "君津・かずさエリア（約6.5万人）",
-    "officialWastePortal": "https://www.city.sodegaura.lg.jp/site/gomi/",
+    "officialWastePortal": "https://www.city.sodegaura.lg.jp/life/16/140/",
     "department": "袖ケ浦クリーンセンター（廃棄物対策課）",
     "phone": "0438-63-1881",
     "selfDropoff": {
@@ -2941,7 +2941,7 @@
     "name": "茂原市",
     "prefecture": "千葉県",
     "populationNote": "長生エリア中心都市（約8.5万人）",
-    "officialWastePortal": "https://www.city.mobara.chiba.jp/category/2-2-0-0-0.html",
+    "officialWastePortal": "http://www.city.mobara.chiba.jp/0000009302.html",
     "department": "長生郡市広域市町村圏組合 環境衛生課",
     "phone": "0475-23-4944",
     "selfDropoff": {
@@ -2989,7 +2989,7 @@
     "name": "大網白里市",
     "prefecture": "千葉県",
     "populationNote": "山武・九十九里エリア（約4.7万人）",
-    "officialWastePortal": "https://www.city.oamishirasato.lg.jp/category/2-2-0-0-0.html",
+    "officialWastePortal": "https://www.city.oamishirasato.lg.jp/0000013555.html",
     "department": "東金市外三市町環境クリーンセンター",
     "phone": "0475-55-9141（廃棄物受付係）",
     "selfDropoff": {
@@ -3005,7 +3005,7 @@
     "name": "銚子市",
     "prefecture": "千葉県",
     "populationNote": "海匝エリア中心都市（約5.6万人）",
-    "officialWastePortal": "https://www.city.choshi.chiba.jp/kurashi/gomi/",
+    "officialWastePortal": "https://www.city.choshi.chiba.jp/kurashi/index0507.html",
     "department": "銚子市生活環境課・東総地区クリーンセンター",
     "phone": "0479-24-8764（市生活環境課）／0479-30-2311（クリーンセンター）",
     "selfDropoff": {
@@ -3037,7 +3037,7 @@
     "name": "匝瑳市",
     "prefecture": "千葉県",
     "populationNote": "海匝エリア（約3.4万人）",
-    "officialWastePortal": "https://www.city.sosa.lg.jp/page/dir000018.html",
+    "officialWastePortal": "https://www.city.sosa.lg.jp/sp/page/page003574.html",
     "department": "匝瑳市環境生活課・匝瑳中継施設",
     "phone": "0479-73-0088（市代表）／0479-85-7110（匝瑳中継施設）",
     "selfDropoff": {
@@ -3053,7 +3053,7 @@
     "name": "香取市",
     "prefecture": "千葉県",
     "populationNote": "香取エリア中心都市（約7万人）",
-    "officialWastePortal": "https://www.city.katori.lg.jp/living/gomi/",
+    "officialWastePortal": "https://www.city.katori.lg.jp/living/gomi_recycling/index.html",
     "department": "香取市環境安全課・香取広域市町村圏事務組合",
     "phone": "0478-50-1248（市）／0478-59-2148（伊地山クリーンセンター）",
     "selfDropoff": {
@@ -3069,7 +3069,7 @@
     "name": "館山市",
     "prefecture": "千葉県",
     "populationNote": "安房エリア中心都市（約4.4万人）",
-    "officialWastePortal": "https://www.city.tateyama.chiba.jp/life/category115.html",
+    "officialWastePortal": "https://www.city.tateyama.chiba.jp/kankyou/page100017.html",
     "department": "館山市清掃センター",
     "phone": "0470-23-3033",
     "selfDropoff": {
@@ -3101,7 +3101,7 @@
     "name": "南房総市",
     "prefecture": "千葉県",
     "populationNote": "安房エリア（約3.4万人）",
-    "officialWastePortal": "https://www.city.minamiboso.chiba.jp/category/2-1-0-0-0.html",
+    "officialWastePortal": "https://www.city.minamiboso.chiba.jp/0000018208.html",
     "department": "南房総市環境保全課",
     "phone": "0470-33-1053",
     "selfDropoff": {
@@ -3117,7 +3117,7 @@
     "name": "勝浦市",
     "prefecture": "千葉県",
     "populationNote": "夷隅エリア（約1.6万人）",
-    "officialWastePortal": "https://www.city.katsuura.lg.jp/site/gomi/",
+    "officialWastePortal": "https://www.city.katsuura.lg.jp/life/1/3/",
     "department": "勝浦市清掃センター",
     "phone": "0470-73-2370",
     "selfDropoff": {
@@ -3133,7 +3133,7 @@
     "name": "いすみ市",
     "prefecture": "千葉県",
     "populationNote": "夷隅エリア（約3.4万人）",
-    "officialWastePortal": "https://www.city.isumi.lg.jp/kurashi_tetsuzuki/gomi_kankyo/",
+    "officialWastePortal": "https://www.city.isumi.lg.jp/soshikikarasagasu/kankyosuidoka/kurashi_tetsuzuki/1/1/1354.html",
     "department": "いすみクリーンセンター・環境保全課",
     "phone": "0470-86-3721（クリーンセンター）／0470-62-1385（環境保全課）",
     "selfDropoff": {
@@ -3149,7 +3149,7 @@
     "name": "酒々井町",
     "prefecture": "千葉県",
     "populationNote": "印旛郡・印旛エリア（約2万人）",
-    "officialWastePortal": "https://www.town.shisui.chiba.jp/category/bunya/kurashi/gomi/",
+    "officialWastePortal": "https://www.town.shisui.chiba.jp/category/bunya/kurashi/recycle/",
     "department": "酒々井町環境商工課／酒々井リサイクル文化センター",
     "phone": "043-382-2337（町）／043-496-7511（清掃組合）",
     "selfDropoff": {
@@ -3181,7 +3181,7 @@
     "name": "神崎町",
     "prefecture": "千葉県",
     "populationNote": "香取郡・香取エリア（約5,600人）",
-    "officialWastePortal": "https://www.town.kozaki.chiba.jp/kurashi/gomi/",
+    "officialWastePortal": "https://www.town.kozaki.chiba.jp/kurashi/living_bosai/seikatsu/gomi.html",
     "department": "神崎町町民課／香取広域市町村圏事務組合",
     "phone": "0478-72-2113（町）／0478-59-2148（伊地山クリーンセンター）",
     "selfDropoff": {
@@ -3197,7 +3197,7 @@
     "name": "多古町",
     "prefecture": "千葉県",
     "populationNote": "香取郡・香取エリア（約1.3万人）",
-    "officialWastePortal": "https://www.town.tako.chiba.jp/category/2-1-0-0-0.html",
+    "officialWastePortal": "https://www.town.tako.chiba.jp/category/bunya/kankyo/",
     "department": "多古町生活環境課／香取広域市町村圏事務組合",
     "phone": "0476-76-5406（町）／0478-59-2148（伊地山クリーンセンター）",
     "selfDropoff": {
@@ -3213,7 +3213,7 @@
     "name": "東庄町",
     "prefecture": "千葉県",
     "populationNote": "香取郡・香取エリア（約1.3万人）",
-    "officialWastePortal": "https://www.town.tohnosho.chiba.jp/kurashi/gomi/",
+    "officialWastePortal": "https://www.town.tohnosho.chiba.jp/life_scene/gomi/index.html",
     "department": "東庄町町民課／香取広域市町村圏事務組合",
     "phone": "0478-86-6072（町）／0478-59-2148（伊地山クリーンセンター）",
     "selfDropoff": {
@@ -3245,7 +3245,7 @@
     "name": "芝山町",
     "prefecture": "千葉県",
     "populationNote": "山武郡・北総エリア（約6,700人）",
-    "officialWastePortal": "https://www.town.shibayama.lg.jp/category/2-2-0-0-0.html",
+    "officialWastePortal": "https://www.town.shibayama.lg.jp/category/22-4-0-0-0-0-0-0-0-0.html",
     "department": "山武郡市環境衛生組合",
     "phone": "0479-86-3516",
     "selfDropoff": {
@@ -3277,7 +3277,7 @@
     "name": "一宮町",
     "prefecture": "千葉県",
     "populationNote": "長生郡・九十九里エリア（約1.1万人）",
-    "officialWastePortal": "https://www.town.ichinomiya.chiba.jp/kurashi/gomi/",
+    "officialWastePortal": "https://www.town.ichinomiya.chiba.jp/navi/purpose/key4.html",
     "department": "長生郡市広域市町村圏組合 環境衛生課",
     "phone": "0475-23-4944",
     "selfDropoff": {
@@ -3293,7 +3293,7 @@
     "name": "睦沢町",
     "prefecture": "千葉県",
     "populationNote": "長生郡・長生エリア（約6,500人）",
-    "officialWastePortal": "https://www.town.mutsuzawa.chiba.jp/kurashi/gomi/",
+    "officialWastePortal": "https://www.town.mutsuzawa.chiba.jp/kurashi/%E5%B9%B3%E6%88%9029%E5%B9%B4%E5%BA%A6%E7%89%88%E3%82%B4%E3%83%9F%E3%81%A8%E8%B3%87%E6%BA%90%E3%81%AE%E5%88%86%E3%81%91%E6%96%B9%E3%83%BB%E5%87%BA%E3%81%97%E6%96%B9.html",
     "department": "長生郡市広域市町村圏組合 環境衛生課",
     "phone": "0475-23-4944",
     "selfDropoff": {
@@ -3309,7 +3309,7 @@
     "name": "長生村",
     "prefecture": "千葉県",
     "populationNote": "長生郡・千葉県唯一の村（約1.3万人）",
-    "officialWastePortal": "https://www.vill.chosei.chiba.jp/kurashi/gomi/",
+    "officialWastePortal": "https://www.vill.chosei.chiba.jp/0000002870.html",
     "department": "長生村下水環境課／長生郡市広域市町村圏組合",
     "phone": "0475-32-2494（村）／0475-23-4944（組合）",
     "selfDropoff": {
@@ -3325,7 +3325,7 @@
     "name": "白子町",
     "prefecture": "千葉県",
     "populationNote": "長生郡・九十九里エリア（約1万人）",
-    "officialWastePortal": "https://www.town.shirako.lg.jp/category/2-1-0-0-0.html",
+    "officialWastePortal": "https://www.town.shirako.lg.jp/0000002270.html",
     "department": "長生郡市広域市町村圏組合 環境衛生課",
     "phone": "0475-23-4944",
     "selfDropoff": {
@@ -3441,7 +3441,7 @@
     "name": "つくば市",
     "prefecture": "茨城県",
     "populationNote": "つくばサステナスクエアへの自己搬入10kg 130円・70kg/2m超は搬入不可",
-    "officialWastePortal": "https://www.city.tsukuba.lg.jp/kurashi/gomi/",
+    "officialWastePortal": "https://www.city.tsukuba.lg.jp/kurashi/recycle/gomi/index.html",
     "department": "つくば市 環境衛生課",
     "phone": "029-883-1111",
     "selfDropoff": {
@@ -3489,7 +3489,7 @@
     "name": "土浦市",
     "prefecture": "茨城県",
     "populationNote": "土浦市清掃センターへの自己搬入10kg 130円（昼休みなし受付）",
-    "officialWastePortal": "https://www.city.tsuchiura.lg.jp/page/dir000038.html",
+    "officialWastePortal": "https://www.city.tsuchiura.lg.jp/kurashi-tetsuzuki/gomi-recycle/index.html",
     "department": "土浦市 環境衛生課",
     "phone": "029-826-1111",
     "selfDropoff": {
@@ -3521,7 +3521,7 @@
     "name": "取手市",
     "prefecture": "茨城県",
     "populationNote": "常総環境センターへ事前窓口許可証＋指定袋で自己搬入（10kg 143円＋税）",
-    "officialWastePortal": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/",
+    "officialWastePortal": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/g-calendar.html",
     "department": "取手市 環境対策課",
     "phone": "0297-74-2141",
     "selfDropoff": {
@@ -3537,7 +3537,7 @@
     "name": "筑西市",
     "prefecture": "茨城県",
     "populationNote": "筑西広域環境センターへ自己搬入（家庭10kg 120円）・集積所は45×45×120cmまで",
-    "officialWastePortal": "https://www.city.chikusei.lg.jp/kurashi/gomi/",
+    "officialWastePortal": "https://www.city.chikusei.lg.jp/lifeevent.php?code=11",
     "department": "筑西市 環境課",
     "phone": "0296-24-2130",
     "selfDropoff": {
@@ -3553,7 +3553,7 @@
     "name": "神栖市",
     "prefecture": "茨城県",
     "populationNote": "家庭ごみの自己搬入は予約不要・無料（神栖・波崎地域で可燃/リサイクル施設が異なる）",
-    "officialWastePortal": "https://www.city.kamisu.ibaraki.jp/kurashi/gomi/",
+    "officialWastePortal": "https://www.city.kamisu.ibaraki.jp/1000009/1004573.html",
     "department": "神栖市 廃棄物対策課",
     "phone": "0299-90-1148",
     "selfDropoff": {
@@ -3569,7 +3569,7 @@
     "name": "牛久市",
     "prefecture": "茨城県",
     "populationNote": "牛久クリーンセンター50kg以下無料（要エコカード登録）・50kg超10kg毎165円",
-    "officialWastePortal": "https://www.city.ushiku.lg.jp/page/dir000018.html",
+    "officialWastePortal": "https://www.city.ushiku.lg.jp/kurashi-tetsuduki/seikatsu/gomi-recycle/gomi-dashikata/page004621.html",
     "department": "牛久市 廃棄物対策課",
     "phone": "029-873-2111",
     "selfDropoff": {
@@ -3585,7 +3585,7 @@
     "name": "龍ケ崎市",
     "prefecture": "茨城県",
     "populationNote": "くりーんプラザ・龍へ予約不要で自己搬入可（10kgにつき160円・顔写真付身分証必須）",
-    "officialWastePortal": "https://www.city.ryugasaki.ibaraki.jp/kurashi/gomi/",
+    "officialWastePortal": "https://www.city.ryugasaki.ibaraki.jp/kurashi/kankyo/gomi/index.html",
     "department": "龍ケ崎市 環境対策窓口（市役所代表）",
     "phone": "0297-64-1111",
     "selfDropoff": {
@@ -3601,7 +3601,7 @@
     "name": "守谷市",
     "prefecture": "茨城県",
     "populationNote": "常総環境センターへ事前窓口許可証＋自動車で自己搬入（10kg 143円＋税）",
-    "officialWastePortal": "https://www.city.moriya.ibaraki.jp/kurashi/gomi/",
+    "officialWastePortal": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/index.html",
     "department": "守谷市 生活環境課",
     "phone": "0297-45-5339",
     "selfDropoff": {
@@ -3617,7 +3617,7 @@
     "name": "鹿嶋市",
     "prefecture": "茨城県",
     "populationNote": "可燃中継センター・衛生センターリサイクル施設へ自己搬入可（粗大は大520円/中260円/小150円等）",
-    "officialWastePortal": "https://www.city.kashima.ibaraki.jp/site/gomi/",
+    "officialWastePortal": "https://www.city.kashima.ibaraki.jp/soshiki/32/2544.html",
     "department": "鹿嶋市 廃棄物対策課",
     "phone": "0299-82-2911",
     "selfDropoff": {
@@ -3649,7 +3649,7 @@
     "name": "常総市",
     "prefecture": "茨城県",
     "populationNote": "水海道地区（常総環境センター・要事前許可）と石下地区（クリーンポート・きぬ）で搬入先が異なる",
-    "officialWastePortal": "https://www.city.joso.lg.jp/kurashi_tetsuzuki/gomi/",
+    "officialWastePortal": "https://www.city.joso.lg.jp/kurashi_gyousei/kurashi/gomi_kankyou/recycle/homegomi/gomidashihyo.html",
     "department": "常総市 生活環境課",
     "phone": "0297-23-2919",
     "selfDropoff": {
@@ -3665,7 +3665,7 @@
     "name": "かすみがうら市",
     "prefecture": "茨城県",
     "populationNote": "霞台クリーンセンターみらいへ自己搬入可（家庭10kgにつき100円・祝も営業）",
-    "officialWastePortal": "https://www.city.kasumigaura.lg.jp/page/dir000116.html",
+    "officialWastePortal": "https://www.city.kasumigaura.lg.jp/garbage.php",
     "department": "かすみがうら市 環境防災課（代表）",
     "phone": "0299-59-2111",
     "selfDropoff": {
@@ -3681,7 +3681,7 @@
     "name": "坂東市",
     "prefecture": "茨城県",
     "populationNote": "さしまクリーンセンター寺久（事前手続き不要・10kg 200円）と市リサイクルセンター（要事前許可）",
-    "officialWastePortal": "https://www.city.bando.lg.jp/page/dir000150.html",
+    "officialWastePortal": "https://www.city.bando.lg.jp/page/dir009035.html",
     "department": "坂東市 生活環境課",
     "phone": "0297-21-2189",
     "selfDropoff": {
@@ -3697,7 +3697,7 @@
     "name": "那珂市",
     "prefecture": "茨城県",
     "populationNote": "大宮地方環境整備組合 環境センターへ自己搬入可（90kgまで10kgにつき100円）",
-    "officialWastePortal": "https://www.city.naka.lg.jp/kurashi/gomi/",
+    "officialWastePortal": "https://www.city.naka.lg.jp/kurashi-tetsuduki/gomi/jigyousha/",
     "department": "那珂市 環境課",
     "phone": "029-298-1111",
     "selfDropoff": {
@@ -3713,7 +3713,7 @@
     "name": "つくばみらい市",
     "prefecture": "茨城県",
     "populationNote": "常総環境センターへ指定袋分別で自己搬入可（10kg 143円＋税）",
-    "officialWastePortal": "https://www.city.tsukubamirai.lg.jp/kurashi/gomi/",
+    "officialWastePortal": "https://www.city.tsukubamirai.lg.jp/jyumin/gomi-kankyou-doubutsu/",
     "department": "つくばみらい市 生活環境課",
     "phone": "0297-58-2111",
     "selfDropoff": {
@@ -3729,7 +3729,7 @@
     "name": "笠間市",
     "prefecture": "茨城県",
     "populationNote": "笠間市環境センターへ自己搬入可（10kg 100円・キャッシュレス対応・写真付身分証必須）",
-    "officialWastePortal": "https://www.city.kasama.lg.jp/page/dir000246.html",
+    "officialWastePortal": "https://www.city.kasama.lg.jp/page/page009577.html",
     "department": "笠間市 環境保全課／笠間市環境センター",
     "phone": "0296-77-2416",
     "selfDropoff": {
@@ -3745,7 +3745,7 @@
     "name": "小美玉市",
     "prefecture": "茨城県",
     "populationNote": "霞台クリーンセンターみらいへ自己搬入可（家庭10kg 100円・指定袋不要）",
-    "officialWastePortal": "https://www.city.omitama.lg.jp/0120/info-0000002840-0.html",
+    "officialWastePortal": "https://www.city.omitama.lg.jp/0110/info-0000012330-0.html",
     "department": "小美玉市 環境課 廃棄物対策係",
     "phone": "0299-48-1111",
     "selfDropoff": {
@@ -3761,7 +3761,7 @@
     "name": "結城市",
     "prefecture": "茨城県",
     "populationNote": "筑西広域市町村圏事務組合 環境センターへ自己搬入可（家庭10kg 120円）",
-    "officialWastePortal": "https://www.city.yuki.lg.jp/kurashi/gomi/",
+    "officialWastePortal": "https://www.city.yuki.lg.jp/kurashi-tetsuzuki/gomi-recycle/",
     "department": "結城市 生活環境課",
     "phone": "0296-34-0370",
     "selfDropoff": {
@@ -3777,7 +3777,7 @@
     "name": "常陸太田市",
     "prefecture": "茨城県",
     "populationNote": "清掃センター自己搬入10kg 157円（第1土曜・第3日曜も受付あり）",
-    "officialWastePortal": "https://www.city.hitachiota.ibaraki.jp/page/dir000183.html",
+    "officialWastePortal": "https://www.city.hitachiota.ibaraki.jp/kurashi/gomi-kankyo/",
     "department": "常陸太田市 清掃センター／環境政策課",
     "phone": "0294-72-3316",
     "selfDropoff": {
@@ -3793,7 +3793,7 @@
     "name": "北茨城市",
     "prefecture": "茨城県",
     "populationNote": "高北清掃センターへ指定袋不要・分別持ち込み可（月〜土・要免許証提示）",
-    "officialWastePortal": "https://www.city.kitaibaraki.lg.jp/categories/kurashi/gomi/",
+    "officialWastePortal": "https://www.city.kitaibaraki.lg.jp/docs/2023033100040/",
     "department": "北茨城市 生活環境課",
     "phone": "0293-43-1111",
     "selfDropoff": {
@@ -3809,7 +3809,7 @@
     "name": "下妻市",
     "prefecture": "茨城県",
     "populationNote": "クリーンポート・きぬ自己搬入10kg 152.9円（第2・第4土曜も一部受付あり）",
-    "officialWastePortal": "https://www.city.shimotsuma.lg.jp/page/dir000246.html",
+    "officialWastePortal": "https://www.city.shimotsuma.lg.jp/kurashi-tetsuzuki/gomi-recycle/gominodashikata-recycle/",
     "department": "下妻市 環境課",
     "phone": "0296-43-8234",
     "selfDropoff": {
@@ -3825,7 +3825,7 @@
     "name": "常陸大宮市",
     "prefecture": "茨城県",
     "populationNote": "大宮地方環境整備組合 環境センターへ自己搬入可（90kgまで一律300円）",
-    "officialWastePortal": "https://www.city.hitachiomiya.lg.jp/kurashi_tetsuzuki/gomi/",
+    "officialWastePortal": "https://www.city.hitachiomiya.lg.jp/page/page002717.html",
     "department": "常陸大宮市 生活環境課",
     "phone": "0295-52-1111",
     "selfDropoff": {
@@ -3841,7 +3841,7 @@
     "name": "高萩市",
     "prefecture": "茨城県",
     "populationNote": "高北清掃センターへ指定袋不要で自己搬入可（月〜土・要免許証提示）",
-    "officialWastePortal": "https://www.city.takahagi.ibaraki.jp/kurashi_tetsuzuki/gomi/",
+    "officialWastePortal": "https://www.city.takahagi.ibaraki.jp/kurashi/gomi_recycle/",
     "department": "高萩市 環境市民協働課",
     "phone": "0293-23-7031",
     "selfDropoff": {
@@ -3857,7 +3857,7 @@
     "name": "桜川市",
     "prefecture": "茨城県",
     "populationNote": "筑西広域環境センターへ自己搬入可（第1日曜も受付・本人確認書類必須）",
-    "officialWastePortal": "https://www.city.sakuragawa.lg.jp/kurashi/gomi/",
+    "officialWastePortal": "https://www.city.sakuragawa.lg.jp/lifeevent.php?code=6",
     "department": "桜川市 生活環境課",
     "phone": "0296-58-5111",
     "selfDropoff": {
@@ -3873,7 +3873,7 @@
     "name": "行方市",
     "prefecture": "茨城県",
     "populationNote": "行方市環境美化センターへ粗大・不燃ごみ等の自己搬入可",
-    "officialWastePortal": "https://www.city.namegata.ibaraki.jp/page/dir000183.html",
+    "officialWastePortal": "https://www.city.namegata.ibaraki.jp/page/dir015987.html",
     "department": "行方市 環境課（環境美化センター）",
     "phone": "0299-72-2413",
     "selfDropoff": {
@@ -3889,7 +3889,7 @@
     "name": "鉾田市",
     "prefecture": "茨城県",
     "populationNote": "粗大ごみ戸別収集なし・鉾田クリーンセンター（鉾田・大洋）または大洗鉾田水戸環境組合（旭）へ搬入",
-    "officialWastePortal": "https://www.city.hokota.lg.jp/page/dir000148.html",
+    "officialWastePortal": "https://www.city.hokota.lg.jp/page/page007543.html",
     "department": "鉾田市 生活環境課",
     "phone": "0291-36-7486",
     "selfDropoff": {
@@ -3905,7 +3905,7 @@
     "name": "稲敷市",
     "prefecture": "茨城県",
     "populationNote": "江戸崎地方衛生土木組合 環境センター自己搬入1日100kgまで無料（100kg超10kg 100円）",
-    "officialWastePortal": "https://www.city.inashiki.lg.jp/page/dir000150.html",
+    "officialWastePortal": "https://www.city.inashiki.lg.jp/page/dir008037.html",
     "department": "稲敷市 廃棄物対策室",
     "phone": "029-892-2000",
     "selfDropoff": {
@@ -3921,7 +3921,7 @@
     "name": "潮来市",
     "prefecture": "茨城県",
     "populationNote": "潮来クリーンセンターへ自己搬入可（家庭ごみ1kgにつき10円・土曜も受付）",
-    "officialWastePortal": "https://www.city.itako.lg.jp/page/dir000148.html",
+    "officialWastePortal": "https://www.city.itako.lg.jp/ku-te/se-kankyo/gomi/katei-gomi/",
     "department": "潮来市 環境課",
     "phone": "0299-63-1111",
     "selfDropoff": {
@@ -3937,7 +3937,7 @@
     "name": "阿見町",
     "prefecture": "茨城県",
     "populationNote": "霞クリーンセンターへ予約不要で自己搬入可（町民確認の身分証必須）",
-    "officialWastePortal": "https://www.town.ami.lg.jp/0000001501.html",
+    "officialWastePortal": "https://www.town.ami.lg.jp/category/13-2-0-0-0-0-0-0-0-0.html",
     "department": "阿見町 廃棄物対策課（霞クリーンセンター内）",
     "phone": "029-889-0091",
     "selfDropoff": {
@@ -3969,7 +3969,7 @@
     "name": "茨城町",
     "prefecture": "茨城県",
     "populationNote": "霞台クリーンセンターみらい・中継センターへ指定袋不要で自己搬入可（10kg 100円）",
-    "officialWastePortal": "https://www.town.ibaraki.lg.jp/kurashi/gomi/",
+    "officialWastePortal": "https://www.town.ibaraki.lg.jp/gyousei/kurashitetuduki/gomirisaikle/index.html",
     "department": "茨城町 みどり環境課",
     "phone": "029-240-7135",
     "selfDropoff": {
@@ -3985,7 +3985,7 @@
     "name": "城里町",
     "prefecture": "茨城県",
     "populationNote": "城里町環境センターへ自己搬入30kgまで無料（30kg超は10kg 100円・第3日曜も受付）",
-    "officialWastePortal": "https://www.town.shirosato.lg.jp/page/dir000161.html",
+    "officialWastePortal": "https://www.town.shirosato.lg.jp/page/page000340.html",
     "department": "城里町 町民課（環境衛生グループ）",
     "phone": "029-288-3111",
     "selfDropoff": {
@@ -4001,7 +4001,7 @@
     "name": "東海村",
     "prefecture": "茨城県",
     "populationNote": "燃やせるごみ（ひたちなか・東海クリーンセンター）と粗大・不燃（東海村清掃センター）で搬入先が分かれる",
-    "officialWastePortal": "https://www.vill.tokai.ibaraki.jp/soshikikarasagasu/juminseikatsubu/kankyoseisakuka/",
+    "officialWastePortal": "https://www.vill.tokai.ibaraki.jp/common_pages/gomi_kensaku/index.html",
     "department": "東海村 環境政策課 ごみゼロ推進室",
     "phone": "029-282-7289",
     "selfDropoff": {
@@ -4017,7 +4017,7 @@
     "name": "大子町",
     "prefecture": "茨城県",
     "populationNote": "大子町環境センター（袋田）がごみ処理・自己搬入窓口",
-    "officialWastePortal": "https://www.town.daigo.ibaraki.jp/page/dir000180.html",
+    "officialWastePortal": "https://www.town.daigo.ibaraki.jp/jgcms/admin95573/data/doc_dummy/1576115792_doc_95_0.pdf",
     "department": "大子町 環境センター",
     "phone": "0295-72-3042",
     "selfDropoff": {
@@ -4033,7 +4033,7 @@
     "name": "美浦村",
     "prefecture": "茨城県",
     "populationNote": "江戸崎地方衛生土木組合 環境センター自己搬入1日100kgまで無料（100kg超10kg 100円）",
-    "officialWastePortal": "https://www.vill.miho.lg.jp/page/dir000150.html",
+    "officialWastePortal": "https://www.vill.miho.lg.jp/kurashi-kankyou/kankyou-bika/gomisyori/",
     "department": "美浦村 生活安全課",
     "phone": "029-885-0340",
     "selfDropoff": {
@@ -4065,7 +4065,7 @@
     "name": "五霞町",
     "prefecture": "茨城県",
     "populationNote": "さしまクリーンセンター寺久へ自己搬入可（10kg 200円・要事前電話確認）",
-    "officialWastePortal": "https://www.town.goka.lg.jp/kurashi/gomi/",
+    "officialWastePortal": "https://www.town.goka.lg.jp/kurashi-machi-shigoto/kurashi/kurashi-tetsuzuki/sumai-kankyou/gomi/kaateigomi/page000433.html",
     "department": "五霞町 産業課 くらし環境係",
     "phone": "0280-84-2582",
     "selfDropoff": {
@@ -4081,7 +4081,7 @@
     "name": "境町",
     "prefecture": "茨城県",
     "populationNote": "さしまクリーンセンター寺久へ自己搬入可（10kg 200円・身分証必須）",
-    "officialWastePortal": "https://www.town.ibaraki-sakai.lg.jp/page/dir000180.html",
+    "officialWastePortal": "https://www.town.ibaraki-sakai.lg.jp/page/page004296.html",
     "department": "境町 防災安全課 環境対策室",
     "phone": "0280-81-1307",
     "selfDropoff": {
@@ -4097,7 +4097,7 @@
     "name": "利根町",
     "prefecture": "茨城県",
     "populationNote": "くりーんプラザ・龍へ予約不要で自己搬入可（10kg 160円・顔写真付身分証必須）",
-    "officialWastePortal": "https://www.town.tone.ibaraki.jp/page/dir000148.html",
+    "officialWastePortal": "https://www.town.tone.ibaraki.jp/search.php?keyword=%E3%81%94%E3%81%BF",
     "department": "利根町 生活環境課",
     "phone": "0297-68-2211",
     "selfDropoff": {
@@ -4113,7 +4113,7 @@
     "name": "河内町",
     "prefecture": "茨城県",
     "populationNote": "くりーんプラザ・龍へ指定袋不要で自己搬入可（10kg 160円・顔写真付身分証必須）",
-    "officialWastePortal": "https://www.town.ibaraki-kawachi.lg.jp/page/dir000148.html",
+    "officialWastePortal": "https://www.town.ibaraki-kawachi.lg.jp/page/page000282.html",
     "department": "河内町 生活環境課",
     "phone": "0297-84-6957",
     "selfDropoff": {
@@ -4145,7 +4145,7 @@
     "name": "小山市",
     "prefecture": "栃木県",
     "populationNote": "小山広域施設（中央清掃・リサイクル・南部清掃センター）への家庭ごみ自己搬入は予約不要・無料",
-    "officialWastePortal": "https://www.city.oyama.tochigi.jp/kurashi/gomi/",
+    "officialWastePortal": "https://www.city.oyama.tochigi.jp/kurashi/gomi-seikatsu/",
     "department": "小山市 環境課（ごみ減量対策係）",
     "phone": "0285-22-9286",
     "selfDropoff": {
@@ -4161,7 +4161,7 @@
     "name": "栃木市",
     "prefecture": "栃木県",
     "populationNote": "とちぎクリーンプラザへ自己搬入可（一辺60cm超は粗大ごみ・要分別）",
-    "officialWastePortal": "https://www.city.tochigi.lg.jp/soshiki/27/",
+    "officialWastePortal": "https://www.city.tochigi.lg.jp/soshiki/102/16642.html",
     "department": "栃木市 クリーン推進課",
     "phone": "0282-31-2446",
     "selfDropoff": {
@@ -4177,7 +4177,7 @@
     "name": "足利市",
     "prefecture": "栃木県",
     "populationNote": "南部クリーンセンターへの自己搬入が原則（10kgにつき220円・本人確認書類要）",
-    "officialWastePortal": "https://www.city.ashikaga.tochigi.jp/life/000037/",
+    "officialWastePortal": "https://www.city.ashikaga.tochigi.jp/environment/000072/index.html",
     "department": "足利市 資源循環推進課",
     "phone": "0284-20-2141",
     "selfDropoff": {
@@ -4193,7 +4193,7 @@
     "name": "佐野市",
     "prefecture": "栃木県",
     "populationNote": "みかもクリーンセンター（佐野）・葛生清掃センター（田沼・葛生）へ10kg 220円（初回届出証要）",
-    "officialWastePortal": "https://www.city.sano.lg.jp/kurashi_tetsuzuki/gomi_recycle/",
+    "officialWastePortal": "https://www.city.sano.lg.jp/soshikiichiran/nourin/kankyoseisakuka/gyomuannai/gomi/1/5/3788.html",
     "department": "佐野市 環境政策課",
     "phone": "0283-23-8153",
     "selfDropoff": {
@@ -4209,7 +4209,7 @@
     "name": "那須塩原市",
     "prefecture": "栃木県",
     "populationNote": "那須塩原クリーンセンター自己搬入10kg 150円（資源物は無料・指定袋なら無料の場合あり）",
-    "officialWastePortal": "https://www.city.nasushiobara.tochigi.jp/soshikikarasagasu/seikatsukankyo/",
+    "officialWastePortal": "https://www.city.nasushiobara.tochigi.jp/kurashi_tetsuzuki/gomi_recycle/index.html",
     "department": "那須塩原市 サーキュラーエコノミー課",
     "phone": "0287-62-7301",
     "selfDropoff": {
@@ -4225,7 +4225,7 @@
     "name": "鹿沼市",
     "prefecture": "栃木県",
     "populationNote": "鹿沼市環境クリーンセンター自己搬入可（本人/同居親族・2t車未満・原則1日1回）",
-    "officialWastePortal": "https://www.city.kanuma.tochigi.jp/0089/info-0000002460-0.html",
+    "officialWastePortal": "https://www.city.kanuma.tochigi.jp/0094/info-0000000389-0.html",
     "department": "鹿沼市 資源循環課（環境クリーンセンター）",
     "phone": "0289-64-3241",
     "selfDropoff": {
@@ -4241,7 +4241,7 @@
     "name": "日光市",
     "prefecture": "栃木県",
     "populationNote": "可燃ごみ（日光市クリーンセンター）と粗大・不燃・資源（リサイクルセンター）で搬入先が分かれる",
-    "officialWastePortal": "https://www.city.nikko.lg.jp/kurashi/gomi/",
+    "officialWastePortal": "https://www.city.nikko.lg.jp/kurashi_tetsuzuki/gomi_recycle/1/index.html",
     "department": "日光市 資源循環推進課",
     "phone": "0288-21-5138",
     "selfDropoff": {
@@ -4273,7 +4273,7 @@
     "name": "大田原市",
     "prefecture": "栃木県",
     "populationNote": "広域クリーンセンター大田原へ自己搬入可（10kgあたり150円・指定袋不要）",
-    "officialWastePortal": "https://www.city.ohtawara.tochigi.jp/category/bunya/kurashi/gomi/",
+    "officialWastePortal": "https://www.city.ohtawara.tochigi.jp/docs/2013082767875/",
     "department": "大田原市 生活環境課（廃棄物対策係）",
     "phone": "0287-23-8706",
     "selfDropoff": {
@@ -4289,7 +4289,7 @@
     "name": "さくら市",
     "prefecture": "栃木県",
     "populationNote": "塩谷広域・エコパークしおやへ自己搬入可（10kg 100円・指定袋無料特例あり）",
-    "officialWastePortal": "https://www.city.tochigi-sakura.lg.jp/life/gomi/",
+    "officialWastePortal": "https://www.city.tochigi-sakura.lg.jp/life/000014/index.html",
     "department": "さくら市 生活環境課",
     "phone": "028-681-1126",
     "selfDropoff": {
@@ -4305,7 +4305,7 @@
     "name": "下野市",
     "prefecture": "栃木県",
     "populationNote": "石橋地区（クリーンパーク茂原）と国分寺・南河内地区（小山広域施設）で搬入先が分かれる",
-    "officialWastePortal": "https://www.city.shimotsuke.lg.jp/0120/genre-0000000005.html",
+    "officialWastePortal": "https://www.city.shimotsuke.lg.jp/0936/info-0000005679-3.html",
     "department": "下野市 環境課",
     "phone": "0285-32-8898",
     "selfDropoff": {
@@ -4321,7 +4321,7 @@
     "name": "矢板市",
     "prefecture": "栃木県",
     "populationNote": "エコパークしおやへ自己搬入可（10kg 100円・市指定可燃ごみ袋使用時は無料）",
-    "officialWastePortal": "https://www.city.yaita.tochigi.jp/soshiki/seikatsukankyo/",
+    "officialWastePortal": "https://www.city.yaita.tochigi.jp/soshiki/seikatsukankyou/gomi-calendar.html",
     "department": "矢板市 生活環境局 生活業務担当",
     "phone": "0287-43-6755",
     "selfDropoff": {
@@ -4337,7 +4337,7 @@
     "name": "那須烏山市",
     "prefecture": "栃木県",
     "populationNote": "南那須地区広域行政事務組合の保健衛生センターへ自己搬入可（10kg 100円目安）",
-    "officialWastePortal": "https://www.city.nasukarasuyama.lg.jp/kurashi/gomi/",
+    "officialWastePortal": "https://www.city.nasukarasuyama.lg.jp/kurashi/kankyo-gomi/gomi/page007052.html",
     "department": "那須烏山市 まちづくり課 環境グループ",
     "phone": "0287-83-1120",
     "selfDropoff": {
@@ -4353,7 +4353,7 @@
     "name": "上三川町",
     "prefecture": "栃木県",
     "populationNote": "クリーンパーク茂原への家庭ごみ自己搬入が予約不要・無料（紙・布・スプリング等は不可）",
-    "officialWastePortal": "https://www.town.kaminokawa.lg.jp/0120/genre-0000000005.html",
+    "officialWastePortal": "https://www.town.kaminokawa.lg.jp/0003/genre1-0-001.html",
     "department": "上三川町 地域生活課 環境係",
     "phone": "0285-56-9131",
     "selfDropoff": {
@@ -4369,7 +4369,7 @@
     "name": "益子町",
     "prefecture": "栃木県",
     "populationNote": "芳賀地区エコステーションへ自己搬入可（10kg 100円・タイヤ/消火器等の別料金受入あり）",
-    "officialWastePortal": "https://www.town.mashiko.tochigi.jp/page/dir000148.html",
+    "officialWastePortal": "https://www.town.mashiko.lg.jp/page/page000149.html",
     "department": "益子町 町民くらし課 環境係",
     "phone": "0285-72-8101",
     "selfDropoff": {
@@ -4385,7 +4385,7 @@
     "name": "茂木町",
     "prefecture": "栃木県",
     "populationNote": "芳賀地区エコステーションへ自己搬入可（10kg 100円）・充電式電池は住民課窓口へ持参",
-    "officialWastePortal": "https://www.town.motegi.tochigi.jp/motegi/kurashi/gomi/",
+    "officialWastePortal": "https://www.town.motegi.tochigi.jp/motegi/nextpage.php?cd=46653&syurui=0",
     "department": "茂木町 住民課 環境係",
     "phone": "0285-63-5628",
     "selfDropoff": {
@@ -4401,7 +4401,7 @@
     "name": "市貝町",
     "prefecture": "栃木県",
     "populationNote": "芳賀地区エコステーションへ自己搬入可（10kg 100円・隔月休日受入あり）",
-    "officialWastePortal": "https://www.town.ichikai.tochigi.jp/kurashi/gomi/",
+    "officialWastePortal": "https://www.town.ichikai.tochigi.jp/Info/168",
     "department": "市貝町 町民くらし課（代表）",
     "phone": "0285-68-1114",
     "selfDropoff": {
@@ -4417,7 +4417,7 @@
     "name": "芳賀町",
     "prefecture": "栃木県",
     "populationNote": "芳賀地区エコステーション自己搬入10kg 100円（タイヤ1,000円/本・消火器1,500円/本等）",
-    "officialWastePortal": "https://www.town.tochigi-haga.lg.jp/kurashi/gomi/",
+    "officialWastePortal": "https://www.town.tochigi-haga.lg.jp/menu/kurashi/sekatsu/gomi/index.html",
     "department": "芳賀町 環境課",
     "phone": "028-677-6041",
     "selfDropoff": {
@@ -4433,7 +4433,7 @@
     "name": "壬生町",
     "prefecture": "栃木県",
     "populationNote": "壬生町清掃センター自己搬入10kgあたり250円（土曜午前も受付）",
-    "officialWastePortal": "https://www.town.mibu.tochigi.jp/category/bunya/kurashi/gomi/",
+    "officialWastePortal": "https://www.town.mibu.tochigi.jp/docs/2015022400149//",
     "department": "壬生町 生活環境課 環境保全係",
     "phone": "0282-81-1834",
     "selfDropoff": {
@@ -4465,7 +4465,7 @@
     "name": "塩谷町",
     "prefecture": "栃木県",
     "populationNote": "エコパークしおやへ自己搬入可（10kg 100円・可燃ごみ指定袋使用時は無料）",
-    "officialWastePortal": "https://www.town.shioya.tochigi.jp/kurashi/gomi/",
+    "officialWastePortal": "https://www.town.shioya.tochigi.jp/menu/18",
     "department": "塩谷町 くらし安全課",
     "phone": "0287-45-1115",
     "selfDropoff": {
@@ -4481,7 +4481,7 @@
     "name": "高根沢町",
     "prefecture": "栃木県",
     "populationNote": "エコパークしおやへ予約不要で自己搬入可（10kg 100円・町指定可燃袋使用時は無料）",
-    "officialWastePortal": "https://www.town.takanezawa.tochigi.jp/kurashi/gomi/",
+    "officialWastePortal": "https://www.town.takanezawa.tochigi.jp/life/gomi/index.html",
     "department": "高根沢町 環境課",
     "phone": "028-675-8109",
     "selfDropoff": {
@@ -4497,7 +4497,7 @@
     "name": "那須町",
     "prefecture": "栃木県",
     "populationNote": "広域クリーンセンター大田原（10kg 150円）またはクリーンステーション那須へ自己搬入可",
-    "officialWastePortal": "https://www.town.nasu.lg.jp/0086/genre-0000000005.html",
+    "officialWastePortal": "https://www.town.nasu.lg.jp/viewer/tag.html?idSubTop=1&id=9",
     "department": "那須町 環境課 環境衛生係",
     "phone": "0287-72-6916",
     "selfDropoff": {
@@ -4513,7 +4513,7 @@
     "name": "那珂川町",
     "prefecture": "栃木県",
     "populationNote": "南那須地区広域行政事務組合 保健衛生センター自己搬入10kg 100円（第1日曜も受付）",
-    "officialWastePortal": "https://www.town.tochiginakagawa.lg.jp/kurashi/gomi/",
+    "officialWastePortal": "https://www.town.tochigi-nakagawa.lg.jp/0066/info-0000000287-0.html",
     "department": "那珂川町 住民生活課 生活環境係",
     "phone": "0287-92-1110",
     "selfDropoff": {
@@ -4545,7 +4545,7 @@
     "name": "高崎市",
     "prefecture": "群馬県",
     "populationNote": "高浜クリーンセンター自己搬入100kgまで無料（予約不要・100kg超は1kg 15円＋税）",
-    "officialWastePortal": "https://www.city.takasaki.gunma.jp/site/gomi/",
+    "officialWastePortal": "https://www.city.takasaki.gunma.jp/garbage-item/search/search.php",
     "department": "高崎市 一般廃棄物対策課",
     "phone": "027-321-1253",
     "selfDropoff": {
@@ -4577,7 +4577,7 @@
     "name": "伊勢崎市",
     "prefecture": "群馬県",
     "populationNote": "清掃リサイクルセンター21へ自己搬入可（Web事前申請は前営業日15時まで／土曜午前も受付）",
-    "officialWastePortal": "https://www.city.isesaki.lg.jp/kurashi_tetsuzuki/gomi_kankyo/index.html",
+    "officialWastePortal": "https://www.city.isesaki.lg.jp/kurashi_tetsuzuki/gomi_recycle/gominowakekata_dashikata/gomibumbetsukensaku/17245.html",
     "department": "伊勢崎市 清掃リサイクルセンター21",
     "phone": "0270-32-3166",
     "selfDropoff": {
@@ -4593,7 +4593,7 @@
     "name": "桐生市",
     "prefecture": "群馬県",
     "populationNote": "桐生市清掃センター自己搬入100kg以内10kg 120円（毎月最終日曜も受付あり）",
-    "officialWastePortal": "https://www.city.kiryu.lg.jp/kurashi/gomi/",
+    "officialWastePortal": "https://www.city.kiryu.lg.jp/kurashi/kankyo/gomi/index.html",
     "department": "桐生市 清掃センター（清掃係）",
     "phone": "0277-74-1010",
     "selfDropoff": {
@@ -4609,7 +4609,7 @@
     "name": "館林市",
     "prefecture": "群馬県",
     "populationNote": "たてばやしクリーンセンター・いたくらリサイクルセンターへ月90kg以下無料（90kg超10kg 220円）",
-    "officialWastePortal": "https://www.city.tatebayashi.gunma.jp/li/030/030/",
+    "officialWastePortal": "https://www.city.tatebayashi.gunma.jp/li/kurashi/050/010/index.html",
     "department": "館林市 地球環境課 資源対策係",
     "phone": "0276-47-5126",
     "selfDropoff": {
@@ -4625,7 +4625,7 @@
     "name": "渋川市",
     "prefecture": "群馬県",
     "populationNote": "渋川地区広域圏清掃センター自己搬入10kgあたり220円（運転免許証提示要）",
-    "officialWastePortal": "https://www.city.shibukawa.lg.jp/kurashi/gomi/",
+    "officialWastePortal": "https://www.city.shibukawa.lg.jp/kurashi/000058/index.html",
     "department": "渋川市 環境課（生活環境係）",
     "phone": "0279-22-2114",
     "selfDropoff": {
@@ -4641,7 +4641,7 @@
     "name": "藤岡市",
     "prefecture": "群馬県",
     "populationNote": "藤岡市清掃センター（三本木）自己搬入1,000kgまで無料（祝午前は事前予約制）",
-    "officialWastePortal": "https://www.city.fujioka.gunma.jp/kurashi_tetsuzuki/gomi_recycle/",
+    "officialWastePortal": "https://www.city.fujioka.gunma.jp/kurashi_testuduki/kankyo_gomi_dobutsu/1/index.html",
     "department": "藤岡市 森林環境部 清掃センター",
     "phone": "0274-23-8305",
     "selfDropoff": {
@@ -4657,7 +4657,7 @@
     "name": "富岡市",
     "prefecture": "群馬県",
     "populationNote": "富岡市清掃センター自己搬入 月190kg以下無料（200kg以上は全量10kg 200円）",
-    "officialWastePortal": "https://www.city.tomioka.lg.jp/www/genre/1000100000051/",
+    "officialWastePortal": "https://www.city.tomioka.lg.jp/www/contents/1000000000765/index.html",
     "department": "富岡市 環境政策課（清掃センター内）",
     "phone": "0274-62-2823",
     "selfDropoff": {
@@ -4689,7 +4689,7 @@
     "name": "みどり市",
     "prefecture": "群馬県",
     "populationNote": "桐生市清掃センターへ自己搬入100kg以内10kg 120円（毎月最終日曜も受付）",
-    "officialWastePortal": "https://www.city.midori.gunma.jp/kurashi/1001500/",
+    "officialWastePortal": "https://www.city.midori.gunma.jp/kurashi/1001622/1001711/1009982.html",
     "department": "みどり市役所（代表・SDGs推進課等）",
     "phone": "0277-76-2111",
     "selfDropoff": {
@@ -4705,7 +4705,7 @@
     "name": "沼田市",
     "prefecture": "群馬県",
     "populationNote": "沼田市清掃工場（利根町区域は尾瀬クリーンセンター）へ自己搬入可",
-    "officialWastePortal": "https://www.city.numata.gunma.jp/kurashi/gomi/",
+    "officialWastePortal": "https://www.city.numata.gunma.jp/life/kankyo/index.html",
     "department": "沼田市 環境課（廃棄物係）",
     "phone": "0278-23-2111",
     "selfDropoff": {
@@ -4721,7 +4721,7 @@
     "name": "榛東村",
     "prefecture": "群馬県",
     "populationNote": "渋川地区広域圏清掃センターへ自己搬入10kgあたり220円（税込）",
-    "officialWastePortal": "https://www.vill.shinto.gunma.jp/kurashi/gomi/",
+    "officialWastePortal": "https://www.vill.shinto.gunma.jp/life/000034/index.html",
     "department": "榛東村 住民生活課 住民係",
     "phone": "0279-26-2494",
     "selfDropoff": {
@@ -4737,7 +4737,7 @@
     "name": "吉岡町",
     "prefecture": "群馬県",
     "populationNote": "渋川地区広域圏清掃センターへ自己搬入10kgあたり220円（税込）",
-    "officialWastePortal": "https://www.town.yoshioka.gunma.jp/kurashi/gomi/",
+    "officialWastePortal": "https://www.town.yoshioka.lg.jp/kurashi/gomi/4.html",
     "department": "吉岡町 住民課 環境係",
     "phone": "0279-26-2245",
     "selfDropoff": {
@@ -4753,7 +4753,7 @@
     "name": "玉村町",
     "prefecture": "群馬県",
     "populationNote": "玉村町クリーンセンター事前予約制で自己搬入100kg以下無料（粗大ごみ戸別収集なし）",
-    "officialWastePortal": "https://www.tamamura.lg.jp/docs/2017012700018/",
+    "officialWastePortal": "https://www.town.tamamura.lg.jp/category/bunya/seikatsukankyo/gomi/",
     "department": "玉村町 環境安全課（玉村町クリーンセンター）",
     "phone": "0270-65-4343",
     "selfDropoff": {
@@ -4801,7 +4801,7 @@
     "name": "下仁田町",
     "prefecture": "群馬県",
     "populationNote": "年2回の地区別収集のほか富岡市清掃センターへ自己搬入（月190kg以下無料）",
-    "officialWastePortal": "https://www.town.shimonita.lg.jp/kurashi/c03-01.html",
+    "officialWastePortal": "https://www.town.shimonita.lg.jp/m02/m01/m05/m09/index.html",
     "department": "下仁田町 住民課 生活環境係",
     "phone": "0274-82-2111",
     "selfDropoff": {
@@ -4817,7 +4817,7 @@
     "name": "南牧村",
     "prefecture": "群馬県",
     "populationNote": "地区別収集のほか富岡市清掃センターへ自己搬入（月190kg以下無料）",
-    "officialWastePortal": "http://www.vill.nanmoku.gunma.jp/life/seikatsu/gomidasikata.htm",
+    "officialWastePortal": "https://nanmoku.ne.jp/lifehealth/life/garbage_out/",
     "department": "南牧村 産業建設課 環境衛生係",
     "phone": "0274-87-2011",
     "selfDropoff": {
@@ -4849,7 +4849,7 @@
     "name": "中之条町",
     "prefecture": "群馬県",
     "populationNote": "吾妻東部衛生センター（六合地区は西吾妻環境衛生センター）へ自己搬入可",
-    "officialWastePortal": "https://www.town.nakanojo.gunma.jp/soshiki/7/57.html",
+    "officialWastePortal": "https://www.town.nakanojo.gunma.jp/life/1/11/57/",
     "department": "中之条町 住民課 環境衛生係",
     "phone": "0279-75-8834",
     "selfDropoff": {
@@ -4865,7 +4865,7 @@
     "name": "長野原町",
     "prefecture": "群馬県",
     "populationNote": "西吾妻環境衛生センターへ自己搬入10kgあたり150円（指定袋・シール貼付無料）",
-    "officialWastePortal": "https://www.town.naganohara.gunma.jp/soshiki/gyousei/kurashi/4/index.html",
+    "officialWastePortal": "https://www.town.naganohara.gunma.jp/life/?category=13",
     "department": "長野原町 町民生活課",
     "phone": "0279-82-2244",
     "selfDropoff": {
@@ -4897,7 +4897,7 @@
     "name": "草津町",
     "prefecture": "群馬県",
     "populationNote": "草津町クリーンセンター・生活環境課（0279-88-2407）で分別・搬入案内",
-    "officialWastePortal": "https://www.town.kusatsu.gunma.jp/www/contents/1495166418738/index.html",
+    "officialWastePortal": "https://www.town.kusatsu.gunma.jp/s009/030/080/1491298834520/wakekataj.pdf",
     "department": "草津町 愛町部 生活環境課（クリーンセンター）",
     "phone": "0279-88-2407",
     "selfDropoff": {
@@ -4913,7 +4913,7 @@
     "name": "高山村",
     "prefecture": "群馬県",
     "populationNote": "吾妻東部衛生センターへ自己搬入10kgあたり100円（指定袋は無料・第1/3日曜午前も可）",
-    "officialWastePortal": "https://www.vill.takayama.gunma.jp/soshiki/jumin/1100078.html",
+    "officialWastePortal": "https://www.vill.takayama.gunma.jp/life/?category=13",
     "department": "高山村 住民課 住民係",
     "phone": "0279-63-2111",
     "selfDropoff": {
@@ -4929,7 +4929,7 @@
     "name": "東吾妻町",
     "prefecture": "群馬県",
     "populationNote": "吾妻東部衛生センターへ自己搬入10kgあたり100円（指定袋は無料・第1/3日曜午前も可）",
-    "officialWastePortal": "https://www.town.higashiagatsuma.gunma.jp/www/contents/1460341775791/index.html",
+    "officialWastePortal": "https://www.town.higashiagatsuma.gunma.jp/www/genre/1202932861555/index.html",
     "department": "東吾妻町 町民課",
     "phone": "0279-68-2111",
     "selfDropoff": {
@@ -5009,7 +5009,7 @@
     "name": "板倉町",
     "prefecture": "群馬県",
     "populationNote": "館林衛生施設組合（いたくらリサイクルセンター等）へ自己搬入10kg 220円（減免あり）",
-    "officialWastePortal": "https://www.town.itakura.gunma.jp/kurashi/kankyo/gomirichikuru/index.html",
+    "officialWastePortal": "https://www.town.itakura.gunma.jp/d000110/d000080/index.html",
     "department": "板倉町 住民環境課 環境係",
     "phone": "0276-82-6132",
     "selfDropoff": {
@@ -5025,7 +5025,7 @@
     "name": "明和町",
     "prefecture": "群馬県",
     "populationNote": "館林衛生施設組合（たてばやしクリーンセンター等）へ自己搬入10kg 220円（減免あり）",
-    "officialWastePortal": "https://www.town.meiwa.gunma.jp/soshiki/juminkankyo/kankyohozen/3/1/index.html",
+    "officialWastePortal": "https://www.town.meiwa.gunma.jp/life/convenient/garbage/garbage_search.html",
     "department": "明和町 住民環境課 環境保全係（代表）",
     "phone": "0276-84-3111",
     "selfDropoff": {
@@ -5041,7 +5041,7 @@
     "name": "千代田町",
     "prefecture": "群馬県",
     "populationNote": "館林衛生施設組合（たてばやしクリーンセンター等）へ自己搬入10kg 220円（減免あり）",
-    "officialWastePortal": "https://www.town.chiyoda.gunma.jp/oshirase/gomitobunrui.html",
+    "officialWastePortal": "https://www.town.chiyoda.gunma.jp/jyumin/kankyo/kankyo010.html",
     "department": "千代田町 住民生活課 エコ推進係",
     "phone": "0276-49-5200",
     "selfDropoff": {
@@ -5057,7 +5057,7 @@
     "name": "大泉町",
     "prefecture": "群馬県",
     "populationNote": "大泉町外二町清掃センターへ予約不要で粗大ごみ自己搬入無料（軽トラ1台程度まで）",
-    "officialWastePortal": "https://www.town.oizumi.gunma.jp/kurashi/gomi/shubetsu/index.html",
+    "officialWastePortal": "https://www.town.oizumi.gunma.jp/li/kurashi/040/index.html",
     "department": "大泉町 都市建設部 環境整備課（代表）",
     "phone": "0276-63-3111",
     "selfDropoff": {
@@ -5073,7 +5073,7 @@
     "name": "邑楽町",
     "prefecture": "群馬県",
     "populationNote": "大泉町外二町清掃センターへ自己搬入無料（※事前連絡必須）",
-    "officialWastePortal": "https://www.town.ora.gunma.jp/kurashi/gomi/gomi/index.html",
+    "officialWastePortal": "https://www.town.ora.gunma.jp/s017/020/100/110/gomi1.html",
     "department": "邑楽町 建設環境課 生活環境係",
     "phone": "0276-47-5036",
     "selfDropoff": {
