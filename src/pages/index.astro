@@ -10,6 +10,7 @@ const chibaList = municipalities.filter((m) => m.prefecture === '千葉県');
 const ibarakiList = municipalities.filter((m) => m.prefecture === '茨城県');
 const tochigiList = municipalities.filter((m) => m.prefecture === '栃木県');
 const gunmaList = municipalities.filter((m) => m.prefecture === '群馬県');
+const yamanashiList = municipalities.filter((m) => m.prefecture === '山梨県');
 
 const prefectureOptions = [
   { name: '東京都', count: tokyoList.length },
@@ -19,6 +20,7 @@ const prefectureOptions = [
   { name: '茨城県', count: ibarakiList.length },
   { name: '栃木県', count: tochigiList.length },
   { name: '群馬県', count: gunmaList.length },
+  { name: '山梨県', count: yamanashiList.length },
 ];
 
 const columnGroups = [
@@ -126,14 +128,14 @@ const clientMunicipalities = municipalities.map((m) => ({
 
 <BaseLayout
   title="手放すナビ（引取りガイド）"
-  description={`関東1都6県（全${municipalities.length}自治体：東京${tokyoList.length}・神奈川${kanagawaList.length}・埼玉${saitamaList.length}・千葉${chibaList.length}・茨城${ibarakiList.length}・栃木${tochigiList.length}・群馬${gunmaList.length}）を対象に、自治体で捨てにくい特殊ゴミや粗大ごみの公式分別ルールと、持ち込み先・売却・専門回収などの処分ルートを比較できるガイドサイトです。`}
+  description={`首都圏1都7県（全${municipalities.length}自治体：東京${tokyoList.length}・神奈川${kanagawaList.length}・埼玉${saitamaList.length}・千葉${chibaList.length}・茨城${ibarakiList.length}・栃木${tochigiList.length}・群馬${gunmaList.length}・山梨${yamanashiList.length}）を対象に、自治体で捨てにくい特殊ゴミや粗大ごみの公式分別ルールと、持ち込み先・売却・専門回収などの処分ルートを比較できるガイドサイトです。`}
   canonicalPath="/"
 >
   <section class="card hero-card">
     <div>
       <h1 style="margin-top: 0; margin-bottom: 6px;">「自治体で捨てられる？」手放すナビ</h1>
       <p style="margin: 0; color: var(--text-muted);">
-        関東1都6県・全{municipalities.length}自治体の公式ごみ分別ルールと、持ち込み先・売却・専門回収などの処分ルートを比較できます。
+        首都圏1都7県・全{municipalities.length}自治体の公式ごみ分別ルールと、持ち込み先・売却・専門回収などの処分ルートを比較できます。
       </p>
     </div>
 

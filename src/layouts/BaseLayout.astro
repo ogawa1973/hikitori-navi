@@ -1,5 +1,6 @@
 ---
 import '../styles/global.css';
+import { municipalities } from '../lib/data';
 
 interface Props {
   title: string;
@@ -24,6 +25,16 @@ const siteName = '手放すナビ（引取りガイド）';
 const shortSiteName = '手放すナビ';
 const fullTitle = title === siteName ? title : `${title} | ${shortSiteName}`;
 const siteOrigin = Astro.site?.toString().replace(/\/$/, '') ?? 'https://hikitori-navi.com';
+const prefCounts = {
+  tokyo: municipalities.filter((m) => m.prefecture === '東京都').length,
+  kanagawa: municipalities.filter((m) => m.prefecture === '神奈川県').length,
+  saitama: municipalities.filter((m) => m.prefecture === '埼玉県').length,
+  chiba: municipalities.filter((m) => m.prefecture === '千葉県').length,
+  ibaraki: municipalities.filter((m) => m.prefecture === '茨城県').length,
+  tochigi: municipalities.filter((m) => m.prefecture === '栃木県').length,
+  gunma: municipalities.filter((m) => m.prefecture === '群馬県').length,
+  yamanashi: municipalities.filter((m) => m.prefecture === '山梨県').length,
+};
 const siteJsonLd =
   canonicalPath === '/'
     ? [
@@ -121,7 +132,7 @@ const siteJsonLd =
             <circle cx="46" cy="46" r="7" fill="#f59e0b" />
           </svg>
           <span>手放すナビ</span>
-          <span class="brand-badge">関東1都6県版<span class="brand-badge-detail">（東京62 ＋ 神奈川33 ＋ 埼玉63 ＋ 千葉54 ＋ 茨城44 ＋ 栃木25 ＋ 群馬35）</span></span>
+          <span class="brand-badge">1都7県版<span class="brand-badge-detail">（東京{prefCounts.tokyo} ＋ 神奈川{prefCounts.kanagawa} ＋ 埼玉{prefCounts.saitama} ＋ 千葉{prefCounts.chiba} ＋ 茨城{prefCounts.ibaraki} ＋ 栃木{prefCounts.tochigi} ＋ 群馬{prefCounts.gunma} ＋ 山梨{prefCounts.yamanashi}）</span></span>
         </a>
         <nav class="header-nav" aria-label="メインナビゲーション">
           <a href="/columns/">お役立ちコラム</a>
@@ -148,7 +159,7 @@ const siteJsonLd =
     <footer class="site-footer">
       <div class="container">
         <p style="margin: 0 0 8px;">
-          <strong>手放すナビ（引取りガイド）</strong> — 関東1都6県（316自治体）を対象に、自治体で捨てにくい特殊ゴミや粗大ごみの公式分別ルールと、持ち込み先・売却・専門回収などの処分ルートを比較できるガイドサイトです。
+          <strong>手放すナビ（引取りガイド）</strong> — 首都圏1都7県（{municipalities.length}自治体）を対象に、自治体で捨てにくい特殊ゴミや粗大ごみの公式分別ルールと、持ち込み先・売却・専門回収などの処分ルートを比較できるガイドサイトです。
         </p>
         <nav class="footer-links" aria-label="フッターナビゲーション">
           <a href="/">トップ</a>

@@ -5083,5 +5083,437 @@
       "reservationNote": "持ち込み前に邑楽町 建設環境課（0276-47-5036）へ事前連絡必須",
       "feeNote": "無料（当面の間・家庭系粗大ごみ等、軽トラック1台分程度まで）"
     }
+  },
+  {
+    "slug": "kofu",
+    "name": "甲府市",
+    "prefecture": "山梨県",
+    "populationNote": "県庁所在地（約18万1千人）",
+    "officialWastePortal": "https://www.city.kofu.yamanashi.jp/gomigenryo/wakekata.html",
+    "department": "甲府市環境部環境総室ごみ減量課",
+    "phone": "055-241-4327",
+    "selfDropoff": {
+      "available": true,
+      "facilityName": "甲府・峡東クリーンセンター",
+      "addressNote": "山梨県笛吹市境川町寺尾1440-1（電話：055-266-7744／市内発生ごみであることを証明する運転免許証等を持参）",
+      "reservationNote": "事前予約不要（月〜土 8:30〜12:00・13:00〜17:00／日・年末年始休／指定袋・ごみ処理券不要で自己荷下ろし）",
+      "feeNote": "家庭系一般廃棄物は10kgにつき103円（税込）／資源物のみは無料（混載時は有料）"
+    }
+  },
+  {
+    "slug": "fujiyoshida",
+    "name": "富士吉田市",
+    "prefecture": "山梨県",
+    "populationNote": "富士山北麓の中核都市（約4万5千人）",
+    "officialWastePortal": "https://www.city.fujiyoshida.yamanashi.jp/page/1606.html",
+    "department": "富士吉田市経済環境部環境美化センター",
+    "phone": "0555-22-0030",
+    "selfDropoff": {
+      "available": true,
+      "facilityName": "富士吉田市環境美化センター",
+      "addressNote": "山梨県富士吉田市小明見3丁目11番32号（電話：0555-22-0030／市内発生ごみに限る・住所確認の場合あり）",
+      "reservationNote": "事前予約不要（月〜金 9:00〜15:00、土 9:00〜12:00／土午後・日・祝・年末年始休）",
+      "feeNote": "家庭系ごみは10kgあたり20円（10kg未満は10kgみなす）／すべて市指定ごみ袋に入っている場合は無料（混載計量時は全量有料）"
+    }
+  },
+  {
+    "slug": "tsuru",
+    "name": "都留市",
+    "prefecture": "山梨県",
+    "populationNote": "約3万人（富士山麓・桂川流域）",
+    "officialWastePortal": "https://www.city.tsuru.yamanashi.jp/soshiki/chiikikankyo/kankyo/3/1359.html",
+    "department": "都留市役所 地域環境課 環境政策担当（持込：大月都留広域事務組合）",
+    "phone": "0554-43-1111（市役所代表・内線171〜173）／0554-20-2651（まるたの森クリーンセンター）",
+    "selfDropoff": {
+      "available": true,
+      "facilityName": "大月都留広域事務組合 まるたの森クリーンセンター",
+      "addressNote": "山梨県大月市初狩町中初狩3274",
+      "reservationNote": "予約不要（月〜土 9:00〜12:00・13:00〜16:00／日・祝日休／2トン車以下・運転免許証等の本人確認書類要／年末年始は要事前確認）",
+      "feeNote": "一般家庭の持ち込みごみは無料（事業系ごみは10kgにつき170円）"
+    }
+  },
+  {
+    "slug": "yamanashi",
+    "name": "山梨市",
+    "prefecture": "山梨県",
+    "populationNote": "約3.2万人（令和8年12月現在 約31,994人）",
+    "officialWastePortal": "https://www.city.yamanashi.yamanashi.jp/garbage-item/search/search.php",
+    "department": "山梨市役所 環境課（本庁舎西館2階／山梨市環境センター）",
+    "phone": "0553-22-1111（市役所代表・内線2252〜2255）／0553-23-1555（環境センター直通）",
+    "selfDropoff": {
+      "available": true,
+      "facilityName": "山梨市環境センターストックヤード／甲府・峡東クリーンセンター",
+      "addressNote": "山梨県山梨市南2160（山梨市環境センター）※甲府・峡東クリーンセンターの所在地は要事前確認",
+      "reservationNote": "環境センターは火〜日 9:00〜16:00（月・祝・年末年始休／運転免許証等の本人確認書類要／事前予約要否は要事前確認）",
+      "feeNote": "環境センターストックヤード：10kgにつき250円（税込）／甲府・峡東クリーンセンター：一般家庭ごみ10kgあたり103円（税込）等（区分により異なる）"
+    }
+  },
+  {
+    "slug": "otsuki",
+    "name": "大月市",
+    "prefecture": "山梨県",
+    "populationNote": "約2万人（約20,500人）",
+    "officialWastePortal": "https://www.city.otsuki.yamanashi.jp/kurashi/gomi/index.html",
+    "department": "大月市役所 市民生活部 市民課 生活環境担当",
+    "phone": "0554-23-8023",
+    "selfDropoff": {
+      "available": true,
+      "facilityName": "まるたの森クリーンセンター（大月都留広域事務組合）",
+      "addressNote": "大月市初狩町中初狩3274（電話：0554-20-2651）",
+      "reservationNote": "事前予約不要。月〜土 9:00〜12:00・13:00〜16:00（祝日・日曜休）。事前に家庭内で分別し指定袋に入れ、粗大ごみは素材ごとに解体・分別が必要。受付時に運転免許証等の身分証明書提示を求められる場合あり。",
+      "feeNote": "一般家庭のごみは無料（事業系ごみは10kgにつき170円）"
+    }
+  },
+  {
+    "slug": "nirasaki",
+    "name": "韮崎市",
+    "prefecture": "山梨県",
+    "populationNote": "約2.9万人（約2万9千人台）",
+    "officialWastePortal": "https://www.city.nirasaki.lg.jp/soshikiichiran/shiminseikatsuka/seikatsukankyotanto/1_2/8991.html",
+    "department": "韮崎市役所 市民生活課 生活環境担当",
+    "phone": "0551-22-1114",
+    "selfDropoff": {
+      "available": true,
+      "facilityName": "エコパークたつおか（峡北広域環境衛生センター）",
+      "addressNote": "韮崎市龍岡町下條南割1895",
+      "reservationNote": "事前予約不要。平日（月〜金 8:30〜12:00・13:00〜16:00、受付終了は各15分前）のほか、地区別の月1回指定土曜日「自己搬入の日」（9:00〜11:00／軽自動車・普通乗用車3・5ナンバー限定）あり。要・運転免許証等の本人確認書類。",
+      "feeNote": "地区別「自己搬入の日」は市民無料／平日の自己搬入は有料（10kgあたり220円・税込）"
+    }
+  },
+  {
+    "slug": "minami-alps",
+    "name": "南アルプス市",
+    "prefecture": "山梨県",
+    "populationNote": "約7.2万人（住民基本台帳ベース／2025年国勢調査約6.9万人）",
+    "officialWastePortal": "https://www.city.minami-alps.yamanashi.jp/docs/1092.html",
+    "department": "南アルプス市役所 環境課（ごみ減量化推進担当）",
+    "phone": "055-282-6097",
+    "selfDropoff": {
+      "available": true,
+      "facilityName": "南部・北部・中部資源回収センター（市内3か所）／中巨摩地区広域事務組合 清掃センター",
+      "addressNote": "南部：南アルプス市荊沢201-1 / 北部：野牛島2771-1 / 中部：桃園837-1 / 中巨摩清掃センター：中央市一町畑1189",
+      "reservationNote": "資源回収センターは予約不要（南部・北部：木〜日、中部：土〜火、9:00〜12:00・13:00〜16:00、祝日・お盆開設、要本人確認書類）。中巨摩清掃センターは要事前確認（平日8:30〜11:30・13:00〜16:00等）",
+      "feeNote": "資源回収センターへの通常粗大ごみ持ち込みは無料。有料ごみ7品目（タイヤ300円、大型楽器1,500円、スプリングマットレス・ソファー3,000円等）は事前に環境課・窓口サービスセンターまたはオンラインで手数料納付（引換券取得）が必要。中巨摩清掃センターは重量制（10kgあたり157円＋税目安）"
+    }
+  },
+  {
+    "slug": "hokuto",
+    "name": "北杜市",
+    "prefecture": "山梨県",
+    "populationNote": "約4.5万人（住民基本台帳ベース／2025年国勢調査約4.2万人）",
+    "officialWastePortal": "https://www.city.hokuto.yamanashi.jp/soshiki/seikatsu/11773.html",
+    "department": "北杜市役所 環境課",
+    "phone": "0551-42-1341",
+    "selfDropoff": {
+      "available": true,
+      "facilityName": "峡北広域環境衛生センター（エコパークたつおか）",
+      "addressNote": "山梨県韮崎市龍岡町下条南割1895（TEL：0551-22-3437）",
+      "reservationNote": "個人搬入は事前に施設へ電話連絡が必要（月〜金 8:30〜12:00・13:00〜16:00／受付締切11:45・15:45、土日祝・年末年始休）",
+      "feeNote": "重量制（1kgあたり22円・税別／10kgあたり220円・税別）。通常の粗大ごみ収集（1辺1.5m以内）は市指定「粗大ごみシール」貼付。1.5m超やタイヤ・スプリングマットレス等の適正処理困難廃棄物は年1回の各総合支所回収（有料）または許可業者依頼"
+    }
+  },
+  {
+    "slug": "kai",
+    "name": "甲斐市",
+    "prefecture": "山梨県",
+    "populationNote": "約7.6万人（住民基本台帳ベース／2025年国勢調査約7.6万人）",
+    "officialWastePortal": "https://www.city.kai.yamanashi.jp/soshiki/kankyoushinrin/5/index.html",
+    "department": "甲斐市役所 環境森林課（自然環境係）",
+    "phone": "055-278-1706",
+    "selfDropoff": {
+      "available": true,
+      "facilityName": "中巨摩地区広域事務組合 清掃センター（竜王地区）／峡北広域環境衛生センター エコパークたつおか（敷島・双葉地区）",
+      "addressNote": "中巨摩清掃センター：中央市一町畑1189（055-273-5711）／エコパークたつおか：韮崎市龍岡町下条南割1895（0551-22-3437）",
+      "reservationNote": "居住地区により搬入先が異なる。要事前連絡・本人確認書類持参（エコパークたつおか：平日8:30〜11:45・13:00〜15:45、中巨摩清掃センター：平日8:30〜11:30・13:00〜16:00等）",
+      "feeNote": "重量制の有料搬入（エコパークたつおか：10kgあたり220円＋税、中巨摩清掃センター：10kgあたり157円＋税目安）。通常の地区粗大ごみ収集（規定サイズ内）は申込不要・無料"
+    }
+  },
+  {
+    "slug": "fuefuki",
+    "name": "笛吹市",
+    "prefecture": "山梨県",
+    "populationNote": "約6.4〜6.6万人（2025年国勢調査 64,230人／2026年住民基本台帳 66,312人）",
+    "officialWastePortal": "https://www.city.fuefuki.yamanashi.jp/kurashi/risaikuru/index.html",
+    "department": "笛吹市 市民生活部 環境推進課（ごみ減量担当）",
+    "phone": "055-261-2044",
+    "selfDropoff": {
+      "available": true,
+      "facilityName": "甲府・峡東クリーンセンター",
+      "addressNote": "山梨県笛吹市境川町寺尾1440-1（電話：055-266-7744）",
+      "reservationNote": "事前分別必須・自己荷下ろし（予約要否・搬入制限の詳細は要事前確認／受付：月〜土 8:30〜12:00・13:00〜17:00、日・祝・12/31〜1/3休）",
+      "feeNote": "家庭系ごみ10kgあたり94円（税抜・税込103円、5kg未満切捨・5kg以上10kg未満切上）／資源物は無料（混載時有料となる場合あり）"
+    }
+  },
+  {
+    "slug": "uenohara",
+    "name": "上野原市",
+    "prefecture": "山梨県",
+    "populationNote": "約2.1万人（2025年国勢調査 20,864人／2026年住民基本台帳 20,763人）",
+    "officialWastePortal": "https://www.city.uenohara.yamanashi.jp/kurashi/",
+    "department": "上野原市役所 生活環境課（上野原市クリーンセンター）",
+    "phone": "0554-63-5353（クリーンセンター）",
+    "selfDropoff": {
+      "available": true,
+      "facilityName": "上野原市クリーンセンター",
+      "addressNote": "山梨県上野原市上野原8344番地（電話：0554-63-5353 / 0554-63-1273）",
+      "reservationNote": "直接持ち込みは原則予約不要（平日 8:30〜11:50・13:00〜16:30、土曜 8:30〜11:50、日曜・祝日休／市外在住者による実家片付け等は要事前確認）",
+      "feeNote": "粗大ごみ（不燃性粗大ごみ等）：10kgあたり360円／燃えるごみ・資源物は無料（事前分別必須・計量後支払または納付書）"
+    }
+  },
+  {
+    "slug": "koshu",
+    "name": "甲州市",
+    "prefecture": "山梨県",
+    "populationNote": "約2.6〜2.8万人（塩山・勝沼・大和地域）",
+    "officialWastePortal": "https://www.city.koshu.yamanashi.jp/docs/2021101300049/",
+    "department": "甲州市環境課（ごみ減量・リサイクル推進担当）",
+    "phone": "0553-33-4404（環境課）／0553-33-4412（粗大ごみ専用受付）",
+    "selfDropoff": {
+      "available": true,
+      "facilityName": "甲府・峡東クリーンセンター",
+      "addressNote": "山梨県笛吹市境川町寺尾1440-1（TEL: 055-266-7744）",
+      "reservationNote": "予約不要・現地受付で「一般廃棄物搬入申請書」を記入（月〜土 8:30〜12:00・13:00〜17:00／日曜・祝日・年末年始12/31〜1/3休）",
+      "feeNote": "家庭系一般廃棄物 10kgにつき103円（税込）／資源物は無料"
+    }
+  },
+  {
+    "slug": "chuo-yamanashi",
+    "name": "中央市",
+    "prefecture": "山梨県",
+    "populationNote": "約3.0万人（田富・玉穂・豊富地区）",
+    "officialWastePortal": "https://www.city.chuo.yamanashi.jp/binsyu/index.html",
+    "department": "中央市市民部市民環境課（環境担当）",
+    "phone": "055-274-8543",
+    "selfDropoff": {
+      "available": true,
+      "facilityName": "中巨摩地区広域事務組合清掃センター（※田富・玉穂地区のみ対象／豊富地区は対象外）",
+      "addressNote": "山梨県中央市一町畑1189（TEL: 055-273-5711）",
+      "reservationNote": "事前申請・確認制：ごみを積んだ状態で市民環境課（本館）または玉穂支所で申請・確認後、当日中に搬入（平日 8:30〜11:30・13:00〜16:00／毎月第2土曜 8:30〜11:30に休日特別搬入あり／本人確認書類持参）。豊富地区は自己搬入対象外のため地区収集等を利用。",
+      "feeNote": "10kgにつき157円（税抜・詳細や税込計算は要事前確認）"
+    }
+  },
+  {
+    "slug": "ichikawamisato",
+    "name": "市川三郷町",
+    "prefecture": "山梨県",
+    "populationNote": "約1.4万人（約14,026人・6,580戸／2026年12月時点）",
+    "officialWastePortal": "https://www.town.ichikawamisato.yamanashi.jp/20life/20discretion/gr9_0.html",
+    "department": "市川三郷町役場 生活環境課 環境衛生係",
+    "phone": "055-272-6092",
+    "selfDropoff": {
+      "available": true,
+      "facilityName": "中巨摩地区広域事務組合 清掃センター（三珠・市川地区）／峡南衛生組合 ごみ処理施設（六郷地区）",
+      "addressNote": "清掃センター：山梨県中央市一町畑1189（TEL：055-273-5711）／峡南衛生組合：山梨県南巨摩郡身延町下田原2548（TEL：0556-42-6200）",
+      "reservationNote": "お住まいの地区（旧町域）で持ち込み先が異なります。清掃センターは月〜金 8:30〜11:30・13:00〜16:00および第2土曜午前（要本人確認書類）／峡南衛生組合は月〜金 8:30〜12:00・13:00〜16:00および第2日曜（可燃物のみ）。事前手続き要否は要事前確認。",
+      "feeNote": "清掃センター：10kgあたり172円（税込）／峡南衛生組合：10kgあたり180円（税込）"
+    }
+  },
+  {
+    "slug": "hayakawa",
+    "name": "早川町",
+    "prefecture": "山梨県",
+    "populationNote": "約800人（769人・493戸／町公式ホームページ掲載直近値）",
+    "officialWastePortal": "https://www.town.hayakawa.yamanashi.jp/life/garbage/gosyu.html",
+    "department": "早川町役場 町民課 環境担当",
+    "phone": "0556-45-2518",
+    "selfDropoff": {
+      "available": true,
+      "facilityName": "峡南衛生組合 ごみ処理施設／早川町役場 町民課環境担当（小型家電等無料回収）",
+      "addressNote": "峡南衛生組合：山梨県南巨摩郡身延町下田原2548（TEL：0556-42-6200）／早川町役場：山梨県南巨摩郡早川町高住758",
+      "reservationNote": "峡南衛生組合は月〜金 8:30〜12:00・13:00〜16:00および第2日曜（可燃物のみ）／役場の小型家電・金属類無料回収は平日 9:00〜11:00・13:00〜16:00（要事前連絡）。",
+      "feeNote": "峡南衛生組合への直接搬入：10kgあたり180円（税込）／役場での対象小型家電回収：無料"
+    }
+  },
+  {
+    "slug": "minobu",
+    "name": "身延町",
+    "prefecture": "山梨県",
+    "populationNote": "約0.9万人（推計約8,609人／住民基本台帳9,356人・2026年時点）",
+    "officialWastePortal": "https://www.town.minobu.lg.jp/kurashi/gyosei/kankyo/gomi/",
+    "department": "身延町役場 環境課 環境衛生担当（中富浄化センター内）",
+    "phone": "0556-42-4814",
+    "selfDropoff": {
+      "available": true,
+      "facilityName": "峡南衛生組合 ごみ処理施設",
+      "addressNote": "山梨県南巨摩郡身延町下田原2548（TEL：0556-42-6200／代表：0556-42-2207）",
+      "reservationNote": "事前予約不要（大量搬入時は要事前連絡）。月〜金 8:30〜12:00・13:00〜16:00、毎月第2日曜 8:30〜12:00・13:00〜16:00（可燃物のみ）。土曜・第2以外の日曜・祝日・第5水曜・年末年始休。",
+      "feeNote": "直接搬入の可燃物等：10kgあたり180円（指定袋に入れた缶・ビン等の不燃物は別途規定あり・要事前確認）"
+    }
+  },
+  {
+    "slug": "nanbu",
+    "name": "南部町",
+    "prefecture": "山梨県",
+    "populationNote": "約6,500人（約6,300〜6,600人台）",
+    "officialWastePortal": "https://www.town.nanbu.yamanashi.jp/kakuka/kankyoucenter/",
+    "department": "南部町役場 水道環境課／南部町環境センター",
+    "phone": "0556-66-3407",
+    "selfDropoff": {
+      "available": true,
+      "facilityName": "南部町環境センター",
+      "addressNote": "山梨県南巨摩郡南部町万沢5979番地3（TEL：0556-67-3619）",
+      "reservationNote": "月〜金 8:30〜11:30・13:00〜16:00（土日祝・年末年始休／毎月第2日曜日に可燃物のみ受入を行う場合あり）。事前予約の要否や大量搬入時の条件は事前に環境センターへ要確認。",
+      "feeNote": "可燃物の直接搬入は10kgあたり180円（峡南衛生組合規定等による／不燃・粗大ごみの搬入手数料は品目や時期により異なるため要事前確認）"
+    }
+  },
+  {
+    "slug": "fujikawa",
+    "name": "富士川町",
+    "prefecture": "山梨県",
+    "populationNote": "約1.35万人（13,543人／6,278世帯・2026年12月現在）",
+    "officialWastePortal": "https://www.town.fujikawa.yamanashi.jp/gyosei/info/ゴミの出し方/index.html",
+    "department": "富士川町役場 町民生活課 生活環境担当",
+    "phone": "0556-22-7209",
+    "selfDropoff": {
+      "available": true,
+      "facilityName": "中巨摩地区広域事務組合 清掃センター／ふじかわ協業組合",
+      "addressNote": "清掃センター：中央市一町畑1189（TEL：055-273-5711）／ふじかわ協業組合：富士川町青柳町1882-1（TEL：0556-22-8082）",
+      "reservationNote": "清掃センター：月〜金（祝日除く）8:30〜11:30・13:00〜16:00（要・運転免許証等の本人確認書類）。ふじかわ協業組合：火・金 8:30〜11:30・13:00〜16:00、毎月第3日曜 8:30〜11:00（事前確認推奨）。",
+      "feeNote": "清掃センター：10kgあたり157円（税別・現金のみ）。ふじかわ協業組合：使用済小型家電・持込品目は1kgあたり30円（税込）※無料収集対象品目あり、家電4品目はリサイクル料金＋運搬料金。"
+    }
+  },
+  {
+    "slug": "showa-yamanashi",
+    "name": "昭和町",
+    "prefecture": "山梨県",
+    "populationNote": "約2.2万人（21,605人・令和8年11月末現在）",
+    "officialWastePortal": "https://www.town.showa.yamanashi.jp/site/gomi/",
+    "department": "昭和町役場 環境経済課 環境衛生係",
+    "phone": "055-275-8355",
+    "selfDropoff": {
+      "available": true,
+      "facilityName": "中巨摩地区広域事務組合 清掃センター",
+      "addressNote": "山梨県中央市一町畑1189-1",
+      "reservationNote": "月〜金 8:30〜11:30・13:00〜16:00（土日祝・年末年始休）。ご本人が直接搬入し、受付時に運転免許証・公共料金請求書等の住所確認書類が必要。事前予約の要否等は要事前確認。",
+      "feeNote": "家庭系一般廃棄物は10kgにつき157円（税抜・詳細は要事前確認）"
+    }
+  },
+  {
+    "slug": "nishikatsura",
+    "name": "西桂町",
+    "prefecture": "山梨県",
+    "populationNote": "約3,700人（3,734人・令和8年1月1日現在）",
+    "officialWastePortal": "https://www.town.nishikatsura.yamanashi.jp/info/1227",
+    "department": "西桂町役場 税務住民課 環境係",
+    "phone": "0555-25-2121",
+    "selfDropoff": {
+      "available": true,
+      "facilityName": "富士吉田市環境美化センター（委託処理先）",
+      "addressNote": "山梨県富士吉田市小明見3丁目11番32号（電話：0555-22-0030）",
+      "reservationNote": "月〜金 9:00〜15:00、土 9:00〜12:00（日祝・年末年始休）。西桂町民が直接搬入する場合は、事前に西桂町役場 税務住民課 環境係で搬入許可証の交付手続きが必要。",
+      "feeNote": "家庭系ごみは10kgごとに20円（10kg未満は10kgとみなす。詳細は要事前確認）"
+    }
+  },
+  {
+    "slug": "fujikawaguchiko",
+    "name": "富士河口湖町",
+    "prefecture": "山梨県",
+    "populationNote": "約2.7万人（約27,000人）",
+    "officialWastePortal": "https://www.town.fujikawaguchiko.lg.jp/info/c_kankyo/p000196.html",
+    "department": "富士河口湖町役場 環境課",
+    "phone": "0555-72-3169",
+    "selfDropoff": {
+      "available": true,
+      "facilityName": "富士河口湖町じん芥処理場（リユースセンター併設）／富士河口湖リサイクルプラント",
+      "addressNote": "山梨県南都留郡富士河口湖町河口385番地（じん芥処理場・電話0555-76-7636）／小立5065番地（富士河口湖リサイクルプラント※不燃ごみ持ち込み先・対象地区等は要事前確認）",
+      "reservationNote": "事前予約不要（運転免許証等の町内在住確認書類が必要）。リユースセンター（河口385）は月〜金 9:00〜16:00（12:00〜13:00除く）、土 9:00〜11:00（日祝・年末年始等休）。施設・品目により受入日時が異なるため要事前確認。",
+      "feeNote": "一般家庭ごみ・リユース品は無料（事業系ごみは1kgにつき40円等の有料区分あり／詳細は要事前確認）"
+    }
+  },
+  {
+    "slug": "doshi",
+    "name": "道志村",
+    "prefecture": "山梨県",
+    "populationNote": "約1,400人（約1,430人）",
+    "officialWastePortal": "https://www.vill.doshi.lg.jp/info/info.php?if_id=978&ka_id=3",
+    "department": "道志村役場 産業振興課",
+    "phone": "0554-52-2114",
+    "selfDropoff": {
+      "available": false,
+      "facilityName": "大月都留広域事務組合（まるたの森クリーンセンター）※個人での直接持ち込み不可",
+      "addressNote": "道志村公式案内において、処理施設（まるたの森クリーンセンター）への直接持ち込みは不可と明記されています。",
+      "reservationNote": "施設への自己搬入はできないため、通常の分別収集または年2回（例年7月・11月）実施される村内指定場所での粗大ごみ収集を利用してください。",
+      "feeNote": "直接持ち込み不可（可燃ごみは有料指定袋制。粗大ごみ収集や多量ごみ等の費用・詳細は産業振興課へ要事前確認）"
+    }
+  },
+  {
+    "slug": "oshino",
+    "name": "忍野村",
+    "prefecture": "山梨県",
+    "populationNote": "約9,600人（9,647人／令和8年11月30日現在）",
+    "officialWastePortal": "https://www.oshino.lg.jp/bunrui/gomi_recycle/",
+    "department": "忍野村役場 環境水道課（環境衛生係）",
+    "phone": "0555-84-7781",
+    "selfDropoff": {
+      "available": true,
+      "facilityName": "富士吉田市環境美化センター／株式会社土手影建設 富士河口湖リサイクルプラント",
+      "addressNote": "富士吉田市環境美化センター：山梨県富士吉田市小明見3丁目11番32号（電話：0555-22-0030）／富士河口湖リサイクルプラント：南都留郡富士河口湖町小立5065番地（電話：0555-73-3344）",
+      "reservationNote": "事前に忍野村役場 環境水道課窓口（平日 8:30〜17:00）にて搬入車両のナンバー等が確認できるもの（車検証等）を持参し「一般廃棄物処理依頼書」の交付を受ける必要あり。富士吉田市環境美化センターの受入時間は月〜金 9:00〜12:00・13:00〜15:00、土 9:00〜12:00（日・祝・年末年始休）。富士河口湖リサイクルプラントの受入時間は要事前確認。",
+      "feeNote": "粗大ごみ持ち込み時は車両の積載量により有料（軽四貨物車・乗用車・バン以下：1台500円、積載重量1トン車以下：1台1,000円、1トン超2トン以下：1台2,000円）。可燃・不燃ごみの詳細や富士河口湖リサイクルプラントの手数料は要事前確認。"
+    }
+  },
+  {
+    "slug": "yamanakako",
+    "name": "山中湖村",
+    "prefecture": "山梨県",
+    "populationNote": "約5,700人（5,721人／2026年11月末現在）",
+    "officialWastePortal": "https://www.vill.yamanakako.lg.jp/category/4-4-2-0-0.html",
+    "department": "山中湖村役場 村民生活環境産業課 住環境衛生係／山中湖村クリーンセンター",
+    "phone": "0555-62-9978",
+    "selfDropoff": {
+      "available": true,
+      "facilityName": "山中湖村クリーンセンター",
+      "addressNote": "山梨県南都留郡山中湖村平野507（平野字向切詰506番地の一部・507番地の一部／電話：0555-62-5374）",
+      "reservationNote": "事前予約不要。月〜金 9:00〜11:00・13:00〜16:00（土・日・祝・年末年始休）。毎週水曜日は不燃物および不燃性粗大ごみの持ち込み不可。計量棟にて運転免許証・マイナンバーカード等による住所確認を実施（別荘所有者は固定資産税課税明細書等の提示が必要な場合あり）。",
+      "feeNote": "直接搬入の処理手数料は10kgにつき100円（村指定袋使用時も重量課金あり）、粗大ごみ手数料は1個につき1,500円。"
+    }
+  },
+  {
+    "slug": "narusawa",
+    "name": "鳴沢村",
+    "prefecture": "山梨県",
+    "populationNote": "約3,000人（住民基本台帳人口 約3,021〜3,040人前後）",
+    "officialWastePortal": "https://www.vill.narusawa.yamanashi.jp/admin/docs/2026040800018/",
+    "department": "鳴沢村役場 住民課",
+    "phone": "0555-85-3082（住民課直通）／0555-85-2311（役場代表）",
+    "selfDropoff": {
+      "available": true,
+      "facilityName": "鳴沢村総合センター駐車場（月1回粗大ごみ・小型家電回収）／資源物置き場（総合センター・江戸村駐車場）",
+      "addressNote": "山梨県南都留郡鳴沢村鳴沢1451-21（鳴沢村総合センター）",
+      "reservationNote": "粗大ごみ・小型家電・蛍光管・電池等は毎月第3土曜日 7:00〜11:00に実施（事前予約不要／1世帯につき月1回・軽トラック1台分まで／住民登録がわかる運転免許証等の本人確認書類要）。資源物置き場は随時搬入可。臨時の多量ごみ等の自己搬入先は要事前確認。",
+      "feeNote": "第3土曜日の総合センター持込および資源物置き場の利用は無料（その他の臨時処分・許可業者依頼時は要事前確認）"
+    }
+  },
+  {
+    "slug": "kosuge",
+    "name": "小菅村",
+    "prefecture": "山梨県",
+    "populationNote": "約610人（住民基本台帳人口 約613〜619人前後）",
+    "officialWastePortal": "https://www.vill.kosuge.yamanashi.jp/info/146",
+    "department": "小菅村役場 住民課（または源流振興課）",
+    "phone": "0428-87-0111（役場代表）",
+    "selfDropoff": {
+      "available": false,
+      "facilityName": "公式ホームページ上に常設の自己搬入窓口の記載なし（要事前確認）",
+      "addressNote": "小菅村役場（〒409-0211 山梨県北都留郡小菅村4698番地）へ要事前確認",
+      "reservationNote": "ごみカレンダーは小菅村公式LINEにて配信されています。臨時ごみ・大型ごみの自己搬入可否や受入先（広域処理施設等）・事前申込の有無は役場担当課へ要事前確認。",
+      "feeNote": "要事前確認"
+    }
+  },
+  {
+    "slug": "tabayama",
+    "name": "丹波山村",
+    "prefecture": "山梨県",
+    "populationNote": "約490人（令和8年3月1日現在 489人）",
+    "officialWastePortal": "https://www.vill.tabayama.yamanashi.jp/life/ゴミの分別方法.html",
+    "department": "丹波山村役場 住民生活課",
+    "phone": "0428-88-0211（役場代表）",
+    "selfDropoff": {
+      "available": false,
+      "facilityName": "公式ホームページ上に常設の自己搬入施設の記載なし（要事前確認）",
+      "addressNote": "丹波山村役場（〒409-0300 山梨県北都留郡丹波山村2450）へ要事前確認",
+      "reservationNote": "原則として村配布の「ゴミ分別収集日程表」に従い所定の収集場所へ排出します。臨時の多量ごみや処理施設への直接持ち込み可否・条件は役場窓口へ要事前確認。",
+      "feeNote": "要事前確認"
+    }
   }
 ]

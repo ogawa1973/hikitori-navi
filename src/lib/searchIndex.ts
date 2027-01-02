@@ -50,6 +50,7 @@ export const prefectureSlugs: Record<string, string> = {
   茨城県: 'ibaraki',
   栃木県: 'tochigi',
   群馬県: 'gunma',
+  山梨県: 'yamanashi',
 };
 
 export function buildSearchIndex(prefecture?: string): SearchEntry[] {

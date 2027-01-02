@@ -1,6 +1,6 @@
 # AGENTS.md — 手放すナビ（hikitori-navi）開発・運用ガイド
 
-このリポジトリは、関東1都6県（埼玉63・東京62・千葉54・茨城44・群馬35・神奈川33・栃木25＝計316自治体）を対象に、自治体で捨てにくい「適正処理困難物・特殊ゴミ」の公式収集ルールと持ち込み先・処分ルートを比較できる静的ガイドサイト **「手放すナビ（https://hikitori-navi.com/）」** のソースコードです。
+このリポジトリは、首都圏1都7県（埼玉63・東京62・千葉54・茨城44・群馬35・神奈川33・山梨27・栃木25＝計343自治体）を対象に、自治体で捨てにくい「適正処理困難物・特殊ゴミ」の公式収集ルールと持ち込み先・処分ルートを比較できる静的ガイドサイト **「手放すナビ（https://hikitori-navi.com/）」** のソースコードです。
 
 **作業前に必ず [SEO_GUIDELINES.md](./SEO_GUIDELINES.md) も確認してください。**  
 **新規コラム執筆・既存記事のリライト時は、必ず [サイト管理/ai-writing-guide.md](./サイト管理/ai-writing-guide.md)（ローカルにある場合）も確認し、「1段階ずらした一次情報・自治体間ギャップ比較・実務の比較軸・場面が浮かぶ導入・生々しいFAQ」の5ルールを適用してください。**
@@ -15,7 +15,7 @@
   - `src/layouts/BaseLayout.astro`: 共通レイアウト（GA4 `G-ZJWL75ER3D`、AdSense `ca-pub-2408759559870561`、CTAクリック計測、ヘッダー・フッター）
   - `src/pages/index.astro`: トップページ（自治体×品目検索、お役立ちコラムグループ表示）
   - `src/pages/[city]/index.astro` / `src/pages/[city]/[item].astro`: 自治体別・自治体×品目別ページ
-  - `src/pages/items/[item].astro`: 品目別の関東1都6県一覧ページ
+  - `src/pages/items/[item].astro`: 品目別の首都圏1都7県一覧ページ
   - `src/pages/columns/index.astro` / `src/pages/columns/[slug].astro`: お役立ちコラム
   - `src/pages/services.astro` / `src/pages/contact.astro`: 制作・開発依頼ページ / お問い合わせ（Formspree）
   - `src/data/`:
@@ -79,6 +79,6 @@ $env:ASTRO_TELEMETRY_DISABLED="1"; npm run build
 - **IndexNow 自動通知**（`.github/workflows/indexnow.yml` / `scripts/submit-indexnow.mjs`）
   - `main` ブランチへのプッシュ時に変更 URL を IndexNow API へ自動送信します（詳細は [INDEXNOW.md](./INDEXNOW.md) 参照）。
 - **定期自動更新**（`.github/workflows/safe-ai-auto-update.yml` / `scripts/safe-ai-auto-update.mjs`）
-  - 毎日 10:00 JST に稼働し、全316自治体の公式ごみ案内ページを監視（404・リンク切れ検知時は公式ドメインから実URLを自動修復）します。
+  - 毎日 10:00 JST に稼働し、全343自治体の公式ごみ案内ページを監視（404・リンク切れ検知時は公式ドメインから実URLを自動修復）します。
   - 既存記事と重複しない高需要テーマを選び、公式原文抽出（`null` 厳守）＋自治体間ギャップ・現場の落とし穴・状況別比較表を盛り込んだ実務記事（2,100字〜）を生成し、別AIファクトチェックおよび `npm run validate`・`npm run build` 検証を通過した場合のみプッシュします（失敗時は自動ロールバック＆GitHub Issue通知）。
 - **ローカルでの GSC 一括取得（任意）**：`npm run gsc:fetch`（`scripts/fetch-gsc.mjs`、最大 25,000 行取得。認証鍵 `credentials/gcp-sa.json` および出力先 `analytics-reports/` は `.gitignore` 対象）。
