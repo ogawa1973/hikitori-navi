@@ -29,20 +29,96 @@ function stripHtml(html) {
     .trim();
 }
 
-async function fetchTextSafe(url) {
+const BROWSER_HEADERS = {
+  'User-Agent':
+    'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36',
+  Accept: 'text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8',
+  'Accept-Language': 'ja,en-US;q=0.8,en;q=0.5',
+};
+
+function isSoft404(finalUrl, html) {
+  if (/notfound|404\.html/i.test(finalUrl)) return true;
+  const titleMatch = html.match(/<title[^>]*>([\s\S]*?)<\/title>/i);
+  const title = titleMatch ? titleMatch[1] : '';
+  return /ページが見つかりません|見つかりませんでした|404\s*Not\s*Found|Not Found/i.test(title);
+}
+
+async function fetchTextSafe(url, timeoutMs = 15000) {
   try {
     const res = await fetch(url, {
-      headers: { 'User-Agent': 'hikitori-navi-bot/1.0 (+https://hikitori-navi.com)' },
-      signal: AbortSignal.timeout(15000),
+      headers: BROWSER_HEADERS,
+      redirect: 'follow',
+      signal: AbortSignal.timeout(timeoutMs),
     });
     if (!res.ok) return { ok: false, status: res.status, text: '' };
     const html = await res.text();
+    if (isSoft404(res.url, html)) return { ok: false, status: 404, text: '' };
     const text = stripHtml(html).slice(0, 12000);
     const hash = crypto.createHash('sha256').update(text).digest('hex');
-    return { ok: true, status: res.status, text, hash };
+    return { ok: true, status: res.status, finalUrl: res.url, text, hash, html };
   } catch (err) {
     return { ok: false, status: 0, text: '', error: String(err) };
   }
+}
+
+function scoreWasteLink(href, innerHtml) {
+  if (/^mailto:|^tel:|^javascript:|^#/i.test(href)) return -100;
+  const cleanText = innerHtml.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim();
+  let score = 0;
+  if (/ごみ|ゴミ/.test(cleanText)) score += 10;
+  if (/家庭ごみ|ごみの出し方|ごみ・リサイクル|資源とごみ|ごみと資源|ごみ分別/.test(cleanText)) score += 15;
+  if (/リサイクル|資源/.test(cleanText)) score += 5;
+  if (/廃棄物|清掃/.test(cleanText)) score += 3;
+  if (/gomi|waste|recycle|shigen/.test(href)) score += 6;
+  if (/分別|出し方|収集/.test(cleanText)) score += 4;
+  if (/\.pdf$/i.test(href)) score -= 8;
+  if (/事業系|産業廃棄物|し尿|犬|猫|募金|入札|職員/.test(cleanText)) score -= 10;
+  return score;
+}
+
+async function discoverOfficialWasteUrl(origUrl) {
+  let origin;
+  try {
+    origin = new URL(origUrl).origin;
+  } catch {
+    return null;
+  }
+
+  for (const sub of ['/', '/sitemap.html', '/kurashi/', '/life/']) {
+    const page = await fetchTextSafe(origin + sub, 12000);
+    if (!page.ok || !page.html) continue;
+
+    const linkRe = /<a\b[^>]*href=["']([^"']+)["'][^>]*>([\s\S]*?)<\/a>/gi;
+    const candidates = [];
+    let m;
+    while ((m = linkRe.exec(page.html))) {
+      const href = m[1].trim();
+      const score = scoreWasteLink(href, m[2]);
+      if (score >= 8) {
+        try {
+          const abs = new URL(href, page.finalUrl).toString();
+          if (abs.startsWith('http')) candidates.push({ url: abs, score });
+        } catch {}
+      }
+    }
+    candidates.sort((a, b) => b.score - a.score);
+
+    const seen = new Set();
+    for (const c of candidates) {
+      if (seen.has(c.url)) continue;
+      seen.add(c.url);
+      if (seen.size > 5) break;
+      const check = await fetchTextSafe(c.url, 10000);
+      if (check.ok) {
+        return {
+          url: check.finalUrl,
+          text: check.text,
+          hash: check.hash,
+        };
+      }
+    }
+  }
+  return null;
 }
 
 async function callGemini(prompt, { temperature = 0.2, jsonMode = true } = {}) {
@@ -93,10 +169,11 @@ async function main() {
   const newCities = [];
   const failedCities = [];
   const brokenUrls = [];
+  const repairedUrls = [];
   const officialTexts = [];
   const today = new Date().toISOString().slice(0, 10);
 
-  // 1. 1都6県（全316自治体）の公式ページを並列取得 & スナップショット差分・リンク切れチェック
+  // 1. 1都6県（全316自治体）の公式ページを並列取得 & スナップショット差分・リンク切れ自動修復
   const CONCURRENCY = 10;
   let cursor = 0;
 
@@ -104,19 +181,29 @@ async function main() {
     while (cursor < municipalities.length) {
       const idx = cursor++;
       const city = municipalities[idx];
-      const fetched = await fetchTextSafe(city.officialWastePortal);
+      let fetched = await fetchTextSafe(city.officialWastePortal);
       const prevEntry = snapshots[city.slug] || {};
 
       if (!fetched.ok) {
-        const failCount = (prevEntry.failCount || 0) + 1;
-        failedCities.push(`${city.prefecture} ${city.name} (${fetched.status || 'timeout'})`);
-        snapshots[city.slug] = { ...prevEntry, failCount, lastFailAt: today };
-        if (failCount === 3) {
-          brokenUrls.push(`${city.prefecture} ${city.name} (${fetched.status || 'timeout'}): ${city.officialWastePortal}`);
+        const repaired = await discoverOfficialWasteUrl(city.officialWastePortal);
+        if (repaired) {
+          const oldUrl = city.officialWastePortal;
+          city.officialWastePortal = repaired.url;
+          repairedUrls.push(`${city.prefecture} ${city.name}: ${oldUrl} -> ${repaired.url}`);
+          fetched = { ok: true, status: 200, text: repaired.text, hash: repaired.hash };
+          changed = true;
+          console.log(`Auto-repaired URL for ${city.name}: ${repaired.url}`);
+        } else {
+          const failCount = (prevEntry.failCount || 0) + 1;
+          failedCities.push(`${city.prefecture} ${city.name} (${fetched.status || 'timeout'})`);
+          snapshots[city.slug] = { ...prevEntry, failCount, lastFailAt: today };
+          if (failCount === 3) {
+            brokenUrls.push(`${city.prefecture} ${city.name} (${fetched.status || 'timeout'}): ${city.officialWastePortal}`);
+          }
+          changed = true;
+          console.warn(`Fetch failed for ${city.name}: ${fetched.status} ${fetched.error || ''}`);
+          continue;
         }
-        changed = true;
-        console.warn(`Fetch failed for ${city.name}: ${fetched.status} ${fetched.error || ''}`);
-        continue;
       }
 
       officialTexts.push({
@@ -151,13 +238,21 @@ async function main() {
 
   await Promise.all(Array.from({ length: CONCURRENCY }, () => worker()));
   console.log(
-    `Snapshot check complete: total=${municipalities.length}, ok=${officialTexts.length}, changed=${changedCities.length}, new=${newCities.length}, failed=${failedCities.length}`
+    `Snapshot check complete: total=${municipalities.length}, ok=${officialTexts.length}, repaired=${repairedUrls.length}, changed=${changedCities.length}, new=${newCities.length}, failed=${failedCities.length}`
   );
+
+  if (repairedUrls.length > 0) {
+    fs.writeFileSync(municipalitiesPath, `${JSON.stringify(municipalities, null, 2)}\n`, 'utf8');
+    await createGitHubIssue(
+      `[Safe AI Auto Update] 公式URLを自動修復しました (${repairedUrls.length}自治体)`,
+      `リンク切れ（404等）を検知した自治体について、公式ドメイン内の「ごみ・リサイクル」実ページを自動探索・HTTP 200確認のうえ \`municipalities.json\` を修復しました。\n\n${repairedUrls.map((u) => `- ${u}`).join('\n')}`
+    );
+  }
 
   if (brokenUrls.length > 0) {
     await createGitHubIssue(
       `[Safe AI Auto Update] 公式URLの3日連続取得失敗 (${brokenUrls.length}自治体)`,
-      `以下の自治体公式ごみ案内URLが3日連続で取得失敗（404等）となりました。URL変更・移転がないか確認してください。\n\n${brokenUrls.map((u) => `- ${u}`).join('\n')}`
+      `自動修復を試みましたが解決できず、3日連続で取得失敗（404等）となりました。URL変更・移転がないか確認してください。\n\n${brokenUrls.map((u) => `- ${u}`).join('\n')}`
     );
   }
 
