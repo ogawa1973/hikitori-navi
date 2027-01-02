@@ -408,6 +408,30 @@ const clientMunicipalities = municipalities.map((m) => ({
       if (e.key === 'Escape') closeAllDropdowns();
     });
 
+    const LOCATION_STORAGE_KEY = 'hikitori_navi_location_v1';
+
+    function loadSavedLocation() {
+      try {
+        const raw = window.localStorage.getItem(LOCATION_STORAGE_KEY);
+        if (!raw) return null;
+        const parsed = JSON.parse(raw);
+        if (parsed && typeof parsed.pref === 'string' && typeof parsed.citySlug === 'string') {
+          return parsed;
+        }
+      } catch {
+        // ignore storage errors
+      }
+      return null;
+    }
+
+    function saveLocation(pref, citySlug) {
+      try {
+        window.localStorage.setItem(LOCATION_STORAGE_KEY, JSON.stringify({ pref, citySlug }));
+      } catch {
+        // ignore storage errors
+      }
+    }
+
     function selectCity(citySlug, cityName) {
       if (quickCity) quickCity.value = citySlug;
       if (cityValueEl) cityValueEl.textContent = cityName;
@@ -416,6 +440,7 @@ const clientMunicipalities = municipalities.map((m) => ({
         btn.classList.toggle('is-active', active);
         btn.setAttribute('aria-selected', active ? 'true' : 'false');
       });
+      saveLocation(currentPrefName, citySlug);
       closeAllDropdowns();
       updateSearchContext();
     }
@@ -430,7 +455,7 @@ const clientMunicipalities = municipalities.map((m) => ({
       });
     }
 
-    function switchPrefecture(pref) {
+    function switchPrefecture(pref, preferredCitySlug = '') {
       currentPrefName = pref;
       if (prefValueEl) prefValueEl.textContent = pref;
       const filtered = municipalities.filter((m) => m.prefecture === pref);
@@ -442,18 +467,19 @@ const clientMunicipalities = municipalities.map((m) => ({
         btn.setAttribute('aria-selected', active ? 'true' : 'false');
       });
 
+      const targetCity = (preferredCitySlug && filtered.find((c) => c.slug === preferredCitySlug)) || filtered[0];
+
       if (cityMenu) {
         cityMenu.innerHTML = filtered
           .map(
-            (c, idx) => `<button type="button" class="filter-dropdown-option ${idx === 0 ? 'is-active' : ''}" role="option" aria-selected="${idx === 0 ? 'true' : 'false'}" data-city-option="${escapeHtml(c.slug)}" data-city-name="${escapeHtml(c.name)}"><span class="filter-dropdown-dot" style="background: #0f766e;"></span><span class="filter-dropdown-option-main"><span class="filter-dropdown-option-title">${escapeHtml(c.name)}</span></span><span class="filter-dropdown-check" aria-hidden="true">✓</span></button>`
+            (c) => `<button type="button" class="filter-dropdown-option ${targetCity && c.slug === targetCity.slug ? 'is-active' : ''}" role="option" aria-selected="${targetCity && c.slug === targetCity.slug ? 'true' : 'false'}" data-city-option="${escapeHtml(c.slug)}" data-city-name="${escapeHtml(c.name)}"><span class="filter-dropdown-dot" style="background: #0f766e;"></span><span class="filter-dropdown-option-main"><span class="filter-dropdown-option-title">${escapeHtml(c.name)}</span></span><span class="filter-dropdown-check" aria-hidden="true">✓</span></button>`
           )
           .join('');
         bindCityOptions();
       }
 
-      const firstCity = filtered[0];
-      if (firstCity) {
-        selectCity(firstCity.slug, firstCity.name);
+      if (targetCity) {
+        selectCity(targetCity.slug, targetCity.name);
       } else {
         closeAllDropdowns();
         updateSearchContext();
@@ -572,6 +598,11 @@ const clientMunicipalities = municipalities.map((m) => ({
       }
     });
 
-    updateSearchContext();
+    const savedLocation = loadSavedLocation();
+    if (savedLocation && municipalities.some((m) => m.prefecture === savedLocation.pref)) {
+      switchPrefecture(savedLocation.pref, savedLocation.citySlug);
+    } else {
+      updateSearchContext();
+    }
   </script>
 </BaseLayout>
