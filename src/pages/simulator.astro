@@ -3,6 +3,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import AdSenseSlot from '../components/AdSenseSlot.astro';
 import affiliateLinks from '../data/affiliate_links.json';
 import municipalities from '../data/municipalities.json';
+import items from '../data/items.json';
 
 const clientMunicipalities = municipalities.map((m) => ({
   slug: m.slug,
@@ -10,42 +11,35 @@ const clientMunicipalities = municipalities.map((m) => ({
   prefecture: m.prefecture,
 }));
 
-const simItems = [
+const costPresets: Record<
+  string,
   {
-    id: 'large-shelf',
-    name: 'タンス・大型棚・机',
-    itemSlug: 'large-furniture',
-    group: '大型家具・寝具',
+    group: string;
+    muniMin: number;
+    muniMax: number;
+    dropoffMin: number;
+    dropoffMax: number;
+    vendorMin: number;
+    vendorMax: number;
+    note: string;
+    collectible: boolean;
+    sellable: boolean;
+  }
+> = {
+  'large-furniture': {
+    group: '大型家具・粗大ごみ・日用品',
     muniMin: 800,
-    muniMax: 2000,
-    dropoffMin: 0,
-    dropoffMax: 500,
-    vendorMin: 2500,
-    vendorMax: 5000,
-    note: '自治体粗大ごみ可（要解体・金具分離の場合あり）',
-    collectible: true,
-    sellable: false,
-  },
-  {
-    id: 'sofa',
-    name: 'ソファ（2〜3人掛け）',
-    itemSlug: 'large-furniture',
-    group: '大型家具・寝具',
-    muniMin: 1000,
     muniMax: 2500,
     dropoffMin: 0,
     dropoffMax: 600,
-    vendorMin: 3500,
-    vendorMax: 6500,
-    note: 'スプリング入りは有料・解体条件ありの自治体あり',
+    vendorMin: 3000,
+    vendorMax: 6000,
+    note: '自治体粗大ごみ可（解体・金具分離が必要な場合あり）',
     collectible: true,
     sellable: false,
   },
-  {
-    id: 'mattress',
-    name: 'スプリングマットレス',
-    itemSlug: 'spring-mattress',
-    group: '大型家具・寝具',
+  'spring-mattress': {
+    group: '大型家具・粗大ごみ・日用品',
     muniMin: 1200,
     muniMax: 3000,
     dropoffMin: 0,
@@ -56,11 +50,8 @@ const simItems = [
     collectible: true,
     sellable: false,
   },
-  {
-    id: 'futon',
-    name: '布団・毛布・カーペット（1組）',
-    itemSlug: 'futon-carpet',
-    group: '大型家具・寝具',
+  'futon-carpet': {
+    group: '大型家具・粗大ごみ・日用品',
     muniMin: 400,
     muniMax: 800,
     dropoffMin: 0,
@@ -71,86 +62,8 @@ const simItems = [
     collectible: true,
     sellable: false,
   },
-  {
-    id: 'appliances4',
-    name: 'テレビ・冷蔵庫・洗濯機・エアコン',
-    itemSlug: 'home-appliances-4',
-    group: '家電・パソコン',
-    muniMin: 3500,
-    muniMax: 7500,
-    dropoffMin: 1000,
-    dropoffMax: 4800,
-    vendorMin: 4500,
-    vendorMax: 8500,
-    note: '自治体収集不可（家電リサイクル料金＋運搬費）',
-    collectible: false,
-    sellable: true,
-  },
-  {
-    id: 'small-app',
-    name: '電子レンジ・掃除機・炊飯器等',
-    itemSlug: 'small-appliances',
-    group: '家電・パソコン',
-    muniMin: 0,
-    muniMax: 500,
-    dropoffMin: 0,
-    dropoffMax: 200,
-    vendorMin: 1000,
-    vendorMax: 2000,
-    note: '小型家電回収ボックスなら無料の場合あり',
-    collectible: true,
-    sellable: true,
-  },
-  {
-    id: 'pc',
-    name: 'パソコン・モニター',
-    itemSlug: 'pc-small-appliances',
-    group: '家電・パソコン',
-    muniMin: 0,
-    muniMax: 0,
-    dropoffMin: 0,
-    dropoffMax: 0,
-    vendorMin: 1000,
-    vendorMax: 3000,
-    note: '自治体連携の宅配回収・メーカー回収なら無料枠あり',
-    collectible: false,
-    sellable: true,
-  },
-  {
-    id: 'suitcase',
-    name: 'スーツケース・キャリー',
-    itemSlug: 'suitcase',
-    group: '収納・日用品・乗り物',
-    muniMin: 400,
-    muniMax: 800,
-    dropoffMin: 0,
-    dropoffMax: 200,
-    vendorMin: 1000,
-    vendorMax: 2000,
-    note: 'スマート電池内蔵型は電池の取り外し必須',
-    collectible: true,
-    sellable: true,
-  },
-  {
-    id: 'storage-case',
-    name: '衣装ケース・大型日用品',
-    itemSlug: 'daily-goods',
-    group: '収納・日用品・乗り物',
-    muniMin: 400,
-    muniMax: 800,
-    dropoffMin: 0,
-    dropoffMax: 200,
-    vendorMin: 800,
-    vendorMax: 1800,
-    note: '30cm・50cm基準または指定袋に入るかで変動',
-    collectible: true,
-    sellable: false,
-  },
-  {
-    id: 'bicycle',
-    name: '自転車',
-    itemSlug: 'bicycle',
-    group: '収納・日用品・乗り物',
+  bicycle: {
+    group: '大型家具・粗大ごみ・日用品',
     muniMin: 500,
     muniMax: 1200,
     dropoffMin: 0,
@@ -161,11 +74,20 @@ const simItems = [
     collectible: true,
     sellable: true,
   },
-  {
-    id: 'stroller',
-    name: 'チャイルドシート・ベビーカー',
-    itemSlug: 'childseat-stroller',
-    group: '収納・日用品・乗り物',
+  suitcase: {
+    group: '大型家具・粗大ごみ・日用品',
+    muniMin: 400,
+    muniMax: 800,
+    dropoffMin: 0,
+    dropoffMax: 200,
+    vendorMin: 1000,
+    vendorMax: 2000,
+    note: 'スマート電池内蔵型は電池の取り外し必須',
+    collectible: true,
+    sellable: true,
+  },
+  'childseat-stroller': {
+    group: '大型家具・粗大ごみ・日用品',
     muniMin: 400,
     muniMax: 800,
     dropoffMin: 0,
@@ -176,11 +98,8 @@ const simItems = [
     collectible: true,
     sellable: true,
   },
-  {
-    id: 'stove',
-    name: '石油ストーブ・ガスコンロ',
-    itemSlug: 'stove-heater-konro',
-    group: '収納・日用品・乗り物',
+  'stove-heater-konro': {
+    group: '大型家具・粗大ごみ・日用品',
     muniMin: 400,
     muniMax: 800,
     dropoffMin: 0,
@@ -191,11 +110,116 @@ const simItems = [
     collectible: true,
     sellable: false,
   },
-  {
-    id: 'soil',
-    name: '園芸用の土（プランター数個分）',
-    itemSlug: 'gardening-soil',
-    group: '処理困難物（自治体原則不可）',
+  'kitchen-metal': {
+    group: '大型家具・粗大ごみ・日用品',
+    muniMin: 0,
+    muniMax: 400,
+    dropoffMin: 0,
+    dropoffMax: 100,
+    vendorMin: 500,
+    vendorMax: 1500,
+    note: '多くは不燃ごみ（30〜50cm超の大型品は粗大ごみ）',
+    collectible: true,
+    sellable: false,
+  },
+  'daily-goods': {
+    group: '大型家具・粗大ごみ・日用品',
+    muniMin: 0,
+    muniMax: 800,
+    dropoffMin: 0,
+    dropoffMax: 200,
+    vendorMin: 800,
+    vendorMax: 1800,
+    note: '30cm・50cm基準または指定袋に入るかで変動',
+    collectible: true,
+    sellable: false,
+  },
+  'home-appliances-4': {
+    group: '家電・パソコン・電池・乗り物・楽器',
+    muniMin: 3500,
+    muniMax: 7500,
+    dropoffMin: 1000,
+    dropoffMax: 4800,
+    vendorMin: 4500,
+    vendorMax: 8500,
+    note: '自治体収集不可（家電リサイクル料金＋運搬費）',
+    collectible: false,
+    sellable: true,
+  },
+  'small-appliances': {
+    group: '家電・パソコン・電池・乗り物・楽器',
+    muniMin: 0,
+    muniMax: 500,
+    dropoffMin: 0,
+    dropoffMax: 200,
+    vendorMin: 1000,
+    vendorMax: 2000,
+    note: '小型家電回収ボックスなら無料の場合あり',
+    collectible: true,
+    sellable: true,
+  },
+  'pc-small-appliances': {
+    group: '家電・パソコン・電池・乗り物・楽器',
+    muniMin: 0,
+    muniMax: 0,
+    dropoffMin: 0,
+    dropoffMax: 0,
+    vendorMin: 1000,
+    vendorMax: 3000,
+    note: '自治体連携の宅配回収・メーカー回収なら無料枠あり',
+    collectible: false,
+    sellable: true,
+  },
+  'mobile-battery': {
+    group: '家電・パソコン・電池・乗り物・楽器',
+    muniMin: 0,
+    muniMax: 0,
+    dropoffMin: 0,
+    dropoffMax: 0,
+    vendorMin: 500,
+    vendorMax: 1500,
+    note: '絶縁してJBRC協力店BOXまたは自治体窓口へ（膨張品は窓口相談）',
+    collectible: true,
+    sellable: false,
+  },
+  'batteries-spray-fluorescent': {
+    group: '家電・パソコン・電池・乗り物・楽器',
+    muniMin: 0,
+    muniMax: 0,
+    dropoffMin: 0,
+    dropoffMax: 0,
+    vendorMin: 500,
+    vendorMax: 1500,
+    note: '自治体の有害ごみ・資源物回収で無料（スプレー缶の穴あけ基準に注意）',
+    collectible: true,
+    sellable: false,
+  },
+  motorcycle: {
+    group: '家電・パソコン・電池・乗り物・楽器',
+    muniMin: 0,
+    muniMax: 5000,
+    dropoffMin: 0,
+    dropoffMax: 3000,
+    vendorMin: 3000,
+    vendorMax: 10000,
+    note: '自治体不可（二輪車リサイクル・無料廃車買取の査定対象）',
+    collectible: false,
+    sellable: true,
+  },
+  piano: {
+    group: '家電・パソコン・電池・乗り物・楽器',
+    muniMin: 15000,
+    muniMax: 45000,
+    dropoffMin: 15000,
+    dropoffMax: 40000,
+    vendorMin: 15000,
+    vendorMax: 45000,
+    note: '自治体原則不可（電子ピアノのみ可の自治体あり／専門買取対象）',
+    collectible: false,
+    sellable: true,
+  },
+  'gardening-soil': {
+    group: '処理困難物・店舗持ち込み・専門処分系',
     muniMin: 0,
     muniMax: 3000,
     dropoffMin: 0,
@@ -206,41 +230,44 @@ const simItems = [
     collectible: false,
     sellable: false,
   },
-  {
-    id: 'tires',
-    name: 'タイヤ（4本セット）',
-    itemSlug: 'tires',
-    group: '処理困難物（自治体原則不可）',
+  'blocks-bricks': {
+    group: '処理困難物・店舗持ち込み・専門処分系',
+    muniMin: 2000,
+    muniMax: 6000,
+    dropoffMin: 1500,
+    dropoffMax: 5000,
+    vendorMin: 3000,
+    vendorMax: 8000,
+    note: 'ほぼ全自治体で収集不可（建材処分場・許可業者へ依頼）',
+    collectible: false,
+    sellable: false,
+  },
+  'car-battery': {
+    group: '処理困難物・店舗持ち込み・専門処分系',
+    muniMin: 0,
+    muniMax: 1000,
+    dropoffMin: 0,
+    dropoffMax: 500,
+    vendorMin: 1500,
+    vendorMax: 3500,
+    note: '原則自治体不可（カー用品店・GSで無料〜数百円引取が主流）',
+    collectible: false,
+    sellable: false,
+  },
+  tires: {
+    group: '処理困難物・店舗持ち込み・専門処分系',
     muniMin: 1200,
     muniMax: 3000,
     dropoffMin: 1200,
     dropoffMax: 3000,
     vendorMin: 3000,
     vendorMax: 6000,
-    note: '原則自治体不可（カー用品店・GSで1本300〜750円目安）',
+    note: '原則自治体不可（店舗引取目安：4本1,200〜3,000円／溝ありは買取対象）',
     collectible: false,
     sellable: true,
   },
-  {
-    id: 'safe',
-    name: '耐火金庫（家庭用）',
-    itemSlug: 'fireproof-safe',
-    group: '処理困難物（自治体原則不可）',
-    muniMin: 8000,
-    muniMax: 20000,
-    dropoffMin: 8000,
-    dropoffMax: 20000,
-    vendorMin: 8000,
-    vendorMax: 20000,
-    note: '自治体不可（重量物のため専門業者見積りが必要）',
-    collectible: false,
-    sellable: false,
-  },
-  {
-    id: 'extinguisher',
-    name: '消火器（1本）',
-    itemSlug: 'fire-extinguisher',
-    group: '処理困難物（自治体原則不可）',
+  'fire-extinguisher': {
+    group: '処理困難物・店舗持ち込み・専門処分系',
     muniMin: 2500,
     muniMax: 4500,
     dropoffMin: 2000,
@@ -251,9 +278,47 @@ const simItems = [
     collectible: false,
     sellable: false,
   },
-];
+  'fireproof-safe': {
+    group: '処理困難物・店舗持ち込み・専門処分系',
+    muniMin: 8000,
+    muniMax: 20000,
+    dropoffMin: 8000,
+    dropoffMax: 20000,
+    vendorMin: 8000,
+    vendorMax: 20000,
+    note: '自治体不可（重量物のため専門業者見積りが必要）',
+    collectible: false,
+    sellable: false,
+  },
+  'kerosene-paint-oil': {
+    group: '処理困難物・店舗持ち込み・専門処分系',
+    muniMin: 500,
+    muniMax: 3000,
+    dropoffMin: 0,
+    dropoffMax: 2000,
+    vendorMin: 2000,
+    vendorMax: 5000,
+    note: '自治体不可（灯油はGS・販売店相談、食用油・水性塗料は特例あり）',
+    collectible: false,
+    sellable: false,
+  },
+};
 
-const groups = [...new Set(simItems.map((i) => i.group))];
+const simItems = items.map((item) => {
+  const preset = costPresets[item.slug];
+  return {
+    id: item.slug,
+    name: item.name,
+    itemSlug: item.slug,
+    ...preset,
+  };
+});
+
+const groups = [
+  '大型家具・粗大ごみ・日用品',
+  '家電・パソコン・電池・乗り物・楽器',
+  '処理困難物・店舗持ち込み・専門処分系',
+];
 
 const siteOrigin = Astro.site?.toString().replace(/\/$/, '') ?? 'https://hikitori-navi.com';
 const jsonLd = {
@@ -267,8 +332,8 @@ const jsonLd = {
 ---
 
 <BaseLayout
-  title="断捨離・引越し 処分費シミュレーター｜粗大ごみ vs 一括回収の費用目安"
-  description="処分したい家具・家電・日用品の個数を選ぶだけで、自治体粗大ごみ・自己搬入・不用品一括回収の概算費用をリアルタイム比較できる無料シミュレーターです。"
+  title="断捨離・引越し 処分費シミュレーター｜23品目の粗大ごみ vs 一括回収費用目安"
+  description="トップページと同じ特殊ゴミ23品目から処分したい数量を選ぶだけで、自治体粗大ごみ・自己搬入・不用品一括回収の概算費用と売却可能性をリアルタイム比較できる無料シミュレーターです。"
   canonicalPath="/simulator/"
   jsonLd={jsonLd}
 >
@@ -279,10 +344,10 @@ const jsonLd = {
   </nav>
 
   <section class="hero" style="padding: 24px 22px;">
-    <span class="badge badge-neutral" style="margin-bottom: 10px;">無料ツール・概算比較</span>
+    <span class="badge badge-neutral" style="margin-bottom: 10px;">無料ツール・全23品目対応</span>
     <h1 style="font-size: 24px; margin-bottom: 8px;">断捨離・引越し 処分費シミュレーター</h1>
     <p style="margin-bottom: 12px;">
-      捨てたい品目と数量を選ぶと、<strong>「自治体粗大ごみ＋専門窓口」「清掃施設への自己搬入」「不用品一括回収」</strong>の3ルートの概算費用をその場で比較できます。
+      捨てたい品目（トップページと同じ全23品目）と数量を選ぶと、<strong>「自治体粗大ごみ＋専門窓口」「清掃施設への自己搬入」「不用品一括回収」</strong>の3ルートの概算費用と<strong>売れる可能性</strong>をその場で比較できます。
     </p>
     <div id="sim-city-banner" style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; font-size:13px; color:#0f766e; background:#f0fdfa; border:1px solid #99f6e4; border-radius:10px; padding:8px 12px;">
       <span>選択中の自治体：<strong id="sim-city-label">東京都 世田谷区（既定）</strong></span>
@@ -293,7 +358,7 @@ const jsonLd = {
 
   <section class="card">
     <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px; margin-bottom:14px;">
-      <h2 style="margin:0;">1. 処分したい品目と数量を選択</h2>
+      <h2 style="margin:0;">1. 処分したい品目と数量を選択（全23品目）</h2>
       <button type="button" id="sim-reset-btn" style="padding:6px 12px; border:1px solid var(--border); background:#fff; border-radius:8px; font-size:12.5px; font-weight:700; cursor:pointer;">数量をすべてリセット</button>
     </div>
 
@@ -302,7 +367,7 @@ const jsonLd = {
         <h3 style="font-size: 15px; color: #115e59; margin: 0 0 10px; border-bottom: 1px solid var(--border); padding-bottom: 4px;">
           {groupName}
         </h3>
-        <div class="grid-2" style="gap: 10px;">
+        <div class="sim-item-grid">
           {simItems
             .filter((item) => item.group === groupName)
             .map((item) => (
@@ -477,6 +542,14 @@ const jsonLd = {
     </div>
   </section>
 
+  <style>
+    .sim-item-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+      gap: 10px;
+    }
+  </style>
+
   <script define:vars={{ simItems, clientMunicipalities }}>
     const STORAGE_KEY = 'hikitori_navi_location_v1';
     const qtyMap = new Map(simItems.map((i) => [i.id, 0]));
@@ -560,7 +633,6 @@ const jsonLd = {
       const hasStairs = Boolean(document.getElementById('sim-opt-stairs')?.checked);
       const preferSell = Boolean(document.getElementById('sim-opt-sellable')?.checked);
 
-      // Vendor base dispatch fee + bundled discount when many items
       const baseDispatchMin = totalCount >= 4 ? 5000 : 3500;
       const baseDispatchMax = totalCount >= 4 ? 9000 : 6000;
       const stairsMin = hasStairs ? 2000 : 0;
@@ -574,8 +646,8 @@ const jsonLd = {
 
       if (muniNoteEl) {
         muniNoteEl.textContent = nonCollectibleCount > 0
-          ? `うち${nonCollectibleCount}点は自治体収集不可（家電4品目・処理困難物）のため専門窓口・販売店ルート分の概算を含みます。`
-          : `すべて自治体の粗大ごみ・小型家電ルート中心で手配できる目安です（指定場所までの自力搬出が必要）。`;
+          ? `うち${nonCollectibleCount}点は自治体収集不可（家電4品目・処理困難物等）のため専門窓口・販売店ルート分の概算を含みます。`
+          : `すべて自治体の粗大ごみ・小型家電・不燃ごみルート中心で手配できる目安です（指定場所までの自力搬出が必要）。`;
       }
       if (dropoffNoteEl) {
         dropoffNoteEl.textContent = '自治体の清掃工場・資源回収センターへ車等で持ち込んだ場合の目安（無料〜重量課金）。自治体不可品目は別窓口分の概算を含みます。';
@@ -606,8 +678,8 @@ const jsonLd = {
           sellBox.style.display = 'block';
           sellTitleEl.textContent = `選択中のうち ${sellableCount} 点は「売れる可能性」があります（${sellableNames.join('・')}）`;
           sellDetailEl.textContent = preferSell
-            ? '「まだ使える・比較的新しい品が多い」にチェックが入っています。製造5年以内の家電・動作するPC・人気ブランドのスーツケース・アルミホイール付きタイヤ・状態の良い自転車やベビーカーなどは、処分費を払う前に宅配買取やリユース査定へ出すことで、処分費の相殺〜プラス査定になる場合があります（状態・年式により買取不可の場合もあります）。'
-            : '年式が新しい家電や動作するPC・カメラ、ブランド品のスーツケース、溝ありタイヤなどは、粗大ごみに出す前に宅配買取・リユース査定へ出すと処分費を抑えられる可能性があります（上の「まだ使える・比較的新しい品が多い」にチェックを入れると優先表示されます）。';
+            ? '「まだ使える・比較的新しい品が多い」にチェックが入っています。製造5年以内の家電・動作するPC・ピアノ・バイク・人気ブランドのスーツケース・アルミホイール付きタイヤ・状態の良い自転車やベビーカーなどは、処分費を払う前に宅配買取や専門査定へ出すことで、処分費の相殺〜プラス査定になる場合があります（状態・年式により買取不可の場合もあります）。'
+            : '年式が新しい家電や動作するPC・ピアノ・バイク、ブランド品のスーツケース、溝ありタイヤなどは、粗大ごみに出す前に宅配買取・専門査定へ出すと処分費を抑えられる可能性があります（上の「まだ使える・比較的新しい品が多い」にチェックを入れると優先表示されます）。';
         } else {
           sellBox.style.display = 'none';
         }
