@@ -76,5 +76,6 @@ $env:ASTRO_TELEMETRY_DISABLED="1"; npm run build
 - **IndexNow 自動通知**（`.github/workflows/indexnow.yml` / `scripts/submit-indexnow.mjs`）
   - `main` ブランチへのプッシュ時に変更 URL を IndexNow API へ自動送信します（詳細は [INDEXNOW.md](./INDEXNOW.md) 参照）。
 - **定期自動更新**（`.github/workflows/safe-ai-auto-update.yml` / `scripts/safe-ai-auto-update.mjs`）
-  - 品質・整合性チェック付きの自動更新パイプラインを実行します。
+  - 毎日 10:00 JST に稼働し、全316自治体の公式ごみ案内ページを監視（404・リンク切れ検知時は公式ドメインから実URLを自動修復）します。
+  - 既存記事と重複しない高需要テーマを選び、公式原文抽出（`null` 厳守）＋自治体間ギャップ・現場の落とし穴・状況別比較表を盛り込んだ実務記事（2,100字〜）を生成し、別AIファクトチェックおよび `npm run validate`・`npm run build` 検証を通過した場合のみプッシュします（失敗時は自動ロールバック＆GitHub Issue通知）。
 - **ローカルでの GSC 一括取得（任意）**：`npm run gsc:fetch`（`scripts/fetch-gsc.mjs`、最大 25,000 行取得。認証鍵 `credentials/gcp-sa.json` および出力先 `analytics-reports/` は `.gitignore` 対象）。
