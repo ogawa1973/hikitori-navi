@@ -12,6 +12,47 @@ const tochigiList = municipalities.filter((m) => m.prefecture === '栃木県');
 const gunmaList = municipalities.filter((m) => m.prefecture === '群馬県');
 const yamanashiList = municipalities.filter((m) => m.prefecture === '山梨県');
 
+const itemGroups = [
+  {
+    title: '大型家具・粗大ごみ・日用品',
+    slugs: [
+      'large-furniture',
+      'spring-mattress',
+      'futon-carpet',
+      'bicycle',
+      'suitcase',
+      'childseat-stroller',
+      'stove-heater-konro',
+      'kitchen-metal',
+      'daily-goods',
+    ],
+  },
+  {
+    title: '家電・パソコン・電池・乗り物・楽器',
+    slugs: [
+      'home-appliances-4',
+      'small-appliances',
+      'pc-small-appliances',
+      'mobile-battery',
+      'batteries-spray-fluorescent',
+      'motorcycle',
+      'piano',
+    ],
+  },
+  {
+    title: '処理困難物・店舗持ち込み・専門処分系',
+    slugs: [
+      'gardening-soil',
+      'blocks-bricks',
+      'car-battery',
+      'tires',
+      'fire-extinguisher',
+      'fireproof-safe',
+      'kerosene-paint-oil',
+    ],
+  },
+];
+
 const prefectureOptions = [
   { name: '東京都', count: tokyoList.length },
   { name: '神奈川県', count: kanagawaList.length },
@@ -239,34 +280,48 @@ const clientMunicipalities = municipalities.map((m) => ({
           </button>
         </div>
         <div id="item-empty-fallback" class="search-result-item" style="display:none; margin-bottom:10px; border:1px solid var(--border); border-radius:8px; padding:12px;"></div>
-        <div id="item-finder-grid" class="item-finder-grid">
-          {items.map((it) => {
-            const defaultRule = defaultCity ? getRule(defaultCity.slug, it.slug) : undefined;
-            const isCol = defaultRule?.isCollectible ?? false;
-            const searchWords = [
-              it.name,
-              it.shortName,
-              ...it.keywords,
-              ...(hiraganaReadings[it.slug] ?? []),
-            ]
-              .join(' ')
-              .toLowerCase()
-              .replace(/[\u30a1-\u30f6]/g, (ch) => String.fromCharCode(ch.charCodeAt(0) - 0x60));
+        <div id="item-finder-grid" class="item-finder-groups">
+          {itemGroups.map((group) => {
+            const groupItems = group.slugs
+              .map((s) => items.find((it) => it.slug === s))
+              .filter((it): it is (typeof items)[number] => Boolean(it));
             return (
-              <a
-                href={`/${defaultCity?.slug ?? 'setagaya'}/${it.slug}/`}
-                class="item-finder-card"
-                data-item-jump={it.slug}
-                data-search-text={searchWords}
-              >
-                <div class="item-finder-card-head">
-                  <span class="item-finder-title">{itemIcons[it.slug] ?? '📦'} {it.shortName}</span>
-                  <span class={`badge ${isCol ? 'badge-success' : 'badge-danger'}`} data-item-badge>
-                    {isCol ? '収集可' : '収集不可'}
-                  </span>
+              <div class="item-finder-group" data-item-group={group.title} style="margin-bottom: 14px;">
+                <h3 style="font-size: 13.5px; color: #115e59; margin: 0 0 8px; padding-bottom: 4px; border-bottom: 1px solid var(--border);">
+                  {group.title}
+                </h3>
+                <div class="item-finder-grid">
+                  {groupItems.map((it) => {
+                    const defaultRule = defaultCity ? getRule(defaultCity.slug, it.slug) : undefined;
+                    const isCol = defaultRule?.isCollectible ?? false;
+                    const searchWords = [
+                      it.name,
+                      it.shortName,
+                      ...it.keywords,
+                      ...(hiraganaReadings[it.slug] ?? []),
+                    ]
+                      .join(' ')
+                      .toLowerCase()
+                      .replace(/[\u30a1-\u30f6]/g, (ch) => String.fromCharCode(ch.charCodeAt(0) - 0x60));
+                    return (
+                      <a
+                        href={`/${defaultCity?.slug ?? 'setagaya'}/${it.slug}/`}
+                        class="item-finder-card"
+                        data-item-jump={it.slug}
+                        data-search-text={searchWords}
+                      >
+                        <div class="item-finder-card-head">
+                          <span class="item-finder-title">{itemIcons[it.slug] ?? '📦'} {it.shortName}</span>
+                          <span class={`badge ${isCol ? 'badge-success' : 'badge-danger'}`} data-item-badge>
+                            {isCol ? '収集可' : '収集不可'}
+                          </span>
+                        </div>
+                        <span class="item-finder-examples">{it.keywords.join('・')}</span>
+                      </a>
+                    );
+                  })}
                 </div>
-                <span class="item-finder-examples">{it.keywords.join('・')}</span>
-              </a>
+              </div>
             );
           })}
         </div>
@@ -537,6 +592,12 @@ const clientMunicipalities = municipalities.map((m) => ({
       const showAllFallback = terms.length > 0 && matchedCount === 0;
       itemCards.forEach((card) => {
         card.style.display = showAllFallback || card.dataset.matched === '1' ? '' : 'none';
+      });
+      document.querySelectorAll('.item-finder-group').forEach((grp) => {
+        const hasVisible = Array.from(grp.querySelectorAll('.item-finder-card')).some(
+          (c) => c.style.display !== 'none'
+        );
+        grp.style.display = hasVisible ? '' : 'none';
       });
 
       if (finderCountEl) finderCountEl.textContent = String(showAllFallback ? itemCards.length : matchedCount);
