@@ -312,7 +312,12 @@ const jsonLd = {
                 style="display:flex; justify-content:space-between; align-items:center; gap:10px; border:1px solid var(--border); border-radius:10px; padding:10px 12px; background:#fff;"
               >
                 <div style="min-width:0;">
-                  <div style="font-weight:700; font-size:14px;">{item.name}</div>
+                  <div style="display:flex; align-items:center; flex-wrap:wrap; gap:6px;">
+                    <span style="font-weight:700; font-size:14px;">{item.name}</span>
+                    {item.sellable && (
+                      <span class="badge badge-warning" style="font-size:10.5px; padding:2px 6px;">売れる可能性あり</span>
+                    )}
+                  </div>
                   <div style="font-size:11.5px; color:var(--text-muted); margin-top:2px;">
                     {item.note}
                   </div>
@@ -402,6 +407,14 @@ const jsonLd = {
         </div>
       </div>
 
+      <div id="sim-sell-box" style="display:none; margin-top:14px; border:1px solid #fcd34d; background:#fffbeb; border-radius:12px; padding:14px 16px;">
+        <div style="display:flex; align-items:center; flex-wrap:wrap; gap:8px; margin-bottom:6px;">
+          <span class="badge badge-warning">売却・買取の可能性</span>
+          <strong id="sim-sell-title" style="font-size:15px; color:#92400e;"></strong>
+        </div>
+        <p id="sim-sell-detail" style="font-size:13px; color:#475569; margin:0;"></p>
+      </div>
+
       <p class="meta-note" style="margin-top:12px; margin-bottom:0;">
         ※表示金額は1都7県（343自治体）の一般的な手数料・相場をもとにした<strong>概算目安</strong>です。正確な手数料・収集可否・持ち込み予約要否は各自治体の公式ページおよび詳細ガイドをご確認ください。
       </p>
@@ -437,6 +450,17 @@ const jsonLd = {
           rel="nofollow sponsored noopener noreferrer"
         >
           {affiliateLinks.fuyohin.buttonLabel} ↗
+        </a>
+      )}
+      {affiliateLinks.recommerce?.url && (
+        <a
+          href={affiliateLinks.recommerce.url}
+          class="cta-button"
+          data-cta-slot="simulator_recommerce"
+          target="_blank"
+          rel="nofollow sponsored noopener noreferrer"
+        >
+          {affiliateLinks.recommerce.buttonLabel} ↗
         </a>
       )}
       {affiliateLinks.bookoff_kaitori?.url && (
@@ -495,10 +519,14 @@ const jsonLd = {
       const dropoffNoteEl = document.getElementById('sim-note-dropoff');
       const vendorEl = document.getElementById('sim-cost-vendor');
       const vendorNoteEl = document.getElementById('sim-note-vendor');
+      const sellBox = document.getElementById('sim-sell-box');
+      const sellTitleEl = document.getElementById('sim-sell-title');
+      const sellDetailEl = document.getElementById('sim-sell-detail');
 
       let totalCount = 0;
       let nonCollectibleCount = 0;
       let sellableCount = 0;
+      const sellableNames = [];
       let muniMin = 0, muniMax = 0;
       let dropoffMin = 0, dropoffMax = 0;
       let vendorItemsMin = 0, vendorItemsMax = 0;
@@ -508,7 +536,10 @@ const jsonLd = {
         if (q <= 0) return;
         totalCount += q;
         if (!item.collectible) nonCollectibleCount += q;
-        if (item.sellable) sellableCount += q;
+        if (item.sellable) {
+          sellableCount += q;
+          sellableNames.push(item.name);
+        }
         muniMin += item.muniMin * q;
         muniMax += item.muniMax * q;
         dropoffMin += item.dropoffMin * q;
@@ -568,6 +599,18 @@ const jsonLd = {
           parts.push('費用最安なら「A / B」、手間や日時指定を優先するなら「C」の相見積もりで比較してみてください。');
         }
         adviceEl.textContent = parts.join(' ');
+      }
+
+      if (sellBox && sellTitleEl && sellDetailEl) {
+        if (sellableCount > 0) {
+          sellBox.style.display = 'block';
+          sellTitleEl.textContent = `選択中のうち ${sellableCount} 点は「売れる可能性」があります（${sellableNames.join('・')}）`;
+          sellDetailEl.textContent = preferSell
+            ? '「まだ使える・比較的新しい品が多い」にチェックが入っています。製造5年以内の家電・動作するPC・人気ブランドのスーツケース・アルミホイール付きタイヤ・状態の良い自転車やベビーカーなどは、処分費を払う前に宅配買取やリユース査定へ出すことで、処分費の相殺〜プラス査定になる場合があります（状態・年式により買取不可の場合もあります）。'
+            : '年式が新しい家電や動作するPC・カメラ、ブランド品のスーツケース、溝ありタイヤなどは、粗大ごみに出す前に宅配買取・リユース査定へ出すと処分費を抑えられる可能性があります（上の「まだ使える・比較的新しい品が多い」にチェックを入れると優先表示されます）。';
+        } else {
+          sellBox.style.display = 'none';
+        }
       }
     }
 
