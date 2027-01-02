@@ -1,0 +1,612 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import AdSenseSlot from '../components/AdSenseSlot.astro';
+import affiliateLinks from '../data/affiliate_links.json';
+import municipalities from '../data/municipalities.json';
+
+const clientMunicipalities = municipalities.map((m) => ({
+  slug: m.slug,
+  name: m.name,
+  prefecture: m.prefecture,
+}));
+
+const simItems = [
+  {
+    id: 'large-shelf',
+    name: 'タンス・大型棚・机',
+    itemSlug: 'large-furniture',
+    group: '大型家具・寝具',
+    muniMin: 800,
+    muniMax: 2000,
+    dropoffMin: 0,
+    dropoffMax: 500,
+    vendorMin: 2500,
+    vendorMax: 5000,
+    note: '自治体粗大ごみ可（要解体・金具分離の場合あり）',
+    collectible: true,
+    sellable: false,
+  },
+  {
+    id: 'sofa',
+    name: 'ソファ（2〜3人掛け）',
+    itemSlug: 'large-furniture',
+    group: '大型家具・寝具',
+    muniMin: 1000,
+    muniMax: 2500,
+    dropoffMin: 0,
+    dropoffMax: 600,
+    vendorMin: 3500,
+    vendorMax: 6500,
+    note: 'スプリング入りは有料・解体条件ありの自治体あり',
+    collectible: true,
+    sellable: false,
+  },
+  {
+    id: 'mattress',
+    name: 'スプリングマットレス',
+    itemSlug: 'spring-mattress',
+    group: '大型家具・寝具',
+    muniMin: 1200,
+    muniMax: 3000,
+    dropoffMin: 0,
+    dropoffMax: 1000,
+    vendorMin: 4000,
+    vendorMax: 8000,
+    note: '一部自治体では収集不可（処理困難物）',
+    collectible: true,
+    sellable: false,
+  },
+  {
+    id: 'futon',
+    name: '布団・毛布・カーペット（1組）',
+    itemSlug: 'futon-carpet',
+    group: '大型家具・寝具',
+    muniMin: 400,
+    muniMax: 800,
+    dropoffMin: 0,
+    dropoffMax: 300,
+    vendorMin: 1000,
+    vendorMax: 2000,
+    note: '指定袋に入れば可燃ごみの自治体もあり',
+    collectible: true,
+    sellable: false,
+  },
+  {
+    id: 'appliances4',
+    name: 'テレビ・冷蔵庫・洗濯機・エアコン',
+    itemSlug: 'home-appliances-4',
+    group: '家電・パソコン',
+    muniMin: 3500,
+    muniMax: 7500,
+    dropoffMin: 1000,
+    dropoffMax: 4800,
+    vendorMin: 4500,
+    vendorMax: 8500,
+    note: '自治体収集不可（家電リサイクル料金＋運搬費）',
+    collectible: false,
+    sellable: true,
+  },
+  {
+    id: 'small-app',
+    name: '電子レンジ・掃除機・炊飯器等',
+    itemSlug: 'small-appliances',
+    group: '家電・パソコン',
+    muniMin: 0,
+    muniMax: 500,
+    dropoffMin: 0,
+    dropoffMax: 200,
+    vendorMin: 1000,
+    vendorMax: 2000,
+    note: '小型家電回収ボックスなら無料の場合あり',
+    collectible: true,
+    sellable: true,
+  },
+  {
+    id: 'pc',
+    name: 'パソコン・モニター',
+    itemSlug: 'pc-small-appliances',
+    group: '家電・パソコン',
+    muniMin: 0,
+    muniMax: 0,
+    dropoffMin: 0,
+    dropoffMax: 0,
+    vendorMin: 1000,
+    vendorMax: 3000,
+    note: '自治体連携の宅配回収・メーカー回収なら無料枠あり',
+    collectible: false,
+    sellable: true,
+  },
+  {
+    id: 'suitcase',
+    name: 'スーツケース・キャリー',
+    itemSlug: 'suitcase',
+    group: '収納・日用品・乗り物',
+    muniMin: 400,
+    muniMax: 800,
+    dropoffMin: 0,
+    dropoffMax: 200,
+    vendorMin: 1000,
+    vendorMax: 2000,
+    note: 'スマート電池内蔵型は電池の取り外し必須',
+    collectible: true,
+    sellable: true,
+  },
+  {
+    id: 'storage-case',
+    name: '衣装ケース・大型日用品',
+    itemSlug: 'daily-goods',
+    group: '収納・日用品・乗り物',
+    muniMin: 400,
+    muniMax: 800,
+    dropoffMin: 0,
+    dropoffMax: 200,
+    vendorMin: 800,
+    vendorMax: 1800,
+    note: '30cm・50cm基準または指定袋に入るかで変動',
+    collectible: true,
+    sellable: false,
+  },
+  {
+    id: 'bicycle',
+    name: '自転車',
+    itemSlug: 'bicycle',
+    group: '収納・日用品・乗り物',
+    muniMin: 500,
+    muniMax: 1200,
+    dropoffMin: 0,
+    dropoffMax: 300,
+    vendorMin: 2000,
+    vendorMax: 4000,
+    note: '防犯登録抹消・電動電池の分離が必要',
+    collectible: true,
+    sellable: true,
+  },
+  {
+    id: 'stroller',
+    name: 'チャイルドシート・ベビーカー',
+    itemSlug: 'childseat-stroller',
+    group: '収納・日用品・乗り物',
+    muniMin: 400,
+    muniMax: 800,
+    dropoffMin: 0,
+    dropoffMax: 200,
+    vendorMin: 1500,
+    vendorMax: 3000,
+    note: '状態が良ければリユース・買取対象になりやすい',
+    collectible: true,
+    sellable: true,
+  },
+  {
+    id: 'stove',
+    name: '石油ストーブ・ガスコンロ',
+    itemSlug: 'stove-heater-konro',
+    group: '収納・日用品・乗り物',
+    muniMin: 400,
+    muniMax: 800,
+    dropoffMin: 0,
+    dropoffMax: 200,
+    vendorMin: 1200,
+    vendorMax: 2500,
+    note: '灯油と乾電池の完全抜き取りが必須',
+    collectible: true,
+    sellable: false,
+  },
+  {
+    id: 'soil',
+    name: '園芸用の土（プランター数個分）',
+    itemSlug: 'gardening-soil',
+    group: '処理困難物（自治体原則不可）',
+    muniMin: 0,
+    muniMax: 3000,
+    dropoffMin: 0,
+    dropoffMax: 2000,
+    vendorMin: 2000,
+    vendorMax: 5000,
+    note: 'ほぼ全自治体で収集不可（店舗買替引取なら無料例あり）',
+    collectible: false,
+    sellable: false,
+  },
+  {
+    id: 'tires',
+    name: 'タイヤ（4本セット）',
+    itemSlug: 'tires',
+    group: '処理困難物（自治体原則不可）',
+    muniMin: 1200,
+    muniMax: 3000,
+    dropoffMin: 1200,
+    dropoffMax: 3000,
+    vendorMin: 3000,
+    vendorMax: 6000,
+    note: '原則自治体不可（カー用品店・GSで1本300〜750円目安）',
+    collectible: false,
+    sellable: true,
+  },
+  {
+    id: 'safe',
+    name: '耐火金庫（家庭用）',
+    itemSlug: 'fireproof-safe',
+    group: '処理困難物（自治体原則不可）',
+    muniMin: 8000,
+    muniMax: 20000,
+    dropoffMin: 8000,
+    dropoffMax: 20000,
+    vendorMin: 8000,
+    vendorMax: 20000,
+    note: '自治体不可（重量物のため専門業者見積りが必要）',
+    collectible: false,
+    sellable: false,
+  },
+  {
+    id: 'extinguisher',
+    name: '消火器（1本）',
+    itemSlug: 'fire-extinguisher',
+    group: '処理困難物（自治体原則不可）',
+    muniMin: 2500,
+    muniMax: 4500,
+    dropoffMin: 2000,
+    dropoffMax: 3500,
+    vendorMin: 3000,
+    vendorMax: 6000,
+    note: '自治体不可（特定窓口・ゆうパック回収ルート）',
+    collectible: false,
+    sellable: false,
+  },
+];
+
+const groups = [...new Set(simItems.map((i) => i.group))];
+
+const siteOrigin = Astro.site?.toString().replace(/\/$/, '') ?? 'https://hikitori-navi.com';
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'WebApplication',
+  name: '断捨離・引越し 処分費シミュレーター',
+  url: `${siteOrigin}/simulator/`,
+  applicationCategory: 'UtilityApplication',
+  operatingSystem: 'All',
+};
+---
+
+<BaseLayout
+  title="断捨離・引越し 処分費シミュレーター｜粗大ごみ vs 一括回収の費用目安"
+  description="処分したい家具・家電・日用品の個数を選ぶだけで、自治体粗大ごみ・自己搬入・不用品一括回収の概算費用をリアルタイム比較できる無料シミュレーターです。"
+  canonicalPath="/simulator/"
+  jsonLd={jsonLd}
+>
+  <nav class="breadcrumbs" aria-label="パンくずリスト">
+    <a href="/">トップ</a>
+    <span>›</span>
+    <span>処分費シミュレーター</span>
+  </nav>
+
+  <section class="hero" style="padding: 24px 22px;">
+    <span class="badge badge-neutral" style="margin-bottom: 10px;">無料ツール・概算比較</span>
+    <h1 style="font-size: 24px; margin-bottom: 8px;">断捨離・引越し 処分費シミュレーター</h1>
+    <p style="margin-bottom: 12px;">
+      捨てたい品目と数量を選ぶと、<strong>「自治体粗大ごみ＋専門窓口」「清掃施設への自己搬入」「不用品一括回収」</strong>の3ルートの概算費用をその場で比較できます。
+    </p>
+    <div id="sim-city-banner" style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; font-size:13px; color:#0f766e; background:#f0fdfa; border:1px solid #99f6e4; border-radius:10px; padding:8px 12px;">
+      <span>選択中の自治体：<strong id="sim-city-label">東京都 世田谷区（既定）</strong></span>
+      <a id="sim-city-link" href="/setagaya/" style="font-weight:700;">この自治体の公式ルール一覧 →</a>
+      <a href="/" style="color:#475569; text-decoration:underline; margin-left:auto;">自治体を変更する</a>
+    </div>
+  </section>
+
+  <section class="card">
+    <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px; margin-bottom:14px;">
+      <h2 style="margin:0;">1. 処分したい品目と数量を選択</h2>
+      <button type="button" id="sim-reset-btn" style="padding:6px 12px; border:1px solid var(--border); background:#fff; border-radius:8px; font-size:12.5px; font-weight:700; cursor:pointer;">数量をすべてリセット</button>
+    </div>
+
+    {groups.map((groupName) => (
+      <div style="margin-bottom: 20px;">
+        <h3 style="font-size: 15px; color: #115e59; margin: 0 0 10px; border-bottom: 1px solid var(--border); padding-bottom: 4px;">
+          {groupName}
+        </h3>
+        <div class="grid-2" style="gap: 10px;">
+          {simItems
+            .filter((item) => item.group === groupName)
+            .map((item) => (
+              <div
+                class="sim-item-row"
+                data-sim-id={item.id}
+                style="display:flex; justify-content:space-between; align-items:center; gap:10px; border:1px solid var(--border); border-radius:10px; padding:10px 12px; background:#fff;"
+              >
+                <div style="min-width:0;">
+                  <div style="font-weight:700; font-size:14px;">{item.name}</div>
+                  <div style="font-size:11.5px; color:var(--text-muted); margin-top:2px;">
+                    {item.note}
+                  </div>
+                  <a
+                    class="sim-item-detail-link"
+                    data-item-slug={item.itemSlug}
+                    href={`/setagaya/${item.itemSlug}/`}
+                    style="font-size:11.5px; font-weight:700; display:inline-block; margin-top:3px;"
+                  >
+                    自治体ルール詳細 →
+                  </a>
+                </div>
+                <div style="display:flex; align-items:center; gap:6px; flex-shrink:0;">
+                  <button
+                    type="button"
+                    class="sim-qty-minus"
+                    data-sim-id={item.id}
+                    aria-label={`${item.name}を1つ減らす`}
+                    style="width:30px; height:30px; border-radius:8px; border:1px solid var(--border); background:#f8fafc; font-weight:700; font-size:16px; cursor:pointer;"
+                  >
+                    −
+                  </button>
+                  <span
+                    class="sim-qty-val"
+                    data-sim-qty={item.id}
+                    style="min-width:22px; text-align:center; font-weight:700; font-size:15px;"
+                  >
+                    0
+                  </span>
+                  <button
+                    type="button"
+                    class="sim-qty-plus"
+                    data-sim-id={item.id}
+                    aria-label={`${item.name}を1つ増やす`}
+                    style="width:30px; height:30px; border-radius:8px; border:1px solid #0f766e; background:#f0fdfa; color:#0f766e; font-weight:700; font-size:16px; cursor:pointer;"
+                  >
+                    ＋
+                  </button>
+                </div>
+              </div>
+            ))}
+        </div>
+      </div>
+    ))}
+
+    <div style="display:flex; flex-wrap:wrap; gap:14px; background:#f8fafc; border:1px solid var(--border); border-radius:10px; padding:12px 14px; margin-top:8px;">
+      <label style="display:flex; align-items:center; gap:8px; font-size:13.5px; font-weight:700; cursor:pointer;">
+        <input type="checkbox" id="sim-opt-stairs" />
+        階段搬出あり（エレベーターなし2階以上）
+      </label>
+      <label style="display:flex; align-items:center; gap:8px; font-size:13.5px; font-weight:700; cursor:pointer;">
+        <input type="checkbox" id="sim-opt-sellable" />
+        まだ使える・比較的新しい品が多い（買取併用を検討）
+      </label>
+    </div>
+  </section>
+
+  <section class="card" id="sim-result-section">
+    <h2>2. 処分ルート別の概算費用シミュレーション</h2>
+    <p id="sim-empty-msg" style="color:var(--text-muted); margin-bottom:12px;">
+      上のリストから処分したい品目の「＋」を押すと、ここに概算費用の比較結果が表示されます。
+    </p>
+
+    <div id="sim-result-body" style="display:none;">
+      <p id="sim-summary-advice" style="background:#fffbeb; border:1px solid #fde68a; border-radius:10px; padding:12px 14px; font-size:14px; font-weight:700; color:#92400e; margin-bottom:16px;"></p>
+
+      <div class="grid-3" style="gap: 12px;">
+        <div style="border:2px solid #0f766e; border-radius:12px; padding:14px; background:#f0fdfa;">
+          <span class="badge badge-success" style="margin-bottom:6px;">最安目安</span>
+          <h3 style="margin:0 0 6px; font-size:16px;">A. 自治体＋専門窓口</h3>
+          <div id="sim-cost-muni" style="font-size:22px; font-weight:700; color:#115e59; margin-bottom:6px;"></div>
+          <p id="sim-note-muni" style="font-size:12.5px; color:#334155; margin:0;"></p>
+        </div>
+
+        <div style="border:1px solid var(--border); border-radius:12px; padding:14px; background:#fff;">
+          <span class="badge badge-neutral" style="margin-bottom:6px;">車がある方向け</span>
+          <h3 style="margin:0 0 6px; font-size:16px;">B. 清掃施設へ自己搬入</h3>
+          <div id="sim-cost-dropoff" style="font-size:22px; font-weight:700; color:#0f172a; margin-bottom:6px;"></div>
+          <p id="sim-note-dropoff" style="font-size:12.5px; color:#475569; margin:0;"></p>
+        </div>
+
+        <div style="border:1px solid var(--border); border-radius:12px; padding:14px; background:#fff;">
+          <span class="badge badge-warning" style="margin-bottom:6px;">搬出おまかせ</span>
+          <h3 style="margin:0 0 6px; font-size:16px;">C. 不用品回収・一括見積もり</h3>
+          <div id="sim-cost-vendor" style="font-size:22px; font-weight:700; color:#b45309; margin-bottom:6px;"></div>
+          <p id="sim-note-vendor" style="font-size:12.5px; color:#475569; margin:0;"></p>
+        </div>
+      </div>
+
+      <p class="meta-note" style="margin-top:12px; margin-bottom:0;">
+        ※表示金額は1都7県（343自治体）の一般的な手数料・相場をもとにした<strong>概算目安</strong>です。正確な手数料・収集可否・持ち込み予約要否は各自治体の公式ページおよび詳細ガイドをご確認ください。
+      </p>
+    </div>
+  </section>
+
+  <AdSenseSlot />
+
+  <section class="cta-card">
+    <div class="pr-note">PR・広告枠（外部サービスの案内を含みます）</div>
+    <h2 style="border-left-color: var(--accent); margin-bottom: 8px;">大型家具の搬出やまとめて処分・買取を比較したい場合</h2>
+    <p style="margin: 0 0 12px;">
+      一般廃棄物収集運搬業の許可有無と、事前の無料見積もりで追加料金（階段搬出・出張費など）が発生しないかを確認するのが安心です。まだ使える本・家電・ホビーがある場合は宅配買取の併用で実質費用を抑えられます。
+    </p>
+    <div style="display:flex; flex-wrap:wrap; gap:10px;">
+      {affiliateLinks.poimitsu_ikkatu?.url && (
+        <a
+          href={affiliateLinks.poimitsu_ikkatu.url}
+          class="cta-button"
+          data-cta-slot="simulator_poimitsu"
+          target="_blank"
+          rel="nofollow sponsored noopener noreferrer"
+        >
+          {affiliateLinks.poimitsu_ikkatu.buttonLabel} ↗
+        </a>
+      )}
+      {affiliateLinks.fuyohin?.url && (
+        <a
+          href={affiliateLinks.fuyohin.url}
+          class="cta-button"
+          data-cta-slot="simulator_fuyohin"
+          target="_blank"
+          rel="nofollow sponsored noopener noreferrer"
+        >
+          {affiliateLinks.fuyohin.buttonLabel} ↗
+        </a>
+      )}
+      {affiliateLinks.bookoff_kaitori?.url && (
+        <a
+          href={affiliateLinks.bookoff_kaitori.url}
+          class="cta-button"
+          data-cta-slot="simulator_bookoff"
+          target="_blank"
+          rel="nofollow sponsored noopener noreferrer"
+        >
+          {affiliateLinks.bookoff_kaitori.buttonLabel} ↗
+        </a>
+      )}
+    </div>
+  </section>
+
+  <script define:vars={{ simItems, clientMunicipalities }}>
+    const STORAGE_KEY = 'hikitori_navi_location_v1';
+    const qtyMap = new Map(simItems.map((i) => [i.id, 0]));
+
+    function applySavedCity() {
+      let citySlug = 'setagaya';
+      let cityLabel = '東京都 世田谷区（既定）';
+      try {
+        const raw = window.localStorage.getItem(STORAGE_KEY);
+        if (raw) {
+          const parsed = JSON.parse(raw);
+          const found = clientMunicipalities.find((m) => m.slug === parsed.citySlug);
+          if (found) {
+            citySlug = found.slug;
+            cityLabel = `${found.prefecture} ${found.name}`;
+          }
+        }
+      } catch {}
+      const labelEl = document.getElementById('sim-city-label');
+      const linkEl = document.getElementById('sim-city-link');
+      if (labelEl) labelEl.textContent = cityLabel;
+      if (linkEl) linkEl.setAttribute('href', `/${citySlug}/`);
+      document.querySelectorAll('.sim-item-detail-link').forEach((a) => {
+        const itemSlug = a.getAttribute('data-item-slug');
+        if (itemSlug) a.setAttribute('href', `/${citySlug}/${itemSlug}/`);
+      });
+    }
+
+    function yen(n) {
+      return n.toLocaleString('ja-JP') + '円';
+    }
+
+    function renderResult() {
+      const emptyMsg = document.getElementById('sim-empty-msg');
+      const body = document.getElementById('sim-result-body');
+      const adviceEl = document.getElementById('sim-summary-advice');
+      const muniEl = document.getElementById('sim-cost-muni');
+      const muniNoteEl = document.getElementById('sim-note-muni');
+      const dropoffEl = document.getElementById('sim-cost-dropoff');
+      const dropoffNoteEl = document.getElementById('sim-note-dropoff');
+      const vendorEl = document.getElementById('sim-cost-vendor');
+      const vendorNoteEl = document.getElementById('sim-note-vendor');
+
+      let totalCount = 0;
+      let nonCollectibleCount = 0;
+      let sellableCount = 0;
+      let muniMin = 0, muniMax = 0;
+      let dropoffMin = 0, dropoffMax = 0;
+      let vendorItemsMin = 0, vendorItemsMax = 0;
+
+      simItems.forEach((item) => {
+        const q = qtyMap.get(item.id) || 0;
+        if (q <= 0) return;
+        totalCount += q;
+        if (!item.collectible) nonCollectibleCount += q;
+        if (item.sellable) sellableCount += q;
+        muniMin += item.muniMin * q;
+        muniMax += item.muniMax * q;
+        dropoffMin += item.dropoffMin * q;
+        dropoffMax += item.dropoffMax * q;
+        vendorItemsMin += item.vendorMin * q;
+        vendorItemsMax += item.vendorMax * q;
+      });
+
+      if (totalCount === 0) {
+        if (emptyMsg) emptyMsg.style.display = 'block';
+        if (body) body.style.display = 'none';
+        return;
+      }
+
+      if (emptyMsg) emptyMsg.style.display = 'none';
+      if (body) body.style.display = 'block';
+
+      const hasStairs = Boolean(document.getElementById('sim-opt-stairs')?.checked);
+      const preferSell = Boolean(document.getElementById('sim-opt-sellable')?.checked);
+
+      // Vendor base dispatch fee + bundled discount when many items
+      const baseDispatchMin = totalCount >= 4 ? 5000 : 3500;
+      const baseDispatchMax = totalCount >= 4 ? 9000 : 6000;
+      const stairsMin = hasStairs ? 2000 : 0;
+      const stairsMax = hasStairs ? 5000 : 0;
+      const vendorMin = baseDispatchMin + Math.round(vendorItemsMin * 0.85) + stairsMin;
+      const vendorMax = baseDispatchMax + Math.round(vendorItemsMax * 0.9) + stairsMax;
+
+      if (muniEl) muniEl.textContent = `${yen(muniMin)} 〜 ${yen(muniMax)}`;
+      if (dropoffEl) dropoffEl.textContent = `${yen(dropoffMin)} 〜 ${yen(dropoffMax)}`;
+      if (vendorEl) vendorEl.textContent = `${yen(vendorMin)} 〜 ${yen(vendorMax)}`;
+
+      if (muniNoteEl) {
+        muniNoteEl.textContent = nonCollectibleCount > 0
+          ? `うち${nonCollectibleCount}点は自治体収集不可（家電4品目・処理困難物）のため専門窓口・販売店ルート分の概算を含みます。`
+          : `すべて自治体の粗大ごみ・小型家電ルート中心で手配できる目安です（指定場所までの自力搬出が必要）。`;
+      }
+      if (dropoffNoteEl) {
+        dropoffNoteEl.textContent = '自治体の清掃工場・資源回収センターへ車等で持ち込んだ場合の目安（無料〜重量課金）。自治体不可品目は別窓口分の概算を含みます。';
+      }
+      if (vendorNoteEl) {
+        vendorNoteEl.textContent = hasStairs
+          ? '基本出張費＋品目別料金＋階段搬出費の目安。点数が多い場合は軽トラ積み放題パックのほうが安くなるケースがあります。'
+          : '基本出張費＋品目別料金の目安。部屋からの運び出しや自治体不可品目もまとめて1回で片付きます。';
+      }
+
+      if (adviceEl) {
+        const parts = [`合計 ${totalCount} 点を選択中：`];
+        if (preferSell && sellableCount > 0) {
+          parts.push(`買取対象になりやすい品目が ${sellableCount} 点あるため、先に宅配買取・査定に出すと処分費を抑えられます。`);
+        }
+        if (totalCount <= 3 && nonCollectibleCount === 0 && !hasStairs) {
+          parts.push('点数が少なく自治体収集で出せるため、「A. 自治体＋専門窓口」または「B. 自己搬入」が圧倒的に割安です。');
+        } else if (hasStairs || totalCount >= 5 || nonCollectibleCount >= 2) {
+          parts.push('大型品・階段搬出・自治体不可品目が含まれるため、自力運搬が難しい場合は「C. 不用品回収の一括見積もり」で事前査定を比較するのが現実的です。');
+        } else {
+          parts.push('費用最安なら「A / B」、手間や日時指定を優先するなら「C」の相見積もりで比較してみてください。');
+        }
+        adviceEl.textContent = parts.join(' ');
+      }
+    }
+
+    document.querySelectorAll('.sim-qty-plus').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const id = btn.getAttribute('data-sim-id');
+        if (!id) return;
+        const cur = qtyMap.get(id) || 0;
+        if (cur < 10) qtyMap.set(id, cur + 1);
+        const valEl = document.querySelector(`[data-sim-qty="${id}"]`);
+        if (valEl) valEl.textContent = String(qtyMap.get(id));
+        renderResult();
+      });
+    });
+
+    document.querySelectorAll('.sim-qty-minus').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const id = btn.getAttribute('data-sim-id');
+        if (!id) return;
+        const cur = qtyMap.get(id) || 0;
+        if (cur > 0) qtyMap.set(id, cur - 1);
+        const valEl = document.querySelector(`[data-sim-qty="${id}"]`);
+        if (valEl) valEl.textContent = String(qtyMap.get(id));
+        renderResult();
+      });
+    });
+
+    document.getElementById('sim-opt-stairs')?.addEventListener('change', renderResult);
+    document.getElementById('sim-opt-sellable')?.addEventListener('change', renderResult);
+    document.getElementById('sim-reset-btn')?.addEventListener('click', () => {
+      simItems.forEach((i) => {
+        qtyMap.set(i.id, 0);
+        const valEl = document.querySelector(`[data-sim-qty="${i.id}"]`);
+        if (valEl) valEl.textContent = '0';
+      });
+      renderResult();
+    });
+
+    applySavedCity();
+    renderResult();
+  </script>
+</BaseLayout>
