@@ -57,8 +57,8 @@
     "checkedAt": "2026-12-28"
   },
   "nakano": {
-    "hash": "093d2959ca128be30a995a175aee57b2a845bd45d3e3a76ad5e7349f49408690",
-    "checkedAt": "2027-01-01",
+    "hash": "0d605ac4f3c500a6b47da6d2406fea3e86d41afee2d86b8d0b7f7847c93dab7b",
+    "checkedAt": "2027-01-02",
     "failCount": 0
   },
   "chiyoda": {
@@ -232,8 +232,8 @@
   "minano": {
     "hash": "ab1560fe2de14719e441e63192968fcf221553363345611b3887c374e6a9b73e",
     "checkedAt": "2026-12-29",
-    "failCount": 1,
-    "lastFailAt": "2027-01-01"
+    "failCount": 2,
+    "lastFailAt": "2027-01-02"
   },
   "ogano": {
     "hash": "5eed7207a2c70bf6cefc5994bb9b046adfe5bf4e76fe59714c44c60fe740f056",
@@ -437,96 +437,96 @@
     "checkedAt": "2026-12-30"
   },
   "fujisawa": {
-    "failCount": 2,
-    "lastFailAt": "2027-01-01"
+    "failCount": 3,
+    "lastFailAt": "2027-01-02"
   },
   "sagamihara": {
-    "failCount": 2,
-    "lastFailAt": "2027-01-01"
+    "failCount": 3,
+    "lastFailAt": "2027-01-02"
   },
   "atsugi": {
-    "failCount": 2,
-    "lastFailAt": "2027-01-01"
+    "failCount": 3,
+    "lastFailAt": "2027-01-02"
   },
   "ebina": {
-    "failCount": 2,
-    "lastFailAt": "2027-01-01"
+    "failCount": 3,
+    "lastFailAt": "2027-01-02"
   },
   "kamakura": {
-    "failCount": 2,
-    "lastFailAt": "2027-01-01"
+    "failCount": 3,
+    "lastFailAt": "2027-01-02"
   },
   "yamato": {
-    "failCount": 2,
-    "lastFailAt": "2027-01-01"
+    "failCount": 3,
+    "lastFailAt": "2027-01-02"
   },
   "odawara": {
-    "failCount": 2,
-    "lastFailAt": "2027-01-01"
+    "failCount": 3,
+    "lastFailAt": "2027-01-02"
   },
   "hadano": {
-    "failCount": 2,
-    "lastFailAt": "2027-01-01"
+    "failCount": 3,
+    "lastFailAt": "2027-01-02"
   },
   "isehara": {
-    "failCount": 2,
-    "lastFailAt": "2027-01-01"
+    "failCount": 3,
+    "lastFailAt": "2027-01-02"
   },
   "ayase": {
-    "failCount": 2,
-    "lastFailAt": "2027-01-01"
+    "failCount": 3,
+    "lastFailAt": "2027-01-02"
   },
   "zushi": {
-    "failCount": 2,
-    "lastFailAt": "2027-01-01"
+    "failCount": 3,
+    "lastFailAt": "2027-01-02"
   },
   "miura": {
-    "failCount": 2,
-    "lastFailAt": "2027-01-01"
+    "failCount": 3,
+    "lastFailAt": "2027-01-02"
   },
   "oiso": {
-    "failCount": 2,
-    "lastFailAt": "2027-01-01"
+    "failCount": 3,
+    "lastFailAt": "2027-01-02"
   },
   "ninomiya": {
-    "failCount": 2,
-    "lastFailAt": "2027-01-01"
+    "failCount": 3,
+    "lastFailAt": "2027-01-02"
   },
   "samukawa": {
-    "failCount": 2,
-    "lastFailAt": "2027-01-01"
+    "failCount": 3,
+    "lastFailAt": "2027-01-02"
   },
   "manazuru": {
-    "failCount": 2,
-    "lastFailAt": "2027-01-01"
+    "failCount": 3,
+    "lastFailAt": "2027-01-02"
   },
   "hayama": {
-    "failCount": 2,
-    "lastFailAt": "2027-01-01"
+    "failCount": 3,
+    "lastFailAt": "2027-01-02"
   },
   "aikawa": {
-    "failCount": 2,
-    "lastFailAt": "2027-01-01"
+    "failCount": 3,
+    "lastFailAt": "2027-01-02"
   },
   "matsuda": {
-    "failCount": 2,
-    "lastFailAt": "2027-01-01"
+    "failCount": 3,
+    "lastFailAt": "2027-01-02"
   },
   "oi": {
-    "failCount": 2,
-    "lastFailAt": "2027-01-01"
+    "failCount": 3,
+    "lastFailAt": "2027-01-02"
   },
   "nakai": {
-    "failCount": 2,
-    "lastFailAt": "2027-01-01"
+    "failCount": 3,
+    "lastFailAt": "2027-01-02"
   },
   "kiyokawa": {
-    "failCount": 2,
-    "lastFailAt": "2027-01-01"
+    "failCount": 3,
+    "lastFailAt": "2027-01-02"
   },
   "shinagawa": {
-    "failCount": 2,
-    "lastFailAt": "2027-01-01"
+    "failCount": 3,
+    "lastFailAt": "2027-01-02"
   },
   "setagaya": {
     "hash": "ad7b01ba32b1d8b0c037c8a36d538ef4c1a7e46464e91306e4997a36de151cc0",
@@ -534,751 +534,751 @@
     "failCount": 0
   },
   "shibuya": {
-    "failCount": 2,
-    "lastFailAt": "2027-01-01"
+    "failCount": 3,
+    "lastFailAt": "2027-01-02"
   },
   "minato": {
-    "failCount": 2,
-    "lastFailAt": "2027-01-01"
+    "failCount": 3,
+    "lastFailAt": "2027-01-02"
   },
   "kaisei": {
-    "failCount": 2,
-    "lastFailAt": "2027-01-01"
+    "failCount": 3,
+    "lastFailAt": "2027-01-02"
   },
   "chuo": {
-    "failCount": 2,
-    "lastFailAt": "2027-01-01"
+    "failCount": 3,
+    "lastFailAt": "2027-01-02"
   },
   "bunkyo": {
-    "failCount": 2,
-    "lastFailAt": "2027-01-01"
+    "failCount": 3,
+    "lastFailAt": "2027-01-02"
   },
   "kita": {
-    "failCount": 2,
-    "lastFailAt": "2027-01-01"
+    "failCount": 3,
+    "lastFailAt": "2027-01-02"
   },
   "itabashi": {
-    "failCount": 2,
-    "lastFailAt": "2027-01-01"
+    "failCount": 3,
+    "lastFailAt": "2027-01-02"
   },
   "arakawa": {
-    "failCount": 2,
-    "lastFailAt": "2027-01-01"
+    "failCount": 3,
+    "lastFailAt": "2027-01-02"
   },
   "sumida": {
-    "failCount": 2,
-    "lastFailAt": "2027-01-01"
+    "failCount": 3,
+    "lastFailAt": "2027-01-02"
   },
   "adachi": {
-    "failCount": 2,
-    "lastFailAt": "2027-01-01"
+    "failCount": 3,
+    "lastFailAt": "2027-01-02"
   },
   "ome": {
-    "failCount": 2,
-    "lastFailAt": "2027-01-01"
+    "failCount": 3,
+    "lastFailAt": "2027-01-02"
   },
   "edogawa": {
-    "failCount": 2,
-    "lastFailAt": "2027-01-01"
+    "failCount": 3,
+    "lastFailAt": "2027-01-02"
   },
   "akishima": {
-    "failCount": 2,
-    "lastFailAt": "2027-01-01"
+    "failCount": 3,
+    "lastFailAt": "2027-01-02"
   },
   "musashino": {
-    "failCount": 2,
-    "lastFailAt": "2027-01-01"
+    "failCount": 3,
+    "lastFailAt": "2027-01-02"
   },
   "chofu": {
-    "failCount": 2,
-    "lastFailAt": "2027-01-01"
+    "failCount": 3,
+    "lastFailAt": "2027-01-02"
   },
   "higashimurayama": {
-    "failCount": 2,
-    "lastFailAt": "2027-01-01"
+    "failCount": 3,
+    "lastFailAt": "2027-01-02"
   },
   "kodaira": {
-    "failCount": 2,
-    "lastFailAt": "2027-01-01"
+    "failCount": 3,
+    "lastFailAt": "2027-01-02"
   },
   "koganei": {
-    "failCount": 2,
-    "lastFailAt": "2027-01-01"
+    "failCount": 3,
+    "lastFailAt": "2027-01-02"
   },
   "fussa": {
-    "failCount": 2,
-    "lastFailAt": "2027-01-01"
+    "failCount": 3,
+    "lastFailAt": "2027-01-02"
   },
   "komae": {
-    "failCount": 2,
-    "lastFailAt": "2027-01-01"
+    "failCount": 3,
+    "lastFailAt": "2027-01-02"
   },
   "higashikurume": {
-    "failCount": 2,
-    "lastFailAt": "2027-01-01"
+    "failCount": 3,
+    "lastFailAt": "2027-01-02"
   },
   "inagi": {
-    "failCount": 2,
-    "lastFailAt": "2027-01-01"
+    "failCount": 3,
+    "lastFailAt": "2027-01-02"
   },
   "higashiyamato": {
-    "failCount": 2,
-    "lastFailAt": "2027-01-01"
+    "failCount": 3,
+    "lastFailAt": "2027-01-02"
   },
   "akiruno": {
-    "failCount": 2,
-    "lastFailAt": "2027-01-01"
+    "failCount": 3,
+    "lastFailAt": "2027-01-02"
   },
   "hinode": {
-    "failCount": 2,
-    "lastFailAt": "2027-01-01"
+    "failCount": 3,
+    "lastFailAt": "2027-01-02"
   },
   "hinohara": {
-    "failCount": 2,
-    "lastFailAt": "2027-01-01"
+    "failCount": 3,
+    "lastFailAt": "2027-01-02"
   },
   "nishitokyo": {
-    "failCount": 2,
-    "lastFailAt": "2027-01-01"
+    "failCount": 3,
+    "lastFailAt": "2027-01-02"
   },
   "mizuho": {
-    "failCount": 2,
-    "lastFailAt": "2027-01-01"
+    "failCount": 3,
+    "lastFailAt": "2027-01-02"
   },
   "oshima": {
-    "failCount": 2,
-    "lastFailAt": "2027-01-01"
+    "failCount": 3,
+    "lastFailAt": "2027-01-02"
   },
   "miyake": {
-    "failCount": 2,
-    "lastFailAt": "2027-01-01"
+    "failCount": 3,
+    "lastFailAt": "2027-01-02"
   },
   "mikurajima": {
-    "failCount": 2,
-    "lastFailAt": "2027-01-01"
+    "failCount": 3,
+    "lastFailAt": "2027-01-02"
   },
   "toshima-mura": {
-    "failCount": 2,
-    "lastFailAt": "2027-01-01"
+    "failCount": 3,
+    "lastFailAt": "2027-01-02"
   },
   "hachijo": {
-    "failCount": 2,
-    "lastFailAt": "2027-01-01"
+    "failCount": 3,
+    "lastFailAt": "2027-01-02"
   },
   "aogashima": {
-    "failCount": 2,
-    "lastFailAt": "2027-01-01"
+    "failCount": 3,
+    "lastFailAt": "2027-01-02"
   },
   "okutama": {
-    "failCount": 2,
-    "lastFailAt": "2027-01-01"
+    "failCount": 3,
+    "lastFailAt": "2027-01-02"
   },
   "kawaguchi": {
-    "failCount": 2,
-    "lastFailAt": "2027-01-01"
+    "failCount": 3,
+    "lastFailAt": "2027-01-02"
   },
   "ageo": {
-    "failCount": 2,
-    "lastFailAt": "2027-01-01"
+    "failCount": 3,
+    "lastFailAt": "2027-01-02"
   },
   "ogasawara": {
-    "failCount": 2,
-    "lastFailAt": "2027-01-01"
+    "failCount": 3,
+    "lastFailAt": "2027-01-02"
   },
   "toda": {
-    "failCount": 2,
-    "lastFailAt": "2027-01-01"
+    "failCount": 3,
+    "lastFailAt": "2027-01-02"
   },
   "kuki": {
-    "failCount": 2,
-    "lastFailAt": "2027-01-01"
+    "failCount": 3,
+    "lastFailAt": "2027-01-02"
   },
   "niiza": {
-    "failCount": 2,
-    "lastFailAt": "2027-01-01"
+    "failCount": 3,
+    "lastFailAt": "2027-01-02"
   },
   "iruma": {
-    "failCount": 2,
-    "lastFailAt": "2027-01-01"
+    "failCount": 3,
+    "lastFailAt": "2027-01-02"
   },
   "kounosu": {
-    "failCount": 2,
-    "lastFailAt": "2027-01-01"
+    "failCount": 3,
+    "lastFailAt": "2027-01-02"
   },
   "okegawa": {
-    "failCount": 2,
-    "lastFailAt": "2027-01-01"
+    "failCount": 3,
+    "lastFailAt": "2027-01-02"
   },
   "fujimi": {
-    "failCount": 2,
-    "lastFailAt": "2027-01-01"
+    "failCount": 3,
+    "lastFailAt": "2027-01-02"
   },
   "misato": {
-    "failCount": 2,
-    "lastFailAt": "2027-01-01"
+    "failCount": 3,
+    "lastFailAt": "2027-01-02"
   },
   "fukaya": {
-    "failCount": 2,
-    "lastFailAt": "2027-01-01"
+    "failCount": 3,
+    "lastFailAt": "2027-01-02"
   },
   "kitamoto": {
-    "failCount": 2,
-    "lastFailAt": "2027-01-01"
+    "failCount": 3,
+    "lastFailAt": "2027-01-02"
   },
   "higashimatsuyama": {
-    "failCount": 2,
-    "lastFailAt": "2027-01-01"
+    "failCount": 3,
+    "lastFailAt": "2027-01-02"
   },
   "hanyu": {
-    "failCount": 2,
-    "lastFailAt": "2027-01-01"
+    "failCount": 3,
+    "lastFailAt": "2027-01-02"
   },
   "kazo": {
-    "failCount": 2,
-    "lastFailAt": "2027-01-01"
+    "failCount": 3,
+    "lastFailAt": "2027-01-02"
   },
   "shiraoka": {
-    "failCount": 2,
-    "lastFailAt": "2027-01-01"
+    "failCount": 3,
+    "lastFailAt": "2027-01-02"
   },
   "satte": {
-    "failCount": 2,
-    "lastFailAt": "2027-01-01"
+    "failCount": 3,
+    "lastFailAt": "2027-01-02"
   },
   "hanno": {
-    "failCount": 2,
-    "lastFailAt": "2027-01-01"
+    "failCount": 3,
+    "lastFailAt": "2027-01-02"
   },
   "chichibu": {
-    "failCount": 2,
-    "lastFailAt": "2027-01-01"
+    "failCount": 3,
+    "lastFailAt": "2027-01-02"
   },
   "honjo": {
-    "failCount": 2,
-    "lastFailAt": "2027-01-01"
+    "failCount": 3,
+    "lastFailAt": "2027-01-02"
   },
   "fujimino": {
-    "failCount": 2,
-    "lastFailAt": "2027-01-01"
+    "failCount": 3,
+    "lastFailAt": "2027-01-02"
   },
   "yashio": {
-    "failCount": 2,
-    "lastFailAt": "2027-01-01"
+    "failCount": 3,
+    "lastFailAt": "2027-01-02"
   },
   "hatoyama": {
-    "failCount": 2,
-    "lastFailAt": "2027-01-01"
+    "failCount": 3,
+    "lastFailAt": "2027-01-02"
   },
   "moroyama": {
-    "failCount": 2,
-    "lastFailAt": "2027-01-01"
+    "failCount": 3,
+    "lastFailAt": "2027-01-02"
   },
   "namegawa": {
-    "failCount": 2,
-    "lastFailAt": "2027-01-01"
+    "failCount": 3,
+    "lastFailAt": "2027-01-02"
   },
   "ogose": {
-    "failCount": 2,
-    "lastFailAt": "2027-01-01"
+    "failCount": 3,
+    "lastFailAt": "2027-01-02"
   },
   "kawajima": {
-    "failCount": 2,
-    "lastFailAt": "2027-01-01"
+    "failCount": 3,
+    "lastFailAt": "2027-01-02"
   },
   "higashichichibu": {
-    "failCount": 2,
-    "lastFailAt": "2027-01-01"
+    "failCount": 3,
+    "lastFailAt": "2027-01-02"
   },
   "ogawa": {
-    "failCount": 2,
-    "lastFailAt": "2027-01-01"
+    "failCount": 3,
+    "lastFailAt": "2027-01-02"
   },
   "nagatoro": {
-    "failCount": 2,
-    "lastFailAt": "2027-01-01"
+    "failCount": 3,
+    "lastFailAt": "2027-01-02"
   },
   "yoshimi": {
-    "failCount": 2,
-    "lastFailAt": "2027-01-01"
+    "failCount": 3,
+    "lastFailAt": "2027-01-02"
   },
   "misato-town": {
-    "failCount": 2,
-    "lastFailAt": "2027-01-01"
+    "failCount": 3,
+    "lastFailAt": "2027-01-02"
   },
   "kamikawa": {
-    "failCount": 2,
-    "lastFailAt": "2027-01-01"
+    "failCount": 3,
+    "lastFailAt": "2027-01-02"
   },
   "yorii": {
-    "failCount": 2,
-    "lastFailAt": "2027-01-01"
+    "failCount": 3,
+    "lastFailAt": "2027-01-02"
   },
   "yokoze": {
-    "failCount": 2,
-    "lastFailAt": "2027-01-01"
+    "failCount": 3,
+    "lastFailAt": "2027-01-02"
   },
   "matsubushi": {
-    "failCount": 2,
-    "lastFailAt": "2027-01-01"
+    "failCount": 3,
+    "lastFailAt": "2027-01-02"
   },
   "sugito": {
-    "failCount": 2,
-    "lastFailAt": "2027-01-01"
+    "failCount": 3,
+    "lastFailAt": "2027-01-02"
   },
   "chiba": {
-    "failCount": 2,
-    "lastFailAt": "2027-01-01"
+    "failCount": 3,
+    "lastFailAt": "2027-01-02"
   },
   "ichikawa": {
-    "failCount": 2,
-    "lastFailAt": "2027-01-01"
+    "failCount": 3,
+    "lastFailAt": "2027-01-02"
   },
   "nagareyama": {
-    "failCount": 2,
-    "lastFailAt": "2027-01-01"
+    "failCount": 3,
+    "lastFailAt": "2027-01-02"
   },
   "kashiwa": {
-    "failCount": 2,
-    "lastFailAt": "2027-01-01"
+    "failCount": 3,
+    "lastFailAt": "2027-01-02"
   },
   "tokigawa": {
-    "failCount": 2,
-    "lastFailAt": "2027-01-01"
+    "failCount": 3,
+    "lastFailAt": "2027-01-02"
   },
   "noda": {
-    "failCount": 2,
-    "lastFailAt": "2027-01-01"
+    "failCount": 3,
+    "lastFailAt": "2027-01-02"
   },
   "kamagaya": {
-    "failCount": 2,
-    "lastFailAt": "2027-01-01"
+    "failCount": 3,
+    "lastFailAt": "2027-01-02"
   },
   "abiko": {
-    "failCount": 2,
-    "lastFailAt": "2027-01-01"
+    "failCount": 3,
+    "lastFailAt": "2027-01-02"
   },
   "inzai": {
-    "failCount": 2,
-    "lastFailAt": "2027-01-01"
+    "failCount": 3,
+    "lastFailAt": "2027-01-02"
   },
   "narita": {
-    "failCount": 2,
-    "lastFailAt": "2027-01-01"
+    "failCount": 3,
+    "lastFailAt": "2027-01-02"
   },
   "yachimata": {
-    "failCount": 2,
-    "lastFailAt": "2027-01-01"
+    "failCount": 3,
+    "lastFailAt": "2027-01-02"
   },
   "kimitsu": {
-    "failCount": 2,
-    "lastFailAt": "2027-01-01"
+    "failCount": 3,
+    "lastFailAt": "2027-01-02"
   },
   "futtsu": {
-    "failCount": 2,
-    "lastFailAt": "2027-01-01"
+    "failCount": 3,
+    "lastFailAt": "2027-01-02"
   },
   "sodegaura": {
-    "failCount": 2,
-    "lastFailAt": "2027-01-01"
+    "failCount": 3,
+    "lastFailAt": "2027-01-02"
   },
   "kisarazu": {
-    "failCount": 2,
-    "lastFailAt": "2027-01-01"
+    "failCount": 3,
+    "lastFailAt": "2027-01-02"
   },
   "mobara": {
-    "failCount": 2,
-    "lastFailAt": "2027-01-01"
+    "failCount": 3,
+    "lastFailAt": "2027-01-02"
   },
   "sosa": {
-    "failCount": 2,
-    "lastFailAt": "2027-01-01"
+    "failCount": 3,
+    "lastFailAt": "2027-01-02"
   },
   "choshi": {
-    "failCount": 2,
-    "lastFailAt": "2027-01-01"
+    "failCount": 3,
+    "lastFailAt": "2027-01-02"
   },
   "katori": {
-    "failCount": 2,
-    "lastFailAt": "2027-01-01"
+    "failCount": 3,
+    "lastFailAt": "2027-01-02"
   },
   "minamiboso": {
-    "failCount": 2,
-    "lastFailAt": "2027-01-01"
+    "failCount": 3,
+    "lastFailAt": "2027-01-02"
   },
   "katsuura": {
-    "failCount": 2,
-    "lastFailAt": "2027-01-01"
+    "failCount": 3,
+    "lastFailAt": "2027-01-02"
   },
   "shisui": {
-    "failCount": 2,
-    "lastFailAt": "2027-01-01"
+    "failCount": 3,
+    "lastFailAt": "2027-01-02"
   },
   "isumi": {
-    "failCount": 2,
-    "lastFailAt": "2027-01-01"
+    "failCount": 3,
+    "lastFailAt": "2027-01-02"
   },
   "tateyama": {
-    "failCount": 2,
-    "lastFailAt": "2027-01-01"
+    "failCount": 3,
+    "lastFailAt": "2027-01-02"
   },
   "oamishirasato": {
-    "failCount": 2,
-    "lastFailAt": "2027-01-01"
+    "failCount": 3,
+    "lastFailAt": "2027-01-02"
   },
   "kozaki": {
-    "failCount": 2,
-    "lastFailAt": "2027-01-01"
+    "failCount": 3,
+    "lastFailAt": "2027-01-02"
   },
   "tako": {
-    "failCount": 2,
-    "lastFailAt": "2027-01-01"
+    "failCount": 3,
+    "lastFailAt": "2027-01-02"
   },
   "tonosho": {
-    "failCount": 2,
-    "lastFailAt": "2027-01-01"
+    "failCount": 3,
+    "lastFailAt": "2027-01-02"
   },
   "ichinomiya": {
-    "failCount": 2,
-    "lastFailAt": "2027-01-01"
+    "failCount": 3,
+    "lastFailAt": "2027-01-02"
   },
   "chosei": {
-    "failCount": 2,
-    "lastFailAt": "2027-01-01"
+    "failCount": 3,
+    "lastFailAt": "2027-01-02"
   },
   "shibayama": {
-    "failCount": 2,
-    "lastFailAt": "2027-01-01"
+    "failCount": 3,
+    "lastFailAt": "2027-01-02"
   },
   "mutsuzawa": {
-    "failCount": 2,
-    "lastFailAt": "2027-01-01"
+    "failCount": 3,
+    "lastFailAt": "2027-01-02"
   },
   "tsukuba": {
-    "failCount": 2,
-    "lastFailAt": "2027-01-01"
+    "failCount": 3,
+    "lastFailAt": "2027-01-02"
   },
   "tsuchiura": {
-    "failCount": 2,
-    "lastFailAt": "2027-01-01"
+    "failCount": 3,
+    "lastFailAt": "2027-01-02"
   },
   "chikusei": {
-    "failCount": 2,
-    "lastFailAt": "2027-01-01"
+    "failCount": 3,
+    "lastFailAt": "2027-01-02"
   },
   "shirako": {
-    "failCount": 2,
-    "lastFailAt": "2027-01-01"
+    "failCount": 3,
+    "lastFailAt": "2027-01-02"
   },
   "toride": {
-    "failCount": 2,
-    "lastFailAt": "2027-01-01"
+    "failCount": 3,
+    "lastFailAt": "2027-01-02"
   },
   "kamisu": {
-    "failCount": 2,
-    "lastFailAt": "2027-01-01"
+    "failCount": 3,
+    "lastFailAt": "2027-01-02"
   },
   "ushiku": {
-    "failCount": 2,
-    "lastFailAt": "2027-01-01"
+    "failCount": 3,
+    "lastFailAt": "2027-01-02"
   },
   "moriya": {
-    "failCount": 2,
-    "lastFailAt": "2027-01-01"
+    "failCount": 3,
+    "lastFailAt": "2027-01-02"
   },
   "kashima": {
-    "failCount": 2,
-    "lastFailAt": "2027-01-01"
+    "failCount": 3,
+    "lastFailAt": "2027-01-02"
   },
   "ryugasaki": {
-    "failCount": 2,
-    "lastFailAt": "2027-01-01"
+    "failCount": 3,
+    "lastFailAt": "2027-01-02"
   },
   "kasumigaura": {
-    "failCount": 2,
-    "lastFailAt": "2027-01-01"
+    "failCount": 3,
+    "lastFailAt": "2027-01-02"
   },
   "bando": {
-    "failCount": 2,
-    "lastFailAt": "2027-01-01"
+    "failCount": 3,
+    "lastFailAt": "2027-01-02"
   },
   "joso": {
-    "failCount": 2,
-    "lastFailAt": "2027-01-01"
+    "failCount": 3,
+    "lastFailAt": "2027-01-02"
   },
   "naka": {
-    "failCount": 2,
-    "lastFailAt": "2027-01-01"
+    "failCount": 3,
+    "lastFailAt": "2027-01-02"
   },
   "tsukubamirai": {
-    "failCount": 2,
-    "lastFailAt": "2027-01-01"
+    "failCount": 3,
+    "lastFailAt": "2027-01-02"
   },
   "kasama": {
-    "failCount": 2,
-    "lastFailAt": "2027-01-01"
+    "failCount": 3,
+    "lastFailAt": "2027-01-02"
   },
   "yuki": {
-    "failCount": 2,
-    "lastFailAt": "2027-01-01"
+    "failCount": 3,
+    "lastFailAt": "2027-01-02"
   },
   "omitama": {
-    "failCount": 2,
-    "lastFailAt": "2027-01-01"
+    "failCount": 3,
+    "lastFailAt": "2027-01-02"
   },
   "hitachiota": {
-    "failCount": 2,
-    "lastFailAt": "2027-01-01"
+    "failCount": 3,
+    "lastFailAt": "2027-01-02"
   },
   "kitaibaraki": {
-    "failCount": 2,
-    "lastFailAt": "2027-01-01"
+    "failCount": 3,
+    "lastFailAt": "2027-01-02"
   },
   "hitachiomiya": {
-    "failCount": 2,
-    "lastFailAt": "2027-01-01"
+    "failCount": 3,
+    "lastFailAt": "2027-01-02"
   },
   "shimotsuma": {
-    "failCount": 2,
-    "lastFailAt": "2027-01-01"
+    "failCount": 3,
+    "lastFailAt": "2027-01-02"
   },
   "takahagi": {
-    "failCount": 2,
-    "lastFailAt": "2027-01-01"
+    "failCount": 3,
+    "lastFailAt": "2027-01-02"
   },
   "sakuragawa": {
-    "failCount": 2,
-    "lastFailAt": "2027-01-01"
+    "failCount": 3,
+    "lastFailAt": "2027-01-02"
   },
   "hokota": {
-    "failCount": 2,
-    "lastFailAt": "2027-01-01"
+    "failCount": 3,
+    "lastFailAt": "2027-01-02"
   },
   "namegata": {
-    "failCount": 2,
-    "lastFailAt": "2027-01-01"
+    "failCount": 3,
+    "lastFailAt": "2027-01-02"
   },
   "ami": {
-    "failCount": 2,
-    "lastFailAt": "2027-01-01"
+    "failCount": 3,
+    "lastFailAt": "2027-01-02"
   },
   "inashiki": {
-    "failCount": 2,
-    "lastFailAt": "2027-01-01"
+    "failCount": 3,
+    "lastFailAt": "2027-01-02"
   },
   "itako": {
-    "failCount": 2,
-    "lastFailAt": "2027-01-01"
+    "failCount": 3,
+    "lastFailAt": "2027-01-02"
   },
   "shirosato": {
-    "failCount": 2,
-    "lastFailAt": "2027-01-01"
+    "failCount": 3,
+    "lastFailAt": "2027-01-02"
   },
   "ibarakimachi": {
-    "failCount": 2,
-    "lastFailAt": "2027-01-01"
+    "failCount": 3,
+    "lastFailAt": "2027-01-02"
   },
   "tokai": {
-    "failCount": 2,
-    "lastFailAt": "2027-01-01"
+    "failCount": 3,
+    "lastFailAt": "2027-01-02"
   },
   "daigo": {
-    "failCount": 2,
-    "lastFailAt": "2027-01-01"
+    "failCount": 3,
+    "lastFailAt": "2027-01-02"
   },
   "miho": {
-    "failCount": 2,
-    "lastFailAt": "2027-01-01"
+    "failCount": 3,
+    "lastFailAt": "2027-01-02"
   },
   "goka": {
-    "failCount": 2,
-    "lastFailAt": "2027-01-01"
+    "failCount": 3,
+    "lastFailAt": "2027-01-02"
   },
   "tochigi": {
-    "failCount": 2,
-    "lastFailAt": "2027-01-01"
+    "failCount": 3,
+    "lastFailAt": "2027-01-02"
   },
   "sakai-ibaraki": {
-    "failCount": 2,
-    "lastFailAt": "2027-01-01"
+    "failCount": 3,
+    "lastFailAt": "2027-01-02"
   },
   "oyama": {
-    "failCount": 2,
-    "lastFailAt": "2027-01-01"
+    "failCount": 3,
+    "lastFailAt": "2027-01-02"
   },
   "tone": {
-    "failCount": 2,
-    "lastFailAt": "2027-01-01"
+    "failCount": 3,
+    "lastFailAt": "2027-01-02"
   },
   "nikko": {
-    "failCount": 2,
-    "lastFailAt": "2027-01-01"
+    "failCount": 3,
+    "lastFailAt": "2027-01-02"
   },
   "ashikaga": {
-    "failCount": 2,
-    "lastFailAt": "2027-01-01"
+    "failCount": 3,
+    "lastFailAt": "2027-01-02"
   },
   "kanuma": {
-    "failCount": 2,
-    "lastFailAt": "2027-01-01"
+    "failCount": 3,
+    "lastFailAt": "2027-01-02"
   },
   "sano": {
-    "failCount": 2,
-    "lastFailAt": "2027-01-01"
+    "failCount": 3,
+    "lastFailAt": "2027-01-02"
   },
   "nasushiobara": {
-    "failCount": 2,
-    "lastFailAt": "2027-01-01"
+    "failCount": 3,
+    "lastFailAt": "2027-01-02"
   },
   "sakura-tochigi": {
-    "failCount": 2,
-    "lastFailAt": "2027-01-01"
+    "failCount": 3,
+    "lastFailAt": "2027-01-02"
   },
   "otawara": {
-    "failCount": 2,
-    "lastFailAt": "2027-01-01"
+    "failCount": 3,
+    "lastFailAt": "2027-01-02"
   },
   "kaminokawa": {
-    "failCount": 2,
-    "lastFailAt": "2027-01-01"
+    "failCount": 3,
+    "lastFailAt": "2027-01-02"
   },
   "haga": {
-    "failCount": 2,
-    "lastFailAt": "2027-01-01"
+    "failCount": 3,
+    "lastFailAt": "2027-01-02"
   },
   "motegi": {
-    "failCount": 2,
-    "lastFailAt": "2027-01-01"
+    "failCount": 3,
+    "lastFailAt": "2027-01-02"
   },
   "shimotsuke": {
-    "failCount": 2,
-    "lastFailAt": "2027-01-01"
+    "failCount": 3,
+    "lastFailAt": "2027-01-02"
   },
   "nasukarasuyama": {
-    "failCount": 2,
-    "lastFailAt": "2027-01-01"
+    "failCount": 3,
+    "lastFailAt": "2027-01-02"
   },
   "nakagawa-tochigi": {
-    "failCount": 2,
-    "lastFailAt": "2027-01-01"
+    "failCount": 3,
+    "lastFailAt": "2027-01-02"
   },
   "nasu": {
-    "failCount": 2,
-    "lastFailAt": "2027-01-01"
+    "failCount": 3,
+    "lastFailAt": "2027-01-02"
   },
   "mibu": {
-    "failCount": 2,
-    "lastFailAt": "2027-01-01"
+    "failCount": 3,
+    "lastFailAt": "2027-01-02"
   },
   "takanezawa": {
-    "failCount": 2,
-    "lastFailAt": "2027-01-01"
+    "failCount": 3,
+    "lastFailAt": "2027-01-02"
   },
   "shioya": {
-    "failCount": 2,
-    "lastFailAt": "2027-01-01"
+    "failCount": 3,
+    "lastFailAt": "2027-01-02"
   },
   "takasaki": {
-    "failCount": 2,
-    "lastFailAt": "2027-01-01"
+    "failCount": 3,
+    "lastFailAt": "2027-01-02"
   },
   "kiryu": {
-    "failCount": 2,
-    "lastFailAt": "2027-01-01"
+    "failCount": 3,
+    "lastFailAt": "2027-01-02"
   },
   "tatebayashi": {
-    "failCount": 2,
-    "lastFailAt": "2027-01-01"
+    "failCount": 3,
+    "lastFailAt": "2027-01-02"
   },
   "shibukawa": {
-    "failCount": 2,
-    "lastFailAt": "2027-01-01"
+    "failCount": 3,
+    "lastFailAt": "2027-01-02"
   },
   "yoshioka": {
-    "failCount": 2,
-    "lastFailAt": "2027-01-01"
+    "failCount": 3,
+    "lastFailAt": "2027-01-02"
   },
   "tamamura": {
-    "failCount": 2,
-    "lastFailAt": "2027-01-01"
+    "failCount": 3,
+    "lastFailAt": "2027-01-02"
   },
   "yaita": {
-    "failCount": 2,
-    "lastFailAt": "2027-01-01"
+    "failCount": 3,
+    "lastFailAt": "2027-01-02"
   },
   "isesaki": {
-    "failCount": 2,
-    "lastFailAt": "2027-01-01"
+    "failCount": 3,
+    "lastFailAt": "2027-01-02"
   },
   "fujioka": {
-    "failCount": 2,
-    "lastFailAt": "2027-01-01"
+    "failCount": 3,
+    "lastFailAt": "2027-01-02"
   },
   "midori": {
-    "failCount": 2,
-    "lastFailAt": "2027-01-01"
+    "failCount": 3,
+    "lastFailAt": "2027-01-02"
   },
   "nanmoku": {
-    "failCount": 2,
-    "lastFailAt": "2027-01-01"
+    "failCount": 3,
+    "lastFailAt": "2027-01-02"
   },
   "shinto": {
-    "failCount": 2,
-    "lastFailAt": "2027-01-01"
+    "failCount": 3,
+    "lastFailAt": "2027-01-02"
   },
   "numata": {
-    "failCount": 2,
-    "lastFailAt": "2027-01-01"
+    "failCount": 3,
+    "lastFailAt": "2027-01-02"
   },
   "tomioka": {
-    "failCount": 2,
-    "lastFailAt": "2027-01-01"
+    "failCount": 3,
+    "lastFailAt": "2027-01-02"
   },
   "ichikai": {
-    "failCount": 2,
-    "lastFailAt": "2027-01-01"
+    "failCount": 3,
+    "lastFailAt": "2027-01-02"
   },
   "shimonita": {
-    "failCount": 2,
-    "lastFailAt": "2027-01-01"
+    "failCount": 3,
+    "lastFailAt": "2027-01-02"
   },
   "nakanojo": {
-    "failCount": 2,
-    "lastFailAt": "2027-01-01"
+    "failCount": 3,
+    "lastFailAt": "2027-01-02"
   },
   "kusatsu": {
-    "failCount": 2,
-    "lastFailAt": "2027-01-01"
+    "failCount": 3,
+    "lastFailAt": "2027-01-02"
   },
   "naganohara": {
-    "failCount": 2,
-    "lastFailAt": "2027-01-01"
+    "failCount": 3,
+    "lastFailAt": "2027-01-02"
   },
   "takayama": {
-    "failCount": 2,
-    "lastFailAt": "2027-01-01"
+    "failCount": 3,
+    "lastFailAt": "2027-01-02"
   },
   "higashiagatsuma": {
-    "failCount": 2,
-    "lastFailAt": "2027-01-01"
+    "failCount": 3,
+    "lastFailAt": "2027-01-02"
   },
   "itakura": {
-    "failCount": 2,
-    "lastFailAt": "2027-01-01"
+    "failCount": 3,
+    "lastFailAt": "2027-01-02"
   },
   "meiwa": {
-    "failCount": 2,
-    "lastFailAt": "2027-01-01"
+    "failCount": 3,
+    "lastFailAt": "2027-01-02"
   },
   "oizumi": {
-    "failCount": 2,
-    "lastFailAt": "2027-01-01"
+    "failCount": 3,
+    "lastFailAt": "2027-01-02"
   },
   "ora": {
-    "failCount": 2,
-    "lastFailAt": "2027-01-01"
+    "failCount": 3,
+    "lastFailAt": "2027-01-02"
   },
   "chiyoda-gunma": {
-    "failCount": 2,
-    "lastFailAt": "2027-01-01"
+    "failCount": 3,
+    "lastFailAt": "2027-01-02"
   }
 }
