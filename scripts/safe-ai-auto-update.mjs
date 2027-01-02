@@ -478,8 +478,8 @@ ${JSON.stringify(refreshDraft.article, null, 2)}
     const itemList = items.map((i) => `${i.slug} (${i.name})`).join(', ');
     const cityList = municipalities.map((m) => `${m.slug} (${m.name})`).join(', ');
 
-    const draftPrompt = `あなたは「手放すナビ（https://hikitori-navi.com）」の編集長です。
-以下のガイドラインと既存コラム一覧を踏まえ、既存記事とテーマが重複しない高需要な比較・解説コラムを1本だけJSONで作成してください。
+    const draftPrompt = `あなたは「手放すナビ（https://hikitori-navi.com）」の編集長兼、自治体の廃棄物ルールとリユース現場に精通した実務ライターです。
+以下のガイドラインと既存コラム一覧を踏まえ、既存記事とテーマが重複せず、**「普通の検索や一般的なAIへの質問では引き出せない、実務目線の深い切り口・自治体間のギャップ比較・現場の落とし穴」** を盛り込んだ味のある凝ったコラムを1本だけJSONで作成してください。
 
 【SEO・品質ガイドライン】
 ${seoGuidelines}
@@ -496,13 +496,19 @@ ${cityList}
 【公式ページ取得テキスト（根拠資料・抜粋）】
 ${promptOfficialTexts.map((o) => `## ${o.prefecture} ${o.city} (${o.url})\n${o.text.slice(0, 1500)}`).join('\n\n')}
 
+【記事を「凝った味のある内容」にするための必須要件】
+1. **凡庸な総花記事を禁止**：単に「自治体で捨てる・業者に頼む」を並べるのではなく、**公式テキストから読み取れる自治体同士のルール差・境界線（例：同じ品目でも自治体によって可燃/不燃/粗大/収集不可が分かれるポイント、搬入可否の分かれ目）** を具体的に対比すること。
+2. **「現場でつまずく落とし穴」と「損得の分岐点」を言語化**：受付で断られやすい条件、処理券・予約・解体・抜水/絶縁などの省くと回収されない実務ポイント、問い合わせ前に手元にメモすべき情報など、実際に動く人が「そこまで書いてあるのか」と感じる具体性を入れること。
+3. **読者の状況別・意思決定テーブル**：比較表（\`table\`）は単なる項目羅列ではなく、「車がない・急ぎ・1円でも安く・大量にある」など状況別の最適解と次の一手がひと目でわかる実戦的な構成にすること。
+4. **人間味と読みやすさのある見出し・語り口**：「〜について」「まとめ」のような機械的な見出しを避け、読者の本音や疑問に寄り添う具体見出しにすること。ただし誇張・嘘・架空の体験談は一切禁止（確認できない細部は「要事前確認」「目安」とするか \`null\` 厳守）。
+
 【出力JSONスキーマ】
 {
   "shouldCreate": boolean (重複しない適切なテーマがある場合のみ true),
   "skipReason": string | null,
   "article": {
     "slug": "english-kebab-case",
-    "title": "日本語タイトル（35〜55文字程度）",
+    "title": "日本語タイトル（35〜55文字程度・検索意図＋独自切り口が伝わるもの）",
     "description": "メタディスクリプション（100〜140文字）",
     "publishedAt": "${today}",
     "category": "比較ガイド / 費用・手続き / 自治体比較 のいずれか",
@@ -511,21 +517,21 @@ ${promptOfficialTexts.map((o) => `## ${o.prefecture} ${o.city} (${o.url})\n${o.t
     "relatedCities": ["municipalitiesにあるslugを2〜4個"],
     "sections": [
       {
-        "heading": "見出し",
-        "paragraphs": ["200〜350文字の段落を2〜3個"],
-        "list": ["箇条書き項目（必要なセクションのみ）"],
-        "table": { "headers": ["列1", "列2", "列3"], "rows": [["...", "...", "..."]] }
+        "heading": "具体的な見出し",
+        "paragraphs": ["250〜400文字の読み応えのある段落を2〜3個"],
+        "list": ["実践的なチェック項目（必要なセクションのみ）"],
+        "table": { "headers": ["列1", "列2", "列3", "列4"], "rows": [["...", "...", "...", "..."]] }
       }
     ]
   }
 }
 
 注意：
-- 本文合計は必ず 2,000文字以上（sections を4〜5個、比較表を1つ以上含む）。
+- 本文合計は必ず 2,100文字以上（sections を4〜6個、比較表を1つ以上含む）。
 - 架空の体験談・架空の店舗価格・断定的な虚偽情報は厳禁（確認できない細部は「要事前確認」「目安」とするか null 厳守）。`;
 
     try {
-      const draft = await callGemini(draftPrompt, { temperature: 0.3, jsonMode: true });
+      const draft = await callGemini(draftPrompt, { temperature: 0.45, jsonMode: true });
 
       if (draft.shouldCreate && draft.article) {
         const totalChars = JSON.stringify(draft.article.sections).length;
