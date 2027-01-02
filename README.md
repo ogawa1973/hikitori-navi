@@ -1,34 +1,37 @@
 # 手放すナビ（hikitori-navi）
 
-神奈川県 主要6市（横浜・川崎・相模原・藤沢・横須賀・平塚）× 特殊ゴミ10品目の公式ルールと持ち込み先・処分ルートを比較する Astro 静的サイトです。
+関東1都6県（埼玉63・東京62・千葉54・茨城44・群馬35・神奈川33・栃木25＝計316自治体）× 特殊ゴミ23品目の公式収集ルールと持ち込み先・処分ルートを比較できる Astro v5 静的サイト（[https://hikitori-navi.com/](https://hikitori-navi.com/)）です。
 
-## ディレクトリ構成
+## 主な構成
 
-- `src/data/items.json`: 特殊ゴミ10品目マスター
-- `src/data/municipalities.json`: 自治体基本情報・公式URL
-- `src/data/dropoff_providers.json`: ホームセンター・カー用品店・法定窓口マスター
-- `src/data/municipality_item_rules.json`: 自治体 × 品目 固有ルール（60件）
-- `src/pages/`: トップページ、自治体ハブ、品目別比較、個別ガイド（計77ページ）
-- `public/robots.txt`: クローラー・サイトマップ案内
+- `src/data/municipalities.json`: 316自治体の公式案内URL・担当窓口・自己搬入情報
+- `src/data/items.json`: 特殊ゴミ23品目マスター
+- `src/data/municipality_item_rules.json`: 自治体 × 品目ルール（7,268件）
+- `src/data/item_guides.json`: 品目別の費用比較表・手順・チェックリスト
+- `src/data/dropoff_providers.json`: ホームセンター・家電量販店・認定窓口マスター（22件）
+- `src/data/columns.json`: お役立ち比較コラム（28本〜）
+- `src/data/affiliate_links.json`: CTA 送客設定（`rel="nofollow sponsored"`・PR表記維持）
+- `src/pages/`: トップ、自治体別（`/[city]/`）、品目別（`/items/[item]/`）、個別ガイド（`/[city]/[item]/`）、コラム（`/columns/`）等（計7,644ページ）
+- `scripts/`: データ検証（`validate-data.mjs`）、自動更新・URL修復（`safe-ai-auto-update.mjs`）、週次GSC/GA4分析（`weekly-seo-analytics.mjs`）、IndexNow送信（`submit-indexnow.mjs`）、ローカルGSC取得（`fetch-gsc.mjs`）
 
-## ローカルでのビルド・プレビュー
-
-> Google ドライブ上では `node_modules` の展開エラーが起きやすいため、ローカルドライブ（例: `C:\projects\hikitori-navi`）でビルド・実行してください。
+## ローカルでの開発・検証・ビルド
 
 ```powershell
 npm install
-npm run build
-npm run preview
+
+# 開発サーバー
+$env:ASTRO_TELEMETRY_DISABLED="1"; npm run dev
+
+# データ整合性チェック
+npm run validate
+
+# 本番ビルド（静的HTML + サイトマップ生成）
+$env:ASTRO_TELEMETRY_DISABLED="1"; npm run build
 ```
 
-## 本番公開前チェックリスト
+## デプロイ・運用ドキュメント
 
-1. **`astro.config.mjs` と `public/robots.txt` のURL更新**
-   - `https://hikitori-navi.example.com` を取得した本番ドメインに書き換える。
-2. **デプロイ（Cloudflare Pages / Vercel 推奨）**
-   - GitHub リポジトリへプッシュし、Cloudflare Pages または Vercel と連携。
-   - ビルドコマンド: `npm run build` / 出力ディレクトリ: `dist`
-3. **Google Search Console 登録**
-   - 公開後、`https://<本番ドメイン>/sitemap-index.xml` をサイトマップとして送信する。
-4. **ASP・アフィリエイト導線の追加**
-   - A8.net / afb / アクセストレード等で提携後、`src/pages/[city]/[item].astro` の `.cta-card` に品目別の送客リンクを配置する。
+- ホスティング：`main` ブランチへのプッシュで **Cloudflare Pages** へ自動デプロイ
+- 開発・運用ルール：[AGENTS.md](./AGENTS.md)
+- SEO・品質・著作権ガードレール：[SEO_GUIDELINES.md](./SEO_GUIDELINES.md)
+- IndexNow 自動通知：[INDEXNOW.md](./INDEXNOW.md)
